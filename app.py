@@ -17,6 +17,8 @@ Env vars (set in Render):
   CHATS_REPO     optional PRIVATE repo "yourname/private" to back up your chats
   TRAIN_SECONDS  length of each training round (default 600)
   PUSH_EVERY     seconds between GitHub saves (default 21600 = 6h)
+  SHARED_PASS    password for SHARED learning (optional). People who know it can teach the
+                 AI and benefit from what others taught. Never put it in a public file.
 """
 import base64, hmac, io, json, os, subprocess, sys, threading, time, urllib.parse, urllib.request, zipfile
 os.umask(0o077)   # everything the server creates is private
@@ -34,6 +36,9 @@ DATA = os.environ.get("DATA_DIR", "data")
 BRAIN, MODEL = os.path.join(DATA, "brain"), os.path.join(DATA, "model")
 CHATS = os.path.join(DATA, "owner_chats.md")
 MAX_CHAT, MAX_FILE = 2000, 2_000_000
+SHARED_PASS = os.environ.get("SHARED_PASS", "")
+SHARED_FILE = os.path.join(DATA, "shared.json")
+shared = {"items": [], "next": 1, "fails": {}, "teach": {}}
 lock = threading.Lock()
 state = {"last_train": 0, "last_push": 0, "rounds": 0, "note": "starting"}
 
@@ -134,6 +139,11 @@ def persist_forever():
     try:
         raw = gh(f"https://api.github.com/repos/{AGENT_REPO}/contents/agent/notes.json", accept="application/vnd.github.raw")
         tools.notes_restore(json.loads(raw))
+        try:
+            rawsh = gh(f"https://api.github.com/repos/{AGENT_REPO}/contents/agent/shared.json", accept="application/vnd.github.raw")
+            os.makedirs(DATA, exist_ok=True); open(SHARED_FILE, "wb").write(rawsh); shared_load()
+        except Exception:
+            pass
         raw = gh(f"https://api.github.com/repos/{AGENT_REPO}/contents/agent/workspace.zip", accept="application/vnd.github.raw")
         zipfile.ZipFile(io.BytesIO(raw)).extractall(tools.WORK)
         tools.fix_owner()
@@ -152,13 +162,68 @@ def persist_forever():
                         if os.path.getsize(fp) < 1_000_000:
                             z.write(fp, os.path.relpath(fp, tools.WORK))
             wz = buf.getvalue()
-            sig = nb + str(len(wz))
+            shj = open(SHARED_FILE, "rb").read() if os.path.exists(SHARED_FILE) else b""
+            sig = nb + str(len(wz)) + str(len(shj))
             if sig != last and len(wz) < 20_000_000:
                 push(AGENT_REPO, "agent/notes.json", nb.encode(), "Agent: save notes")
                 push(AGENT_REPO, "agent/workspace.zip", wz, "Agent: save workspace")
+                if shj:
+                    push(AGENT_REPO, "agent/shared.json", shj, "Agent: save shared knowledge")
                 last = sig
         except Exception as e:
             print("persist failed:", e)
+
+
+import re as _re
+
+
+def shared_load():
+    try:
+        d = json.load(open(SHARED_FILE, encoding="utf-8"))
+        shared["items"], shared["next"] = d.get("items", []), d.get("next", 1)
+    except Exception:
+        pass
+
+
+def shared_save():
+    os.makedirs(DATA, exist_ok=True)
+    json.dump({"items": shared["items"], "next": shared["next"]}, open(SHARED_FILE, "w", encoding="utf-8"), ensure_ascii=False)
+
+
+def _clean(t, n):
+    t = _re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", str(t)).strip()
+    return t[:n]
+
+
+def shared_search(q, n=3):
+    qt = set(_re.findall(r"[a-z0-9_.]{3,}", q.lower()))
+    scored = []
+    for it in shared["items"]:
+        words = set(_re.findall(r"[a-z0-9_.]{3,}", (it["title"] + " " + it["text"]).lower()))
+        sc = len(qt & words)
+        if sc >= 2:
+            scored.append((sc, it))
+    scored.sort(key=lambda x: -x[0])
+    return [{"id": it["id"], "title": it["title"], "text": it["text"]} for _, it in scored[:n]]
+
+
+def shared_teach(ip, title, text):
+    title, text = _clean(title, 80) or "Shared tip", _clean(text, 1500)
+    if len(text) < 10:
+        raise tools.ToolError("text too short")
+    now = time.time()
+    hist = [t for t in shared["teach"].get(ip, []) if now - t < 3600]
+    if len(hist) >= 20:
+        raise tools.ToolError("teaching limit reached (20 per hour)")
+    with lock:
+        if any(it["text"] == text for it in shared["items"]):
+            return {"ok": True, "duplicate": True}
+        shared["items"].append({"id": shared["next"], "title": title, "text": text, "t": int(now)})
+        shared["next"] += 1
+        shared["items"] = shared["items"][-500:]
+        hist.append(now); shared["teach"][ip] = hist
+        shared_save()
+    return {"ok": True, "count": len(shared["items"])}
 
 
 class H(BaseHTTPRequestHandler):
@@ -166,7 +231,7 @@ class H(BaseHTTPRequestHandler):
 
     def cors(self):
         self.send_header("Access-Control-Allow-Origin", "*")
-        self.send_header("Access-Control-Allow-Headers", "Authorization, Content-Type")
+        self.send_header("Access-Control-Allow-Headers", "Authorization, Content-Type, X-Shared-Pass")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
 
     def send(self, code, body, ctype="application/json"):
@@ -178,6 +243,47 @@ class H(BaseHTTPRequestHandler):
     def authed(self):
         got = self.headers.get("Authorization", "")
         return bool(OWNER) and hmac.compare_digest(got, "Bearer " + OWNER)
+
+    def ip(self):
+        return self.headers.get("X-Forwarded-For", "").split(",")[0].strip() or self.client_address[0]
+
+    def shared_gate(self):
+        """True = request was rejected (response already sent)."""
+        if not SHARED_PASS:
+            self.send(503, '{"error":"shared learning is not enabled on this server"}'); return True
+        ip = self.ip(); fails, since = shared["fails"].get(ip, (0, 0))
+        if fails >= 8 and time.time() - since < 900:
+            self.send(429, '{"error":"too many wrong passwords; wait 15 minutes"}'); return True
+        got = self.headers.get("X-Shared-Pass", "")
+        if not hmac.compare_digest(got.encode(), SHARED_PASS.encode()):
+            shared["fails"][ip] = (fails + 1, time.time())
+            self.send(401, '{"error":"wrong shared password"}'); return True
+        shared["fails"].pop(ip, None)
+        return False
+
+    def shared_get(self):
+        if self.shared_gate():
+            return
+        u = urllib.parse.urlparse(self.path)
+        q = {k: v[0] for k, v in urllib.parse.parse_qs(u.query).items()}
+        if u.path == "/shared/search":
+            return self.send(200, json.dumps(shared_search(q.get("q", "")[:300])))
+        if u.path == "/shared/list":
+            return self.send(200, json.dumps([{"id": i["id"], "title": i["title"]} for i in shared["items"][-100:]]))
+        self.send(404, '{"error":"not found"}')
+
+    def shared_post(self):
+        if self.shared_gate():
+            return
+        try:
+            if self.path == "/shared/teach":
+                d = self.body(8_000)
+                return self.send(200, json.dumps(shared_teach(self.ip(), d.get("title", ""), d.get("text", ""))))
+        except tools.ToolError as e:
+            return self.send(400, json.dumps({"error": str(e)}))
+        except (KeyError, ValueError):
+            return self.send(400, '{"error":"bad request"}')
+        self.send(404, '{"error":"not found"}')
 
     def do_HEAD(self):
         # uptime pingers often use HEAD; answer /health without a body
@@ -199,6 +305,8 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/health":
             return self.send(200, "ok", "text/plain")
+        if self.path.startswith("/shared/"):
+            return self.shared_get()
         if not self.authed():
             return self.send(401, '{"error":"unauthorized"}')
         u = urllib.parse.urlparse(self.path)
@@ -233,6 +341,8 @@ class H(BaseHTTPRequestHandler):
         self.send(404, '{"error":"not found"}')
 
     def do_POST(self):
+        if self.path.startswith("/shared/") and self.path != "/shared/delete":
+            return self.shared_post()
         if not self.authed():
             return self.send(401, '{"error":"unauthorized"}')
         try:
@@ -243,6 +353,11 @@ class H(BaseHTTPRequestHandler):
                         if not os.path.exists(CHATS) or os.path.getsize(CHATS) < MAX_FILE:
                             os.makedirs(DATA, exist_ok=True)
                             open(CHATS, "a", encoding="utf-8").write(text.replace("\r", "") + "\n\n")
+                return self.send(200, '{"ok":true}')
+            if self.path == "/shared/delete":      # owner only: remove a bad shared entry by id
+                i = int(self.body(1_000)["id"])
+                with lock:
+                    shared["items"] = [x for x in shared["items"] if x["id"] != i]; shared_save()
                 return self.send(200, '{"ok":true}')
             if self.path == "/exec":
                 d = self.body(20_000)
@@ -272,6 +387,7 @@ class H(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     if not OWNER or len(OWNER) < 16:
         sys.exit("Set OWNER_TOKEN to a long secret (16+ characters).")
+    shared_load()
     threading.Thread(target=train_forever, daemon=True).start()
     threading.Thread(target=persist_forever, daemon=True).start()
     os.makedirs(DATA, exist_ok=True); os.chmod(DATA, 0o711)
