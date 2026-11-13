@@ -3,3 +3,10 @@
 # Example:
 # slime enemies in video games
 anime
+ai
+welcome
+greetings
+searching
+analysis 
+enhancing
+artificial intelligence 
