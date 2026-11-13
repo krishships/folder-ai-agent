@@ -1,0 +1,181 @@
+"""
+app.py - private live-training server for Render (stdlib + numpy).
+
+What it does
+  * Keeps training your from-scratch model in the background, forever.
+  * Learns ONLY from chats sent with your secret OWNER_TOKEN (you connect the
+    website with /connect URL TOKEN). Nobody else can send or read anything.
+  * /health is public so an uptime pinger can keep the free server awake.
+  * Free Render wipes its disk on restart, so it pushes model/model.npz to your
+    GitHub repo every few hours and pulls it back on start.
+
+Env vars (set in Render):
+  OWNER_TOKEN    secret you invent (long random text)        [required]
+  GITHUB_REPO    "yourname/yourrepo"                          [required]
+  GITHUB_TOKEN   fine-grained token, Contents: read+write     [required]
+  CHATS_REPO     optional PRIVATE repo "yourname/private" to back up your chats
+  TRAIN_SECONDS  length of each training round (default 600)
+  PUSH_EVERY     seconds between GitHub saves (default 21600 = 6h)
+"""
+import base64, hmac, io, json, os, subprocess, sys, threading, time, urllib.request, zipfile
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+OWNER = os.environ.get("OWNER_TOKEN", "")
+REPO = os.environ.get("GITHUB_REPO", "")
+GH = os.environ.get("GITHUB_TOKEN", "")
+CHATS_REPO = os.environ.get("CHATS_REPO", "")
+TRAIN_SECONDS = os.environ.get("TRAIN_SECONDS", "600")
+PUSH_EVERY = float(os.environ.get("PUSH_EVERY", 21600))
+DATA = os.environ.get("DATA_DIR", "data")
+BRAIN, MODEL = os.path.join(DATA, "brain"), os.path.join(DATA, "model")
+CHATS = os.path.join(DATA, "owner_chats.md")
+MAX_CHAT, MAX_FILE = 2000, 2_000_000
+lock = threading.Lock()
+state = {"last_train": 0, "last_push": 0, "rounds": 0, "note": "starting"}
+
+
+def gh(url, data=None, method=None, accept="application/vnd.github+json"):
+    h = {"Authorization": "Bearer " + GH, "Accept": accept, "User-Agent": "folder-ai-server"}
+    if data is not None:
+        data = json.dumps(data).encode()
+    req = urllib.request.Request(url, data=data, headers=h, method=method)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+
+def pull_repo():
+    """Download brain/, model/model.npz and train.py (from ai_bundle.zip) from GitHub."""
+    os.makedirs(BRAIN, exist_ok=True); os.makedirs(MODEL, exist_ok=True)
+    if not (REPO and GH):
+        state["note"] = "no GitHub settings; using local files only"; return
+    z = zipfile.ZipFile(io.BytesIO(gh(f"https://api.github.com/repos/{REPO}/zipball")))
+    for info in z.infolist():
+        rel = info.filename.split("/", 1)[-1]
+        if info.is_dir() or info.file_size > MAX_FILE * 5:
+            continue
+        if rel.startswith("brain/") and rel.lower().endswith((".txt", ".md")):
+            dst = os.path.join(DATA, rel)
+        elif rel == "model/model.npz":
+            dst = os.path.join(MODEL, "model.npz")
+        elif rel == "ai_bundle.zip":
+            inner = zipfile.ZipFile(io.BytesIO(z.read(info)))
+            if "train.py" in inner.namelist():
+                open(os.path.join(DATA, "train.py"), "wb").write(inner.read("train.py"))
+            continue
+        else:
+            continue
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        open(dst, "wb").write(z.read(info))
+    if CHATS_REPO:
+        try:
+            raw = gh(f"https://api.github.com/repos/{CHATS_REPO}/contents/owner_chats.md",
+                     accept="application/vnd.github.raw")
+            open(CHATS, "wb").write(raw)
+        except Exception as e:
+            print("no saved chats yet:", e)
+
+
+def push(repo, path, content, msg):
+    url = f"https://api.github.com/repos/{repo}/contents/{path}"
+    body = {"message": msg + " [skip ci]", "content": base64.b64encode(content).decode()}
+    try:
+        body["sha"] = json.loads(gh(url))["sha"]
+    except Exception:
+        pass
+    gh(url, body, "PUT")
+
+
+def train_forever():
+    try:
+        pull_repo()
+    except Exception as e:
+        state["note"] = "pull failed: %s" % e; print(state["note"])
+    script = os.path.join(DATA, "train.py")
+    if not os.path.exists(script):
+        script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "train.py")
+    while True:
+        try:
+            with lock:
+                chats = open(CHATS, encoding="utf-8").read() if os.path.exists(CHATS) else ""
+            os.makedirs(os.path.join(BRAIN, "owner"), exist_ok=True)
+            open(os.path.join(BRAIN, "owner", "chats.md"), "w", encoding="utf-8").write(chats)
+            state["note"] = "training"
+            env = dict(os.environ, TRAIN_SECONDS=str(TRAIN_SECONDS))
+            out = subprocess.run([sys.executable, script, BRAIN, MODEL], env=env,
+                                 capture_output=True, text=True, timeout=float(TRAIN_SECONDS) + 600)
+            print(out.stdout[-400:], out.stderr[-400:])
+            state["last_train"] = time.time(); state["rounds"] += 1
+            state["note"] = "idle"
+            npz = os.path.join(MODEL, "model.npz")
+            if GH and REPO and os.path.exists(npz) and time.time() - state["last_push"] > PUSH_EVERY:
+                push(REPO, "model/model.npz", open(npz, "rb").read(), "Server: save model")
+                if CHATS_REPO and chats:
+                    push(CHATS_REPO, "owner_chats.md", chats.encode(), "Server: save chats")
+                state["last_push"] = time.time()
+        except Exception as e:
+            state["note"] = "error: %s" % e; print(state["note"])
+        time.sleep(30)
+
+
+class H(BaseHTTPRequestHandler):
+    def log_message(self, *a): pass
+
+    def cors(self):
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Headers", "Authorization, Content-Type")
+        self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+
+    def send(self, code, body, ctype="application/json"):
+        b = body if isinstance(body, bytes) else body.encode()
+        self.send_response(code); self.cors()
+        self.send_header("Content-Type", ctype); self.send_header("Content-Length", str(len(b)))
+        self.end_headers(); self.wfile.write(b)
+
+    def authed(self):
+        got = self.headers.get("Authorization", "")
+        return bool(OWNER) and hmac.compare_digest(got, "Bearer " + OWNER)
+
+    def do_OPTIONS(self):
+        self.send(204, b"")
+
+    def do_GET(self):
+        if self.path == "/health":
+            return self.send(200, "ok", "text/plain")
+        if not self.authed():
+            return self.send(401, '{"error":"unauthorized"}')
+        if self.path == "/status":
+            m = {}
+            try: m = json.load(open(os.path.join(MODEL, "model.json")))
+            except Exception: pass
+            return self.send(200, json.dumps({"steps": m.get("steps"), "val_loss": m.get("val_loss"),
+                             "chars": m.get("chars"), **state}))
+        if self.path.startswith("/model.json"):
+            try: return self.send(200, open(os.path.join(MODEL, "model.json"), "rb").read())
+            except Exception: return self.send(404, '{"error":"no model yet"}')
+        self.send(404, '{"error":"not found"}')
+
+    def do_POST(self):
+        if not self.authed():
+            return self.send(401, '{"error":"unauthorized"}')
+        if self.path != "/chat":
+            return self.send(404, '{"error":"not found"}')
+        try:
+            n = min(int(self.headers.get("Content-Length", 0)), 10_000)
+            text = str(json.loads(self.rfile.read(n))["text"]).strip()[:MAX_CHAT]
+        except Exception:
+            return self.send(400, '{"error":"bad request"}')
+        if text:
+            with lock:
+                if not os.path.exists(CHATS) or os.path.getsize(CHATS) < MAX_FILE:
+                    os.makedirs(DATA, exist_ok=True)
+                    open(CHATS, "a", encoding="utf-8").write(text.replace("\r", "") + "\n\n")
+        self.send(200, '{"ok":true}')
+
+
+if __name__ == "__main__":
+    if not OWNER or len(OWNER) < 16:
+        sys.exit("Set OWNER_TOKEN to a long secret (16+ characters).")
+    threading.Thread(target=train_forever, daemon=True).start()
+    port = int(os.environ.get("PORT", 10000))
+    print("listening on", port)
+    ThreadingHTTPServer(("0.0.0.0", port), H).serve_forever()
