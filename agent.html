@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Folder AI Agent v2</title>
+<title>Folder AI Agent v3</title>
 <style>
 :root{--bg:#0f1115;--panel:#171a21;--line:#262b36;--text:#e6e8ee;--dim:#8b93a5;--accent:#7c9cff;--ok:#5ad19a;--bad:#ff7b7b}
 @media (prefers-color-scheme:light){:root{--bg:#f6f7fa;--panel:#fff;--line:#dfe3ec;--text:#1b1f2a;--dim:#667085;--accent:#3b5bdb;--ok:#168a5b;--bad:#c92a2a}}
@@ -38,7 +38,7 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
 <div id="prog"></div>
 <div id="stat" class="dim" style="padding:0 16px"></div>
 <header>
-  <b>Folder AI Agent <span class="dim">v2-free-model</span></b>
+  <b>Folder AI Agent <span class="dim">v3-free-model</span></b>
   <select id="mode" title="Free server model needs no download and works in any browser"><option value="server">Free server model (no download)</option><option value="local">Local WebGPU model</option></select>
   <button id="selftest">Self-test</button>
   <select id="model" title="Bigger = smarter but slower and needs more GPU memory"></select>
@@ -67,6 +67,7 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
   <label>Server URL (your Render app)</label><input id="srv" placeholder="https://yourapp.onrender.com">
   <label>Owner token</label><input id="tok" type="password" placeholder="OWNER_TOKEN">
   <label>Free model endpoint (no key)</label><input id="ep" value="https://text.pollinations.ai/openai">
+  <label>Optional free pollen key (removes the 1-reply-per-45s limit; leave blank to use no key)</label><input id="pk" type="password" placeholder="optional">
   <label>Max steps per request</label><input id="steps" type="number" min="1" max="20" value="8">
   <label><input type="checkbox" id="rem" style="width:auto"> Remember token on this device (otherwise it is forgotten when you close the tab)</label>
   <label><input type="checkbox" id="ask" checked style="width:auto"> Ask me before running commands, writing or deleting files</label>
@@ -91,7 +92,7 @@ const sess = { get:k=>{try{return sessionStorage.getItem(k)??""}catch{return ""}
 $("srv").value = store.get("srv","");
 $("tok").value = store.get("tok","") || sess.get("tok");
 $("rem").checked = !!store.get("tok","");
-$("ep").value = store.get("ep","https://text.pollinations.ai/openai"); $("mode").value = store.get("mode","server"); $("steps").value = store.get("steps","8"); $("ask").checked = store.get("ask","1")==="1";
+$("ep").value = store.get("ep","https://text.pollinations.ai/openai"); $("mode").value = store.get("mode","server"); $("pk").value = store.get("pk",""); $("steps").value = store.get("steps","8"); $("ask").checked = store.get("ask","1")==="1";
 
 let engine = null, busy = false, history = [];
 
@@ -205,17 +206,27 @@ function parseTool(text) {
 }
 
 /* ---------- agent loop ---------- */
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function serverChat(msgs) {
   const ep = $("ep").value.trim() || "https://text.pollinations.ai/openai";
-  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 90000);
-  try {
-    const r = await fetch(ep, { method: "POST", signal: ctl.signal, headers: {"Content-Type":"application/json"},
-      body: JSON.stringify({ model: "openai", messages: msgs, temperature: 0.3 }) });
-    const txt = await r.text();
-    if (!r.ok) throw new Error("HTTP " + r.status + " " + txt.slice(0, 200));
-    let j; try { j = JSON.parse(txt); } catch { return txt; }
-    return j.choices?.[0]?.message?.content ?? txt;
-  } finally { clearTimeout(t); }
+  const key = $("pk").value.trim();
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 90000);
+    let r, txt;
+    try {
+      r = await fetch(ep, { method: "POST", signal: ctl.signal,
+        headers: {"Content-Type":"application/json", ...(key ? {"Authorization":"Bearer " + key} : {})},
+        body: JSON.stringify({ model: "openai", messages: msgs, temperature: 0.3 }) });
+      txt = await r.text();
+    } finally { clearTimeout(t); }
+    if (r.ok) { $("stat").textContent = ""; let j; try { j = JSON.parse(txt); } catch { return txt; } return j.choices?.[0]?.message?.content ?? txt; }
+    if ((r.status === 402 || r.status === 429) && attempt < 3) {
+      const m = txt.match(/after (\d+)\s*s/i); const wait = (m ? +m[1] : 45) + 3;
+      for (let k = wait; k > 0; k--) { $("stat").textContent = "Free limit: waiting " + k + "s then retrying…"; await sleep(1000); }
+      continue;
+    }
+    throw new Error("HTTP " + r.status + " " + txt.slice(0, 200));
+  }
 }
 async function generate(msgs, bubble) {
   if ($("mode").value === "server") {
@@ -329,7 +340,7 @@ $("in").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey)
 $("cfg").onclick = () => $("dlg").showModal();
 $("close").onclick = () => $("dlg").close();
 $("save").onclick = async () => { store.set("srv",$("srv").value);
-  if ($("rem").checked) store.set("tok",$("tok").value); else { store.set("tok",""); sess.set("tok",$("tok").value); } store.set("steps",$("steps").value); store.set("ep",$("ep").value); store.set("ask",$("ask").checked?"1":"0"); $("dlg").close();
+  if ($("rem").checked) store.set("tok",$("tok").value); else { store.set("tok",""); sess.set("tok",$("tok").value); } store.set("steps",$("steps").value); store.set("ep",$("ep").value); store.set("pk",$("pk").value); store.set("ask",$("ask").checked?"1":"0"); $("dlg").close();
   try { const s = await api("/status"); add("t", "Connected to server. Notes saved: " + s.notes);
     if (s.isolated === false) add("t bad", "⚠ The server's shell runs as the same user as the server, so a command could read its secrets. Keep 'Ask me before running' on and only use this server for this project."); }
   catch (e) { add("t bad", "Could not reach server: " + e.message); } };
@@ -348,7 +359,7 @@ $("up").onchange = async e => {
   }
   e.target.value = ""; refreshFiles();
 };
-add("t", "Free server model mode needs no download: just type. Press Self-test to check it works in this browser. File tools need a server URL + token in Settings.");
+add("t", "Free server model mode needs no download: just type. The free tier allows 1 reply per 45s, so I wait and retry automatically (slow, not broken). Press Self-test to check it works in this browser. File tools need a server URL + token in Settings.");
 </script>
 </body>
 </html>
