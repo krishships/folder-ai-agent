@@ -17,7 +17,8 @@ Env vars (set in Render):
   TRAIN_SECONDS  length of each training round (default 600)
   PUSH_EVERY     seconds between GitHub saves (default 21600 = 6h)
 """
-import base64, hmac, io, json, os, subprocess, sys, threading, time, urllib.request, zipfile
+import base64, hmac, io, json, os, subprocess, sys, threading, time, urllib.parse, urllib.request, zipfile
+import tools
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 OWNER = os.environ.get("OWNER_TOKEN", "")
@@ -117,6 +118,39 @@ def train_forever():
         time.sleep(30)
 
 
+def persist_forever():
+    """Free Render wipes its disk: restore notes/workspace from GitHub at start, save them regularly."""
+    if not (REPO and GH):
+        return
+    try:
+        raw = gh(f"https://api.github.com/repos/{REPO}/contents/agent/notes.json", accept="application/vnd.github.raw")
+        tools.notes_restore(json.loads(raw))
+        raw = gh(f"https://api.github.com/repos/{REPO}/contents/agent/workspace.zip", accept="application/vnd.github.raw")
+        zipfile.ZipFile(io.BytesIO(raw)).extractall(tools.WORK)
+    except Exception as e:
+        print("nothing to restore yet:", e)
+    last = ""
+    while True:
+        time.sleep(min(PUSH_EVERY, 3600))
+        try:
+            nb = json.dumps(tools.notes_bundle(), ensure_ascii=False)
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+                for root, _, names in os.walk(tools.WORK):
+                    for n in names:
+                        fp = os.path.join(root, n)
+                        if os.path.getsize(fp) < 1_000_000:
+                            z.write(fp, os.path.relpath(fp, tools.WORK))
+            wz = buf.getvalue()
+            sig = nb + str(len(wz))
+            if sig != last and len(wz) < 20_000_000:
+                push(REPO, "agent/notes.json", nb.encode(), "Agent: save notes")
+                push(REPO, "agent/workspace.zip", wz, "Agent: save workspace")
+                last = sig
+        except Exception as e:
+            print("persist failed:", e)
+
+
 class H(BaseHTTPRequestHandler):
     def log_message(self, *a): pass
 
@@ -138,44 +172,90 @@ class H(BaseHTTPRequestHandler):
     def do_OPTIONS(self):
         self.send(204, b"")
 
+    def body(self, limit):
+        n = int(self.headers.get("Content-Length", 0))
+        if n > limit:
+            raise tools.ToolError("request too large")
+        return json.loads(self.rfile.read(n) or b"{}")
+
     def do_GET(self):
         if self.path == "/health":
             return self.send(200, "ok", "text/plain")
         if not self.authed():
             return self.send(401, '{"error":"unauthorized"}')
-        if self.path == "/status":
-            m = {}
-            try: m = json.load(open(os.path.join(MODEL, "model.json")))
-            except Exception: pass
-            return self.send(200, json.dumps({"steps": m.get("steps"), "val_loss": m.get("val_loss"),
-                             "chars": m.get("chars"), **state}))
-        if self.path.startswith("/model.json"):
-            try: return self.send(200, open(os.path.join(MODEL, "model.json"), "rb").read())
-            except Exception: return self.send(404, '{"error":"no model yet"}')
+        u = urllib.parse.urlparse(self.path)
+        q = {k: v[0] for k, v in urllib.parse.parse_qs(u.query).items()}
+        try:
+            if u.path == "/status":
+                m = {}
+                try: m = json.load(open(os.path.join(MODEL, "model.json")))
+                except Exception: pass
+                return self.send(200, json.dumps({"steps": m.get("steps"), "val_loss": m.get("val_loss"),
+                                 "chars": m.get("chars"), "notes": len(tools.notes_list()), **state}))
+            if u.path == "/model.json":
+                try: return self.send(200, open(os.path.join(MODEL, "model.json"), "rb").read())
+                except Exception: return self.send(404, '{"error":"no model yet"}')
+            if u.path == "/fs/list":
+                return self.send(200, json.dumps(tools.listdir(q.get("path", "."))))
+            if u.path == "/fs/read":
+                return self.send(200, json.dumps({"text": tools.read(q.get("path", ""))}))
+            if u.path == "/fs/download":
+                p = tools.safe(q.get("path", ""))
+                if not os.path.isfile(p):
+                    return self.send(404, '{"error":"no such file"}')
+                return self.send(200, open(p, "rb").read(), "application/octet-stream")
+            if u.path == "/notes/search":
+                return self.send(200, json.dumps(tools.note_search(q.get("q", ""))))
+            if u.path == "/notes/list":
+                return self.send(200, json.dumps(tools.notes_list()))
+        except tools.ToolError as e:
+            return self.send(400, json.dumps({"error": str(e)}))
+        except Exception as e:
+            return self.send(500, json.dumps({"error": "%s: %s" % (type(e).__name__, e)}))
         self.send(404, '{"error":"not found"}')
 
     def do_POST(self):
         if not self.authed():
             return self.send(401, '{"error":"unauthorized"}')
-        if self.path != "/chat":
-            return self.send(404, '{"error":"not found"}')
         try:
-            n = min(int(self.headers.get("Content-Length", 0)), 10_000)
-            text = str(json.loads(self.rfile.read(n))["text"]).strip()[:MAX_CHAT]
-        except Exception:
+            if self.path == "/chat":
+                text = str(self.body(10_000)["text"]).strip()[:MAX_CHAT]
+                if text:
+                    with lock:
+                        if not os.path.exists(CHATS) or os.path.getsize(CHATS) < MAX_FILE:
+                            os.makedirs(DATA, exist_ok=True)
+                            open(CHATS, "a", encoding="utf-8").write(text.replace("\r", "") + "\n\n")
+                return self.send(200, '{"ok":true}')
+            if self.path == "/exec":
+                d = self.body(20_000)
+                return self.send(200, json.dumps(tools.run(str(d["cmd"]), d.get("timeout", 30))))
+            if self.path == "/fs/write":
+                d = self.body(tools.MAX_UPLOAD)
+                return self.send(200, json.dumps(tools.write(d["path"], str(d["content"]))))
+            if self.path == "/fs/upload":
+                d = self.body(int(tools.MAX_UPLOAD * 1.4))
+                return self.send(200, json.dumps(tools.write(d["path"], base64.b64decode(d["b64"]), binary=True)))
+            if self.path == "/fs/delete":
+                return self.send(200, json.dumps(tools.delete(self.body(5_000)["path"])))
+            if self.path == "/fetch":
+                return self.send(200, json.dumps(tools.fetch(self.body(5_000)["url"])))
+            if self.path == "/notes/save":
+                d = self.body(20_000)
+                return self.send(200, json.dumps(tools.note_save(d["title"], d["text"], d.get("source", ""))))
+        except tools.ToolError as e:
+            return self.send(400, json.dumps({"error": str(e)}))
+        except (KeyError, ValueError):
             return self.send(400, '{"error":"bad request"}')
-        if text:
-            with lock:
-                if not os.path.exists(CHATS) or os.path.getsize(CHATS) < MAX_FILE:
-                    os.makedirs(DATA, exist_ok=True)
-                    open(CHATS, "a", encoding="utf-8").write(text.replace("\r", "") + "\n\n")
-        self.send(200, '{"ok":true}')
+        except Exception as e:
+            return self.send(500, json.dumps({"error": "%s: %s" % (type(e).__name__, e)}))
+        self.send(404, '{"error":"not found"}')
 
 
 if __name__ == "__main__":
     if not OWNER or len(OWNER) < 16:
         sys.exit("Set OWNER_TOKEN to a long secret (16+ characters).")
     threading.Thread(target=train_forever, daemon=True).start()
+    threading.Thread(target=persist_forever, daemon=True).start()
     port = int(os.environ.get("PORT", 10000))
     print("listening on", port)
     ThreadingHTTPServer(("0.0.0.0", port), H).serve_forever()
