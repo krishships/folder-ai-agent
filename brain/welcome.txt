@@ -1,6 +1,0 @@
-This AI reads every text file in the brain folder of your GitHub repo.
-Edit or add files in brain/ and the site rebuilds itself in about a minute.
-
-Python is a programming language that is great for scripting, games and AI glue code.
-
-To teach it on one device, type: /teach question = answer. That is saved in your browser only.
