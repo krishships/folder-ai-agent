@@ -41,6 +41,7 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
   <b>Folder AI Agent</b>
   <select id="model" title="Bigger = smarter but slower and needs more GPU memory"></select>
   <button id="load" class="p">Load model</button>
+  <button id="test" title="Checks GPU, storage and whether the model files can be reached">Test connection</button>
   <button id="files">Files</button>
   <button id="cfg">Settings</button>
 </header>
@@ -275,6 +276,24 @@ $("load").onclick = async () => {
   $("model").disabled = false; setTimeout(()=>$("prog").style.width = 0, 800);
 };
 
+async function diagnose() {
+  const id = $("model").value, ok = (m) => add("t", "✔ " + m), no = (m) => add("t bad", "✘ " + m);
+  add("t", "Testing " + id + " …");
+  try { const ad = navigator.gpu && await navigator.gpu.requestAdapter(); ad ? ok("WebGPU available") : no("No WebGPU. Use recent desktop Chrome or Edge, not a private window."); }
+  catch (e) { no("WebGPU error: " + e.message); }
+  try { await caches.open("diag"); await caches.delete("diag"); ok("Browser cache storage works"); } catch (e) { no("Cache storage blocked: " + e.message + " (private mode or blocked site data?)"); }
+  try { const s = await navigator.storage.estimate(); const free = (s.quota - s.usage) / 1e9; (free > 3 ? ok : no)("About " + free.toFixed(1) + " GB of browser storage free (model needs 1 to 5 GB)"); } catch { add("t", "Could not read storage size"); }
+  const rec = webllm.prebuiltAppConfig.model_list.find(m => m.model_id === id);
+  if (!rec) { no("This model name is not in the loaded WebLLM version. Pick another model."); return; }
+  ok("Model is known to WebLLM");
+  const base = rec.model.replace(/\/$/, "");
+  try { const r = await fetch(base + "/resolve/main/mlc-chat-config.json"); r.ok ? ok("Model files reachable (" + new URL(base).host + ")") : no("Model files: HTTP " + r.status + " from " + new URL(base).host); }
+  catch (e) { no("Cannot reach model files at " + new URL(base).host + ". Network, VPN, firewall or ad blocker is blocking it."); }
+  try { const r = await fetch(rec.model_lib, { method: "HEAD" }); r.ok ? ok("GPU library reachable (" + new URL(rec.model_lib).host + ")") : no("GPU library: HTTP " + r.status); }
+  catch (e) { no("Cannot reach GPU library at " + new URL(rec.model_lib).host + "."); }
+  add("t", "Test finished. Fix any ✘ above, then press Load model.");
+}
+$("test").onclick = () => diagnose().catch(e => add("t bad", "Test failed: " + e.message));
 $("send").onclick = onSend;
 $("in").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); onSend(); } });
 $("cfg").onclick = () => $("dlg").showModal();
