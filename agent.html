@@ -3,49 +3,101 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Folder AI Agent v6</title>
+<title>Folder AI Agent v7</title>
 <style>
-:root{--bg:#0f1115;--panel:#171a21;--line:#262b36;--text:#e6e8ee;--dim:#8b93a5;--accent:#7c9cff;--ok:#5ad19a;--bad:#ff7b7b}
-@media (prefers-color-scheme:light){:root{--bg:#f6f7fa;--panel:#fff;--line:#dfe3ec;--text:#1b1f2a;--dim:#667085;--accent:#3b5bdb;--ok:#168a5b;--bad:#c92a2a}}
+:root{--bg:#262624;--panel:#30302e;--line:#3d3d3a;--text:#f0eee6;--dim:#9c9a92;--accent:#d97757;--ok:#7fbf8e;--bad:#e5786d;--user:#3a3935}
+@media (prefers-color-scheme:light){:root{--bg:#faf9f5;--panel:#fff;--line:#e8e6dc;--text:#29261f;--dim:#7a776d;--accent:#c6613f;--ok:#2f8a57;--bad:#c2362b;--user:#f0eee6}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,sans-serif;display:flex;flex-direction:column;height:100dvh}
-header{padding:10px 16px;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:var(--panel)}
-header b{margin-right:auto}
-select,input,button,textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
-button{cursor:pointer}button.p{background:var(--accent);color:#fff;border-color:var(--accent)}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 ui-serif,Georgia,"Times New Roman",serif;display:flex;flex-direction:column;height:100dvh}
+header{padding:12px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:var(--bg);border-bottom:1px solid var(--line)}
+header b{margin-right:auto;font-size:20px;font-weight:500;letter-spacing:-.2px}
+header b::before{content:"\2733";color:var(--accent);margin-right:8px}
+header .dim{font:12px system-ui,sans-serif}
+select,input,button,textarea{font:14px system-ui,-apple-system,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;outline:none}
+select{max-width:100%}
+input:focus,textarea:focus,select:focus{border-color:var(--accent)}
+button{cursor:pointer;transition:background .15s,transform .05s}
+button:hover{background:var(--line)}button:active{transform:scale(.97)}
+button.p{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:500}
+button.p:hover{filter:brightness(1.08);background:var(--accent)}
 button:disabled{opacity:.5;cursor:default}
 main{flex:1;display:flex;min-height:0}
-#chat{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
-aside{width:260px;border-left:1px solid var(--line);background:var(--panel);padding:12px;overflow:auto;display:none}
+#chat{flex:1;overflow:auto;padding:20px 16px;display:flex;flex-direction:column;gap:14px;max-width:820px;width:100%;margin:0 auto;scroll-behavior:smooth}
+#chat:empty::before{content:"How can I help you today?";margin:auto;font-size:28px;color:var(--text);opacity:.85;text-align:center;padding:0 20px}
+aside{width:270px;border-left:1px solid var(--line);background:var(--panel);padding:14px;overflow:auto;display:none;font-family:system-ui,sans-serif;font-size:14px}
 aside.open{display:block}
-@media (max-width:700px){aside.open{position:fixed;inset:48px 0 0 auto;width:80%;z-index:5}}
-.m{max-width:820px;padding:8px 12px;border-radius:10px;white-space:pre-wrap;word-break:break-word}
-.u{align-self:flex-end;background:var(--accent);color:#fff}
-.a{background:var(--panel);border:1px solid var(--line)}
-.t{background:transparent;border:1px dashed var(--line);color:var(--dim);font:13px ui-monospace,monospace}
-.t.bad{color:var(--bad)}
-footer{padding:10px 16px;border-top:1px solid var(--line);background:var(--panel);display:flex;gap:8px;align-items:flex-end}
-textarea{flex:1;resize:none;max-height:140px}
+@media (max-width:700px){aside.open{position:fixed;inset:56px 0 0 auto;width:82%;z-index:5;box-shadow:-8px 0 30px #0006}}
+.m{max-width:100%;padding:2px 0;white-space:pre-wrap;word-break:break-word}
+.u{align-self:flex-end;background:var(--user);color:var(--text);padding:10px 16px;border-radius:18px;max-width:85%;font-family:system-ui,-apple-system,sans-serif;font-size:15px}
+.a{background:transparent;border:0;padding:2px 4px;font-size:16.5px;line-height:1.7}
+.t{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;color:var(--dim);font:12.5px ui-monospace,Menlo,monospace}
+.t.bad{color:var(--bad);border-color:var(--bad)}
+footer{padding:10px 16px 16px;background:var(--bg);display:flex;gap:8px;align-items:flex-end;max-width:820px;width:100%;margin:0 auto}
+footer textarea{flex:1;resize:none;max-height:160px;border-radius:22px;padding:13px 18px;font:16px system-ui,sans-serif;background:var(--panel);box-shadow:0 2px 14px #0003}
+footer #send{border-radius:50%;width:46px;height:46px;padding:0;font-size:0;position:relative;flex:none}
+footer #send::after{content:"\2191";font-size:22px;line-height:1;position:absolute;inset:0;display:grid;place-items:center}
 #prog{height:3px;background:var(--accent);width:0;transition:width .2s}
-.dim{color:var(--dim);font-size:13px}
+.dim{color:var(--dim);font-size:13px;font-family:system-ui,sans-serif}
 .row{display:flex;gap:6px;margin:4px 0;align-items:center}
 .row a,.row span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;color:var(--accent);cursor:pointer}
-dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px;max-width:440px;width:92%}
-dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:20px;max-width:460px;width:92%;font-family:system-ui,sans-serif;padding:20px}
+dialog::backdrop{background:#0008}
+dialog label{display:block;margin:12px 0 4px;font-size:13px;color:var(--dim)}dialog input:not([type=checkbox]){width:100%}
+pre,code{font-family:ui-monospace,Menlo,monospace}
+
+#menu,#more{width:40px;height:40px;padding:0;font-size:18px;border-radius:10px;background:transparent;border-color:transparent}
+#newchat{border-radius:10px;padding:8px 14px}
+#title{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1;margin:0!important;font-size:17px!important}
+#tools{display:none;flex-wrap:wrap;gap:8px;padding:8px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+#tools.open{display:flex}
+#sb{position:fixed;inset:0 auto 0 0;width:310px;max-width:88%;background:var(--panel);border-right:1px solid var(--line);transform:translateX(-104%);transition:transform .22s;z-index:20;display:flex;flex-direction:column;font:14px system-ui,sans-serif}
+#sb.open{transform:none;box-shadow:10px 0 40px #0007}
+#ov{position:fixed;inset:0;background:#0007;z-index:15;display:none}#ov.open{display:block}
+#sb h2{margin:0;padding:18px 16px 6px;font:500 22px ui-serif,Georgia,serif}
+#sb .top{padding:8px 12px;display:flex;flex-direction:column;gap:8px}
+#sb .top button{text-align:left;border-radius:12px;padding:10px 14px}
+#sbq{width:100%}
+#sbl{flex:1;overflow:auto;padding:4px 8px}
+#sbl .g{color:var(--dim);font-size:12px;padding:12px 8px 4px;letter-spacing:.3px}
+.ci{display:flex;align-items:center;gap:2px;border-radius:10px;padding:2px 4px 2px 10px}
+.ci:hover,.ci.cur{background:var(--line)}
+.ci .n{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:9px 0;cursor:pointer}
+.ci button{background:transparent;border:0;padding:6px;border-radius:8px;font-size:13px;opacity:.55}
+.ci button:hover{opacity:1;background:var(--bg)}
+#sb .bot{padding:10px 12px 14px;border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap}
+#chips{display:none;flex-wrap:wrap;gap:8px;justify-content:center;padding:0 16px 8px;max-width:820px;margin:0 auto}
+#chips.show{display:flex}
+#chips button{border-radius:20px;font-size:13.5px}
+.acts{display:flex;gap:4px;margin:-6px 0 4px 2px}
+.acts button{background:transparent;border:0;color:var(--dim);font-size:12.5px;padding:4px 8px;border-radius:8px}
+.acts button:hover{background:var(--panel);color:var(--text)}
 </style>
 </head>
 <body>
 <div id="prog"></div>
 <div id="stat" class="dim" style="padding:0 16px"></div>
 <header>
-  <b>Folder AI Agent <span class="dim">v6-free-model</span></b>
+  <button id="menu" title="Chats">&#9776;</button>
+  <b id="title">New chat</b>
+  <button id="newchat" class="p" title="New chat">&#65291; New chat</button>
+  <button id="more" title="Model &amp; tools">&#8943;</button>
+</header>
+<div id="tools">
   <select id="mode" title="Free server model needs no download and works in any browser"><option value="server">Free server model (no download)</option><option value="local">Local WebGPU model</option></select>
   <button id="selftest">Self-test</button>
   <select id="model" title="Bigger = smarter but slower and needs more GPU memory"></select>
   <button id="load" class="p">Load model</button>
   <button id="files">Files</button>
   <button id="cfg">Settings</button>
-</header>
+</div>
+<div id="ov"></div>
+<nav id="sb">
+  <h2>Folder AI</h2>
+  <div class="top"><button id="sbnew" class="p">&#65291; New chat</button><input id="sbq" placeholder="Search chats"></div>
+  <div id="sbl"></div>
+  <div class="bot"><button id="sbfiles">Files</button><button id="sbcfg">Settings</button><button id="sbexp">Export chat</button><button id="sbclr">Delete all</button></div>
+</nav>
 <main>
   <div id="chat"></div>
   <aside id="side">
@@ -57,8 +109,9 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
     <input type="file" id="up" multiple hidden>
   </aside>
 </main>
+<div id="chips"></div>
 <footer>
-  <textarea id="in" rows="1" placeholder="Ask me to do something. /study URL teaches me a page. /notes lists what I know."></textarea>
+  <textarea id="in" rows="1" placeholder="Message the agent  (/study URL, /notes)"></textarea>
   <button id="send" class="p">Send</button>
 </footer>
 
@@ -495,6 +548,100 @@ $("up").onchange = async e => {
   e.target.value = ""; refreshFiles();
 };
 add("t", "Free server model mode needs no download: just type. The free tier allows 1 reply per 45s, so I wait and retry automatically (slow, not broken). Press Self-test to check it works in this browser. File tools need a server URL + token in Settings.");
+
+/* ---------- chats sidebar, history, new chat, copy/retry ---------- */
+const _onSend = onSend;
+let sessions = []; try { sessions = JSON.parse(store.get("chats","[]")) || []; } catch { sessions = []; }
+let cur = null, replaying = false;
+const persist = () => { for (let n = sessions.length; n >= 0; n--) { try { localStorage.setItem("chats", JSON.stringify(sessions.slice(0, n))); return; } catch {} } };
+const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+function sideOpen(o) { $("sb").classList.toggle("open", o); $("ov").classList.toggle("open", o); if (o) renderList(); }
+function chatMsgs() { return [...$("chat").querySelectorAll(":scope > .m")].filter(e => !e.matches("details") && e.textContent.trim() && e.textContent !== "…").map(e => ({cls: e.classList.contains("u") ? "u" : e.classList.contains("a") ? "a" : "t" + (e.classList.contains("bad") ? " bad" : ""), text: e.textContent})); }
+function saveCur() {
+  const msgs = chatMsgs();
+  if (!cur) cur = {id: newId(), title: "New chat", ts: Date.now(), pin: false};
+  if (!msgs.length) { sessions = sessions.filter(x => x.id !== cur.id); persist(); return; }
+  const first = msgs.find(m => m.cls === "u");
+  if (!cur.custom) cur.title = (first ? first.text : "New chat").replace(/\s+/g, " ").slice(0, 48);
+  cur.msgs = msgs; cur.ts = Date.now();
+  cur.hist = history.slice(-40).map(h => ({role: h.role, content: String(h.content).slice(0, 6000)}));
+  if (!sessions.includes(cur)) sessions.unshift(cur);
+  persist(); $("title").textContent = cur.title;
+}
+function decorate() {
+  $("chat").querySelectorAll(".acts").forEach(e => e.remove());
+  const as = [...$("chat").querySelectorAll(":scope > .m.a")];
+  as.forEach((el, i) => {
+    const d = document.createElement("div"); d.className = "acts";
+    const c = document.createElement("button"); c.textContent = "Copy";
+    c.onclick = async () => { try { await navigator.clipboard.writeText(el.textContent); c.textContent = "Copied ✓"; } catch { c.textContent = "Can't copy"; } setTimeout(() => c.textContent = "Copy", 1500); };
+    d.append(c);
+    if (i === as.length - 1) {
+      const r = document.createElement("button"); r.textContent = "↻ Retry";
+      r.onclick = () => {
+        if (busy) return;
+        const us = [...$("chat").querySelectorAll(":scope > .m.u")]; const lu = us[us.length - 1]; if (!lu) return;
+        const text = lu.textContent; let n = history.length - 1;
+        while (n >= 0 && !(history[n].role === "user" && !String(history[n].content).startsWith("RESULT"))) n--;
+        if (n >= 0) history.length = n;
+        let x = lu; while (x) { const nx = x.nextSibling; x.remove(); x = nx; }
+        $("in").value = text; onSend();
+      };
+      d.append(r);
+    }
+    el.after(d);
+  });
+  $("chips").classList.toggle("show", !$("chat").querySelector(".m"));
+}
+function startNew() {
+  if (busy) return;
+  saveCur(); cur = null; history = []; $("chat").textContent = ""; $("title").textContent = "New chat";
+  decorate(); sideOpen(false); $("in").focus();
+}
+function openChat(id) {
+  if (busy) return; const s = sessions.find(x => x.id === id); if (!s) return;
+  saveCur(); cur = s; history = (s.hist || []).slice();
+  replaying = true; $("chat").textContent = ""; (s.msgs || []).forEach(m => add(m.cls, m.text)); replaying = false;
+  $("title").textContent = s.title; decorate(); sideOpen(false);
+}
+function renderList() {
+  const q = $("sbq").value.trim().toLowerCase(), L = $("sbl"); L.textContent = "";
+  const day = 864e5, now = Date.now(); let last = "";
+  const items = sessions.filter(s => !q || s.title.toLowerCase().includes(q) || (s.msgs || []).some(m => m.text.toLowerCase().includes(q)))
+    .sort((a, b) => (b.pin - a.pin) || (b.ts - a.ts));
+  if (!items.length) { const e = document.createElement("div"); e.className = "dim"; e.style.padding = "14px 10px"; e.textContent = q ? "No matches." : "No chats yet."; L.append(e); }
+  items.forEach(s => {
+    const g = s.pin ? "Pinned" : (now - s.ts < day ? "Today" : now - s.ts < 7 * day ? "Previous 7 days" : "Older");
+    if (g !== last) { const h = document.createElement("div"); h.className = "g"; h.textContent = g; L.append(h); last = g; }
+    const r = document.createElement("div"); r.className = "ci" + (cur && cur.id === s.id ? " cur" : "");
+    const n = document.createElement("div"); n.className = "n"; n.textContent = s.title; n.onclick = () => openChat(s.id);
+    const mk = (t, tip, f) => { const b = document.createElement("button"); b.textContent = t; b.title = tip; b.onclick = e => { e.stopPropagation(); f(); }; return b; };
+    r.append(n,
+      mk(s.pin ? "★" : "☆", "Pin", () => { s.pin = !s.pin; persist(); renderList(); }),
+      mk("✎", "Rename", () => { const t = prompt("Rename chat", s.title); if (t && t.trim()) { s.title = t.trim().slice(0, 60); s.custom = true; persist(); if (cur === s) $("title").textContent = s.title; renderList(); } }),
+      mk("🗑", "Delete", () => { if (!confirm("Delete this chat?")) return; sessions = sessions.filter(x => x !== s); persist(); if (cur === s) { cur = null; history = []; $("chat").textContent = ""; $("title").textContent = "New chat"; decorate(); } renderList(); }));
+    L.append(r);
+  });
+}
+onSend = async function () { await _onSend(); saveCur(); decorate(); };
+$("send").onclick = onSend;
+$("menu").onclick = () => sideOpen(true);
+$("ov").onclick = () => sideOpen(false);
+$("newchat").onclick = startNew; $("sbnew").onclick = startNew;
+$("more").onclick = () => $("tools").classList.toggle("open");
+$("sbq").oninput = renderList;
+$("sbfiles").onclick = () => { sideOpen(false); $("files").click(); };
+$("sbcfg").onclick = () => { sideOpen(false); $("dlg").showModal(); };
+$("sbclr").onclick = () => { if (!confirm("Delete ALL saved chats on this device?")) return; sessions = []; persist(); cur = null; history = []; $("chat").textContent = ""; $("title").textContent = "New chat"; decorate(); renderList(); };
+$("sbexp").onclick = () => {
+  const m = chatMsgs(); if (!m.length) return;
+  const md = "# " + ($("title").textContent) + "\n\n" + m.map(x => (x.cls === "u" ? "**You:** " : x.cls === "a" ? "**Agent:** " : "_") + x.text + (x.cls.startsWith("t") ? "_" : "")).join("\n\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([md], {type: "text/markdown"})); a.download = "chat.md"; a.click();
+};
+["Write a Godot 4 player script", "Explain signals in Godot", "Help me fix an error", "/notes"].forEach(t => { const b = document.createElement("button"); b.textContent = t; b.onclick = () => { $("in").value = t; onSend(); }; $("chips").append(b); });
+$("in").addEventListener("input", () => { const t = $("in"); t.style.height = "auto"; t.style.height = Math.min(t.scrollHeight, 160) + "px"; });
+document.addEventListener("keydown", e => { if (e.key === "Escape") sideOpen(false); });
+decorate();
 </script>
 </body>
 </html>
