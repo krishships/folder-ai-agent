@@ -42,7 +42,12 @@ jobs:
         run: pip install numpy
 
       - name: Unpack the bundle
-        run: unzip -o ai_bundle.zip -d _bundle
+        run: |
+          unzip -o ai_bundle.zip -d _bundle
+          # server + agent page travel inside the bundle; copy them to the repo root
+          cp _bundle/app.py app.py
+          cp _bundle/tools.py tools.py
+          cp _bundle/agent.html agent.html
 
       - name: Create starter files on first run
         run: |
@@ -95,7 +100,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add brain sources.txt topics.txt
+          git add brain sources.txt topics.txt app.py tools.py agent.html
           [ -f model/model.npz ] && git add model/model.npz || true
           if ! git diff --cached --quiet; then
             git commit -m "Update brain and model"
@@ -111,6 +116,7 @@ jobs:
         run: |
           python3 _bundle/build_index.py brain site _bundle/index.html
           [ -f model/model.json ] && cp model/model.json site/model.json || true
+          cp _bundle/agent.html site/agent.html
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
