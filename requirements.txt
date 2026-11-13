@@ -1,4 +1,0 @@
-numpy
-reportlab
-python-docx
-openpyxl
