@@ -15,6 +15,25 @@ SECRET_ENV = ("OWNER_TOKEN", "GITHUB_TOKEN")
 os.makedirs(WORK, exist_ok=True)
 os.makedirs(NOTES, exist_ok=True)
 
+# The shell must NOT run as the same user as the server, or it could read the server's secrets
+# (GITHUB_TOKEN, OWNER_TOKEN) from /proc/<pid>/environ. When we are root we run it as "nobody".
+NOBODY = 65534
+ISOLATED = hasattr(os, "geteuid") and os.geteuid() == 0
+
+
+def fix_owner(root=None):
+    """Make the workspace belong to the unprivileged user so the shell can use it."""
+    if not ISOLATED:
+        return
+    root = root or WORK
+    for d, dirs, files in os.walk(root):
+        for n in [d] + [os.path.join(d, x) for x in dirs + files]:
+            try: os.chown(n, NOBODY, NOBODY)
+            except OSError: pass
+
+
+fix_owner()
+
 
 class ToolError(Exception):
     pass
@@ -35,8 +54,9 @@ def run(cmd, timeout=30):
     env = {k: v for k, v in os.environ.items() if k not in SECRET_ENV}
     env["HOME"] = WORK
     try:
+        extra = {"user": NOBODY, "group": NOBODY, "extra_groups": []} if ISOLATED else {}
         r = subprocess.run(["bash", "-lc", cmd], cwd=WORK, env=env, capture_output=True,
-                           text=True, timeout=timeout, errors="replace")
+                           text=True, timeout=timeout, errors="replace", **extra)
         out = (r.stdout + (("\n[stderr]\n" + r.stderr) if r.stderr else ""))
         return {"code": r.returncode, "out": out[-MAX_OUT:]}
     except subprocess.TimeoutExpired:
@@ -73,6 +93,7 @@ def write(rel, content, binary=False):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "wb" if binary else "w", **({} if binary else {"encoding": "utf-8"})) as f:
         f.write(content)
+    fix_owner()
     return {"path": os.path.relpath(p, WORK), "bytes": os.path.getsize(p)}
 
 
@@ -118,11 +139,18 @@ def _check_public(url):
             raise ToolError("refusing to fetch a private address")
 
 
+class _SafeRedirect(urllib.request.HTTPRedirectHandler):
+    """Re-check every redirect target, so a public page cannot bounce us to an internal address."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        _check_public(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def fetch(url, limit=8000):
     """Download a page and return {title, text}. Blocks private/internal addresses."""
     _check_public(url)
     req = urllib.request.Request(url, headers={"User-Agent": "folder-ai-reader/1.0"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+    with urllib.request.build_opener(_SafeRedirect).open(req, timeout=20) as r:
         raw = r.read(1_500_000)
         ctype = r.headers.get("Content-Type", "")
     txt = raw.decode("utf-8", "replace")

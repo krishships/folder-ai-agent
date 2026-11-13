@@ -36,6 +36,7 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
 </head>
 <body>
 <div id="prog"></div>
+<div id="stat" class="dim" style="padding:0 16px"></div>
 <header>
   <b>Folder AI Agent</b>
   <select id="model" title="Bigger = smarter but slower and needs more GPU memory"></select>
@@ -64,8 +65,9 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
   <label>Server URL (your Render app)</label><input id="srv" placeholder="https://yourapp.onrender.com">
   <label>Owner token</label><input id="tok" type="password" placeholder="OWNER_TOKEN">
   <label>Max steps per request</label><input id="steps" type="number" min="1" max="20" value="8">
+  <label><input type="checkbox" id="rem" style="width:auto"> Remember token on this device (otherwise it is forgotten when you close the tab)</label>
   <label><input type="checkbox" id="ask" checked style="width:auto"> Ask me before running commands, writing or deleting files</label>
-  <p class="dim">Stored only in this browser. The token lets this page use your server's terminal, so never share the link with the token filled in.</p>
+  <p class="dim">The token lets this page use your server's terminal. Use a long unique token, and do not enter it on a shared device.</p>
   <div class="row"><button id="save" class="p">Save</button><button id="close">Close</button></div>
 </dialog>
 
@@ -82,7 +84,10 @@ const $ = id => document.getElementById(id);
 const store = { get:(k,d)=>{try{return localStorage.getItem(k)??d}catch{return d}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}} };
 MODELS.forEach(([id,label])=>{const o=document.createElement("option");o.value=id;o.textContent=label;$("model").append(o)});
 $("model").value = store.get("model", MODELS[1][0]);
-$("srv").value = store.get("srv",""); $("tok").value = store.get("tok","");
+const sess = { get:k=>{try{return sessionStorage.getItem(k)??""}catch{return ""}}, set:(k,v)=>{try{sessionStorage.setItem(k,v)}catch{}} };
+$("srv").value = store.get("srv","");
+$("tok").value = store.get("tok","") || sess.get("tok");
+$("rem").checked = !!store.get("tok","");
 $("steps").value = store.get("steps","8"); $("ask").checked = store.get("ask","1")==="1";
 
 let engine = null, busy = false, history = [];
@@ -264,9 +269,9 @@ $("load").onclick = async () => {
   const id = $("model").value; store.set("model", id);
   try {
     engine = await webllm.CreateMLCEngine(id, { initProgressCallback: p => {
-      $("prog").style.width = Math.round(p.progress * 100) + "%"; $("load").textContent = Math.round(p.progress*100) + "%"; } });
+      $("prog").style.width = Math.round(p.progress * 100) + "%"; $("load").textContent = Math.round(p.progress*100) + "%"; $("stat").textContent = p.text || ""; } });
     $("load").textContent = "Loaded ✓"; add("t", "Model ready. It runs on your device, with no message limits.");
-  } catch (e) { add("t bad", "Could not load model: " + e.message); $("load").disabled = false; $("load").textContent = "Load model"; }
+  } catch (e) { add("t bad", "Could not load model: " + e.message + " — if it says Cache or network, check your connection, allow site storage (not private mode), free up disk space and try the smaller model."); $("stat").textContent = ""; $("load").disabled = false; $("load").textContent = "Load model"; }
   $("model").disabled = false; setTimeout(()=>$("prog").style.width = 0, 800);
 };
 
@@ -274,7 +279,11 @@ $("send").onclick = onSend;
 $("in").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); onSend(); } });
 $("cfg").onclick = () => $("dlg").showModal();
 $("close").onclick = () => $("dlg").close();
-$("save").onclick = () => { store.set("srv",$("srv").value); store.set("tok",$("tok").value); store.set("steps",$("steps").value); store.set("ask",$("ask").checked?"1":"0"); $("dlg").close(); };
+$("save").onclick = async () => { store.set("srv",$("srv").value);
+  if ($("rem").checked) store.set("tok",$("tok").value); else { store.set("tok",""); sess.set("tok",$("tok").value); } store.set("steps",$("steps").value); store.set("ask",$("ask").checked?"1":"0"); $("dlg").close();
+  try { const s = await api("/status"); add("t", "Connected to server. Notes saved: " + s.notes);
+    if (s.isolated === false) add("t bad", "⚠ The server's shell runs as the same user as the server, so a command could read its secrets. Keep 'Ask me before running' on and only use this server for this project."); }
+  catch (e) { add("t bad", "Could not reach server: " + e.message); } };
 $("files").onclick = () => { $("side").classList.toggle("open"); refreshFiles(); };
 $("refresh").onclick = refreshFiles;
 $("upbtn").onclick = () => $("up").click();

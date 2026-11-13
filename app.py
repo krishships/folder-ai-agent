@@ -13,11 +13,13 @@ Env vars (set in Render):
   OWNER_TOKEN    secret you invent (long random text)        [required]
   GITHUB_REPO    "yourname/yourrepo"                          [required]
   GITHUB_TOKEN   fine-grained token, Contents: read+write     [required]
+  AGENT_REPO     PRIVATE repo for agent notes/files backup (defaults to CHATS_REPO; no backup if unset)
   CHATS_REPO     optional PRIVATE repo "yourname/private" to back up your chats
   TRAIN_SECONDS  length of each training round (default 600)
   PUSH_EVERY     seconds between GitHub saves (default 21600 = 6h)
 """
 import base64, hmac, io, json, os, subprocess, sys, threading, time, urllib.parse, urllib.request, zipfile
+os.umask(0o077)   # everything the server creates is private
 import tools
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -25,6 +27,7 @@ OWNER = os.environ.get("OWNER_TOKEN", "")
 REPO = os.environ.get("GITHUB_REPO", "")
 GH = os.environ.get("GITHUB_TOKEN", "")
 CHATS_REPO = os.environ.get("CHATS_REPO", "")
+AGENT_REPO = os.environ.get("AGENT_REPO", "") or CHATS_REPO   # must be PRIVATE
 TRAIN_SECONDS = os.environ.get("TRAIN_SECONDS", "600")
 PUSH_EVERY = float(os.environ.get("PUSH_EVERY", 21600))
 DATA = os.environ.get("DATA_DIR", "data")
@@ -120,13 +123,20 @@ def train_forever():
 
 def persist_forever():
     """Free Render wipes its disk: restore notes/workspace from GitHub at start, save them regularly."""
-    if not (REPO and GH):
+    if not (AGENT_REPO and GH):
+        print("agent backup is OFF: set AGENT_REPO to a PRIVATE repo to keep notes/files across restarts")
         return
     try:
-        raw = gh(f"https://api.github.com/repos/{REPO}/contents/agent/notes.json", accept="application/vnd.github.raw")
+        if json.loads(gh(f"https://api.github.com/repos/{AGENT_REPO}")).get("private") is not True:
+            print("agent backup REFUSED: %s is not a private repo" % AGENT_REPO); return
+    except Exception as e:
+        print("agent backup OFF: cannot check %s (%s)" % (AGENT_REPO, e)); return
+    try:
+        raw = gh(f"https://api.github.com/repos/{AGENT_REPO}/contents/agent/notes.json", accept="application/vnd.github.raw")
         tools.notes_restore(json.loads(raw))
-        raw = gh(f"https://api.github.com/repos/{REPO}/contents/agent/workspace.zip", accept="application/vnd.github.raw")
+        raw = gh(f"https://api.github.com/repos/{AGENT_REPO}/contents/agent/workspace.zip", accept="application/vnd.github.raw")
         zipfile.ZipFile(io.BytesIO(raw)).extractall(tools.WORK)
+        tools.fix_owner()
     except Exception as e:
         print("nothing to restore yet:", e)
     last = ""
@@ -144,8 +154,8 @@ def persist_forever():
             wz = buf.getvalue()
             sig = nb + str(len(wz))
             if sig != last and len(wz) < 20_000_000:
-                push(REPO, "agent/notes.json", nb.encode(), "Agent: save notes")
-                push(REPO, "agent/workspace.zip", wz, "Agent: save workspace")
+                push(AGENT_REPO, "agent/notes.json", nb.encode(), "Agent: save notes")
+                push(AGENT_REPO, "agent/workspace.zip", wz, "Agent: save workspace")
                 last = sig
         except Exception as e:
             print("persist failed:", e)
@@ -199,7 +209,7 @@ class H(BaseHTTPRequestHandler):
                 try: m = json.load(open(os.path.join(MODEL, "model.json")))
                 except Exception: pass
                 return self.send(200, json.dumps({"steps": m.get("steps"), "val_loss": m.get("val_loss"),
-                                 "chars": m.get("chars"), "notes": len(tools.notes_list()), **state}))
+                                 "chars": m.get("chars"), "notes": len(tools.notes_list()), "isolated": tools.ISOLATED, **state}))
             if u.path == "/model.json":
                 try: return self.send(200, open(os.path.join(MODEL, "model.json"), "rb").read())
                 except Exception: return self.send(404, '{"error":"no model yet"}')
@@ -264,6 +274,7 @@ if __name__ == "__main__":
         sys.exit("Set OWNER_TOKEN to a long secret (16+ characters).")
     threading.Thread(target=train_forever, daemon=True).start()
     threading.Thread(target=persist_forever, daemon=True).start()
+    os.makedirs(DATA, exist_ok=True); os.chmod(DATA, 0o711)
     port = int(os.environ.get("PORT", 10000))
     print("listening on", port)
     ThreadingHTTPServer(("0.0.0.0", port), H).serve_forever()
