@@ -38,7 +38,6 @@ CHATS = os.path.join(DATA, "owner_chats.md")
 MAX_CHAT, MAX_FILE = 2000, 2_000_000
 SHARED_PASS = os.environ.get("SHARED_PASS", "")
 SHARED_FILE = os.path.join(DATA, "shared.json")
-CHATS_JSON = os.path.join(DATA, "chats.json")   # website chat history (backed up to AGENT_REPO)
 shared = {"items": [], "next": 1, "fails": {}, "teach": {}}
 lock = threading.Lock()
 state = {"last_train": 0, "last_push": 0, "rounds": 0, "note": "starting"}
@@ -138,11 +137,6 @@ def persist_forever():
     except Exception as e:
         print("agent backup OFF: cannot check %s (%s)" % (AGENT_REPO, e)); return
     try:
-        rawc = gh(f"https://api.github.com/repos/{AGENT_REPO}/contents/agent/chats.json", accept="application/vnd.github.raw")
-        os.makedirs(DATA, exist_ok=True); open(CHATS_JSON, "wb").write(rawc)
-    except Exception as e:
-        print("no saved website chats yet:", e)
-    try:
         raw = gh(f"https://api.github.com/repos/{AGENT_REPO}/contents/agent/notes.json", accept="application/vnd.github.raw")
         tools.notes_restore(json.loads(raw))
         try:
@@ -157,7 +151,7 @@ def persist_forever():
         print("nothing to restore yet:", e)
     last = ""
     while True:
-        time.sleep(min(PUSH_EVERY, 900))
+        time.sleep(min(PUSH_EVERY, 3600))
         try:
             nb = json.dumps(tools.notes_bundle(), ensure_ascii=False)
             buf = io.BytesIO()
@@ -169,15 +163,12 @@ def persist_forever():
                             z.write(fp, os.path.relpath(fp, tools.WORK))
             wz = buf.getvalue()
             shj = open(SHARED_FILE, "rb").read() if os.path.exists(SHARED_FILE) else b""
-            chj = open(CHATS_JSON, "rb").read() if os.path.exists(CHATS_JSON) else b""
-            sig = nb + str(len(wz)) + str(len(shj)) + str(hash(chj))
+            sig = nb + str(len(wz)) + str(len(shj))
             if sig != last and len(wz) < 20_000_000:
                 push(AGENT_REPO, "agent/notes.json", nb.encode(), "Agent: save notes")
                 push(AGENT_REPO, "agent/workspace.zip", wz, "Agent: save workspace")
                 if shj:
                     push(AGENT_REPO, "agent/shared.json", shj, "Agent: save shared knowledge")
-                if chj:
-                    push(AGENT_REPO, "agent/chats.json", chj, "Agent: save chats")
                 last = sig
         except Exception as e:
             print("persist failed:", e)
@@ -339,9 +330,6 @@ class H(BaseHTTPRequestHandler):
                 if not os.path.isfile(p):
                     return self.send(404, '{"error":"no such file"}')
                 return self.send(200, open(p, "rb").read(), "application/octet-stream")
-            if u.path == "/chats/load":
-                try: return self.send(200, open(CHATS_JSON, "rb").read())
-                except Exception: return self.send(200, '{"chats":[]}')
             if u.path == "/notes/search":
                 return self.send(200, json.dumps(tools.note_search(q.get("q", ""))))
             if u.path == "/notes/list":
@@ -386,18 +374,6 @@ class H(BaseHTTPRequestHandler):
                 return self.send(200, json.dumps(tools.fetch(self.body(5_000)["url"])))
             if self.path == "/tool":
                 return self.send(200, json.dumps(tools.call(self.body(tools.MAX_UPLOAD))))
-            if self.path == "/chats/save":
-                d = self.body(4_000_000)
-                chats = d.get("chats")
-                if not isinstance(chats, list):
-                    raise ValueError("chats must be a list")
-                clean = [{"id": str(c["id"])[:40], "title": str(c.get("title", ""))[:80], "t": int(c.get("t", 0)),
-                          "ui": c.get("ui", [])[-100:], "history": c.get("history", [])[-30:]}
-                         for c in chats[:50] if isinstance(c, dict) and "id" in c]
-                with lock:
-                    os.makedirs(DATA, exist_ok=True)
-                    json.dump({"chats": clean}, open(CHATS_JSON, "w", encoding="utf-8"), ensure_ascii=False)
-                return self.send(200, '{"ok":true}')
             if self.path == "/notes/save":
                 d = self.body(20_000)
                 return self.send(200, json.dumps(tools.note_save(d["title"], d["text"], d.get("source", ""))))
