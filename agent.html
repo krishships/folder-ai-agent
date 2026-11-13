@@ -131,6 +131,17 @@ TOOL {"tool":"fetch","url":"https://..."}       read a web page as text
 TOOL {"tool":"note","title":"Short title"}      save what you learned in your own words; put the note text after, in a code fence
 TOOL {"tool":"recall","q":"keywords"}           search your saved notes
 TOOL {"tool":"send","path":"player.gd"}         give the user a download link for a file
+TOOL {"tool":"search","q":"keywords"}           web search (titles, links, snippets)
+TOOL {"tool":"research","q":"question"}         search + read top pages, returns excerpts with sources (deep research)
+TOOL {"tool":"download","url":"https://...","path":"a.zip"}   download a file into the workspace
+TOOL {"tool":"screenshot","url":"https://...","path":"shot.png"}   screenshot of a web page
+TOOL {"tool":"image","prompt":"a red dragon, detailed","path":"dragon.png"}   AI image generation
+TOOL {"tool":"pixel","path":"hero.png","scale":16,"palette":{"a":"#ff0000","b":"#222222"},"rows":".aa.\nabba\n.aa."}   pixel-art PNG ('.' = transparent)
+TOOL {"tool":"zip","paths":["src"],"out":"src.zip"}   make a zip ; TOOL {"tool":"unzip","path":"a.zip","dest":"."}
+TOOL {"tool":"pdf","path":"doc.pdf","title":"Title","text":"body text"}   make a PDF
+TOOL {"tool":"office","path":"doc.docx","content":"# Heading\ntext"}   make .docx (or .xlsx from CSV text / rows)
+TOOL {"tool":"godot_install"}                   install Godot 4 on the server (background); then godot_status; after that use run with godot --headless ...
+Terminal note: run keeps your folder between commands (cd works). File paths are relative to that folder; send a file with the send tool after creating it.
 Rules:
 - Use a tool only when needed. One tool per reply. When the task is done, answer normally in plain text with no TOOL line.
 - Check your work: after writing code, run it or read it back if you can.
@@ -179,7 +190,8 @@ async function api(path, body, raw) {
   if (!url || !tok) throw new Error("Set server URL and token in Settings first.");
   const r = await fetch(url + path, { method: body ? "POST":"GET",
     headers: {"Authorization":"Bearer "+tok, ...(body?{"Content-Type":"application/json"}:{})},
-    body: body ? JSON.stringify(body) : undefined });
+    body: body ? JSON.stringify(body) : undefined })
+    .catch(() => { throw new Error("Cannot reach your server " + url + ". Render free servers sleep: open " + url + "/health, wait ~60s, retry. Also check the URL starts with https:// and has no typo."); });
   if (raw && r.ok) return r;
   const j = await r.json().catch(()=>({error:"bad response"}));
   if (!r.ok) throw new Error(j.error || r.status);
@@ -226,7 +238,7 @@ async function confirmRisky(desc) { return !$("ask").checked || confirm("Allow t
 async function runTool(call, body) {
   switch (call.tool) {
     case "run":    if (!await confirmRisky("Run: " + call.cmd)) return "User denied.";
-                   { const r = await api("/exec", {cmd: String(call.cmd), timeout: 60}); return "exit " + r.code + "\n" + r.out; }
+                   { const r = await api("/exec", {cmd: String(call.cmd), timeout: 60}); return "exit " + r.code + " (cwd " + (r.cwd||"/") + ")\n" + r.out; }
     case "list":   return (await api("/fs/list?path=" + enc(call.path||"."))).map(i => (i.dir?"[dir] ":"") + i.name + (i.dir?"":" ("+i.size+"b)")).join("\n") || "(empty)";
     case "read":   return (await api("/fs/read?path=" + enc(call.path))).text;
     case "write":  if (body == null) return "Error: put the file content in a code fence after the TOOL line.";
@@ -239,6 +251,17 @@ async function runTool(call, body) {
                    return JSON.stringify(await api("/notes/save", {title: call.title, text: body, source: call.source||""}));
     case "recall": return JSON.stringify(await api("/notes/search?q=" + enc(call.q)));
     case "send":   addLink(call.path); return "Download link shown to the user.";
+    case "search": case "research": case "download": case "screenshot": case "image": case "pixel":
+    case "zip": case "unzip": case "pdf": case "office": case "godot_install": case "godot_status": {
+      if (call.tool === "pdf" && body != null && !call.text) call.text = body;
+      if (call.tool === "office" && body != null && call.content == null) call.content = body;
+      if (call.tool === "pixel" && body != null && !call.rows) call.rows = body;
+      if (call.tool === "download" && !await confirmRisky("Download " + call.url)) return "User denied.";
+      const r = await api("/tool", call);
+      const out = r.path || r.out; if (out && /^(download|screenshot|image|pixel|zip|pdf|office)$/.test(call.tool)) addLink(r.path);
+      if (call.tool === "search") return r.map((x, i) => (i+1) + ". " + x.title + "\n   " + x.url + "\n   " + x.snippet).join("\n");
+      if (call.tool === "research") return r.text + "\n\nSources:\n" + (r.sources||[]).join("\n");
+      return JSON.stringify(r); }
     default:       return "Unknown tool: " + call.tool;
   }
 }
@@ -278,13 +301,17 @@ async function serverChat(msgs) {
   const ep = $("ep").value.trim() || "https://text.pollinations.ai/openai";
   const key = $("pk").value.trim();
   for (let attempt = 0; attempt < 4; attempt++) {
-    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 90000);
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort("timeout"), 90000);
     let r, txt;
     try {
       r = await fetch(ep, { method: "POST", signal: ctl.signal,
         headers: {"Content-Type":"application/json", ...(key ? {"Authorization":"Bearer " + key} : {})},
         body: JSON.stringify({ model: "openai", messages: msgs, temperature: 0.3 }) });
       txt = await r.text();
+    } catch (e) {            // network error / timeout: retry instead of dying
+      clearTimeout(t);
+      if (attempt < 3) { for (let k = 8 * (attempt + 1); k > 0; k--) { $("stat").textContent = "Model unreachable (" + (e.name === "AbortError" ? "timeout" : "network") + "), retrying in " + k + "s…"; await sleep(1000); } continue; }
+      throw new Error("Cannot reach the model endpoint (" + ep + "). The free service may be down or blocked on your network. Try again later, change the endpoint in Settings, or add a free key.");
     } finally { clearTimeout(t); }
     if (r.ok) { $("stat").textContent = ""; return extractReply(txt); }
     if ((r.status === 402 || r.status === 429) && attempt < 3) {
@@ -315,7 +342,7 @@ async function sharedApi(path, body) {
   if (!r.ok) throw new Error(j.error || r.status);
   return j;
 }
-const TOOLINFO = {run:["🖥","Terminal"], list:["📂","Listing files"], read:["📖","Reading file"], write:["✍","Writing file"], delete:["🗑","Deleting file"], fetch:["🌐","Reading web page"], note:["🧠","Saving a note"], recall:["🔎","Searching notes"], send:["📎","Preparing download"]};
+const TOOLINFO = {run:["🖥","Terminal"], list:["📂","Listing files"], read:["📖","Reading file"], write:["✍","Writing file"], delete:["🗑","Deleting file"], fetch:["🌐","Reading web page"], note:["🧠","Saving a note"], recall:["🔎","Searching notes"], send:["📎","Preparing download"], search:["🔍","Searching the web"], research:["📚","Deep research"], download:["⬇","Downloading"], screenshot:["📸","Screenshot"], image:["🎨","Generating image"], pixel:["👾","Pixel art"], zip:["🗜","Zipping"], unzip:["📦","Unzipping"], pdf:["📄","Making PDF"], office:["📑","Making office file"], godot_install:["🎮","Installing Godot"], godot_status:["🎮","Godot status"]};
 function toolLabel(c) { const [i, n] = TOOLINFO[c.tool] || ["🔧", String(c.tool)]; const a = c.cmd || c.path || c.url || c.title || c.q || ""; return [i, n, n + (a ? ": " + String(a).slice(0, 120) : "")]; }
 function mkActivity() {
   const d = document.createElement("details"), sm = document.createElement("summary"); d.className = "m t"; d.open = true; sm.textContent = "⚙ Working…"; d.append(sm); $("chat").append(d);
