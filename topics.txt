@@ -1,0 +1,4 @@
+# Write one topic per line. The AI searches the web for each NEW topic,
+# keeps the best pages, and saves what it learns in the brain folder.
+# Example:
+# slime enemies in video games
