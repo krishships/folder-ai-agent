@@ -169,6 +169,14 @@ class H(BaseHTTPRequestHandler):
         got = self.headers.get("Authorization", "")
         return bool(OWNER) and hmac.compare_digest(got, "Bearer " + OWNER)
 
+    def do_HEAD(self):
+        # uptime pingers often use HEAD; answer /health without a body
+        if self.path == "/health":
+            self.send_response(200); self.send_header("Content-Type", "text/plain")
+            self.send_header("Content-Length", "2"); self.end_headers()
+        else:
+            self.send_response(401); self.send_header("Content-Length", "0"); self.end_headers()
+
     def do_OPTIONS(self):
         self.send(204, b"")
 
