@@ -372,6 +372,8 @@ class H(BaseHTTPRequestHandler):
                 return self.send(200, json.dumps(tools.delete(self.body(5_000)["path"])))
             if self.path == "/fetch":
                 return self.send(200, json.dumps(tools.fetch(self.body(5_000)["url"])))
+            if self.path == "/tool":
+                return self.send(200, json.dumps(tools.call(self.body(tools.MAX_UPLOAD))))
             if self.path == "/notes/save":
                 d = self.body(20_000)
                 return self.send(200, json.dumps(tools.note_save(d["title"], d["text"], d.get("source", ""))))
