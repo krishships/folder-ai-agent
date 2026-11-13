@@ -12,3 +12,5 @@ enhancing
 artificial intelligence 
 
 about artificial intelligence
+
+Wikipedia gives AI factual grounding, neutral balance, and structural context across human knowledge
