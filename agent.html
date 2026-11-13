@@ -33,6 +33,7 @@ textarea{flex:1;resize:none;max-height:140px}
 dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px;max-width:440px;width:92%}
 dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
 </style>
+<link rel="icon" href="data:,">
 </head>
 <body>
 <div id="prog"></div>
@@ -43,6 +44,8 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
   <button id="selftest">Self-test</button>
   <select id="model" title="Bigger = smarter but slower and needs more GPU memory"></select>
   <button id="load" class="p">Load model</button>
+  <button id="newchat">New chat</button>
+  <select id="chats" title="Past chats"></select>
   <button id="files">Files</button>
   <button id="cfg">Settings</button>
 </header>
@@ -200,9 +203,12 @@ async function api(path, body, raw) {
 const enc = encodeURIComponent;
 
 /* ---------- ui helpers ---------- */
-function add(cls, text) {
+let uiEls = [], saveTimer = 0, syncTimer = 0;
+function add(cls, text, norec) {
   const d = document.createElement("div"); d.className = "m " + cls; d.textContent = text;
-  $("chat").append(d); $("chat").scrollTop = 1e9; return d;
+  $("chat").append(d); $("chat").scrollTop = 1e9;
+  if (!norec) { uiEls.push({cls, el: d}); clearTimeout(saveTimer); saveTimer = setTimeout(() => saveChat(), 1500); }
+  return d;
 }
 function addLink(path) {
   const d = add("t", "📎 "); const a = document.createElement("a");
@@ -230,6 +236,68 @@ async function refreshFiles() {
     });
   } catch (e) { box.textContent = e.message; }
 }
+
+/* ---------- chat history (this browser + optional server/GitHub backup) ---------- */
+const CH_KEY = "chats", CH_CUR = "chatcur";
+let chatsAll = (() => { try { return JSON.parse(store.get(CH_KEY, "[]")); } catch { return []; } })();
+let curId = store.get(CH_CUR, ""), synced = false;
+const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const real = c => (c.ui || []).some(x => x.cls === "u");
+function curChat() {
+  let c = chatsAll.find(x => x.id === curId);
+  if (!c) { c = {id: curId = newId(), title: "New chat", t: Date.now(), ui: [], history: []}; chatsAll.push(c); store.set(CH_CUR, curId); }
+  return c;
+}
+function snapshot() {
+  const c = curChat();
+  c.ui = uiEls.filter(x => x.el.isConnected && x.el.textContent && x.el.textContent !== "…")
+              .map(x => ({cls: x.cls, text: x.el.textContent.slice(0, 4000)})).slice(-100);
+  c.history = history.slice(-30).map(m => ({role: m.role, content: String(m.content).slice(0, 4000)}));
+  const u = c.ui.find(x => x.cls === "u");
+  if (u && (!c.title || c.title === "New chat")) c.title = u.text.replace(/\s+/g, " ").slice(0, 50);
+  c.t = Date.now();
+}
+function persistChats() {
+  chatsAll.sort((a, b) => b.t - a.t);
+  chatsAll = chatsAll.filter((c, i) => c.id === curId || (real(c) && i < 40));
+  while (chatsAll.length > 1 && JSON.stringify(chatsAll).length > 4000000) chatsAll.pop();
+  store.set(CH_KEY, JSON.stringify(chatsAll));
+  renderChatList();
+}
+function renderChatList() {
+  const s = $("chats"); s.textContent = "";
+  const o0 = document.createElement("option"); o0.value = ""; o0.textContent = "Past chats…"; s.append(o0);
+  chatsAll.filter(real).sort((a, b) => b.t - a.t).forEach(c => {
+    const o = document.createElement("option"); o.value = c.id;
+    o.textContent = (c.id === curId ? "● " : "") + c.title + " · " + new Date(c.t).toLocaleDateString(); s.append(o); });
+}
+function saveChat() { snapshot(); persistChats(); clearTimeout(syncTimer); syncTimer = setTimeout(syncUp, 3000); }
+async function syncUp() {
+  if (!haveServer() || !synced) return;
+  try { await api("/chats/save", {chats: chatsAll.filter(real)}); } catch {}
+}
+async function syncDown() {
+  if (!haveServer()) return;
+  try {
+    const r = await api("/chats/load"), mine = new Map(chatsAll.map(c => [c.id, c]));
+    for (const c of r.chats || []) {
+      if (c.id === curId) continue;
+      const m = mine.get(c.id);
+      if (!m) chatsAll.push(c); else if ((c.t || 0) > m.t) Object.assign(m, c);
+    }
+    synced = true; persistChats();
+  } catch {}
+}
+function resetView() { history = []; uiEls = []; $("chat").textContent = ""; }
+function newChat() { if (busy) return; saveChat(); curId = ""; store.set(CH_CUR, ""); resetView(); curChat(); renderChatList(); }
+function openChat(id) {
+  if (busy) return; saveChat();
+  const c = chatsAll.find(x => x.id === id); if (!c) return;
+  curId = id; store.set(CH_CUR, id); resetView(); history = (c.history || []).slice();
+  c.ui.forEach(x => add(x.cls, x.text)); renderChatList();
+}
+function deleteChat() { chatsAll = chatsAll.filter(c => c.id !== curId); curId = ""; store.set(CH_CUR, ""); resetView(); persistChats(); syncTimer = setTimeout(syncUp, 500); }
+addEventListener("pagehide", () => { try { snapshot(); persistChats(); } catch {} });
 
 /* ---------- tools ---------- */
 const clip = (s, n=2500) => s.length > n ? s.slice(0,n) + "\n…[cut " + (s.length-n) + " chars]" : s;
@@ -315,7 +383,7 @@ async function serverChat(msgs) {
     } finally { clearTimeout(t); }
     if (r.ok) { $("stat").textContent = ""; return extractReply(txt); }
     if ((r.status === 402 || r.status === 429) && attempt < 3) {
-      const m = txt.match(/after (\d+)\s*s/i); const wait = (m ? +m[1] : 45) + 3;
+      const m = txt.match(/after (\d+)\s*s/i), ra = parseInt(r.headers.get("retry-after") || "", 10); const wait = (m ? +m[1] : (ra > 0 ? ra : 45)) + 3;
       for (let k = wait; k > 0; k--) { $("stat").textContent = "Free limit: waiting " + k + "s then retrying…"; await sleep(1000); }
       continue;
     }
@@ -418,10 +486,11 @@ async function onSend() {
     else if (text === "/shared") { if (!haveShared()) add("t bad", "Set the server URL and shared password in Settings first."); else { const l = await sharedApi("/shared/list"); add("a", l.length ? l.map(x => "#" + x.id + " " + x.title).join("\n") : "No shared knowledge yet."); } }
     else if (text === "/memory") { const m = loadMem(); add("a", m.length ? m.map((x, i) => (i + 1) + ". " + x.q + " → " + x.a.slice(0, 80)).join("\n") : "Nothing remembered yet. Use the 👍 button or /teach <fact>."); }
     else if (text === "/forget") { saveMem([]); add("t", "Memory cleared on this device."); }
-    else if (text === "/clear") { history = []; $("chat").textContent = ""; }
+    else if (text === "/clear") { resetView(); }
+    else if (text === "/delchat") { deleteChat(); }
     else await agent(text);
   } catch (e) { add("t bad", "Error: " + e.message); }
-  busy = false; $("send").disabled = false; $("in").focus();
+  busy = false; $("send").disabled = false; $("in").focus(); saveChat();
 }
 
 /* ---------- model loading ---------- */
@@ -476,9 +545,11 @@ $("cfg").onclick = () => $("dlg").showModal();
 $("close").onclick = () => $("dlg").close();
 $("save").onclick = async () => { store.set("srv",$("srv").value);
   if ($("rem").checked) store.set("tok",$("tok").value); else { store.set("tok",""); sess.set("tok",$("tok").value); } store.set("steps",$("steps").value); store.set("ep",$("ep").value); store.set("pk",$("pk").value); if ($("rem").checked) store.set("sp",$("sp").value); else { store.set("sp",""); sess.set("sp",$("sp").value); } store.set("ask",$("ask").checked?"1":"0"); $("dlg").close();
-  try { const s = await api("/status"); add("t", "Connected to server. Notes saved: " + s.notes);
+  try { const s = await api("/status"); add("t", "Connected to server. Notes saved: " + s.notes); syncDown().then(renderChatList);
     if (s.isolated === false) add("t bad", "⚠ The server's shell runs as the same user as the server, so a command could read its secrets. Keep 'Ask me before running' on and only use this server for this project."); }
   catch (e) { add("t bad", "Could not reach server: " + e.message); } };
+$("newchat").onclick = newChat;
+$("chats").onchange = e => { if (e.target.value) openChat(e.target.value); };
 $("files").onclick = () => { $("side").classList.toggle("open"); refreshFiles(); };
 $("refresh").onclick = refreshFiles;
 $("upbtn").onclick = () => $("up").click();
@@ -494,7 +565,12 @@ $("up").onchange = async e => {
   }
   e.target.value = ""; refreshFiles();
 };
-add("t", "Free server model mode needs no download: just type. The free tier allows 1 reply per 45s, so I wait and retry automatically (slow, not broken). Press Self-test to check it works in this browser. File tools need a server URL + token in Settings.");
+add("t", "Free server model mode needs no download: just type. The free tier allows 1 reply per 45s, so I wait and retry automatically (slow, not broken). Press Self-test to check it works in this browser. File tools need a server URL + token in Settings.", true);
+(function initChats() {
+  const c = chatsAll.find(x => x.id === curId);
+  if (c && real(c)) { history = (c.history || []).slice(); c.ui.forEach(x => add(x.cls, x.text)); } else { curId = ""; store.set(CH_CUR, ""); }
+  renderChatList(); syncDown().then(renderChatList);
+})();
 </script>
 </body>
 </html>
