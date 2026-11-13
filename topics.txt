@@ -2,3 +2,4 @@
 # keeps the best pages, and saves what it learns in the brain folder.
 # Example:
 # slime enemies in video games
+anime
