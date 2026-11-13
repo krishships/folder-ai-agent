@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Folder AI Agent</title>
+<title>Folder AI Agent v2</title>
 <style>
 :root{--bg:#0f1115;--panel:#171a21;--line:#262b36;--text:#e6e8ee;--dim:#8b93a5;--accent:#7c9cff;--ok:#5ad19a;--bad:#ff7b7b}
 @media (prefers-color-scheme:light){:root{--bg:#f6f7fa;--panel:#fff;--line:#dfe3ec;--text:#1b1f2a;--dim:#667085;--accent:#3b5bdb;--ok:#168a5b;--bad:#c92a2a}}
@@ -38,10 +38,11 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
 <div id="prog"></div>
 <div id="stat" class="dim" style="padding:0 16px"></div>
 <header>
-  <b>Folder AI Agent</b>
+  <b>Folder AI Agent <span class="dim">v2-free-model</span></b>
+  <select id="mode" title="Free server model needs no download and works in any browser"><option value="server">Free server model (no download)</option><option value="local">Local WebGPU model</option></select>
+  <button id="selftest">Self-test</button>
   <select id="model" title="Bigger = smarter but slower and needs more GPU memory"></select>
   <button id="load" class="p">Load model</button>
-  <button id="test" title="Checks GPU, storage and whether the model files can be reached">Test connection</button>
   <button id="files">Files</button>
   <button id="cfg">Settings</button>
 </header>
@@ -65,6 +66,7 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
   <b>Settings</b>
   <label>Server URL (your Render app)</label><input id="srv" placeholder="https://yourapp.onrender.com">
   <label>Owner token</label><input id="tok" type="password" placeholder="OWNER_TOKEN">
+  <label>Free model endpoint (no key)</label><input id="ep" value="https://text.pollinations.ai/openai">
   <label>Max steps per request</label><input id="steps" type="number" min="1" max="20" value="8">
   <label><input type="checkbox" id="rem" style="width:auto"> Remember token on this device (otherwise it is forgotten when you close the tab)</label>
   <label><input type="checkbox" id="ask" checked style="width:auto"> Ask me before running commands, writing or deleting files</label>
@@ -73,7 +75,7 @@ dialog label{display:block;margin:10px 0 2px}dialog input{width:100%}
 </dialog>
 
 <script type="module">
-import * as webllm from "https://esm.run/@mlc-ai/web-llm@0.2.79";
+let webllm = null;
 
 const MODELS = [
   ["Qwen2.5-Coder-1.5B-Instruct-q4f16_1-MLC", "Fast · Qwen2.5 Coder 1.5B (weak, ~1 GB)"],
@@ -89,7 +91,7 @@ const sess = { get:k=>{try{return sessionStorage.getItem(k)??""}catch{return ""}
 $("srv").value = store.get("srv","");
 $("tok").value = store.get("tok","") || sess.get("tok");
 $("rem").checked = !!store.get("tok","");
-$("steps").value = store.get("steps","8"); $("ask").checked = store.get("ask","1")==="1";
+$("ep").value = store.get("ep","https://text.pollinations.ai/openai"); $("mode").value = store.get("mode","server"); $("steps").value = store.get("steps","8"); $("ask").checked = store.get("ask","1")==="1";
 
 let engine = null, busy = false, history = [];
 
@@ -203,7 +205,22 @@ function parseTool(text) {
 }
 
 /* ---------- agent loop ---------- */
+async function serverChat(msgs) {
+  const ep = $("ep").value.trim() || "https://text.pollinations.ai/openai";
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 90000);
+  try {
+    const r = await fetch(ep, { method: "POST", signal: ctl.signal, headers: {"Content-Type":"application/json"},
+      body: JSON.stringify({ model: "openai", messages: msgs, temperature: 0.3 }) });
+    const txt = await r.text();
+    if (!r.ok) throw new Error("HTTP " + r.status + " " + txt.slice(0, 200));
+    let j; try { j = JSON.parse(txt); } catch { return txt; }
+    return j.choices?.[0]?.message?.content ?? txt;
+  } finally { clearTimeout(t); }
+}
 async function generate(msgs, bubble) {
+  if ($("mode").value === "server") {
+    const out = await serverChat(msgs); bubble.textContent = out; $("chat").scrollTop = 1e9; return out;
+  }
   let out = "";
   const stream = await engine.chat.completions.create({ messages: msgs, stream: true, temperature: 0.3, max_tokens: 1200 });
   for await (const ch of stream) {
@@ -252,7 +269,7 @@ async function study(url) {
 async function onSend() {
   const text = $("in").value.trim();
   if (!text || busy) return;
-  if (!engine) { add("t bad", "Load a model first."); return; }
+  if ($("mode").value === "local" && !engine) { add("t bad", "Load a model first, or switch Mode to Free server model."); return; }
   $("in").value = ""; add("u", text); busy = true; $("send").disabled = true;
   try {
     if (text.startsWith("/study ")) await study(text.slice(7).trim());
@@ -269,6 +286,7 @@ $("load").onclick = async () => {
   $("load").disabled = true; $("model").disabled = true;
   const id = $("model").value; store.set("model", id);
   try {
+    if (!webllm) webllm = await import("https://esm.run/@mlc-ai/web-llm@0.2.79");
     engine = await webllm.CreateMLCEngine(id, { initProgressCallback: p => {
       $("prog").style.width = Math.round(p.progress * 100) + "%"; $("load").textContent = Math.round(p.progress*100) + "%"; $("stat").textContent = p.text || ""; } });
     $("load").textContent = "Loaded ✓"; add("t", "Model ready. It runs on your device, with no message limits.");
@@ -276,30 +294,42 @@ $("load").onclick = async () => {
   $("model").disabled = false; setTimeout(()=>$("prog").style.width = 0, 800);
 };
 
-async function diagnose() {
-  const id = $("model").value, ok = (m) => add("t", "✔ " + m), no = (m) => add("t bad", "✘ " + m);
-  add("t", "Testing " + id + " …");
-  try { const ad = navigator.gpu && await navigator.gpu.requestAdapter(); ad ? ok("WebGPU available") : no("No WebGPU. Use recent desktop Chrome or Edge, not a private window."); }
-  catch (e) { no("WebGPU error: " + e.message); }
-  try { await caches.open("diag"); await caches.delete("diag"); ok("Browser cache storage works"); } catch (e) { no("Cache storage blocked: " + e.message + " (private mode or blocked site data?)"); }
-  try { const s = await navigator.storage.estimate(); const free = (s.quota - s.usage) / 1e9; (free > 3 ? ok : no)("About " + free.toFixed(1) + " GB of browser storage free (model needs 1 to 5 GB)"); } catch { add("t", "Could not read storage size"); }
-  const rec = webllm.prebuiltAppConfig.model_list.find(m => m.model_id === id);
-  if (!rec) { no("This model name is not in the loaded WebLLM version. Pick another model."); return; }
-  ok("Model is known to WebLLM");
-  const base = rec.model.replace(/\/$/, "");
-  try { const r = await fetch(base + "/resolve/main/mlc-chat-config.json"); r.ok ? ok("Model files reachable (" + new URL(base).host + ")") : no("Model files: HTTP " + r.status + " from " + new URL(base).host); }
-  catch (e) { no("Cannot reach model files at " + new URL(base).host + ". Network, VPN, firewall or ad blocker is blocking it."); }
-  try { const r = await fetch(rec.model_lib, { method: "HEAD" }); r.ok ? ok("GPU library reachable (" + new URL(rec.model_lib).host + ")") : no("GPU library: HTTP " + r.status); }
-  catch (e) { no("Cannot reach GPU library at " + new URL(rec.model_lib).host + "."); }
-  add("t", "Test finished. Fix any ✘ above, then press Load model.");
-}
-$("test").onclick = () => diagnose().catch(e => add("t bad", "Test failed: " + e.message));
+$("mode").onchange = () => { store.set("mode", $("mode").value); const l = $("mode").value === "local"; $("model").style.display = l ? "" : "none"; $("load").style.display = l ? "" : "none"; };
+$("mode").onchange();
+
+/* ---------- self-test: prints a plain PASS/FAIL report ---------- */
+$("selftest").onclick = async () => {
+  const lines = []; let fail = 0; const t0 = performance.now();
+  const step = async (name, fn) => { const t = performance.now();
+    try { const v = await fn(); lines.push("PASS " + name + " (" + Math.round(performance.now()-t) + " ms): " + v); }
+    catch (e) { fail++; lines.push("FAIL " + name + ": " + (e.message || e)); } };
+  await step("page loaded", async () => navigator.userAgent.slice(0, 80));
+  await step("webgpu available (only needed for local mode)", async () => navigator.gpu ? "yes" : "no");
+  await step("free model reply", async () => {
+    const r = await serverChat([{role:"user", content:"Reply with exactly the word: PONG"}]);
+    if (!/pong/i.test(r)) throw new Error("unexpected reply: " + r.slice(0, 120));
+    return r.slice(0, 60); });
+  await step("free model writes GDScript", async () => {
+    const r = await serverChat([{role:"user", content:"Write a minimal Godot 4 GDScript that extends Node2D and prints hello in _ready(). Code only."}]);
+    if (!/extends/.test(r) || !/_ready/.test(r)) throw new Error("no GDScript in reply: " + r.slice(0, 120));
+    return r.length + " chars"; });
+  const u = $("srv").value.replace(/\/$/, "");
+  if (u) await step("render server /health", async () => { const r = await fetch(u + "/health"); if (!r.ok) throw new Error("HTTP " + r.status); return "ok"; });
+  else lines.push("SKIP render server (no URL set; not needed for the free model chat)");
+  const head = "SELFTEST RESULT: " + (fail ? "FAIL (" + fail + " failed)" : "PASS") + " in " + Math.round((performance.now()-t0)/1000) + "s";
+  const report = head + "\n" + lines.join("\n");
+  window.__selftest = report; add("t" + (fail ? " bad" : ""), report);
+  let pre = document.getElementById("selftest-report");
+  if (!pre) { pre = document.createElement("pre"); pre.id = "selftest-report"; pre.style.display = "none"; document.body.append(pre); }
+  pre.textContent = report;
+};
+
 $("send").onclick = onSend;
 $("in").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); onSend(); } });
 $("cfg").onclick = () => $("dlg").showModal();
 $("close").onclick = () => $("dlg").close();
 $("save").onclick = async () => { store.set("srv",$("srv").value);
-  if ($("rem").checked) store.set("tok",$("tok").value); else { store.set("tok",""); sess.set("tok",$("tok").value); } store.set("steps",$("steps").value); store.set("ask",$("ask").checked?"1":"0"); $("dlg").close();
+  if ($("rem").checked) store.set("tok",$("tok").value); else { store.set("tok",""); sess.set("tok",$("tok").value); } store.set("steps",$("steps").value); store.set("ep",$("ep").value); store.set("ask",$("ask").checked?"1":"0"); $("dlg").close();
   try { const s = await api("/status"); add("t", "Connected to server. Notes saved: " + s.notes);
     if (s.isolated === false) add("t bad", "⚠ The server's shell runs as the same user as the server, so a command could read its secrets. Keep 'Ask me before running' on and only use this server for this project."); }
   catch (e) { add("t bad", "Could not reach server: " + e.message); } };
@@ -318,7 +348,7 @@ $("up").onchange = async e => {
   }
   e.target.value = ""; refreshFiles();
 };
-add("t", "1) Settings: add your server URL + token.  2) Load a model (first load downloads it, later loads are cached).  3) Ask me to do things, or /study <link>.");
+add("t", "Free server model mode needs no download: just type. Press Self-test to check it works in this browser. File tools need a server URL + token in Settings.");
 </script>
 </body>
 </html>
