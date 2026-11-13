@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      train_seconds:
+        description: "How long to train the model (seconds)"
+        default: "240"
+  schedule:
+    - cron: "0 6 * * 1"   # weekly: keep learning and training
   issues:
     types: [opened]
 
@@ -22,10 +28,18 @@ jobs:
     # Issues only count when YOU open them with a title starting "learn:"
     if: github.event_name != 'issues' || (startsWith(github.event.issue.title, 'learn:') && github.event.issue.user.login == github.repository_owner)
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install numpy (for training the model)
+        run: pip install numpy
 
       - name: Unpack the bundle
         run: unzip -o ai_bundle.zip -d _bundle
@@ -57,9 +71,9 @@ jobs:
 
       - name: Search the web for topics
         env:
-          PER_TOPIC: "3"            # pages saved per topic
-          MAX_CHARS: "2500"         # saved text per page
-          KEY_SENTENCES: "12"       # key sentences per page
+          PER_TOPIC: "3"
+          MAX_CHARS: "2500"
+          KEY_SENTENCES: "12"
           # Optional, add in Settings > Secrets and variables > Actions:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           GOOGLE_CX: ${{ secrets.GOOGLE_CX }}
@@ -72,13 +86,19 @@ jobs:
           KEY_SENTENCES: "12"
         run: python3 _bundle/learn.py sources.txt brain
 
+      - name: Train my own model from scratch (resumes from last run)
+        env:
+          TRAIN_SECONDS: ${{ github.event.inputs.train_seconds || '240' }}
+        run: python3 _bundle/train.py brain model
+
       - name: Save new knowledge to the repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add brain sources.txt topics.txt
+          [ -f model/model.npz ] && git add model/model.npz || true
           if ! git diff --cached --quiet; then
-            git commit -m "Update brain"
+            git commit -m "Update brain and model"
             for i in 1 2 3; do
               git fetch origin main
               if git rebase -X theirs origin/main && git push origin main; then break; fi
@@ -88,7 +108,9 @@ jobs:
           fi
 
       - name: Build the site
-        run: python3 _bundle/build_index.py brain site _bundle/index.html
+        run: |
+          python3 _bundle/build_index.py brain site _bundle/index.html
+          [ -f model/model.json ] && cp model/model.json site/model.json || true
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
