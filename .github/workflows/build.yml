@@ -1,1 +1,75 @@
+name: Build my AI site
 
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unpack the bundle
+        run: unzip -o ai_bundle.zip -d _bundle
+
+      - name: Create starter files on first run
+        run: |
+          [ -d brain ] || cp -r _bundle/brain brain
+          [ -f sources.txt ] || cp _bundle/sources.txt sources.txt
+          [ -f topics.txt ] || cp _bundle/topics.txt topics.txt
+
+      - name: Search the web for topics
+        env:
+          PER_TOPIC: "3"            # pages saved per topic
+          MAX_CHARS: "2500"         # saved text per page
+          KEY_SENTENCES: "12"       # key sentences per page
+          # Optional, add in Settings > Secrets and variables > Actions:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          GOOGLE_CX: ${{ secrets.GOOGLE_CX }}
+          SAFE_BROWSING_KEY: ${{ secrets.SAFE_BROWSING_KEY }}
+        run: python3 _bundle/search.py topics.txt brain
+
+      - name: Learn from links in sources.txt
+        env:
+          MAX_CHARS: "2500"
+          KEY_SENTENCES: "12"
+        run: python3 _bundle/learn.py sources.txt brain
+
+      - name: Save new knowledge to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add brain sources.txt topics.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Update brain"
+            git push
+          fi
+
+      - name: Build the site
+        run: python3 _bundle/build_index.py brain site _bundle/index.html
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
