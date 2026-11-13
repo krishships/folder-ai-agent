@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Unpack the bundle
         run: unzip -o ai_bundle.zip -d _bundle
@@ -53,7 +55,12 @@ jobs:
           git add brain sources.txt topics.txt
           if ! git diff --cached --quiet; then
             git commit -m "Update brain"
-            git push
+            for i in 1 2 3; do
+              git fetch origin main
+              if git rebase -X theirs origin/main && git push origin main; then break; fi
+              git rebase --abort || true
+              sleep 3
+            done
           fi
 
       - name: Build the site
