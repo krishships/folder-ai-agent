@@ -4,9 +4,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  issues:
+    types: [opened]
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -16,11 +19,13 @@ concurrency:
 
 jobs:
   build:
+    # Issues only count when YOU open them with a title starting "learn:"
+    if: github.event_name != 'issues' || (startsWith(github.event.issue.title, 'learn:') && github.event.issue.user.login == github.repository_owner)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.ref_name }}
+          ref: ${{ github.event.repository.default_branch }}
 
       - name: Unpack the bundle
         run: unzip -o ai_bundle.zip -d _bundle
@@ -30,6 +35,25 @@ jobs:
           [ -d brain ] || cp -r _bundle/brain brain
           [ -f sources.txt ] || cp _bundle/sources.txt sources.txt
           [ -f topics.txt ] || cp _bundle/topics.txt topics.txt
+
+      - name: Add the requested topic
+        if: github.event_name == 'issues'
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - << 'PY'
+          import os, re
+          t = os.environ["ISSUE_TITLE"][len("learn:"):]
+          t = re.sub(r"[^\w\s'\-.,&]", "", t)
+          t = re.sub(r"\s+", " ", t).strip()[:100]
+          if t:
+              with open("topics.txt", "a", encoding="utf-8") as f:
+                  f.write("\n" + t + "\n")
+              print("added topic:", t)
+          PY
+          gh issue close "$ISSUE_NUMBER" --comment "Added to topics.txt. The site updates in about a minute." || true
 
       - name: Search the web for topics
         env:
