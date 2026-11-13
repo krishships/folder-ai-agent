@@ -1,20 +1,20 @@
 name: Build my AI site
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
     inputs:
       train_seconds:
         description: "How long to train the model (seconds)"
         default: "240"
   schedule:
-    - cron: "0 6 * * 1"   # weekly: keep learning and training
+    - cron: "0 6 * * 1"
+  repository_dispatch:
+    types: [private-updated]
   issues:
     types: [opened]
 
 permissions:
-  contents: write
+  contents: read
   issues: write
   pages: write
   id-token: write
@@ -25,38 +25,37 @@ concurrency:
 
 jobs:
   build:
-    # Issues only count when YOU open them with a title starting "learn:"
     if: github.event_name != 'issues' || (startsWith(github.event.issue.title, 'learn:') && github.event.issue.user.login == github.repository_owner)
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.repository.default_branch }}
+          repository: ${{ vars.PRIVATE_REPO }}   # e.g. YOURNAME/my-ai-private
+          token: ${{ secrets.PRIVATE_TOKEN }}
+          ref: main
+          path: private
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Install numpy (for training the model)
-        run: pip install numpy
+      - run: pip install numpy
 
-      - name: Unpack the bundle
+      - name: Unpack bundle
+        working-directory: private
         run: |
-          unzip -o ai_bundle.zip -d _bundle
-          # server + agent page travel inside the bundle; copy them to the repo root
+          unzip -q -o ai_bundle.zip -d _bundle
           cp _bundle/app.py app.py
           cp _bundle/tools.py tools.py
           cp _bundle/agent.html agent.html
-
-      - name: Create starter files on first run
-        run: |
           [ -d brain ] || cp -r _bundle/brain brain
           [ -f sources.txt ] || cp _bundle/sources.txt sources.txt
           [ -f topics.txt ] || cp _bundle/topics.txt topics.txt
 
-      - name: Add the requested topic
+      - name: Add requested topic
         if: github.event_name == 'issues'
+        working-directory: private
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
@@ -68,55 +67,58 @@ jobs:
           t = re.sub(r"[^\w\s'\-.,&]", "", t)
           t = re.sub(r"\s+", " ", t).strip()[:100]
           if t:
-              with open("topics.txt", "a", encoding="utf-8") as f:
-                  f.write("\n" + t + "\n")
-              print("added topic:", t)
+              open("topics.txt", "a", encoding="utf-8").write("\n" + t + "\n")
           PY
-          gh issue close "$ISSUE_NUMBER" --comment "Added to topics.txt. The site updates in about a minute." || true
+          gh issue close "$ISSUE_NUMBER" -R "${{ github.repository }}" --comment "Added to topics. Site updates in about a minute." || true
 
-      - name: Search the web for topics
+      - name: Search web
+        working-directory: private
         env:
           PER_TOPIC: "3"
           MAX_CHARS: "2500"
           KEY_SENTENCES: "12"
-          # Optional, add in Settings > Secrets and variables > Actions:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           GOOGLE_CX: ${{ secrets.GOOGLE_CX }}
           SAFE_BROWSING_KEY: ${{ secrets.SAFE_BROWSING_KEY }}
         run: python3 _bundle/search.py topics.txt brain
 
-      - name: Learn from links in sources.txt
+      - name: Learn from sources
+        working-directory: private
         env:
           MAX_CHARS: "2500"
           KEY_SENTENCES: "12"
         run: python3 _bundle/learn.py sources.txt brain
 
-      - name: Train my own model from scratch (resumes from last run)
+      - name: Train model
+        working-directory: private
         env:
           TRAIN_SECONDS: ${{ github.event.inputs.train_seconds || '240' }}
         run: python3 _bundle/train.py brain model
 
-      - name: Save new knowledge to the repo
+      - name: Save back to PRIVATE repo
+        working-directory: private
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add brain sources.txt topics.txt app.py tools.py agent.html
           [ -f model/model.npz ] && git add model/model.npz || true
           if ! git diff --cached --quiet; then
-            git commit -m "Update brain and model"
+            git commit -q -m "Update brain and model"
             for i in 1 2 3; do
-              git fetch origin main
-              if git rebase -X theirs origin/main && git push origin main; then break; fi
+              git fetch -q origin main
+              if git rebase -X theirs origin/main && git push -q origin main; then break; fi
               git rebase --abort || true
               sleep 3
             done
           fi
 
-      - name: Build the site
+      - name: Build site
+        working-directory: private
         run: |
-          python3 _bundle/build_index.py brain site _bundle/index.html
-          [ -f model/model.json ] && cp model/model.json site/model.json || true
-          cp _bundle/agent.html site/agent.html
+          mkdir -p ../site
+          python3 _bundle/build_index.py brain ../site _bundle/index.html
+          [ -f model/model.json ] && cp model/model.json ../site/model.json || true
+          cp _bundle/agent.html ../site/agent.html
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
