@@ -93,7 +93,7 @@ jobs:
       - name: Train model
         working-directory: private
         env:
-          TRAIN_SECONDS: ${{ github.event.inputs.train_seconds || '240' }}
+          TRAIN_SECONDS: ${{ github.event.inputs.train_seconds || '5' }}
         run: python3 _bundle/train.py brain model
 
       - name: Save back to PRIVATE repo
@@ -102,7 +102,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add brain sources.txt topics.txt
-          for f in app.py tools.py guest.py agent.html kb_extra.js; do [ -f "$f" ] && git add "$f" || true; done
+          for f in app.py tools.py jobs.py guest.py agent.html kb_extra.js; do [ -f "$f" ] && git add "$f" || true; done
           [ -f model/model.npz ] && git add model/model.npz || true
           if ! git diff --cached --quiet; then
             git commit -q -m "Update brain and model"
