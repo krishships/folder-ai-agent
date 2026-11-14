@@ -5,7 +5,7 @@ on:
     inputs:
       train_seconds:
         description: "How long to train the model (seconds)"
-        default: "240"
+        default: "5"
   schedule:
     - cron: "0 6 * * 1"
   repository_dispatch:
