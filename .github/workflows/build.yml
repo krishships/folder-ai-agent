@@ -46,9 +46,10 @@ jobs:
         working-directory: private
         run: |
           unzip -q -o ai_bundle.zip -d _bundle
-          cp _bundle/app.py app.py
-          cp _bundle/tools.py tools.py
-          cp _bundle/agent.html agent.html
+          # Files you committed to the private repo WIN. The bundle copy is only used when the repo has none.
+          [ -f app.py ] || cp _bundle/app.py app.py
+          [ -f tools.py ] || cp _bundle/tools.py tools.py
+          [ -f agent.html ] || cp _bundle/agent.html agent.html
           [ -d brain ] || cp -r _bundle/brain brain
           [ -f sources.txt ] || cp _bundle/sources.txt sources.txt
           [ -f topics.txt ] || cp _bundle/topics.txt topics.txt
@@ -100,7 +101,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add brain sources.txt topics.txt app.py tools.py agent.html
+          git add brain sources.txt topics.txt
+          for f in app.py tools.py guest.py agent.html kb_extra.js; do [ -f "$f" ] && git add "$f" || true; done
           [ -f model/model.npz ] && git add model/model.npz || true
           if ! git diff --cached --quiet; then
             git commit -q -m "Update brain and model"
@@ -118,7 +120,8 @@ jobs:
           mkdir -p ../site
           python3 _bundle/build_index.py brain ../site _bundle/index.html
           [ -f model/model.json ] && cp model/model.json ../site/model.json || true
-          cp _bundle/agent.html ../site/agent.html
+          cp agent.html ../site/agent.html
+          [ -f kb_extra.js ] && cp kb_extra.js ../site/kb_extra.js || true
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
