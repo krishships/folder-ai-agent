@@ -1,0 +1,6 @@
+SNAFU Con. Source: https://en.wikipedia.org/wiki/SNAFU_Con
+SNAFU Con was an annual three day anime convention held during October at the Reno-Sparks Convention Center in Reno, Nevada. SNAFU was an abbreviation for Sierra Nevada Anime Fans Unite. The event was created by the Anime and Manga Society of UNR, under the name Shadows.
+
+The convention typically offered an artist alley, contests, cosplay meetups, gaming, gaming tournaments, karaoke, masquerade, rave, swap meet, vendor's room, and workshops. SNAFU Con had 24 hour a day programming during the convention. They also held a free "day zero" event. The Humane Society benefited from 2015's charity auction. 2017's charity auction benefited the Big Brothers Big Sisters of Northern Nevada. The charity auction in 2025 benefited the Special Needs Community of Northern Nevada.
+
+In 2014, the Grand Sierra Resort's lower floor housed the convention. The convention in 2015 moved to the Nugget Casino Resort, due to space change issues at the Grand Sierra. Criticism about the 2015 masquerade was due to the long judging deliberations. The convention moved back to the Grand Sierra Resort in 2018. SNAFU Con 2020 was cancelled due to the COVID-19 pandemic. In 2024, the convention moved to the Reno-Sparks Convention Center. The 2026 event was the last SNAFU Con.

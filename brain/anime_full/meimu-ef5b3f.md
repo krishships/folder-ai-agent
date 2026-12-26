@@ -1,0 +1,2 @@
+Meimu. Source: https://en.wikipedia.org/wiki/Meimu
+Meimu, real name Kō Uchiyama, is a Japanese manga artist. While attending classes at Osaka University of Arts, he made his debut as a manga artist. Meimu's talents have been featured in various genres of storytelling, from science fiction to horror. Some of his works have also appeared in the adult manga magazine Lemon People and the manga anthology series Petit Apple Pie. His wife is manga artist Misuzu Suzuki.. Meimu was the character designer for the first Star Ocean video game.

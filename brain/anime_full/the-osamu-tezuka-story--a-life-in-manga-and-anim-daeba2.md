@@ -1,0 +1,8 @@
+The Osamu Tezuka Story: A Life in Manga and Anime. Source: https://en.wikipedia.org/wiki/The_Osamu_Tezuka_Story:_A_Life_in_Manga_and_Anime
+The Osamu Tezuka Story: A Life in Manga and Anime is a biographical manga based on Osamu Tezuka's life, created by Tezuka Productions and Tezuka's assistant Toshio Ban. It was serialized by Asahi Shimbun's Asahi Graph from 1989 to 1992 and collected into two volumes in 1992. It was published in North America by Stone Bridge Press, with a translation by Frederik L. Schodt, on July 12, 2016. The North American edition was nominated for the 2017 Eisner Award in the "Best U.S. Edition of International Material—Asia" category.
+
+The manga is a biography of Osamu Tezuka, covering Tezuka's life and career, and the evolution of the manga and anime industries in Japan.
+
+The Osamu Tezuka Story was created by Tezuka Productions and Toshio Ban, who was one of Tezuka's assistants and the sub-chief of manga productions for magazines at Tezuka Productions. The manga was serialized in the news magazine Asahi Graph of Asahi Shimbun Company following Tezuka's death from 1989 to 1992. Asahi Shimbun collected the manga into two volumes in 1992, covering the time periods 1928–1959 and 1960–1989, respectively. The Osamu Tezuka Story: A Life in Manga and Anime republished the manga in three volumes in 2009. It was published in a single volume in North America on July 12, 2016, by Stone Bridge Press, with an English translation by Frederik L. The manga has also been published in France by Casterman in four volumes under the title Osamu Tezuka – Biographie.
+
+The Osamu Tezuka Story was nominated for the 2017 Eisner Award in the "Best U.S.

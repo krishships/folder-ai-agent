@@ -1,0 +1,10 @@
+Faster than a Kiss. Source: https://en.wikipedia.org/wiki/Faster_than_a_Kiss
+Faster than a Kiss is a shōjo manga series written and illustrated by Meca Tanaka. The series has been serialized in Hakusensha's monthly shōjo manga magazine, LaLa since March 2007. The series concluded in October 2012 with twelve volumes published.
+
+Fumino and her 4-year-old brother Teppei have lived with relatives since their parents died in a car accident. Tired of moving from a relative's house to another, she decides to drop out of school and find work to support her brother on her own. As they sit on a park bench, her English teacher, Kazuma Ojiro appears in front of her and her brother. He tries to convince her to go back to school. She jokingly asks him to marry her in order to support her and Teppei, and he agrees. Now Fumino and Kazuma live together in Kazuma's apartment. In school the two keep their marriage a secret from others. This creates some drama in the storyline. The series is mainly about how Fumino and Kazuma's relationship slowly buds.
+
+Written and illustrated by Meca Tanaka, the chapters of Faster than a Kiss appear as a serial in the Japanese manga magazine LaLa and are collected into by Hakusensha. As of October 2012, the series has twelve volumes. The manga is complete with a total of 57 chapters.
+
+A drama CD of Faster than a Kiss was included in the May 2008 and November 2009 issues of LaLa.
+
+The third volume ranked seventh on the list of best-selling Japanese comics for May 6–12, 2008. For the weeks of December 3–15, 2008, the fourth volume placed tenth on the list with an estimated 56,073 copies sold weekly and 125,759 total copies sold. The fifth volume stayed at the tenth place for the weeks of June 1–14, 2009, selling an estimated 54,048 copies a week for total of 125,166 copies sold. The sixth volume ranked ninth on the list for the week of November 2–8 and 9–15, 2009 before dropping to tenth place with 36,878 copies sold weekly, totaling 121,326 copies sold.

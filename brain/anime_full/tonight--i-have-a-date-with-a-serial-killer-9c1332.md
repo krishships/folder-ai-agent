@@ -1,0 +1,8 @@
+Tonight, I Have a Date with a Serial Killer. Source: https://en.wikipedia.org/wiki/Tonight,_I_Have_a_Date_with_a_Serial_Killer
+Tonight, I Have a Date with a Serial Killer is a Japanese manga series written by Kon Iguchi and illustrated by Yūji Nakamura. It began serialization in Kodansha's manga magazine Good! Afternoon in June 2024. A live-action television drama adaptation aired between July and September 2026.
+
+Shirou Isogai has made it his lifelong mission to hunt down and apprehend serial killers. He later gets tipped off about serial killer activity from an informant named Hinata Kuroi. Hinata has an ability to determine serial killers based on contact with them. Both of them have suffered from loss at the hands of serial killers, and decide to team up in order to track these killers.
+
+Written by Kon Iguchi and illustrated by Yūji Nakamura, Tonight, I Have a Date with a Serial Killer began serialization in Kodansha's manga magazine Good! Afternoon on June 7, 2024. Its chapters have been collected in five volumes as of August 2026. The series is licensed in English by Seven Seas Entertainment.
+
+A live-action television drama adaptation was announced on May 29, 2026. The drama will be directed by Hidetaka Sakamoto, Hiroki Inoue, and Toshimitsu Iizuka, with scripts written by Norikatsu Kodama and Kōta Edatsune, and Licaxxx composing the music. It premiered on Kansai TV, TNC and Fuji Television and its affiliates as part of the "" programming block from July 1 to September 16, 2026. The opening theme song, "Shadow Memory" is performed by and the ending theme song, "Saisaku", is performed by Super Eight.

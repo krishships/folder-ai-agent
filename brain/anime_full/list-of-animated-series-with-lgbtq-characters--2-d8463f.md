@@ -1,0 +1,6 @@
+List of animated series with LGBTQ characters: 2015–2019. Source: https://en.wikipedia.org/wiki/List_of_animated_series_with_LGBTQ_characters:_2015–2019
+The years of 2015 to 2019 saw the number of LGBTQ characters, building upon progress from 2010 to 2014, in animated series increase, changing the landscape when it came to representation. This includes Western animated series such as The Loud House, Danger & Eggs, Mysticons, OK K.O.! Let's Be Heroes, Castlevania, Big Mouth, She-Ra and the Princesses of Power, Twelve Forever, Craig of the Creek, and Harley Quinn. LGBTQ characters also appeared prominently in anime such as Flip Flappers, Miss Kobayashi's Dragon Maid, Bloom into You, and Given.
+
+This list only includes recurring characters, otherwise known as supporting characters, which appear frequently from time to time during the series' run, often playing major roles in more than one episode, and those in the main cast are listed below. LGBTQ characters which are guest stars or one-off characters are listed on the pages focusing exclusively on gay, lesbian, non-binary, and bisexual animated characters, and on pages listing fictional trans, pansexual, asexual, and intersex characters.
+
+The entries on this page are organized alphanumerically by duration dates and then alphabetically by the first letter of a specific series.

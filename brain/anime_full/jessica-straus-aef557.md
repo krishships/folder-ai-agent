@@ -1,0 +1,2 @@
+Jessica Straus. Source: https://en.wikipedia.org/wiki/Jessica_Straus
+Jessica Straus is an American voice actress who works in animation, video games, and anime. She has provided voices for several video games, most notably as Juri in Super Street Fighter IV, Pi in.hack, and Hiroko Hagakure from Danganronpa Another Episode: Ultra Despair Girls. In anime, she is known as the voice of Taruto from Magical Meow Meow Taruto, Blue from Wolf's Rain, Junko Miyaji from FLCL, Deunan Knute from the Appleseed movie, Mokaku from the Battle Vixens series, and Gidget from Eureka Seven.

@@ -1,0 +1,2 @@
+List of Maid Sama! characters. Source: https://en.wikipedia.org/wiki/List_of_Maid_Sama!_characters
+The characters of the manga series Maid Sama! List of Maid Sama! characters were created by Hiro Fujiwara. The story centers around Misaki Ayuzawa, the student council president of the previously all-boys high school who is particularly strict on the boys, and her relationship with her man Takumi Usui, a classmate who knows the secret that Misaki works at a maid café to support her family.

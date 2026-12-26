@@ -1,0 +1,4 @@
+Yuka (singer, born 1970). Source: https://en.wikipedia.org/wiki/Yuka_(singer,_born_1970)
+YUKA, formally Yuka Muraishi and formerly Yuka Sato, is a Japanese singer, born on December 10, 1970. She is best known for her work in Japanese animation, including the ending themes of several Dragon Ball Z theatrical films, as well as singing "Mirai no Kioku", the opening theme of the series Kiddy Grade. In June 2000, she married drummer Muraishi Masayuki, and in 2003, gave birth to a son. Previously, she had also assumed the stage name Asakura Miyū in addition to her other names. More recently, her songs "Destiny of the Desert" and "Shinkirō" also appeared in the anime Desert Punk as the opening and closing songs respectively.
+
+Her maiden name is identical to that of a famous Japanese figure-skater.

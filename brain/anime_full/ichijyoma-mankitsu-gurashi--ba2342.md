@@ -1,0 +1,10 @@
+Ichijyoma Mankitsu Gurashi!. Source: https://en.wikipedia.org/wiki/Ichijyoma_Mankitsu_Gurashi!
+Ichijyoma Mankitsu Gurashi! is a Japanese four-panel manga series written and illustrated by Kumako Hisama. It began serialization in Houbunsha's Manga Time Kirara magazine in December 2018, and has been compiled into five volumes as of May 2026. An anime television series adaptation produced by aired from April to June 2026.
+
+The series follows Meiko Morita, a high school girl from the countryside. She enrolls at Amamiya Girls Academy, an all-girls school in Tokyo, attracted by an offer to live at a dorm with an allowance. However, upon arriving in Tokyo, she discovers that the dorm is actually a manga cafe. She ends up working at the cafe in order to pay for her tuition, befriending the cafe's residents.
+
+The series is written and illustrated by Kumako Hisama. It was originally released as a guest series in Houbunsha's Manga Time Kirara magazine on May 9, 2018, before beginning serialization in the same magazine on December 7 of that year. Five volumes have been published as of May 2026.
+
+An anime television series adaptation was announced in Manga Time Kirara on July 9, 2025. It was produced by and directed by Toshinori Watanabe, with series composition handled by, who also wrote the episode screenplays with Kana Yamada, and characters designed by Fumiya Uehara, who also served as chief animation director with Minefumi Harada, Yuki Yabuta, and Saori Sakiguchi. The series aired from April 12 to June 21, 2026, on the Animazing!!! Ichijyoma Mankitsu Gurashi! programming block on all ANN affiliates, including ABC and TV Asahi. The opening theme song is "Ciao Ciao", performed by Sophià la Mode, while the ending theme song is "Yawayawa Nerd Chō FreQuency", performed by Mugendai Mewtype of the BanG Dream!
+
+Remow licensed the series for simultaneous airing worldwide on the It's Anime YouTube channel, as well as OceanVeil in North America and Rakuten Viki in North America, the United Kingdom, and Australasia.

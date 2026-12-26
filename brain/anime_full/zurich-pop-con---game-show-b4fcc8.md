@@ -1,0 +1,10 @@
+Zurich Pop Con & Game Show. Source: https://en.wikipedia.org/wiki/Zurich_Pop_Con_&_Game_Show
+The Zurich Pop Con & Game Show is a Swiss convention for pop culture, gaming, cosplay, digital entertainment, comics, anime, manga and K-Pop. It was first held in Zurich in 2017 and has been held annually since then – with the exception of the pandemic years 2020 and 2021 – on 30,000 m2 of space.
+
+The convention was founded by Martin Schorno, the organizer is Amazing Event AG in Zurich. The Zurich Pop Con & Game Show takes place in the halls of Messe Zürich.
+
+The Zurich Pop Con & Game Show is dedicated to Asian, European and American pop culture. Visitors can try out new computer games, sometimes before the official launch. International e-sports players and teams as well as streamers are taking questions from the audience in panels and compete against each other in tournaments. The gaming zones are supplemented by a cosplay village, where cosplay artists present their costumes. In addition to gaming, the Zurich Pop Con & Game Show also features an area for artists from the fields of urban art, tattoo art, comics and manga, as well as various merchandisers. Contributors to video games, series and films are present as guests at the Zurich Pop Con & Game Show.
+
+The Zurich Pop Con & Game Show started in 2017 on 20'000 m2 under the name Zurich Game Show as an event for gaming, e-sports, cosplay and board games and attracted 19'000 visitors. The event was supported by the gaming industry and the gaming and e-sports community. In attendance were brands such as HP, Sony PlayStation and Nintendo, as well as national and international e-sports teams and players. In addition, four e-sports tournaments were held within the event. In 2018, the event was increased in area from six to seven halls and thus to 30,000 m2. Due to the COVID-19 pandemic, the Zurich Game Show was held virtually in 2020.
+
+This was followed in 2022 by an addition and expansion of the offering to include Asian pop culture, beauty, anime, manga, art, merchandise and food, and thus the change of name to Zurich Pop Con & Game Show.

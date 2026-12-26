@@ -1,0 +1,6 @@
+Black Knight (manga). Source: https://en.wikipedia.org/wiki/Black_Knight_(manga)
+Black Knight is a Japanese manga written and illustrated by Kai Tsurugi. It is licensed in North America by Blu Manga, the boys love division of Tokyopop, which released the four volumes between July 2006 and February 2009 before the publisher went defunct..
+
+The Prince Christen Jeremy is sent to train at a knight's academy. Young, inexperienced and kind-hearted, he is new to the life of a knight-in-training. On his first day, Chris encounters the Black Knight, Zeke, who takes him under his wing in the academy, helping him in training and wherever he can. However, a plot seems to be simmering to assassinate the prince—and the Black Knight may be the only one who can save him.
+
+Library Journal, reviewing the first volume, noted that Black Knight "does have a plot", but was disappointed at several minor characters having too-similar character designs. Holly Ellingwood, writing for Active Anime, found Black Knight to be "heart-warming tale of love in a harsh time of deadly warfare", and that Black Knight had both "style and substance", due to its many layered plots, feeling that the manga would work just as well regardless of the sex of the couple.

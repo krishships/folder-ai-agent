@@ -1,0 +1,8 @@
+Beatcats. Source: https://en.wikipedia.org/wiki/Beatcats
+Beatcats are a Japanese character franchise created as a joint venture between Sanrio and Sega Toys. The third collaborative effort after Jewelpet and Rilu Rilu Fairilu, it is the first Sanrio franchise released as a musical group. The characters in Beatcats consist of Mia, Chelsea, Rico, Layla, and Emma. As a musical group, Beatcats are signed under the Japanese recording label Pony Canyon and marketed as a virtual band.
+
+Beatcats was created by both Sanrio and Sega Toys as their third collaborative effort. Unlike its previous collaborations, which are meant to develop into their own Animated series and Manga, the franchise more dabbles into the music scene and made the characters a five-member virtual group. The aim for the new franchise is to appeal towards both the elementary and junior high school demographic, with "fashionable, cute and cool" appeal and "energetic dance and songs to encourage the feelings of excitement, love and friendship."
+
+Sega Toys and Sanrio worked together alongside music company Pony Canyon for the band's songs and vocals. The companies aim to release both songs and dance videos related to the group through social media, in hopes to resonate with the teen demographic and to build a world and lore around the group. Sega Toys also announced a smartphone game app for various mobile platform as well as release a variety of products and merchandise revolving around the group.
+
+The group officially debuted on October 8, 2020, with their debut digital single which streams on several licensed music streaming sites, including Apple Music, Spotify, and Amazon Music.

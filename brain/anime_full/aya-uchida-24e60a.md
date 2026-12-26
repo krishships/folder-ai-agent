@@ -1,0 +1,2 @@
+Aya Uchida. Source: https://en.wikipedia.org/wiki/Aya_Uchida
+Aya Uchida is a Japanese voice actress and singer. She played Kotori Minami in Love Live! School Idol Project, Kaban in Kemono Friends, Hina Yayoi in Waccha PriMagi! Aya Uchida and Komaru Naegi in the Danganronpa series since Danganronpa Another Episode: Ultra Despair Girls. She released the single "Sign/Candy Flavor", the song "Sign" was used as the ending theme for The Quintessential Quintuplets. Her nickname is Ucchi.

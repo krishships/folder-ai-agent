@@ -1,0 +1,8 @@
+Chickip Dancers. Source: https://en.wikipedia.org/wiki/Chickip_Dancers
+Chickip Dancers is a Japanese anime television series produced by Fanworks, based on San-X's series of anthropomorphized food characters of the same name. The five minutes per episode show is the first terrestrial broadcast TV anime with San-X characters. It aired on NHK Educational TV from October 2021 to March 2022. A second season aired from September 2022 to March 2023, and a third season premiered aired from September 2023 to March 2024. A video game, soundtrack CD and several children's books based on the series have been released.
+
+On February 12, 2021, San-X revealed the "Chickip Dancers," a new series of mascot characters that would star in an anime television series of the same name. It is a short anime, and each episode is five minutes long. This is the first terrestrial television broadcast anime with San-X characters. The series is produced by Fanworks and directed by Rareko, who is also overseeing the series' scripts alongside Shigenori Tanabe. It aired from October 5, 2021, to March 29, 2022, on NHK Educational TV. Erino Yumiki performed the opening theme "Chickip Dance".
+
+A second season aired from September 27, 2022, to March 28, 2023, and a third season aired from September 25, 2023, to March 25, 2024.
+
+Aside from the anime series, character goods and other media mix were also planned to be developed. A Chickip Dancers video game for Nintendo Switch was released in 2022, and a soundtrack CD was released the same year. Several Chickip Dancers children's books were published in Japan by Shogakukan.

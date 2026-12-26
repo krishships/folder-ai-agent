@@ -1,0 +1,6 @@
+Kelly Sheridan. Source: https://en.wikipedia.org/wiki/Kelly_Sheridan
+Kelly Sheridan is a Canadian voice actress best known for being the voice for Barbie in the Barbie film series from 2001 to 2010 and from 2012 to 2015. She had also voiced in numerous animations and English-language dubs of Japanese anime, including as Sango in the English dub of the Inuyasha, Diana Lombard in Martin Mystery, Theresa in Class of the Titans, Starlight Glimmer in My Little Pony: Friendship Is Magic and Mammoth Mutt in Krypto the Superdog. She has been a member of Genus Theatre Company since August 2005.
+
+Sheridan grew up in Vancouver, Canada and studied at the Vancouver Youth Theatre. She attended Simon Fraser University and graduated with a BFA degree in theatre in 2001.
+
+Before Mobile Suit Gundam SEED Destiny came out in English, on many of the anime websites, Sheridan had mistakenly received credit for voicing Stella Loussier. She was initially succeeded as the voice of Barbie by Diana Kaarina in 2010, beginning with Barbie: A Fashion Fairy Tale, but later returned to the role in Barbie in a Mermaid Tale 2. She continued to voice Barbie through 2015, when it was announced that Erica Lindbeck would replace her in 2016.

@@ -1,0 +1,2 @@
+Hobby Japan. Source: https://en.wikipedia.org/wiki/Hobby_Japan
+Hobby Japan is a Japanese publishing company known for publishing and releasing books, magazines, light novels, games, and collectibles. Founded in 1969, the company owns and distributes such publications as the eponymous Hobby Japan EX magazine, as well as Uchusen. The company has also released a number of role-playing and tabletop games, action figures related to anime and manga franchises, as well as diecast cars and related models.

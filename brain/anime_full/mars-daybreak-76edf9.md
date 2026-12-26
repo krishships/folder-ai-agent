@@ -1,0 +1,8 @@
+Mars Daybreak. Source: https://en.wikipedia.org/wiki/Mars_Daybreak
+Mars Daybreak is a Japanese science-fiction anime television series created by Sony Computer Entertainment. It aired on TV Tokyo from April 1 to September 23, 2004. It is currently licensed by Bandai Entertainment. Mars Daybreak is a simulation game based on the concept developed by Alfa System and published by Sony Computer Entertainment for the PlayStation 2 video game console.
+
+Life on Mars is hard for those who live here. As the economy worsens, work becomes scarce and food becomes expensive and highly prized. Gram and his friends try to do the best they can but, he finds himself on the run with the most notorious pirates on Mars. The only problem is he soon starts to enjoy the adventure.
+
+The first colonists of Mars and only ones to experience Mars as a world not covered in water, the Aborigines were meant to be the first phase colonizers of Mars until the flood that would cover Mars in water. After centuries had passed, Earth, believing that Mars was unpopulated, soon allowed another group of colonists to populate Mars. Instead, they found many descendants of the original colonists surviving there, having adapted to the planet. The second migration occurred around 200 years before the time of the series.
+
+The series was produced by Bones, directed by Kunihiro Mori with Miya Asakawa writing the script. Kaoru Wada composed the series' music and character designs by Hiroshi Osaka. It aired from April 1, to September 23, 2004, on TV Tokyo. The opening theme is "Take Back" by G B Shelter while the ending theme is "Aoi Tabibito " by Takatsugu Tsumabuki.

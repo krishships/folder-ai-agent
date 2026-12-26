@@ -1,5 +1,5 @@
 The One. Later On.... Source: https://en.wikipedia.org/wiki/The_One._Later_On...
-Nochi ni... is a Japanese light novel series written by NAHAaTO and illustrated by Miya Kazumoto. Earth Star Entertainment later began publishing it as a light novel under their Earth Star Novel imprint, releasing 12 volumes and a side story volume between August 2016 and August 2019. A manga adaptation illustrated by Urasuke Ayano was serialized on Earth Star Entertainment's Comic Earth Star service from March to August 2017, with its chapters compiled into a single volume.
+The One. Later On... is a Japanese light novel series written by NAHAaTO and illustrated by Miya Kazumoto. Earth Star Entertainment later began publishing it as a light novel under their Earth Star Novel imprint, releasing 12 volumes and a side story volume between August 2016 and August 2019. A manga adaptation illustrated by Urasuke Ayano was serialized on Earth Star Entertainment's Comic Earth Star service from March to August 2017, with its chapters compiled into a single volume.
 
 Topics of The One. Later On...: novel, earth, star, august, illustrated, adaptation, light, series.
 

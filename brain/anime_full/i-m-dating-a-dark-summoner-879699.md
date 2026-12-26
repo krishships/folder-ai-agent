@@ -1,0 +1,10 @@
+I'm Dating a Dark Summoner. Source: https://en.wikipedia.org/wiki/I'm_Dating_a_Dark_Summoner
+I'm Dating a Dark Summoner is a Japanese manga series written and illustrated by Shaoh. It began serialization under Fujimi Shobo's Dra Dra Sharp label in November 2021, and has been compiled into eight volumes as of October 2026. A short-form anime television series adaptation produced by AtoriE aired from October to December 2026.
+
+Demi-human Amona and priest Roni are members of the same party, with Roni being distrustful of Amora due to her background. However, after the two somehow end up having sex one night, they find themselves in a complicated relationship, with both being in denial regarding their lust and feelings for each other. Even as their partymates notice them getting closer, the two deny that they are in a romantic relationship.
+
+Written and illustrated by Shaoh, the manga began serialization under Fujimi Shobo's Dra Dra Sharp label on November 4, 2021, on the ComicWalker service, with serialization on the Niconico Seiga service starting on December 24, 2021. The first volume was released under Fujimi Shobo's Dragon Comics Age imprint on November 8, 2022; eight volumes have been released as of October 9, 2026.
+
+In November 2026, J-Novel Club announced it had licensed the series for English publication.
+
+A short-form anime television series adaptation produced under WWWave Corporation's Deregula anime label was announced on February 20, 2026. The series will be produced by AtoriE in cooperation with Nyan Pollution-ω- and directed and written by Seiya Miyajima, with Takahiro Sasaki designing the characters. The series aired from October 5 to December 20, 2026, on Tokyo MX and BS11, with AnimeFesta to exclusively stream the full "Deregula" uncensored version. The opening theme song is "Zettai Kansei♡Kisei Jijitsu", performed by Ringo Coisio, and the ending theme song is "AKUMA♰No?☆Hime♡Goto", performed by Mao Komiya. Sentai Filmworks licensed the series in North America for streaming on Hidive.

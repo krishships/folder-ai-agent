@@ -1,0 +1,6 @@
+List of animated series with LGBTQ characters: 2000–2004. Source: https://en.wikipedia.org/wiki/List_of_animated_series_with_LGBTQ_characters:_2000–2004
+The number of animated series with LGBTQ characters increased from the previous decade. From 2000 to 2004, such characters appeared prominently in Queer Duck, Drawn Together, and The Venture Bros. List of animated series with LGBTQ characters: 2000–2004 all of which were Western animations. However, they appeared more frequently in anime series such as Gravitation, Kino's Journey, Kannazuki no Miko, and My-HiME. The shows airing during this period set the stage for those to come in 2005 to 2009, the latter part of the decade.
+
+This list only includes recurring characters, otherwise known as supporting characters, which appear frequently from time to time during the series' run, often playing major roles in more than one episode, and those in the main cast are listed below. LGBTQ characters which are guest stars or one-off characters are listed on the pages focusing exclusively on gay, lesbian, non-binary, and bisexual animated characters, and on pages listing fictional trans, pansexual, asexual, and intersex characters.
+
+The entries on this page are organized alphanumerically by duration dates and then alphabetically by the first letter of a specific series.

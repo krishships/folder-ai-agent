@@ -1,0 +1,2 @@
+List of Princess Connect! Re:Dive episodes. Source: https://en.wikipedia.org/wiki/List_of_Princess_Connect!_Re:Dive_episodes
+Re: Dive is an anime series adapted by CygamesPictures based on the video game of the same name developed by Cygames. It was directed by Takaomi Kanasaki with assistant directing by Kana Harufuji. Satomi Kurita, Lie Jun Yang and Yasuyuki Noda provided character designs. The series aired in Japan from April 7 to June 30, 2020, on Tokyo MX, BS11, Sun TV, and KBS Kyoto before airing on other channels. It was also simulcast in North America by Crunchyroll.

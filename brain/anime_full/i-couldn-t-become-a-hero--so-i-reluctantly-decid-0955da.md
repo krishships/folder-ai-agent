@@ -1,0 +1,8 @@
+I Couldn't Become a Hero, So I Reluctantly Decided to Get a Job. Source: https://en.wikipedia.org/wiki/I_Couldn't_Become_a_Hero,_So_I_Reluctantly_Decided_to_Get_a_Job
+I Couldn't Become a Hero, So I Reluctantly Decided to Get a Job also known in its short form as Yu-Shibu, is a Japanese light novel series written by Jun Sakyou and illustrated by Masaki Inuzumi. The series was awarded Gold in the 23rd Fantasia Awards. An anime adaptation by Asread aired from October to December 2013.
+
+The story revolves around a young man named Raul Chaser who dreamed of becoming a hero with his team of skilled heroes-in-training, but due to the collapse of the Demon Empire, the Hero Program was suspended. With Raul's dream crushed, he was forced to find a new line of work and ended up employed at a small department store called Magic Shop Leon. Raul's life since then has been busy but dull, when one day someone arrives at the store applying for a job. Raul finds out that the new hire is the Demon Lord's child and also happens to be a cute girl.
+
+The light novels are written by Jun Sakyou, and illustrated by Masaki Inuzumi. It was published by Fujimi Shobo. Its original run began on January 20, 2012, and finished on July 20, 2014, with 10 total volumes.
+
+The anime television series aired in Japan from October 5 to December 21, 2013. It was produced by Asread and directed by Kinji Yoshimoto, with Masashi Suzuki handling series composition and writing the scripts, Tetsuya Takeuchi designing the characters and Hiroaki Tsutsumi and Masaru Yokoyama composing the music. There are a total of 12 episodes and 1 OVA.

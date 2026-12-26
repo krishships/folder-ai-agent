@@ -1,0 +1,8 @@
+List of A Certain Magical Index episodes. Source: https://en.wikipedia.org/wiki/List_of_A_Certain_Magical_Index_episodes
+A Certain Magical Index is a Japanese light novel series written by Kazuma Kamachi and illustrated by Kiyotaka Haimura, which was later adapted into an anime series. The story follows the adventures of Toma Kamijo, a high school student in the scientific-advanced Academy City whose right hand contains a unique power called "Imagine Breaker", and Index, a young nun from the Church of England whose mind has been implanted with 103,000 grimoires of the Index Librorum Prohibitorum. The series broadcast 74 episodes over three seasons.
+
+The first season aired on Chiba TV on October 4, 2008, and later on AT-X on January 8, 2009, upon the release of episode 14, until March 19, and consisted of twenty-four episodes. It adapts the first six volumes of the light novel. The second season aired from October 8, 2010, to April 1, 2011, and consisted of twenty-four episodes. It adapts the seventh to the thirteenth volume of the light novel. The third season aired from October 5, 2018, to April 5, 2019, and consisted of twenty-six episodes. It adapts the final nine volumes of the light novel. All three seasons are available on Blu-ray and DVD, as well as on streaming services.
+
+A Certain Magical Index-tan
+
+List of A Certain Magical Index episodes is an original video animation series included in the Japanese release of the first and fifth Blu-ray and DVDs of each season of A Certain Magical Index, which features a chibified Index and parodies of events that take place in the series.

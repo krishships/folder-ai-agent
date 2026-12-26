@@ -1,0 +1,4 @@
+Suzie Yeung. Source: https://en.wikipedia.org/wiki/Suzie_Yeung
+Suzie Yeung is an American voice actress. Her video game roles include Yuffie Kisaragi in the Final Fantasy VII Remake trilogy, Eula and Vodyanitsa in Genshin Impact, Chitose Fujinomiya in Like a Dragon: Infinite Wealth, Piper Wheel in Zenless Zone Zero, Hsin in Wuthering Waves, Hope in Fortnite Battle Royale, Hanya in Honkai: Star Rail, Invisible Woman in Marvel Rivals, Fuuka Yamagishi in Persona 3 Reload, and Saria in The Legend of Zelda: Ocarina of Time. Her anime roles include Makima in Chainsaw Man, Kaban and Lucky Beast in Kemono Friends, Vladilena "Lena" Milizé in 86, Kumiko "Josee" Yamamura in Josee, the Tiger and the Fish, Yuri Honjo in High-Rise Invasion, and Motoko Kusanagi in The Ghost in the Shell.
+
+Yeung grew up in Boston, Massachusetts. In addition to English, she can speak Cantonese and Mandarin Chinese and has done voice-over work in all three languages.

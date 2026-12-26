@@ -1,0 +1,4 @@
+List of Kiddy Girl-and characters. Source: https://en.wikipedia.org/wiki/List_of_Kiddy_Girl-and_characters
+This is a list of characters from Kiddy Girl-and, a 2009 sequel to the science fiction anime series Kiddy Grade.
+
+G Society is a terrorist organization that claims to be a nation. However, they are composed of descendants of the corrupt Nouvelesse whom GTO removed from power thanks to Éclair and Lumière. These people want revenge and are led by the mysterious Geacht'er, the self-proclaimed only pure-blood Nouvelesse. They also show no care for their own members, regarding the dead body of a man who voice disbelief towards Geacht'er as trash. Despite this they have considerable power over the universe's government, which lead to the temporary suspension of the GTO. Their Shadow Workers are ability-users who enforce their standards, mostly commoners with the exception of Letuchaia and Pauki, though none of the teams trust the other.

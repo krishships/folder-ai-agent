@@ -1,0 +1,16 @@
+The Hermit (tarot card). Source: https://en.wikipedia.org/wiki/The_Hermit_(tarot_card)
+The Hermit is the ninth trump or Major Arcana card in most traditional tarot decks. It is used in game playing as well as in divination.
+
+The Rider–Waite version of the card shows an old hermit, standing on a mountain peak, carrying a staff in one hand and a lit lantern containing a six-pointed star in the other. In the background is a mountain range.
+
+According to Eden Gray, his lantern is the lamp of truth, used to guide the unknowing, his patriarch's staff helps him navigate narrow paths as he seeks enlightenment and his cloak is a form of discretion.
+
+Waite's 1910 book Pictorial Key to the Tarot, the Hermit card carries several divinatory associations:
+
+Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption. Reversed: Concealment, disguise, policy, fear, unreasoned caution.
+
+In astrology, the Hermit card is associated with the sign of Virgo and its ruling planet, Mercury.
+
+A version of Pamela Colman Smith's Hermit designed by Barrington Colby is depicted on the inner jacket sleeve of Led Zeppelin IV.
+
+In Jojo's Bizarre Adventures: Stardust Crusaders, the manga by Hirohiko Araki the character Joseph Joestar uses a stand named Hermit Purple named after the Hermit card.

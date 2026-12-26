@@ -3,7 +3,7 @@ Kono Light Novel ga Sugoi!. Source: https://en.wikipedia.org/wiki/Kono_Light_Nov
 
 Topics of Kono Light Novel ga Sugoi!: light, series, book, guide, appeared, novels, first, top.
 
-This Light Novel is Amazing! is an annual light novel guide book published by Takarajimasha.
+This Light Novel is Amazing! Kono Light Novel ga Sugoi! is an annual light novel guide book published by Takarajimasha.
 
 An introduction to each of the works comes with each listing, along with an interview of the light novel's author or authors for first place. Most of the light novels listed contain a series of volumes, but some single-volume light novels also get listed.
 

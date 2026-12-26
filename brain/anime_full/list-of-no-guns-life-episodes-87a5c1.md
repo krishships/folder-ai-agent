@@ -1,0 +1,6 @@
+List of No Guns Life episodes. Source: https://en.wikipedia.org/wiki/List_of_No_Guns_Life_episodes
+The anime television series No Guns Life is based on the manga series of the same name by Tasuku Karasuma. The series is animated by Madhouse, produced by Egg Firm and directed by Naoyuki Itō, with Yukie Sugawara handling series composition and Masanori Shino designing the characters. Kenji Kawai composed the series' music. The 3DCG backgrounds, as well as the second season's ending animation, were created by Cyclone Graphics using Unreal Engine 4.
+
+The series ran for a total of 24 episodes in two seasons consisting of 12 episodes each, having broadcast on TBS, AT-X, SUN, KBS, and BS11. The first season aired from October 10 to December 26, 2019. The second season was slated to premiere on April 9, 2020, but was delayed and instead aired from July 9 to September 24, 2020, due to effects attributed to the COVID-19 pandemic.
+
+For the first season, the opening theme is "Motor City" performed by Kenichi Asai, while the ending theme is "Game Over" performed by DATS. For the second season, the opening theme is "Chaos Drifters" performed by ] feat. Jean-Ken Johnny, while the ending theme is "new world" performed by This Is Japan. Crunchyroll licensed the series for simulcast and an English dub.

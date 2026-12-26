@@ -1,0 +1,24 @@
+Giant Robo (TV series). Source: https://en.wikipedia.org/wiki/Giant_Robo_(TV_series)
+Giant Robo, also known as Johnny Sokko and His Flying Robot in the United States, is a manga and tokusatsu series created by Mitsuteru Yokoyama. It is similar to Yokoyama's Tetsujin 28-go, but Giant Robo has more elements of fantasy. The original 26-episode tokusatsu TV series, produced by Toei Company, aired on NET from October 11, 1967, to April 1, 1968.
+
+Earth is invaded by an interstellar terrorist group, Big Fire, led by Emperor Guillotine. Guillotine spends most of his time in a multicolored space ship hidden at the bottom of Earth's ocean, from which he issues his orders. The group has been capturing scientists to create an army of monsters to help them conquer Earth. A boy named Daisaku Kusama and a young Unicorn peacekeeping agent named Jūrō Minami are shipwrecked on an island after their ship is attacked by the sea monster Dakolar and subsequently captured by Big Fire. They flee onto an elevator leading to a complex where a Pharaoh-like giant robot is being built by captive scientist Lucius Guardian, who gives Daisaku and Jūrō its control device. Guardian helps them escape before he is shot to death; before he dies, he triggers an atomic bomb which destroys the base. The radiation activates the robot, which now obeys only Daisaku. The boy is invited by Jūrō and his chief, Azuma, to join Unicorn and fight Big Fire with Giant Robo.
+
+The English-dubbed American version of the series was written by Reuben Guberman, produced by Salvatore Billitteri, and directed by Manuel San Fernando. It was released by American International Television, first broadcast in the United States in 1969 by AIP-TV, and was in syndication through the early 1980s. It also aired during the early 1970s through the 1990s in Australia, the United Kingdom, Brazil, India, and various Southeast Asian and Latin American countries.
+
+In 1970, stock footage from episodes 1, 2, 10, 17 and 26 were edited together and released by AIP-TV as a 100-minute made-for-TV film called Voyage Into Space.
+
+A hastily edited seven-minute highlight reel of Voyage Into Space was created for the Super 8 home movie market during the early 1970s by Ken Films.
+
+Toei Video released 22 episodes of the series on Betamax and VHS for the Japanese market in 1981 and 1982 and later released the entire series on LaserDisc in Japan during the 1990s. It is also available on DVD in Japan.
+
+In 1996, the Johnny Sokko version of the series was re-released through distribution by Orion Home Video and Streamline Pictures containing eight episodes in production order on four volumes. Plans for further volumes were cancelled due to the parent company Orion Pictures being purchased by Metro-Goldwyn-Mayer in 1997.
+
+On March 26, 2013, Shout! Factory released the 26-episode, four-disc box set Johnny Sokko and His Flying Robot: The Complete Series on DVD in Region 1.
+
+In February 2021, a remastered version of Voyage Into Space was released on Blu-ray by RoninFlix and Scorpion Releasing.
+
+The Encyclopedia of Science Fiction described the 1967 live-action television series Giant Robo as a tokusatsu production featuring battles between a giant robot and a succession of monsters, many portrayed by actors in costumes. It noted the variety of antagonists, ranging from conventional kaiju to mechanical and supernatural creatures. The encyclopedia considered the series a possible early example of the mecha genre, although it observed that this classification depends on whether remotely controlled robots, rather than piloted machines, are included. It also highlighted the series' ending, in which the robot sacrifices itself to destroy the principal villain, observing that this conclusion apparently traumatized many young viewers.
+
+Although the series was violent by 1960s American standards for children's programming, in Japan it was no more violent than other tokusatsu TV series airing at the time. Gunfights are a staple of each episode and the show's two child leads were frequently seen shooting with the other Unicorn agents. In one episode, Johnny and Mari are captured and tied to trees by Gargoyle and are within seconds of being executed by a firing squad when they are rescued by Unicorn agents. Nearly every Japanese anime exported to the United States during that period was edited for violence, but in Johnny Sokko and His Flying Robot, only a minimum of violence was removed. In addition to dubbing American voice actors for the American version, many of the show's sound effects were remixed or re-recorded.
+
+The following episode titles were transcribed from the on-screen title cards of the American version. They are in their original Japanese and American broadcast order, verified by previews for the next episode at the end of each one:

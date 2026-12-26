@@ -1,0 +1,6 @@
+Baker Boys (Thai TV series). Source: https://en.wikipedia.org/wiki/Baker_Boys_(Thai_TV_series)
+Baker Boys is a 2021 Thai romantic comedy-drama television series starring Thanat Lowkhunsombat, Prachaya Ruangroj, Purim Rattanaruangwattana and Patara Eksangkul. Adapted from the manga series Antique Bakery by Fumi Yoshinaga, it tells the stories of four bakers who go through different challenges in life while on the baking industry. It's also the Thai version of the Japanese and South Korean franchises.
+
+Directed by Pannares Ruchiranantal and produced by GMMTV, this series is one of sixteen television series of GMMTV for 2021 during their "GMMTV 2021: The New Decade Begins" event on 3 December 2020. It is currently airing every Wednesday and Thursday at 20:30 on GMM25, and the streaming app AIS PLAY at 22:30, replacing the timeslot of reruns of Nabi, My Stepdarling. It was succeeded by 55:15 Never Too Late on its timeslot on GMM25.
+
+Punn, the son of a billionaire, owns a popular bakery and credits success to Weir, the "God of Pastry. Despite his lack of interest, Punn attracts customers worldwide. Krathing, an apprentice, and Pooh, Punn's personal bodyguard, serve as his staff. Monet, a reporter, investigates the mysterious disappearances of young people from the store and uncovers a secret.

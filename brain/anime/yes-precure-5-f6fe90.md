@@ -1,5 +1,5 @@
 Yes! PreCure 5. Source: https://en.wikipedia.org/wiki/Yes%21_PreCure_5
-プリキュア5 is a Japanese anime television series produced by Toei Animation and the fourth installment in Izumi Todo's Pretty Cure metaseries, featuring the third generation of Cures. The anime aired on TV Asahi between February 2007 and January 2008. プリキュア5 GoGo! – which is the franchise's fifth installment, aired between February 2008 and January 2009, succeeding PreCure Splash Star time slot, and was succeeded by Fresh Pretty Cure!.
+プリキュア5 is a Japanese anime television series produced by Toei Animation and the fourth installment in Izumi Todo's Pretty Cure metaseries, featuring the third generation of Cures. The anime aired on TV Asahi between February 2007 and January 2008. – which is the franchise's fifth installment, aired between February 2008 and January 2009, succeeding PreCure Splash Star time slot, and was succeeded by Fresh Pretty Cure!.
 
 Topics of Yes! PreCure 5: series, anime, february, installment, pretty, cure, aired, between.
 

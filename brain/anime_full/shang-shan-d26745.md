@@ -1,0 +1,4 @@
+Shang Shan. Source: https://en.wikipedia.org/wiki/Shang_Shan
+Shang Shan is a Chinese historical fantasy manhua written and illustrated by Jiang Jia Meizi. It has been serialized via Bilibili Manhua platform since March 2022. It is also serialized in Japanese by Micro Magazine on their RaiComi website since August 2026. An anime television series adaptation produced by Dangun Pictures and Cannon Code titled Shōzen is set to premiere in April 2027.
+
+An anime television series adaptation was announced on March 17, 2026. Titled Shōzen, the series is produced by Dangun Pictures and Cannon Code and directed and written by Itsuro Kawasaki, with Tomohiro Matsukawa serving as assistant director, Eri Osada designing the characters, and Takurō Iga composing the music. It is set to premiere in April 2027 on Fuji TV's B8station programming block.

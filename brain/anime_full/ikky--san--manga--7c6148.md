@@ -1,0 +1,4 @@
+Ikkyū-san (manga). Source: https://en.wikipedia.org/wiki/Ikkyū-san_(manga)
+Ikkyū-san, also known as Highschool Baseball Ninja, is a Japanese manga series written and illustrated by Shinji Mizushima. It was serialized in Shogakukan's Weekly Shōnen Sunday from 1975 to 1977, with its chapters collected in fourteen volumes published by Shogakukan. An anime television series was adapted by Nippon Animation. It aired on Fuji TV from April 10 to October 23, 1978.
+
+High-school student Ikkyū Sanada knows nothing about baseball, but his talents are recognized by the manager of the baseball club, and he takes up the sport. While his ignorance of the game leads him to make many mistakes, Ikkyū—who is in fact a descendant of ninja—displays superhuman abilities and leads the team to the High School Baseball Championships.

@@ -1,0 +1,8 @@
+Usagi-chan de Cue!!. Source: https://en.wikipedia.org/wiki/Usagi-chan_de_Cue!!
+Usagi-chan de Cue!! is a Japanese manga series written and illustrated by Takashi Sano. It was serialized in Shōnen Gahosha's manga magazine Young King OURs from 1998 to 2000, with its chapters collected in two volumes. A three-episode original video animation adaptation produced by Pink Pineapple and animated by Chaos Project was released from 2001 to 2002.
+
+Mikami Inaba was fighting a person from another school on her school's rooftop. As they fought, her friend Haru appeared. Seeing Mikami distracted, the man charged at her, causing both of them to break the nearby rabbit cages and fall off the roof. As Mikami fell, she desperately grabbed the rabbit. Suddenly, a flash of pink light appeared. Mikami fused with the rabbit, and gained another personality, called Mimika. Now, Mikami only appears when various people threaten her and her friends. Otherwise, she takes on the form of the innocent, happy-go-lucky Mimika. She gains an incredibly voluptuous body, including an unfeasibly huge bosom. The story continues with the plot of an evil organization trying to uncover the power that causes merging.
+
+Written and illustrated by, Usagi-chan de Cue!! Usagi-chan de Cue!! was serialized in Shōnen Gahosha's manga magazine Young King OURs from the July 1998 to the November 2000 issues. Shōnen Gahosha collected its chapters in two volumes, released in April 1999 and November 2000.
+
+A three-episode original video animation adaptation produced by Pink Pineapple and animated by Chaos Project was released from November 9, 2001, to April 26, 2002.

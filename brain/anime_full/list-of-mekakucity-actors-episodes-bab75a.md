@@ -1,0 +1,4 @@
+List of Mekakucity Actors episodes. Source: https://en.wikipedia.org/wiki/List_of_Mekakucity_Actors_episodes
+Mekakucity Actors is a 2014 anime television series produced by Shaft, based on the Kagerou Project created by Jin. The series began airing in Japan from April 12, 2014, and was simulcasted by Crunchyroll. The series is licensed in North America by Aniplex of America. The opening theme is "Daze" by Maria from Garnidelia, and the ending theme is "Days" by Lia. The story follows a group known as the Mekakushi-Dan, consisting of various people possessing unique powers.
+
+The series is directed by Yūki Yase and chief directed by Akiyuki Shinbo. The original creator, Jin, wrote the series composition and screenplay to the series, and also composed the music alongside several other artists. Genichirou Abe designed the characters.

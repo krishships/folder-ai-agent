@@ -1,0 +1,6 @@
+Ryō Horikawa. Source: https://en.wikipedia.org/wiki/Ryō_Horikawa
+Ryō Horikawa born Makoto Horikawa is a Japanese actor and voice actor from Osaka. He has been married to Japanese voice actress Hitomi Oikawa since 1988. His former stage name was also Ryō Horikawa, which uses the kanji of his given name, though pronounced "Ryō".
+
+He is best known for his roles as Vegeta from the Dragon Ball series, Reinhard von Lohengramm from Legend of the Galactic Heroes, Andromeda Shun from Saint Seiya, Heiji Hattori from Detective Conan, and Captain Falcon in the Super Smash Bros.
+
+Horikawa started out as a child actor in elementary school. He made his debut in voice acting as Kenta Hirono, the protagonist of the 1984 anime Dream Soldier Wing-Man. From there, he became famous for character voice roles in anime such as Andromeda Shun in Saint Seiya, Reinhard von Lohengramm in Legend of the Galactic Heroes, Vegeta in the Dragon Ball series, and Heiji Hattori in Great Detective Conan. He is also well known for his game role as Captain Falcon in the Super Smash Bros. Ryō Horikawa video game series, with his most well-known and famous line being "Falcon Punch!". His wife is also a voice artist. Horikawa is also a fluent English speaker.

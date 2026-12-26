@@ -1,0 +1,8 @@
+Mark Giambruno. Source: https://en.wikipedia.org/wiki/Mark_Giambruno
+Mark Jeffery Giambruno was a 3D artist, art director and writer. As an early employee of Mondo Media, he worked on many of their game projects and contract game cinematics. He also voiced the Lifty & Shifty characters for the popular internet show Happy Tree Friends in the early episodes of the series. He was the author of two books on 3D graphics and also did English rewrites on over 40 US-licensed manga and light novels.
+
+Born in Placerville, CA, he grew up in Sacramento, California, before moving to the San Francisco Bay Area for a number of years. In college, he majored in art and electronics, and began a career in computer graphics in 1990. After a few years doing presentation and web graphics, he transitioned into video games, and worked as artist, writer, art director, project manager or consultant on 21 different game titles, including The Incredibles: When Danger Calls, Mechwarrior 3, Zork Nemesis and The Daedalus Encounter.
+
+At the same time, he became involved in a number of writing projects, including the monthly Animata column for InterActivity magazine and books on 3D graphics. In the mid-nineties, he was attracted to the world of Japanese anime and manga, and amassed a large collection of books and DVDs. He even studied the language, and eventually started to work on adaptations of Japanese novels, manga and anime. While still at Mondo, he worked with anime legend Toshihiro Kawamoto of Cowboy Bebop fame on some character designs for an unreleased internet minishow. He also worked for Super Techno Arts. Lastly, he worked for Region Free where he worked on graphics and website work through his Binary Arts company.
+
+Giambruno died in 2014, in California.

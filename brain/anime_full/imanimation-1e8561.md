@@ -1,0 +1,8 @@
+IMAnimation. Source: https://en.wikipedia.org/wiki/IMAnimation
+IMAnimation is a Japanese late-night anime programming block planned and produced by TV Asahi under the TV Asahi Animation label and under the All-Nippon News Network affiliation, which launched in October 2024. The block airs on Saturday nights from 23:30 to 24:00 JST effectively Saturday nights from 11:30&nbsp; p.m. IMAnimation to Sunday midnight JST.
+
+The block received an extension in 2025, titled IMAnimation W, which airs on the same channel and its affiliates on Wednesday nights from 23:45 to 24:15 JST effectively Wednesday nights from 11:45&nbsp; p.m. IMAnimation to Thursday 12:15&nbsp; a.m. IMAnimation excluding ABC Television which airs the block from 25:03 to 25:33 JST effectively Thursday mornings from 1:03 to 1:33&nbsp; a.m.
+
+Prior to the creation of the block, the timeslot was originally used for the TV drama programming block from 2001 to 2024, as well as variety programs occasionally. On June 24, 2024, the block is officially announced, and is the second late-night anime network timeslot on TV Asahi following NUMAnimation, which previously aired in a local timeslot prior to October 2020. Following the announcement, the TV Asahi Animation label was created in order to house the block, as well as NUMAnimation, Doraemon and Crayon Shin-chan. The second season of Blue Lock became the first program to air on the timeslot.
+
+On December 17, 2024, TV Asahi announced an extension of the block, titled IMAnimation W. Like with IMAnimation, its timeslot was also originally used for variety programs; it is the third late-night anime programming block on the network. Your Forma became the first program to air on the timeslot.

@@ -3,7 +3,7 @@ Show by Rock!! stylized in all caps; also known as Show by Rock!! A successor to
 
 Topics of Show by Rock!!: first, aired, season, game, franchise, based, july, january.
 
-Gonna be a Music Millionaire! was a Japanese mobile rhythm video game developed and published by Geechs, in conjunction with Sanrio. It was Sanrio's first-ever franchise project aimed for the older demographic and the company's first music-based franchise.
+Gonna be a Music Millionaire! Show by Rock!! was a Japanese mobile rhythm video game developed and published by Geechs, in conjunction with Sanrio. It was Sanrio's first-ever franchise project aimed for the older demographic and the company's first music-based franchise.
 
 The game was released on July 30, 2013, for iOS and on June 27, 2014, for Android devices. In January 2018, development transferred from Geechs to Edia with its service discontinued on December 26, 2019.
 

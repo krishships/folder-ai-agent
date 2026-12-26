@@ -1,0 +1,6 @@
+Nanjō-san wa Boku ni Dakaretai. Source: https://en.wikipedia.org/wiki/Nanjō-san_wa_Boku_ni_Dakaretai
+Nanjō-san wa Boku ni Dakaretai is a Japanese manga series written and illustrated by You2. It was serialized on Square Enix's Gangan Online service from April 2023 to September 2026, and was compiled into nine volumes.
+
+The series follows Kiyomi, an who likes dating sims. One day, he encounters his classmate Eri Nanjō attempting to have sex with a classmate. Disapproving of her actions, he tells her that he is not interested in her. The next day, Eri changes his appearance to be closer to his preferences. Feeling regrets about her previous promiscuity, Eri asks him out to teach her about real love.
+
+Written and illustrated by You2, Nanjō-san wa Boku ni Dakaretai was serialized in Square Enix's Gangan Online web service from April 30, 2023 to September 27, 2026. You2 wanted to create a manga that focused on the relationship between an and a, while adding erotic elements and including their personal preferences. Kiyomi's character and appearance were based on their tastes. They also wanted to emphasize the female characters' cuteness as well as the characters' clothing. One main theme of the series is how Kiyomi and Eri get closer despite having different backgrounds. Ten tankōbon volumes were released from September 12, 2023 to October 9, 2026.

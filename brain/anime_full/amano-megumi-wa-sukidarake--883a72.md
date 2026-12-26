@@ -1,0 +1,6 @@
+Amano Megumi wa Sukidarake!. Source: https://en.wikipedia.org/wiki/Amano_Megumi_wa_Sukidarake!
+Amano Megumi wa Sukidarake! Amano Megumi wa Sukidarake! is a Japanese manga series written and illustrated by Nekoguchi. It was serialized in Shogakukan's Shōnen Sunday S magazine from August to October 2015 and subsequently transferred to the publisher's Weekly Shōnen Sunday magazine, where it ran from December 2015 to September 2021. Its chapters were collected in 28 volumes.
+
+Manabu Shindō is a diligent high school student striving to secure admission to the University of Tokyo. However, his studies are constantly disrupted by his childhood friend, Megumi Amano—a carefree spirit whose obliviousness often results in Manabu getting an eyeful of her figure. Their chaotic dynamic leads to a string of comedic mishaps, testing Manabu's focus and patience at every turn.
+
+Written and illustrated by Nekoguchi, Amano Megumi wa Sukidarake! Amano Megumi wa Sukidarake! was first serialized in Shogakukan's Shōnen Sunday S magazine from August 25 to October 24, 2015. It was later transferred to Shogakukan's Weekly Shōnen Sunday magazine, where it was serialized from December 16, 2015, to September 1, 2021. Shogakukan collected its chapters in 28 volumes, released from March 18, 2016, to November 18, 2021.

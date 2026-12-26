@@ -1,0 +1,6 @@
+List of Dagashi Kashi episodes. Source: https://en.wikipedia.org/wiki/List_of_Dagashi_Kashi_episodes
+Dagashi Kashi is an anime television series based on Kotoyama's manga series of the same name. The first season aired from January 7 to March 31, 2016. It was produced by Feel and directed by Shigehito Takayanagi, who also handled series composition together with Yasuko Kamo. Kanetoshi Kamimoto was in charge of character design, and Satoshi Motoyama was the series' sound director. The first season's opening theme song is "Checkmate!?" performed by Michi, while the ending theme song is "Hey! Calorie Queen" performed by Ayana Taketatsu.
+
+A second season, marketed as Dagashi Kashi 2, aired from January 12 to March 30, 2018, with Tezuka Productions taking over production and Feel instead being credited for setting cooperation. While Motoyama returned as sound director, several other duties were taken over by new staff: for the second season, Satoshi Kuwabara was in charge of direction, Mayumi Morita handled series composition, and Nana Miura designed the characters. The second season's opening theme song is "Oh My Sugar Feeling!!" performed by Taketatsu, while the ending theme song is performed by Hachimitsu Rocket.
+
+Note: All episodes from this season were storyboarded by Satoshi Kuwabara

@@ -1,0 +1,2 @@
+Steve Staley. Source: https://en.wikipedia.org/wiki/Steve_Staley
+Steve Staley, also known as Steve Cannon, is an American voice actor known for providing voices for Japanese anime and video games. Some of his notable roles include Shūhei Hisagi and Tōshirō Hitsugaya in Bleach, Daisuke Aurora in Heat Guy J, Shiro Amada in Mobile Suit Gundam: The 08th MS Team, Moondoggie in Eureka Seven, Kadaj in Final Fantasy VII: Advent Children, Neji Hyuga and Shibuki in Naruto and Eiji Kikumaru in The Prince of Tennis.

@@ -1,0 +1,6 @@
+Broken Angels (manga). Source: https://en.wikipedia.org/wiki/Broken_Angels_(manga)
+Broken Angels is a 5 volume manga created by Setsuri Tsuzuki which began in Kadokawa Shoten's Monthly Asuka. The manga is licensed in English by Tokyopop.
+
+The story is about Fujiwara Sunao, a high school student often mistaken as a boy because of her dressing up like a boy. Sunao also has the ability to control and manipulate water at will. She appears to be the uncaring type of heroine but quickly befriends the crossdressing school nurse Mr. Shizuki and the perverted Kureha among many others. Sunao is a heroine that acts as a counselor to help people that have problems and saves them from themselves and their painful pasts.
+
+Erica Friedman of Yuricon commented in her review of the third volume that she did not consider it a yuri series, noting that "in this case the crossdressing, like any Yuri, is played entirely for titillation/service. The girls wear boy's clothing "for their own reasons" none of which are ever explained and their gender identity is never really established, or even considered. It's basically just "chicks in suits look cool. Which is absolutely fine, but not enough to make me keep reading the series. The broken angels' stories are far too much like a broken record for my taste."

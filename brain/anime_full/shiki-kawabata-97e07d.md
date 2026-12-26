@@ -1,0 +1,4 @@
+Shiki Kawabata. Source: https://en.wikipedia.org/wiki/Shiki_Kawabata
+She debuted as a manga artist in 2012 with 08:05 no Hengao-san, a short story published in a supplement of the magazine Bessatsu Margaret. Her works are framed within the shōjo genre, which is mainly aimed at a young female audience. Her first series, which started in October 2014, was voted fifth best shōjo of 2015 in Japan.
+
+One of her most well known works is Sora wo Kakeru Yodaka, first published, in serial format, in Bessatsu Margaret during 2014–2015; later compiled into three volumes by Shueisha. As a result of the success of this work, in 2018 the media service provider Netflix produced an adaptation of Kawabata's manga in the form of a six-part live action miniseries under the title Switched, premiering on 1 August, about a teen whose 'world is turned upside down when a peer robs her of her body, her boyfriend and her identity'.

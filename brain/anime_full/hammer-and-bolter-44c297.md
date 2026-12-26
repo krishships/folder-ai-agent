@@ -1,0 +1,6 @@
+Hammer and Bolter. Source: https://en.wikipedia.org/wiki/Hammer_and_Bolter
+Hammer and Bolter is an animated series based on the games Warhammer 40,000 and Warhammer Age of Sigmar. 16 episodes were broadcast from August 2021 exclusively on Games Workshop's streaming website Warhammer+.
+
+Hammer and Bolter is an anthology series, with the first 8 episodes directed by Dylan Shipley. Each 30 minute episode focused on one particular faction from Games Workshop's Warhammer 40,000 universe, such as the Imperial Guard, Chaos Space Marines, Orks, Necrons, or Tyranids. Some later episodes would switch to focus on factions from Games Workshop's Age of Sigmar game such as the Orruks, Cities of Sigmar, Slaves to Darkness, Witch Hunters, Skaven, Soulblight Vampires, or Stormcast Eternals. The animation style is reminiscent of 1980s Japanese anime. The animation style of the first 15 episodes is reminiscent of 1980s Japanese anime.
+
+Critics have generally responded favorably to the series due to the quality of the animation, the dialog, and its faithfulness to the source material. The episode "Old Bale Eye" received particularly high praise due to the presence of the fan-favorite character Commissar Yarrick.

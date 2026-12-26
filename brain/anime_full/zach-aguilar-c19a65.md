@@ -1,0 +1,4 @@
+Zach Aguilar. Source: https://en.wikipedia.org/wiki/Zach_Aguilar
+Zachary Aguilar is an American voice actor who has appeared in various English dubbed versions of Japanese anime and video games. Aguilar's first major role was Genos in One Punch Man, and has since appeared as Tanjiro Kamado in Demon Slayer: Kimetsu no Yaiba, Koichi Hirose in JoJo's Bizarre Adventure: Diamond Is Unbreakable, Genos in One Punch Man, Arthur Pendragon in The Seven Deadly Sins and David Martinez in Cyberpunk: Edgerunners, which won Best Voice Artist Performance at the 7th Crunchyroll Anime Awards, the first member of Generation Z to do so.
+
+He is also known for his roles in video games, such as Byleth Eisner in Fire Emblem: Three Houses, Aether in Genshin Impact, Espresso Cookie in Cookie Run: Kingdom, Campanella in The Legend of Heroes: Trails of Cold Steel IV, and Calem in Pokémon Masters.

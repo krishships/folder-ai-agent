@@ -1,0 +1,4 @@
+Samurai Sensei. Source: https://en.wikipedia.org/wiki/Samurai_Sensei
+Samurai Sensei is a 2015 Japanese television drama based on the manga written by Esusuke Kuroe about a samurai who time-travelled 150 years to modern day Japan. The series was broadcast by TV Asahi from 13 October to 11 December 2015.
+
+While committing seppuku during the Bakumatsu period in Japan, Takechi Hanpeita finds himself unwittingly transported to modern-day rural Japan. The disconcerted samurai is taken in by a kind-hearted elderly man who runs a tuition centre, much to the dismay of the latter's grandchildren Haruka and Toranosuke. Despite making little effort to conceal his disdain for the Westernisation of his beloved homeland, Hanpeita finds himself slowly adapting to his new life while figuring ways to get back to his wife.

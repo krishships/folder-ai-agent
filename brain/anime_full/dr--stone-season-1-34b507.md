@@ -1,0 +1,6 @@
+Dr. Stone season 1. Source: https://en.wikipedia.org/wiki/Dr._Stone_season_1
+Dr. Stone is an anime television series produced by TMS Entertainment based on the manga series of the same name written by Riichiro Inagaki and illustrated by Boichi. Set 3,700 years after a mysterious light turns every human on the planet into stone, genius boy Senku Ishigami emerges from his petrification into a "Stone World" and seeks to rebuild human civilization from the ground up. The series is directed by Shinya Iino, with Yuichiro Kido as scriptwriter, and Yuko Iwasa as character designer. Tatsuya Kato, Hiroaki Tsutsumi, and Yuki Kanesaka compose the series' music.
+
+The first season aired from July 5 to December 13, 2019, on Tokyo MX and other networks. The first season ran for 24 episodes. The season is streamed by Crunchyroll worldwide outside of Asia, while then-separate company Funimation produced a simuldub. The English dub of the first season aired on Adult Swim's Toonami programming block from August 25, 2019, to February 22, 2020.
+
+Used from episodes 1–13: the first opening theme song is "Good Morning World!" performed by Burnout Syndromes, while the first ending theme song is "Life" performed by. Used from episodes 14–24: the second opening theme song is performed by, while the second ending theme song is performed by.

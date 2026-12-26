@@ -1,0 +1,2 @@
+List of Slayers episodes. Source: https://en.wikipedia.org/wiki/List_of_Slayers_episodes
+The following is an episode list of the animated television series Slayers, adapted from the light novel series of the same title by Hajime Kanzaka and Rui Araizumi. As of 2024, there have been five seasons with a total of 104 episodes originally aired on TV Tokyo between 1995 and 2009. The article's English air dates follow the Sunday broadcast due to sporadic schedule changes from the International Channel.

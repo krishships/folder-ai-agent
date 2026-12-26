@@ -1,0 +1,6 @@
+I'll Never Set Foot in That House Again!. Source: https://en.wikipedia.org/wiki/I'll_Never_Set_Foot_in_That_House_Again!
+I'll Never Set Foot in That House Again! I'll Never Set Foot in That House Again! is a Japanese light novel series written by Milligram and illustrated by YukiKana. It began serialization on the user-generated novel publishing website Shōsetsuka ni Narō in May 2019. It was later acquired by Overlap who began publishing it under their Overlap Novels f imprint in April 2020. A manga adaptation illustrated by Jirou Yuuki began serialization on Overlap's Comic Gardo manga website in March 2020.
+
+Written by Milligram, I'll Never Set Foot in That House Again! I'll Never Set Foot in That House Again! began serialization on the user-generated novel publishing website Shōsetsuka ni Narō on May 29, 2019. It was later acquired by Overlap who began releasing it with illustrations by YukiKana under their Overlap Novels f light novel imprint on April 25, 2020. Seven volumes have been released as of January 2025. The series is licensed in North America by J-Novel Club.
+
+A manga adaptation illustrated by Jirou Yuuki began serialization on Overlap's Comic Gardo manga service on March 27, 2020. The manga's chapters have been collected into ten volumes as of June 2026. The manga adaptation is also licensed in North America by J-Novel Club.

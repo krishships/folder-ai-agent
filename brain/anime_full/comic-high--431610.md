@@ -1,0 +1,2 @@
+Comic High!. Source: https://en.wikipedia.org/wiki/Comic_High!
+Comic High! was a Japanese seinen manga magazine published on a monthly basis by Futabasha. It was launched as a special issue of Weekly Manga Action but became its own independent monthly anthology. The magazine was first published on 2 March 2004 as the industry's first shōjo manga magazine for males; the official website describes the magazine as "Girlish comics for boys and girls. The magazine is aimed at males between 18 and 35 years old. The final issue of the magazine was published in May 2015.

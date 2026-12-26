@@ -1,0 +1,4 @@
+G. K. Bowes. Source: https://en.wikipedia.org/wiki/G._K._Bowes
+Gina Keali'inohomoku Bowes is an American voice actress known for playing Senna in the anime film Bleach: Memories of Nobody. She had other roles, including Kiyal Bachika in Gurren Lagann, Little Red Riding Hood and Little Bo Peep in Happily N'Ever After 2: Snow White Another Bite @ the Apple, Asuka Kazama in Street Fighter X Tekken, and Daria, Freida and Fran in Alpha and Omega 4: The Legend of the Saw Tooth Cave.
+
+Bowes identifies as being Polynesian, but has given varying accounts of her ancestry. In a 2016 interview, she said she was French Polynesian, Middle Eastern, Native American, and Cuban descent. In 2017, she mentioned that her ancestry is Tahitian and Malaysian with no African-American roots. In 2022, she said she was partial Egyptian, Native Hawaiian, and Native American heritage.

@@ -1,5 +1,5 @@
 UFO Baby. Source: https://en.wikipedia.org/wiki/UFO_Baby
-Dā! is a Japanese manga series written and illustrated by Mika Kawamura. The manga was serialized by Kodansha in Nakayoshi from February 1998 to March 2002, and the chapters were collected into nine tankōbon volumes. It was adapted into a 78-episode anime television series produced by NHK, animated by J.C.Staff, and directed by Hiroaki Sakurai, which was broadcast between March 2000 and February 2002 on NHK's BS2 broadcast satellite network.
+UFO Baby is a Japanese manga series written and illustrated by Mika Kawamura. The manga was serialized by Kodansha in Nakayoshi from February 1998 to March 2002, and the chapters were collected into nine tankōbon volumes. It was adapted into a 78-episode anime television series produced by NHK, animated by J.C.Staff, and directed by Hiroaki Sakurai, which was broadcast between March 2000 and February 2002 on NHK's BS2 broadcast satellite network.
 
 Topics of UFO Baby: series, manga, anime, broadcast, kawamura, february, march, 2002.
 

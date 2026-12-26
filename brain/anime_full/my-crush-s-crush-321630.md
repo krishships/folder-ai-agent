@@ -1,0 +1,12 @@
+My Crush's Crush. Source: https://en.wikipedia.org/wiki/My_Crush's_Crush
+My Crush's Crush is a Japanese manga series written by Sekina Aoi and illustrated by Ryō Tsuzura. It began serialization in Hakusensha's Young Animal Zero magazine in November 2022, and has been compiled into seven volumes as of August 2026. An anime television series adaptation produced by Project No.9 is set to premiere in April 2027.
+
+Sora Akizuki, a high school student, asks his schoolmate Miya Fuwa to be his girlfriend, only to be rejected by her. Undeterred, he learns from Miya's older sister Mahiru that Miya has a crush on someone else. Sora discovers that Miya's crush is a female student named Asahi Suzukaze, the leader of the mysterious Clinical Trials Club. Asahi claims to herself have a crush on someone else, and claiming that she would be forced to give up the club's room if she does not find more members, convinces Sora to join the club. Unknown to Sora, he is in fact the person that Asahi has feelings for.
+
+Sekina Aoi, a novelist who had previously written the light novel series Student Council's Discretion and Gamers! My Crush's Crush originally began working on the series after being approached by the publishing company Hakusensha about an offer to write a romantic comedy manga. Aoi decided on the title first before writing the first chapter, with the characters and setting being fleshed out afterwards. The series' illustrator Ryō Tsuzura took the job after being offered by their editor. They initially hesitated as they had previously not worked on series where they illustrated for others, as well as lacking experience in doing romantic comedies with male leads, but ultimately accepted the offer. For the first chapter, Aoi started writing from the title drop and wrote backwards: this led to Miya only speaking at the end of the chapter.
+
+Written by Sekina Aoi and illustrated by Ryō Tsuzura, the series began illustration in Hakusensha's Young Animal Zero magazine on November 9, 2022. The first volume was released on October 27, 2023; seven volumes have been released as of August 28, 2026.
+
+During their panel at Anime NYC 2026, Yen Press announced that they had licensed the series for English publication.
+
+An anime television series adaptation was announced on August 28, 2026. It will be produced by Project No.9 and directed by Kazuomi Koga, with Yoriko Tomita handling series composition, Takayuki Noguchi designing the characters, and Rina Tayama composing the music. The series is set to premiere in April 2027.

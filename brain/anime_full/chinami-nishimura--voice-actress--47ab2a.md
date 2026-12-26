@@ -1,0 +1,2 @@
+Chinami Nishimura (voice actress). Source: https://en.wikipedia.org/wiki/Chinami_Nishimura_(voice_actress)
+Chinami Nishimura is a Japanese voice actress from Chiba Prefecture, and affiliated with 81 Produce. Her major roles include Fake Yuna and Miki Shiratori in Galaxy Fraulein Yuna, Neko Musume in GeGeGe no Kitaro, Junsa in Pokémon, Reika Aoki/Cure Beauty in Smile PreCure! Yu Fua in Duel Masters, Kiyone Kotetsu in Bleach, and President Aria Pokoteng in Aria. In video games, she voices Kanna in the Air visual novel, and Cheryl in Arc the Lad III.

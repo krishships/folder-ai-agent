@@ -1,0 +1,32 @@
+Yaiba: Samurai Legend. Source: https://en.wikipedia.org/wiki/Yaiba:_Samurai_Legend
+Yaiba: Samurai Legend is a Japanese manga series written and illustrated by Gosho Aoyama. It was serialized in Shogakukan's manga magazine Weekly Shōnen Sunday from September 1988 to December 1993, with its chapters collected in 24 volumes. The manga has been licensed for English release in North America by Viz Media.
+
+The story follows Yaiba Kurogane, a samurai boy raised in the forest by his father who ends up returning to city life in Japan. Yaiba encounters a rival swordsman, Takeshi Onimaru, but when the battle just so happens to end in a stalemate, a humiliated Onimaru is lured into malevolence upon stumbling across a magical katana, culminating in his plans to take over the world with an army of demons. This forces Yaiba and his allies to go on a quest to defeat the newly transformed demon lord, while also encountering several figures from Japanese history and mythology along the way.
+
+A 52-episode anime television series adaptation, titled Kenyū Densetsu Yaiba, produced by Pastel, aired on TV Tokyo and Television Hokkaido from April 1993 to April 1994. A second anime television series adaptation, produced by Wit Studio, aired its first season from April to September 2025. A second season is set to premiere in January 2027. The second anime series has been licensed in English by Viz Media.
+
+By May 2024, the manga had over 17 million copies in circulation. In 1993, Yaiba received the 38th Shogakukan Manga Award for the category.
+
+Yaiba Kurogane is an adventurous boy who knows how to be a samurai but not much else. He lives with his father, Kenjuro, in the forest. One day, while Yaiba was eating, a troop of gorillas comes to attack. Yaiba and his father escape and hide inside a box. They do not know, however, that the box is full of pineapples and is going to be transported to the city. Once there, Yaiba discovers that he is a legendary warrior who must fight a demonic-looking high school student named Takeshi Onimaru.
+
+The people Yaiba meets on his journey help him grow as a samurai through training and guidance. Despite his skill with a sword, Yaiba is impulsive and often creates conflicts with potential allies, necessitating the intervention of his friends. Together, they embark on various adventures and encounter figures from Japanese history and mythology. Their journey eventually leads them to confront a threat that endangers the entire world.
+
+Gosho Aoyama modeled the character of Yaiba after the protagonist of Ore wa Teppei, which also inspired the author to take up kendo, although he noted Teppei to be a lot smarter than Yaiba.
+
+Written and illustrated by Gosho Aoyama, Yaiba was serialized in Shogakukan's manga magazine Weekly Shōnen Sunday from September 7, 1988, to December 1, 1993. Shogakukan collected its chapters in 24 volumes, released between April 18, 1989, and February 18, 1994. Shogakukan republished the series in a 10-volume edition from December 14, 2001, to August 10, 2002. Shogakukan released a second 24-volume edition from July 15, 2004, to April 18, 2005.
+
+In October 2024, Viz Media announced at New York Comic Con that it has licensed the manga for English release in North America, with the first volume released in July 2025.
+
+An 52-episode anime television series, titled, produced by Pastel, aired on TV Tokyo from April 9, 1993, to April 1, 1994. The opening theme song is, while the ending theme songs is, both performed by.
+
+A second anime adaptation, with supervision from Aoyama, was announced in Weekly Shōnen Sunday on May 8, 2024. Titled, it is produced by Wit Studio and directed by Takahiro Hasui, with series composition by Touko Machida, Yoshimichi Kameda designing the characters and serving as chief animation director, Maiko Okada serving as animation producer, and Yutaka Yamada and Yoshiaki Dewa composing the music. Minami Takayama reprised her role as the voice of Yaiba Kurogane from the original series.
+
+The series's first season aired for 24 episodes from April 5 to September 27, 2025, on all NNS affiliate stations, including Yomiuri TV and Nippon TV, airing in tandem with Aoyama's other anime series adaptation, Case Closed, as part of the "" block, with the first three episodes having had early screenings at ten Toho Cinemas locations on March 13. For the first cours, the opening theme song is "Blade", performed by, while the ending theme song is "Pineapple Tart", performed by. For the second cours, the opening theme song is "Blade Kizuna ver", also performed by Blue Encount, while the ending theme song is "Action!", performed by Kairi Yagi. Aniplex collected its episodes on two Blu-ray sets, released on September 24, 2025, and February 25, 2026.
+
+In September 2025, it was announced that the series will receive a second season, covering the Kaguya story arc. The season is set to premiere on January 9, 2027. For the second season, the opening theme song is "Chase!", performed by with HoneyWorks, and the ending theme song is, performed by HoneyWorks with Usada Pekora.
+
+A video game adaptation, titled, was released for the Super Famicom in Japan on March 25, 1994. Reviewers in Weekly Famicom Tsūshin described the game as an action RPG and found it to be an average game with many enemies continuously showing up. Another Yaiba game under the same title was released for the Game Boy in Japan on the same date.
+
+In 1993, Yaiba, along Ghost Sweeper Mikami, received the 38th Shogakukan Manga Award for the category.
+
+Reviewing the first volume of Viz Media's omnibus edition, Jairus Taylor of Anime News Network awarded the manga a C+, praising its slower pacing compared to the 2025 anime adaptation, which allows for deeper character development. However, Taylor criticized its simplistic plot, dated humor—including sexual harassment gags—and occasionally inconsistent artwork. While acknowledging the anime's visual superiority, Taylor found the manga's charm and classic battle structure made it a worthwhile companion read. Sheena McNeil of Sequential Tart criticized Yaiba for its dated humor and unlikeable protagonist, comparing it unfavorably to Dragon Ball. She found the main character an "annoying brat" and criticized the abrupt villain transformation and the use of misogynistic humor, particularly towards Sayaka. McNeil also questioned its modern republication for teens, citing an instance of sexual assault played for comedy.

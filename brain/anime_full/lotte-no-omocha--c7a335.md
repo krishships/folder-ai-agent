@@ -1,0 +1,16 @@
+Lotte no Omocha!. Source: https://en.wikipedia.org/wiki/Lotte_no_Omocha!
+Lotte no Omocha! is a Japanese manga series written and illustrated by Yui Haga. The narrative centers on Naoya, a man brought to a magical realm to become part of Princess Astrarotte's harem. Lotte no Omocha! was serialized in July 2007 issue of Dengeki Maoh, and later compiled into nine volumes republished by ASCII Media Works. In 2011, the manga series was adapted into an anime television series titled Astarotte no Omocha! Lotte no Omocha! produced by Diomedéa under the direction of Fumitoshi Oizaki, the series aired from April 10 to June 26, 2011
+
+In the fantastical realm of Álfheimr, 10-year-old succubus princess Astaratte Ygvar, the heir to the kingdom of Ygvarland. In succubus society, age ten marks a critical turning point: it is when a young succubus is expected to begin forming a male harem. Unlike vampires who rely on blood, succubi sustain their body and preserve their beautiful appearance by absorbing male essence. In early puberty, a simple light kiss is sufficient; however, as they mature into young adulthood, they come to require a substance known as "sáðfryma," better known as semen, to sustain themselves. The harems they form ensure a steady and readily available source of the liquid.
+
+The princess is a paradoxical figure. Despite the societal expectation to develop a harem, she exhibits a strong disdain for men. Determined to subvert tradition, she decrees that her harem must include a human male, an almost impossible condition given that widespread belief that humans have long been extinct. Contrary to these legends, her loyal followers manage to locate Naoya Tohara, who is brought into the monster realm together with his daughter Asuha, This unexpected encounter sets off a chain of events that challenges both social norms and the nature of identity within a multicultural, magical setting.
+
+The people of Svarthæð are Nótt Álfur who originally also came from another world, Svartálfheimr, which was linked in the past with Álfheimr.
+
+The original manga by Yui Haga was serialized in Dengeki Maoh magazine from July 2007 to December 2013.
+
+Lotte appears in Disgaea 4: A Promise Unforgotten as the cameo character for the spell, Omega Ice.
+
+An anime adaptation under the title Astarotte no Omocha! Lotte no Omocha! began airing on Chiba TV and tvk on April 10, 2011, with subsequent broadcasts on Sun Television, TV Saitama, Tokyo MX, KBS Kyoto, TV Aichi, Nico Nico Channel, Bandai Channel, and AT-X. Produced by Diomedéa, the series is directed by Fumitoshi Oizaki, series composition by Deko Akao, music by Twinpower, character design by Mai Otsuka, and produced by Gorō Shinjuku, Jun Fukuda, Naoki Iijima, Takashi Kikuya and Tatsuya Ishiguro, respectively. An OVA episode was released on August 26, 2011. The opening theme is "Tenshi no CLOVER" by Aimi, and the ending theme is "Manatsu no Photograph" by Azusa.
+
+The anime adaption altered the sequence of some of the events as compared to the manga, for example, among others, moving the theme park visit later and introducing Lotte's classmates far earlier in the storyline, as well as adding a subplot about Lotte gaining a magical tattoo on her back revealing she is about to undergo puberty. This subplot was later retconned into the manga.

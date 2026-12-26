@@ -1,0 +1,2 @@
+Matthew Mercer filmography. Source: https://en.wikipedia.org/wiki/Matthew_Mercer_filmography
+Matthew Mercer is an American voice actor, game designer, gamemaster and singer. He has been a voice-over artist in video games and animation since 2002. Mercer began his voice acting career performing English walla and additional characters in several Japanese anime, and has since also worked in cartoons, video games, and radio commercials. He has also performed in live action roles, such as actual play web series featuring various tabletop roleplaying games.

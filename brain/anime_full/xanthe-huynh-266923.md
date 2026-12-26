@@ -1,0 +1,2 @@
+Xanthe Huynh. Source: https://en.wikipedia.org/wiki/Xanthe_Huynh
+Xanthe Huynh is an American voice actress known for her voice work in English dubs of anime series. Her most well known roles include Haru Okumura in Persona 5, Ui Hirasawa in K-On! Altina Orion in The Legend of Heroes: Trails of Cold Steel II, Alluka Zoldyck in Hunter × Hunter, Yuna in Yuki Yuna is a Hero, Hanayo Koizumi in Love Live! Marianne in Fire Emblem: Three Houses, Takina Inoue in Lycoris Recoil, Meiko "Menma" Honma in Anohana: The Flower We Saw That Day, and Sachi in Sword Art Online.

@@ -1,0 +1,2 @@
+Phoenix (Japanese TV series). Source: https://en.wikipedia.org/wiki/Phoenix_(Japanese_TV_series)
+Phoenix is a 13-episode 2004 anime series based on the manga of the same name by Osamu Tezuka. It was developed by Tezuka Productions and directed by Ryōsuke Takahashi, and originally broadcast in Japan on NHK BShi. A short film by the same staff as the TV series based on the 1971 short Phoenix: Robe of Feathers, was released on July 17, 2004.

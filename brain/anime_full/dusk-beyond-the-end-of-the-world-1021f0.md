@@ -1,0 +1,10 @@
+Dusk Beyond the End of the World. Source: https://en.wikipedia.org/wiki/Dusk_Beyond_the_End_of_the_World
+Dusk Beyond the End of the World is an original Japanese anime television series produced by P.A. Works for its 25th anniversary. The series aired from September to December 2025.
+
+The series follows Akira Himegami, a man who was put into cryogenic sleep. Prior to this, he confessed his feelings to his foster sister Towasa Omagi, a noted AI developer, before they were both shot in an assassination attempt. Waking up 200 years later on 2238, he discovers that the world has changed: an organization called OWEL is in power and trying to control all pre-apocalyptic technology. Akira is rescued from their soldiers by Yugure, an android who proposes marriage to him, which he rejects. However, Akira believes that Towasa is still alive and aims to find her. He goes on a quest to find Towasa, with Yugure joining him on his journey.
+
+Works for its 25th anniversary, the series is directed and written by Naokatsu Tsuda, with Tsuda also handling series composition, featuring original character designs by Midori Tayama, animation character designs by Yoshiko Saitō, and music by Masahiro Tokuda. It aired from September 26 to December 19, 2025, on the Super Animeism Turbo programming block on all JNN affiliates, including MBS and TBS. The opening theme song is "Platform", performed by Uru, while the ending theme song is "Two of Us", alongside Episode 0's ending theme song "Hoshi Tsumugi", both performed by. Sentai Filmworks licensed the series in North America for streaming on Hidive. Tropics Entertainment licensed the series in Southeast Asia for streaming on Tropics Anime Asia YouTube channel.
+
+Note: Hidive and Tropics Anime Asia provide different translations of the episode titles. As such, the English titles are listed by the translated titles as shown respectively.
+
+A manga adaptation illustrated by Ichi Hamada was serialized on Kodansha's Magazine Pocket app from October 3, 2025, to May 8, 2026. The first volume was released on December 9, 2025.

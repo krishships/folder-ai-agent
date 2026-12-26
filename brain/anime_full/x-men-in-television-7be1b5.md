@@ -1,0 +1,22 @@
+X-Men in television. Source: https://en.wikipedia.org/wiki/X-Men_in_television
+The X-Men, a superhero team created by Stan Lee and Jack Kirby that appears in comic books produced by Marvel Comics, has appeared in multiple television series since the team's inception in 1963. X-Men: The Animated Series premiered on Fox Kids in 1992 and ran for five seasons until 1997. The series is credited with bringing mainstream attention to the X-Men. Following the conclusion of The Animated Series, a new X-Men cartoon titled X-Men: Evolution began airing on Kids' WB from 2000 to 2003 for four seasons.
+
+Across the various X-Men television series, which characters make up the team's roster and are members of the cast often changes. The only characters to have appeared as cast members and part of the X-Men across all five series are Professor Charles Xavier, Scott Summers / Cyclops, Hank McCoy / Beast, James "Logan" Howlett / Wolverine, and Ororo Munroe / Storm. Besides these five characters, Jean Grey, Kurt Wagner / Nightcrawler, and Rogue have appeared in all five shows and been cast members in three; Warren Worthington III also appears in all five shows, being a cast member in two.
+
+In 1992, the Fox network launched X-Men: The Animated Series with the roster of Cyclops, Wolverine, Rogue, Storm, Beast, Gambit, Jubilee, Jean Grey, and Professor X with secondary background player Morph making occasional appearances. The two-part pilot episode, "Night of the Sentinels", began a five-season series. It was an extraordinary success and helped to widen the X-Men's popularity. The five seasons ended in 1997. It returned to Fox's line-up for several months after the first movie was released in 2000.
+
+In 2000, The WB launched the X-Men: Evolution television series, which portrayed the X-Men as teenagers attending a regular public high school in addition to the Xavier Institute. The series ended in 2003 after its fourth season. The show focused on Cyclops, Jean Grey, Nightcrawler, Rogue, Shadowcat, Wolverine, Storm, Beast, Professor X, Spyke, in addition to introducing the character Laura Kinney / X-23, who has since become a recurring character in the comics.
+
+Wolverine and the X-Men
+
+In 2008, Marvel Studios released a new X-Men animated show that featured Wolverine titled Wolverine and the X-Men. This series used a mesh of 2D/3D animation for characters and backgrounds. Avi Arad, CEO of Marvel Studios, stated "X-Men is one of Marvel's crown jewels and it makes sense to focus on the popular Wolverine character for our second animation project. The series debuted in the United States on January 23, 2009 and in the U.K. It also aired in Latin America and Canada. The team consisted of Wolverine, Cyclops, Beast, Storm, Shadowcat, Iceman, Rogue, Nightcrawler, Angel, Jean Grey, Colossus, Forge, and Professor X. The show was cancelled after one season due to financing issues.
+
+As part of a four-series collaboration between the Japanese Madhouse animation house and Marvel, the X-Men starred in a 12 episode anime series that premiered in Japan on Animax and in the United States on G4 in 2011. The series deals with the X-Men coming to Japan to investigate the disappearance of Armor. The U-Men are the main antagonists.
+
+Set a year after the conclusion of The Animated Series—in which Xavier nearly died in an assassination attempt and was taken to space to be healed by the alien Shi'ar empire—the X-Men face new challenges without Xavier, under the leadership of their former adversary Magneto.
+
+In November 2021, Marvel announced that a revival of X-Men: The Animated Series, titled X-Men '97, was in production and set to air on the streaming service Disney+ in 2024. Beau DeMayo served as the head writer and executive producer for the series, with several cast members from the original animated series reprising their roles. Original animated series director Larry Houston and showrunners and producers Eric and Julia Lewald were announced as consultants for the series.
+
+The first season premiered on Disney+ on March 20, 2024 and ran for 10 episodes. A second and third season are in development.
+
+The entire cast of The Animated Series reappear as main characters. Cal Dodd, Alison Sealy-Smith, Lenore Zann, and George Buza all reprise their roles as Wolverine, Storm, Rogue, and Beast, respectively. At the beginning of the series, Morph and Lucas Bishop also join the cast, voiced by J. Karliak and Isaac Robinson-Smith.

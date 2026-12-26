@@ -1,0 +1,16 @@
+I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic. Source: https://en.wikipedia.org/wiki/I'm_a_Noble_on_the_Brink_of_Ruin,_So_I_Might_as_Well_Try_Mastering_Magic
+I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic is a Japanese light novel series written by Nazuna Miki and illustrated by Kabocha. It began serialization online in September 2019 on the user-generated novel publishing website Shōsetsuka ni Narō. It was later acquired by TO Books, who have published eleven volumes since February 2020. A manga adaptation with art by Rio Akisaki has been serialized online via TO Books' Nico Nico Seiga-based Comic Corona manga service since February 2020 and has been collected in twelve volumes. An anime television series adaptation produced by Studio Deen and Marvy Jack aired from January to March 2025.
+
+While enjoying an evening drink, a man woke up to find he had become Liam Hamilton; fifth son of a nobleman in another world. Due to their kingdom's law of nobility saying that a family loses their status if every three generations haven't accomplish anything noteworthy, Liam prepares to study magic; creating backup plans for the eventual possibility of life as a commoner.
+
+While determined to be an adventurer, Liam becomes involved with secrets of the land lost to time; slowly rising in fame to status he never hopes to achieve and becomes the land's king. In time, nearby kingdoms desire to ally with him or seize control of his land for their own means.
+
+Written by Nazuna Miki, I'm a Noble on the Brink of Ruin, So I Might as Well Try Mastering Magic began serialization on the user-generated novel publishing website Shōsetsuka ni Narō on September 7, 2019. It was later acquired by TO Books who began publishing the series with illustrations by Kabocha under their TO Bunko light novel imprint on February 10, 2020. Eleven volumes have been released as of April 2025. The light novel is licensed in North America by J-Novel Club.
+
+A manga adaptation illustrated by Rio Akisaki began serialization on TO Books' Nico Nico Seiga-based manga service Comic Corona on February 3, 2020. The manga's chapters have been compiled into thirteen volumes as of October 2026. The manga adaptation is also licensed in North America by J-Novel Club.
+
+A spin-off manga illustrated by Daiki Tose, titled Botsuraku Yotei no Kizoku dakedo, Hima datta kara Mahō wo Kiwamete Mita: Goshujin-sama ga Daisuki, was serialized on TO Books' Corona EX manga service from September 14, 2023, to November 28, 2024. Its chapters were collected into a single volume released on January 15, 2025.
+
+An anime television series adaptation was announced in March 2024. It is produced by Studio Deen and Marvy Jack, and directed by Kenichi Ishikura, with Tatsuya Takahashi writing series scripts, Midori Otsuka designing the characters, and Arisa Okehazama composing the music. The series aired from January 7 to March 25, 2025, on TV Tokyo and other networks. The opening theme song is "Wonderlust", performed by Saji, while the ending theme song is "Joy!!", performed by Miho Okasaki. Crunchyroll streamed the series.
+
+By October 2024, the series had 800,000 copies in circulation.

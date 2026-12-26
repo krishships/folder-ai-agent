@@ -1,0 +1,10 @@
+The Great Passage (TV series). Source: https://en.wikipedia.org/wiki/The_Great_Passage_(TV_series)
+The Great Passage is a 2016 Japanese anime television series animated by Zexcs, adapted from the novel written by Shion Miura. The series was directed by Toshimasa Kuroyanagi and written by Takuya Satō, featuring original character designs by Haruko Kumota, adapted character designs by Hiroyuki Aoyama and music by Yoshihiro Ike. The anime aired between October and December 2016 on Fuji TV's Noitamina block. A live-action television drama adaptation aired from February to April 2024.
+
+The publication of a new dictionary called The Great Passage is being constructed. Mitsuya Majime, originally from publisher Genbu Publishing's sales department, has been recruited by the retiring editor of the dictionary department Kouhei Araki, to succeed him due to his love and dedication to reading. The dictionary department is known internally as the "money-eating insect", but Mitsuya uses his perseverance and attachment to the words to become a great editor.
+
+A manga adaptation illustrated by Haruko Kumota was serialized in Kodansha's magazine from October 7, 2016, to October 7, 2017.
+
+The series was produced by Fuji TV, Aniplex, Kyoraku Industrial Holdings, Kansai Telecasting Corporation, Kobunsha, Dentsu, and Zexcs. It premiered in the Noitamina programming block on Fuji TV on October 14, 2016, and finished airing on December 23, 2016, with a total of 11 episodes. The opening theme was by Taiiku Okazaki, and the ending theme was "I&I" by Leola. Amazon simulcasted the series on their Amazon Video service. The series was released on two home video volumes on January and March 22, 2017, respectively; the first volume contains episodes 1 to 7, and the second volume contains episode 8 to 11.
+
+On October 31, 2023, a live-action television drama adaptation was announced. The drama was directed by Manabu Asou and Renpei Tsukamoto, with scripts written by Naomi Hiruta and music composed by Face 2 fake. Ten episodes were aired on NHK's NHK BS and NHK BS Premium 4K channels from February 18 to April 21, 2024.

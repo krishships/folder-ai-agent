@@ -1,5 +1,5 @@
 Love Live! Superstar!!. Source: https://en.wikipedia.org/wiki/Love_Live%21_Superstar%21%21
-Sūpāsutā!! is a Japanese multimedia project co-developed by Kadokawa Corporation, music label Lantis, and animation studio Sunrise, a division of Bandai Namco Filmworks. The project is the third major and fourth overall installment in the Love Live! School Idol Project, and Love Live!
+Love Live! Superstar!! is a Japanese multimedia project co-developed by Kadokawa Corporation, music label Lantis, and animation studio Sunrise, a division of Bandai Namco Filmworks. The project is the third major and fourth overall installment in the Love Live! School Idol Project, and Love Live!
 
 Topics of Love Live! Superstar!!: project, aired, october, sunrise, third, love, live, school.
 

@@ -1,0 +1,12 @@
+AKB49: Ren'ai Kinshi Jōrei. Source: https://en.wikipedia.org/wiki/AKB49:_Ren'ai_Kinshi_Jōrei
+AKB49: Ren'ai Kinshi Jōrei is a Japanese manga series based on the female idol group AKB48. The manga is illustrated by Reiji Miyajima and based on the original work by Motoazabu Factory. It is told through the eyes of the 12th generation member Minoru Urayama. Real AKB48 members also appear occasionally in the story as supporting characters.
+
+AKB49: Renai Kinshi Jourei was serialized in Kodansha's Weekly Shōnen Magazine from August 2010 to January 2016. It was collected into twenty-nine volumes. In 2014, the first five volumes were adapted into a stage play that ran for a week in September 2014. Various members of the 48 group family made up the cast.
+
+The story follows Minoru Urayama, a high school boy who has no dreams. Minoru's crush, Hiroko Yoshinaga, dreams of becoming a member of the idol group AKB48. In order to help her with her auditions, Minoru secretly enters with her, cross-dressed as a girl named Minori Urakawa. His plan works and Hiroko is picked, but much to his dismay so is his girl alias, Minori! The story then follows Minori and Hiroko as they overcome the numerous trials of the idol world while Minoru tries to keep his secret from getting exposed and get Hiroko to the very top.
+
+AKB49: Renai Kinshi Jourei was first announced by AKB48 producer Yasushi Akimoto on August 5, 2010. It was serialized in Kodansha's Weekly Shōnen Magazine from August 25 of the same year to January 5, 2016. Kodansha released 29 volumes from December 17, 2010, to March 17, 2016.
+
+AKB49: Renai Kinshi Jourei is the first manga to be based on the group AKB48, but some of its members have been featured in the manga Den no Uyugi Club and Ugirino.
+
+The first five volumes of the manga were adapted for a stage play, directed by. The play was performed from September 11 to September 16, 2014, in Shibuya AiiA Theater in Tokyo. Various members of AKB48 and its sister groups were cast for the musical, with Sae Miyazawa taking the male lead role of Minoru. Other main cast roles are played by Akari Suda, Mako Kojima, and Nana Owada. On January 10, 2015, it was announced that a second edition of the musical would be performed by March in Nagoya, this time focusing on a cast of actors chosen exclusively from sister group SKE48. The main cast roles would be played by Nao Furuhata, Akane Takayanagi, Ryoha Kitagawa and Ami Miyamae.

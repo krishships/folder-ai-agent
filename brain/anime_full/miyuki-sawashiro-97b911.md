@@ -1,0 +1,12 @@
+Miyuki Sawashiro. Source: https://en.wikipedia.org/wiki/Miyuki_Sawashiro
+Miyuki Sawashiro is a Japanese actress and narrator. She has played voice roles in a number of Japanese anime/games including Beelzebub, Bishamon in Noragami, Petit Charat/Puchiko in Di Gi Charat, Mint in Galaxy Angel, Sinon in Sword Art Online II, Twilight/Towa Akagi/Cure Scarlet in Go! Princess Precure, Dlanor A. Knox in Umineko: When They Cry, Izuna Hatsuse in No Game, No Life, Amagi in Azur Lane, Celty Sturluson in Durarara!! Kurapika in Hunter × Hunter, Raiden Mei and Dr. Mei in Honkai Impact 3 and Gun Girl Z, Raiden Shogun/Raiden Ei in Genshin Impact, Acheron in Honkai: Star Rail, Toko Fukawa in Danganronpa, Akane Kurashiki in Zero Escape, Ayane Yano in Kimi ni Todoke, Fujiko Mine in later installments of Lupin the Third, Queen in Mysterious Joker, Jun Sasada in Natsume's Book of Friends, Shinku in Rozen Maiden, Haruka Nanami in Uta no Prince-sama, Kotoha Isone in Yozakura Quartet, Kanbaru Suruga in Bakemonogatari, Saber of Red/Mordred in Fate/Apocrypha, Elizabeth and Chidori Yoshino in Persona 3, Catherine in Catherine, Ivy Valentine in Soulcalibur, Jolyne Cujoh in JoJo's Bizarre Adventure: All Star Battle and JoJo's Bizarre Adventure: Eyes of Heaven, Wizard Cookie in Cookie Run: Kingdom, Kirari Momobami in Kakegurui, Ho'olheyak in Arknights and Rosetta in Punishing: Gray Raven.
+
+Miyuki Sawashiro was born on June 2, 1985. She has a younger brother named Chiharu Sawashiro who is also a voice actor.
+
+She participated in voice actor auditions for Di Gi Charat on May 2, 1999, and won the Special Jury Prize. During her time in high school, she stayed in the American state of Pennsylvania, where she participated in a homestay program to learn English. She takes time off to practice English when she is not busy with voiceover work.
+
+She voiced Puchiko in the English dubbed release of Leave it to Piyoko for Episodes 1-6 before being replaced by Karen Strassman, making her the first and one of the few Japanese voice actors to have reprised a role in English in addition to the original Japanese performance. She could not record for the English dub of the Di Gi Charat TV series due to a scheduling conflict.
+
+She was affiliated with Mausu Promotion since the start of her voice acting career until August 2015 when she became affiliated with Aoni Production.
+
+Sawashiro announced her marriage in 2014. In 2018, her fellow voice actress Mayumi Tanaka announced that Sawashiro had successfully given birth to her first child.

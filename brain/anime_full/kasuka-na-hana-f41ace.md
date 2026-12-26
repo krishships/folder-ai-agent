@@ -1,0 +1,4 @@
+Kasuka na Hana. Source: https://en.wikipedia.org/wiki/Kasuka_na_Hana
+Kasuka na Hana is a song by Japanese singer-songwriter Tatsuya Kitani featuring Japanese kawaii metal band Babymetal, released on January 11, 2026 through Echoes and Sony Music Records. It was used as the opening theme song for the second season of the Japanese anime series Hell's Paradise.
+
+In December 2025, the Hell's Paradise stage event at Jump Festa 2026 released a trailer for the anime's upcoming second season, previewing the song. Kitani had expressed that the song was "inspired by the image of a flower that embodies both strength and fragility, firmly rooted in the soil while swaying in the wind. He said the song reflects admiration for people who accept uncertainty and continue to move forward while realizing themselves, describing such a way of living as modest, dignified and ideal. The song was released alongside the season on January 11, 2026.

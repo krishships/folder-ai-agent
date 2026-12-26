@@ -1,0 +1,8 @@
+Paul's Miraculous Adventure. Source: https://en.wikipedia.org/wiki/Paul's_Miraculous_Adventure
+Paul's Miraculous Adventure is an action-adventure anime television series created by Tatsunoko Production. The series was broadcast on Fuji TV and other FNS stations across Japan from October 3, 1976, to September 11, 1977, and lasted 50 half-hour episodes. The series director was Hiroshi Sasagawa, of Speed Racer and Tokimeki Tonight fame.
+
+On his birthday, Paul receives a stuffed animal as a gift from his parents. While Pakkun appears to be a fairly ordinary stuffed toy, he in reality is the keeper of the portal between Earth and an alternate dimension known as the Land of Wonders. Paul and his best friend Nina explore the alternate universe until Nina is kidnapped by the demonic ruler of this dimension, Belt Satan. After making an unsuccessful attempt to save Nina, Paul and Pakkun are forced to return home to Earth, where Paul is confronted by Nina's parents, who blame him for her disappearance and accuse him of murdering her. Paul returns to the Land of Wonders with Pakkun and Nina's St. Bernard dog Doppe in tow, fighting monsters with his powerful yo-yo in order to defeat Belt Satan and save Nina.
+
+The series has been dubbed into several other languages including Italian, Spanish, Korean, Polish, Bulgarian and in English in the Philippines.
+
+In the late 1980s, Saban Entertainment planned to produce an English dub of the series titled Pauly's Mad Mad World. The dub was never released. The series began streaming in Japanese with English subtitles on Hidive in the United States and Canada on June 30, 2026.

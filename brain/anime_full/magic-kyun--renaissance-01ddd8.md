@@ -1,0 +1,8 @@
+Magic-kyun! Renaissance. Source: https://en.wikipedia.org/wiki/Magic-kyun!_Renaissance
+Renaissance is a Japanese media mix franchise by Sunrise, Pony Canyon, and Broccoli. A PlayStation Vita game was released on September 21, 2016, a manga series began serialization in the November 2016 issue of Sylph, which began serialization on September 22, 2016, and an anime television series produced by Sunrise began airing on October 2, 2016, and ended on December 25, 2016.
+
+A Cero C PlayStation Vita game was released on September 21, 2016. The game was developed by HuneX and produced by Broccoli. In the game, the player takes the role of Kohana Aigasaki, whose name can be changed. The game features full voiced characters except for Kohana. The opening theme for the game is titled "Magical Flower" and is sung by Yūichirō Umehara, KENN, Yūki Ono, Wataru Hatano, Shouta Aoi, and Takuya Eguchi under the name ArtiSTARs.
+
+A 13-episode anime television series produced by Sunrise began airing on October 2, 2016, on Tokyo MX, Sun TV, KBS Kyoto, TV Aichi, and BS11. The anime is directed by Mitsue Yamazaki with an original concept by Sunrise's Hajime Yatate. Kairi Yura serves as the original character design with Kumi Ishii adapting the designs for the anime. The opening theme is titled "Magic-kyun! No.1" and the ending song is titled "Please kiss my heart". Both songs are sung by ArtiSTARs. Crunchyroll holds the rights to stream the anime.
+
+A manga written by Hajime Yatate and drawn by Junta Mio began serialization in the November 2016 issue of Sylph. A gag, 4-koma manga version of series, titled "Kohana to Yukai na ArtiSTARs-tachi" is serialized online for free at Ponimaga official website and is drawn by ImoUto.

@@ -1,0 +1,8 @@
+List of Beastars episodes. Source: https://en.wikipedia.org/wiki/List_of_Beastars_episodes
+The Beastars anime series takes place in a world of modern, civilized, anthropomorphic animals with a cultural divide between carnivores and herbivores. The series takes its name from the in-universe rank of Beastar, an individual of great talent, service, and notoriety. The story focuses on the gray wolf Legoshi as he deals with his attraction to the rabbit Haru.
+
+In the 10th issue of 2019 of Weekly Shōnen Champion, it was announced that Beastars would get an anime television series adaptation animated by CG studio Orange. Shin'ichi Matsumi directed the series, with Nanami Higuchi handling series composition, Nao Ootsu designing the characters, and Satoru Kōsaki composing the series' music. The series aired from October 10 to December 26, 2019, and aired on Fuji TV's +Ultra anime programming block and other channels. The first season was 12 episodes in total, with the Netflix release outside of Japan on March 13, 2020. At the conclusion of the television broadcast, a second season was announced. Animation studio Orange returned to produce the second season, which aired from January 7 to March 25, 2021.
+
+On July 20, 2021, Studio Orange and Netflix Japan announced that the anime series would be receiving a third and final season, subtitled Final Season as its onscreen title. The final season was split into two cours, with the first released on December 5, 2024. The opening is "Into the World" by Satoru Kōsaki and Issei, with the ending theme "Feel Like This" by YU-KA.
+
+The second cours premiered on March 7, 2026. The opening is "La Feralia" by Satoru Kōsaki, with the ending theme "Tiny Light" by Seventeen.

@@ -1,0 +1,4 @@
+Sprite Animation Studios. Source: https://en.wikipedia.org/wiki/Sprite_Animation_Studios
+Sprite Animation Studios is an American computer animation studio founded in 2002 by former members of Square USA led by Motonori "Moto" Sakakibara, co-director of Square Pictures and Columbia Pictures’ feature film Final Fantasy: The Spirits Within. The studio specializes in the design and creation of 3D computer animation for film and television productions, video games, and commercial advertising, and its short productions have screened at the Annecy International Animated Film Festival, the SIGGRAPH Electronic Theater, the Ottawa International Animation Festival, and other venues.
+
+In 2009, Sprite entered into a partnership with OLM, Inc. Sprite Animation Studios a famous Japanese animation studio, producer of the Pokémon anime.

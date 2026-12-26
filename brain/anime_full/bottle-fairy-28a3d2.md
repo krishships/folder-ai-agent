@@ -1,0 +1,12 @@
+Bottle Fairy. Source: https://en.wikipedia.org/wiki/Bottle_Fairy
+Bottle Fairy is an anime series about four fairies who discover the secrets of the world from inside their little house. The show originally aired from October to December 2003 on UHF syndication in Japan, and each episode has a run time of only 12 minutes. It has been licensed in North America by Geneon and was released on two DVDs during 2005 and 2006.
+
+Bottle Fairy is a comedy series. The show follows a simple pattern, consisting of the Bottle Fairies misinterpreting the world around them. The fairies learn about Japanese culture and traditions with each episode taking place in a different month.
+
+The Bottle Fairies, who have come from another world, are attempting to learn many things about the world so they can gain knowledge and turn into humans – a feat they finally achieve in episode 12, set in the twelfth month, thus making the series span a whole year. However, as their wish to stay together is stronger than their wish to become human, they merge into one human, while retaining their several personalities. The thirteenth episode shows the fairies attempting to function as a single human girl, before eventually splitting into four fairies again. This extra episode makes Bottle Fairy the typical length of a small anime series.
+
+The Bottle Fairies are identified by their eye color, their individual quirks, and their association with the seasons. They sleep in appropriately colored jars.
+
+The series has one OP, "Oshiete Sensei-san", composed by Sora Izumikawa, and five variations of the ED composed by Hiro Takahashi. The ED has the same music and melody, but different lyrics for each version. The first four versions are named after the four seasons and are sung by a different Bottle Fairy according to her season. The final version, "Four Seasons Song", features all four of the Bottle Fairies. All five EDs are used in the anime, the first four playing three episodes each to roughly correspond with the progression of seasons and months and the final song playing in episode 13. Each episode of the anime also features a different ED animation corresponding to the month shown in the episode. Episode 13 shows multiple images to feature not only the fairies but also Sensei-san and Tama.
+
+An OST, Bottle Fairy ~Four Seasons~, was released in both Japan and North America. It features image songs, the OP and the EDs, and instrumental music for the entire series.

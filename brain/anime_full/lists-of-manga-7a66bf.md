@@ -1,0 +1,2 @@
+Lists of manga. Source: https://en.wikipedia.org/wiki/Lists_of_manga
+Manga are comics created in Japan, or by Japanese creators in the Japanese language, conforming to a style developed in Japan in the late 19th century. The term is also now used for a variety of other works in the style of or influenced by the Japanese comics. The production of manga in many forms remains extremely prolific, so a single list covering all the notable works would not be a useful document. Accordingly, coverage is divided into the many related lists below.

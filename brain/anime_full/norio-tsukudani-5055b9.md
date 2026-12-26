@@ -1,0 +1,2 @@
+Norio Tsukudani. Source: https://en.wikipedia.org/wiki/Norio_Tsukudani
+Norio Tsukudani is a Japanese manga artist, illustrator, animator, cartoonist, and voice actress. She is best known for Himegoto, an otokonoko four-panel manga which was adapted as a series of anime shorts in 2014. She also took charge of the illustrations for a manga adaptation of the eroge visual novel Daitoshokan no Hitsujikai. She also hosts a dōjin circle named Amomo.

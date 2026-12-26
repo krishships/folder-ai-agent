@@ -1,0 +1,14 @@
+Goth (novel). Source: https://en.wikipedia.org/wiki/Goth_(novel)
+GOTH is a Japanese horror novel written by Otsuichi about two high school students fascinated by murder. The novel won the Honkaku Mystery Award in 2003. It was adapted into a manga by Kendi Oiwa. In October 2008, they were published in Japan by Kadokawa. Following this, they were published in English by Tokyopop in September, 2008. In 2008, the novel was adapted into a film of the same title directed by Gen Takahashi. The manga and novel was rereleased in North America by VIZ Media in August 2015. The stories were originally published in a single hardcover edition and then later published in the form of two paperback books.
+
+The novel contains a series of six short stories about two high school students: beginning with a boy called 'Boku ' who remains unnamed until late in the story, and a girl named Yoru Morino. Both of them are strongly attracted to the dark side of human beings. Two of them strangely encounter and become involved in a bizarre case.
+
+Written by Otsuichi, GOTH was published in Japan by Kadokawa Shoten in 2002, and later released in a two volume bunkobon version named Goth Yoru no Shō and Goth Boku no Shō.
+
+Tokyopop licensed the novel for an English-language release in North America, and published it on October 7, 2008.
+
+The manga adaption, by Kendi Oiwa, eliminates the Dog storyline, and combines Voice and Twins, with Morino taking Natsumi's role in the final story. It is licensed by Tokyopop and published on September 9, 2008.
+
+It is also licensed in Italy by Planet Manga, in France by Pika Édition, in Germany by Egmont Manga & Anime, and in Russia by Comics Factory.
+
+Based upon the novel by Otsuichi, Goth is about two morbid high school students who share a fascination with murder. Kamiyama is an outwardly, friendly and popular boy who hides his potentially sociopathic nature with a carefree, happy attitude. Loner Morino, on the other hand, does little to hide her strange nature; she never smiles, does not interact with her classmates, and wears a long-sleeved, black school uniform even during the middle of summer. While these two seem to share little in common and do not interact with each other in front of their peers, their shared interest in death and murder has turned them into an unusual duo. Initially happy to exchange books on morbid subjects, a series of recent murders spark their interest and they begin investigating the killer. This serial killer has a fondness for cheerful young women and, after severing their left hand as a trophy, displays their dead bodies in public locations to be discovered. After Morino discovers the killer's notebook in a local café, the two use it to see the corpses for themselves before discovery and attempt to discern his identity.

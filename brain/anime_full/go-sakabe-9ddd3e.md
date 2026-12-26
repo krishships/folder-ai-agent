@@ -1,0 +1,8 @@
+Go Sakabe. Source: https://en.wikipedia.org/wiki/Go_Sakabe
+Go Sakabe is a Japanese composer and arranger. He has provided the music for several anime series, such as Date A Live and Digimon Adventure tri. Go Sakabe as well as television dramas and movies—especially tokusatsu—, such as the Kamen Rider series. His works also include opening and ending theme songs for many series and video games.
+
+Sakabe was born in Japan, in 1982. He began learning piano in the first grade of elementary school. Around his junior high school, he used to compose songs at home, using the music notation software Finale. In high school, he joined the choir club and became more familiar with music. In the winter of his second year of high school, he decided to go to a music college, and later entered the Department of Composition at Kunitachi College of Music. After that, Sakabe studied under composer Toshihiko Sahashi while working as his assistant.
+
+Sakabe's musician career started in 2005, with him involved in writing songs for other artists.
+
+In 2007, he made his debut as a series composer with the opening theme song "I Say Yes" from the season 2 of the anime The Familiar of Zero.

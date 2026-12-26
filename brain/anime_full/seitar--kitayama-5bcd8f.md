@@ -1,0 +1,8 @@
+Seitarō Kitayama. Source: https://en.wikipedia.org/wiki/Seitarō_Kitayama
+Seitarō Kitayama was an early Japanese animation director whose work includes the first examples of commercial production of anime. Kitayama was referred to as one of the fathers of anime by Yoshirō Irie, a researcher at Japan's National Film Center.
+
+Kitayama's early career was in painting rather than film: apprenticed to the watercolorist Tōjirō Ōshita from 1911, he simultaneously helped edit the art magazine Mizue before relocating to Tokyo, where he founded the Western Art Guild of Japan and launched its journal Contemporary Western Art. As manager of the Fusain Art Group he went on to mentor emerging Western-style painters, among them Ryūsei Kishida and Sōhachi Kimura, supplying materials and organizing their exhibitions and catalogues.
+
+A move into film came in 1916, when Kitayama joined Nikkatsu's Mukōjima studio to work on illustrated intertitles; the studio's animation efforts began there too, producing Monkey and Crabs, one of Japan's earliest animated films, in May 1917. Its warm reception encouraged Nikkatsu to keep making animation, and Kitayama assembled a small production team—Sanae Yamamoto and Hiroshi Mineda handling the drawing, Kiichirō Kanai the cinematography—capable of turning out upward of ten films annually.
+
+He struck out on his own in 1921 with the independent Kitayama Film Productions, but the studio did not survive the 1923 Great Kantō earthquake. Kitayama relocated to Osaka afterward and spent the rest of his career as a newsreel cameraman for the Osaka Mainichi Shimbun, never returning to animation production.

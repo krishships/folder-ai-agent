@@ -1,0 +1,6 @@
+Here U Are. Source: https://en.wikipedia.org/wiki/Here_U_Are
+Here U Are is a Chinese boys' love manhua that was released as a webtoon and written and illustrated by D Jun. It was serialized via Dongman Entertainment Corp's Dongman Manhua platform from November 2017 to December 2020, with the individual chapters being collected and published into eight volumes. It is also published in Japan by Line Manga. The manhua has been published in English by Aloha Comics and Line Webtoon. An anime television series adaptation produced by Rouseact has been announced.
+
+Yang Yu, a sociable and self-assured university student, meets Huan Li, a tall, reserved, and taciturn freshman, while helping with the orientation of new students. After a negative first impression and a series of misunderstandings, the two begin to spend more time together and discover new facets of each other, gradually developing a romantic relationship.
+
+An anime television series adaptation was announced during Crunchyroll's panel at Anime Expo in July 2026. The series is produced by Rouseact and directed by Tomoe Makino, with Aiki Kawamura writing series scripts, Asami Hayakawa designing the characters, and Shinya Kiyozuka composing the music. Crunchyroll will stream the series.

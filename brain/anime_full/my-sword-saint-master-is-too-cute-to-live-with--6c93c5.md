@@ -1,0 +1,10 @@
+My Sword Saint Master Is Too Cute to Live With!. Source: https://en.wikipedia.org/wiki/My_Sword_Saint_Master_Is_Too_Cute_to_Live_With!
+My Sword Saint Master Is Too Cute to Live With! My Sword Saint Master Is Too Cute to Live With! is a Japanese manga series written by Kennoji and illustrated by R_ringo. It has been serialized online via Kadokawa's KadoComi website under Media Factory's Web Comic Apanta label since March 2024 and has been collected in two volumes. An anime television series adaptation produced by Wolfsbane and Lightbox is set to premiere in January 2027.
+
+Eugene Dawson is a swordsman-in-training who desires to become stronger. To that end, he lives with the female swordmaster Liza Parsandra, who is known as the "sword saint". However, while she may be skilled with a sword, she is clumsy in her private life, leading to various awkward situations.
+
+Written by Kennoji and illustrated by R_ringo, My Sword Saint Master Is Too Cute to Live With! My Sword Saint Master Is Too Cute to Live With! began serialization on Kadokawa's KadoComi website under Media Factory's Web Comic Apanta label on March 21, 2024. Its chapters have been collected into two volumes as of January 2026.
+
+During their panel at Anime Expo 2026, Seven Seas Entertainment announced that they had licensed the series for English publication under their Ghost Ship imprint.
+
+An anime television series adaptation was announced in the second volume of the manga released on January 23, 2026. The series will be produced under WWWave Corporation's Deregula anime label, animated by Wolfsbane and Lightbox and directed by Masayoshi Nishida, with series composition handled by Yōhei Kashii, characters designed by Ichirō Tanaka, and music composed by 12sound. Hitomi Ueda will narrate the series. It is set to premiere on January 4, 2027, on Tokyo MX and BS11, with the AnimeFesta service exclusively streaming the anime's complete Deregula uncensored version. The opening theme song is, performed by, and the ending theme song is, performed by Tomomi Jiena Sumi. Crunchyroll will stream the series.

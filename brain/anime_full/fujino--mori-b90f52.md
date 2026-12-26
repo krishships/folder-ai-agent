@@ -1,0 +1,6 @@
+Fujino Ōmori. Source: https://en.wikipedia.org/wiki/Fujino_Ōmori
+Fujino Ōmori is a Japanese novelist, popularly known for writing the Is It Wrong to Try to Pick Up Girls in a Dungeon? His age is unknown, but he mentioned in the afterword of the 14th volume of Is It Wrong to Try to Pick Up Girls in a Dungeon? Fujino Ōmori from 2018 that he was under 30 years old.
+
+In early 2013, Fujino Ōmori published his first novel in the Is It Wrong to Try to Pick Up Girls in a Dungeon? It was submitted with the title Familia Myth to the 4th GA Bunko Award, where it won and received an offer to have it published by Bunko. The series is on going with 21 volumes till the date. Several spin-off series have been made. Ōmori's light novel series have been adapted into manga, going up to 89 chapters in its adaptation of the first 5 books, and currently 13 chapters for its 7th book adaptation, skipping the 6th. It also got a television anime series, which began airing in 2015, and is currently in its 5th season which goes up to the 14th book. A mobile video game, Danmachi: Memoria Freese, was released in 2017.
+
+In December 2020, Ōmori launched a manga series, titled Wistoria: Wand and Sword, with illustrations by Toshi Aoi in Kodansha's Bessatsu Shōnen Magazine.

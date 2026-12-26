@@ -1,0 +1,2 @@
+Nihon Ad Systems. Source: https://en.wikipedia.org/wiki/Nihon_Ad_Systems
+Nihon Ad Systems Inc. Nihon Ad Systems is a Japanese anime production and character merchandising company, a wholly owned subsidiary of the advertising agency Asatsu-DK. The "Ad" in its title is an abbreviation for "Animation Development". Along with Sony Pictures Entertainment Japan, Sunrise, Toei Animation and TMS Entertainment, it is a co-founder and shareholder of the Japanese anime television network Animax. It has its headquarters in Toranomon Hills, Minato, Tokyo.

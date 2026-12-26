@@ -1,0 +1,4 @@
+Grand Blue Dreaming season 2. Source: https://en.wikipedia.org/wiki/Grand_Blue_Dreaming_season_2
+The second season of the Grand Blue Dreaming anime series was produced by Zero-G and Liber. It was aired from July 8 to September 23, 2025.
+
+In September 2024, a second season was announced, with Takamatsu returning as director and scriptwriter, and Liber joining Zero-G for animation production. The season aired from July 8 to September 23, 2025, on Tokyo MX and other networks. The opening theme song is Seishun Towa, performed by Shōnan no Kaze featuring Atarashii Gakko! Grand Blue Dreaming season 2 while the ending theme song is "Hadaka de Dotsukiai", performed by Seamo featuring May'n. Crunchyroll is streaming the second season. Tropics Entertainment licensed the series in Southeast Asia for streaming on Tropics Anime Asia YouTube channel.

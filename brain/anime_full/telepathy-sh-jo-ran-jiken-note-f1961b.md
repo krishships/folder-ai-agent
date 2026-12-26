@@ -1,0 +1,6 @@
+Telepathy Shōjo Ran Jiken Note. Source: https://en.wikipedia.org/wiki/Telepathy_Shōjo_Ran_Jiken_Note
+Telepathy Shōjo Ran Jiken Note is a Japanese novel series by Atsuko Asano. A manga adaptation by Toshitsugu Iida was serialized in the manga magazine Monthly Shōnen Sirius. A twenty-six-episode anime adaptation aired in Japan between June 21 and December 20, 2008. It was produced by TMS Entertainment and was broadcast by NHK.
+
+A bright and energetic young girl, Ran is introduced to her supernatural powers right along with her first year in junior high school. While she is troubled by her powers seeming to instigate ill fortune upon people in contact with her and illuminating their ill intentions in some cases, Ran soon learns to accommodate her supernatural abilities and accept herself as is with the support of her family and peers. Accompanied by Rui, Ran finds herself constantly embroiled in mysterious circumstances and events whose resolution requires that she learn to collaborate with Midori.
+
+Telepathy Shōjo Ran is the 2008 anime adaptation of the novel series Telepathy Shōjo Ran Jiken Note. The anime aired on Saturdays between June 21 and December 20, 2008, except for a break on August 9, containing twenty-six episodes. The anime features an opening theme song "Aoi Kakera" by Chara, and an ending theme song "Polaris no Namida" by Onsoku line.

@@ -1,0 +1,6 @@
+Library Wars: The Last Mission. Source: https://en.wikipedia.org/wiki/Library_Wars:_The_Last_Mission
+Library Wars: The Last Mission is a 2015 Japanese romance action comedy film directed by Shinsuke Sato. The film is a sequel of Library Wars, with both films based on the light novel series Library War written by Hiro Arikawa and illustrated by Sukumo Adabana. The film was released on October 10, 2015.
+
+It is a time in which the expression of thought is censored, and the media is tightly controlled. Bearing up under a harsh regimen of instruction under the terrifying Atsushi Dojo, Iku Kasahara is now a full-fledged member of the Library Defense ‘Task Force’, and divides her time between hard physical training and regular library work. Dojo and the rest of the Task Force are ordered to guard a public exhibition featuring ‘The Handbook of Library Law’, a book widely seen as the symbol of freedom, of which there is only one existing copy. The assignment seems easy enough, but this is in fact a trap designed to wipe out and thus disband the Task Force and restore a twisted society to the correct moral path.
+
+Library Wars: The Last Mission grossed US$16.8 million in Japan. The film was number-one on its opening weekend at the Japanese box office, with. It was also number-one on the second weekend, with.

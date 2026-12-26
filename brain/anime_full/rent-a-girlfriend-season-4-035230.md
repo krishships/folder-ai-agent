@@ -1,0 +1,4 @@
+Rent-A-Girlfriend season 4. Source: https://en.wikipedia.org/wiki/Rent-A-Girlfriend_season_4
+Rent-A-Girlfriend is a Japanese anime television series based on the manga series of the same name by Reiji Miyajima. In July 2024, a fourth season was announced. The main staff and cast from the previous seasons once again reprised their roles, with returning as director after being absent from the previous season. Originally scheduled to be released in two split cours, the fourth season ended up being released as a single cours, airing from July 5 to September 20, 2025, on the Animeism programming block on MBS, TBS and CBC Television, as well as additional airings days later on RKB, HBC, BS-TBS and AT-X. The season adapts manga content from the 20th volume through the beginning of the 25th volume.
+
+The opening theme song is "Umitsuki", performed by ClariS, while the ending theme song is, performed by.

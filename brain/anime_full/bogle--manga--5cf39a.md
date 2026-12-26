@@ -1,0 +1,8 @@
+Bogle (manga). Source: https://en.wikipedia.org/wiki/Bogle_(manga)
+Bogle is a manga series written by Yuko Ichiju and illustrated by Shino Taira. The individual chapters were originally serialized in Akita Shoten's Princess magazine between February 6, 2002, and April 5, 2003. It was later published in three volumes from August 22, 2002, to July 10, 2003. At the New York Anime Festival, Go! Comi announced the manga series was licensed for an English language release in North America. It was adapted into two drama CDs by King Records; the first was released on February 26, 2003, while the second was published on October 22, 2003.
+
+There's nothing harder than starting fresh at a new high school...unless it's having to hide your secret identity as a cat-burglar! Asuka is just your average, ordinary girl, except for her midnight vigilante habit of stealing from evil-doers! To her surprise, she finds she's not the only thief in school...but can this lone wolf learn to play well with others?
+
+Asuka is getting to know her new teammates, and the jobs they've pulled together have all gone well...until they drop a priceless statue into the hands of an innocent bystander! Classmate Hirose has a major crush on Asuka, so it's probably a good thing he doesn't know she's the one who just got him kidnapped!
+
+Asuka's past catches up to her when her former mentor is framed. Asuka will do anything to prove his innocence... Bogle (manga) well, at least in this situation! Meanwhile, threats from the ruthless, unstoppable head of a powerful corporation endanger something very precious left to Asuka by her parents – which turns out to be much more important than she could ever have imagined!

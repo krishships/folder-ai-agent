@@ -1,0 +1,6 @@
+Tora-Con. Source: https://en.wikipedia.org/wiki/Tora-Con
+Tora-Con is an annual two-day anime convention held during March or April at the Rochester Institute of Technology in Rochester, New York. The convention's name comes from the Japanese word "tora", meaning tiger, referencing the RIT mascot. The convention is organized by the Rochester Institute of Technology Anime Club. The event is family friendly.
+
+The convention typically offers an animated music video contest, anime showings, artists alley, concerts, cosplay contests, a cosplay chess tournament, cosplay dating games, dances, gaming tournaments, iron cosplay, performances, and other panels. Proceeds from the convention also benefit local groups such as the Greece Residents Assisting Stray Pets, and other functions on campus.
+
+Tora-Con was founded to raise money for the anime club. They hit an attendance capacity of 2,500 in 2010 and had to close registration. The convention celebrated its 10th anniversary in 2014. In 2014, the event expanded to additional parts of campus and capped attendance at 3,000 people. Tora-Con 2020 was cancelled due to the COVID-19 pandemic. Tora-Con held a virtual convention in 2021 due to the COVID-19 pandemic. Due to the reduction of storage space on the RIT campus, questions about the future of the convention were raised in 2025.

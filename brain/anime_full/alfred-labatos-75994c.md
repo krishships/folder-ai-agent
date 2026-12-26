@@ -1,0 +1,2 @@
+Alfred Labatos. Source: https://en.wikipedia.org/wiki/Alfred_Labatos
+Alfred Alain Corpuz Labatos is a Filipino actor working for ABS-CBN. He was first discovered in Eat Bulaga! Alfred Labatos when he joined the segment That's My Boy on 1998 before becoming a child actor. Labatos was a former cast member of now-defunct, long-running comedy gag show Goin' Bulilit. He voiced several characters in Japanese anime series acquired by ABS-CBN, most of them previously aired on the now-defunct cable channel Hero TV.

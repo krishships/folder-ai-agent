@@ -1,0 +1,4 @@
+Haikyu!! season 3. Source: https://en.wikipedia.org/wiki/Haikyu!!_season_3
+The third season of Haikyu!! Haikyu!! season 3 anime television series, titled Haikyū!! Karasuno High School vs Shiratorizawa Academy, is produced by Production I.G. Haikyu!! season 3 and directed by Susumu Mitsunaka, with Taku Kishimoto handling series composition, Takahiro Kishida providing character designs, and Yuki Hayashi and Asami Tachibana composed the music. It adapted the second half of the "Spring High Preliminary" story arc, with the exception of chapters 191–206 from the original manga series of the same name written by Haruichi Furudate. The season aired from October 8 to December 10, 2016. Sentai Filmworks has also licensed the third season.
+
+The opening theme song is "Hikariare" by Burnout Syndromes, while the ending theme song is "Mashi Mashi" by Nico Touches the Walls.

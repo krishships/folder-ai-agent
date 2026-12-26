@@ -1,5 +1,5 @@
 Inukami!. Source: https://en.wikipedia.org/wiki/Inukami%21
-Dog Gods! is a Japanese light novel series written by Mamizu Arisawa, with illustrations by Kanna Wakatsuki. The series originally started serialization in volume seventeen of ASCII Media Works' now-defunct light novel magazine Dengeki hp on April 18, 2002. Four more chapters were published until the first bound novel of the series was released, though more chapters were later serialized in the magazine.
+Inukami! is a Japanese light novel series written by Mamizu Arisawa, with illustrations by Kanna Wakatsuki. The series originally started serialization in volume seventeen of ASCII Media Works' now-defunct light novel magazine Dengeki hp on April 18, 2002. Four more chapters were published until the first bound novel of the series was released, though more chapters were later serialized in the magazine.
 
 Topics of Inukami!: novel, series, released, inukami, between, dog, japanese, light.
 

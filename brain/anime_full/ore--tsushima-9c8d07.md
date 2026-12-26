@@ -1,0 +1,6 @@
+Ore, Tsushima. Source: https://en.wikipedia.org/wiki/Ore,_Tsushima
+Ore, Tsushima is a Japanese manga series by Opūnokyōdai. It has been serialized online via the manga's Twitter account since July 2017 and has been collected in four volumes by Shogakukan. An anime television series adaptation by Fanworks and Space Neko Company aired from July 3 to September 18, 2021, on the Super Animeism block. An original net animation anime series produced by AQUA ARIS was also released from July 5, 2021.
+
+An anime television series adaptation was announced by Shogakukan on February 22, 2021. The series is co-animated by Fanworks and Space Neko Company, with Jun Aoki directing the series. It aired from July 3 to September 18, 2021, on the Super Animeism block on MBS, TBS, and BS-TBS, and subsequently released on the Asmik Ace YouTube channel worldwide. Muse Communication has licensed the series in Southeast Asia and South Asia.
+
+An original net animation was released from July 5, 2021, to March 2, 2022, on the Asmik Ace YouTube channel worldwide. This series is animated by AQUA ARIS, with Yoshitomo is directing the series. Muse Communication has also licensed the ONA series in Southeast Asia and South Asia for streaming on their YouTube channel.

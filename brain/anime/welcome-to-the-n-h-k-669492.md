@@ -1,5 +1,5 @@
 Welcome to the N.H.K.. Source: https://en.wikipedia.org/wiki/Welcome_to_the_N.H.K.
-Welcome to the N.H.K. Welcome to the N.H.K. ni Yōkoso! is a Japanese novel written by Tatsuhiko Takimoto. It was published by Kadokawa Shoten in Japan in January 2002, and in English by Tokyopop in October 2007. In Japan, NHK refers to the Japan Broadcasting Corporation, Japan's national public broadcaster, but within the series the main character believes it stands for Nihon Hikikomori Kyōkai, which is a reference to the protagonist's claim of a subversive conspiracy led by NHK to create hikikomori.
+Welcome to the N.H.K. Welcome to the N.H.K. is a Japanese novel written by Tatsuhiko Takimoto. It was published by Kadokawa Shoten in Japan in January 2002, and in English by Tokyopop in October 2007. In Japan, NHK refers to the Japan Broadcasting Corporation, Japan's national public broadcaster, but within the series the main character believes it stands for Nihon Hikikomori Kyōkai, which is a reference to the protagonist's claim of a subversive conspiracy led by NHK to create hikikomori.
 
 Topics of Welcome to the N.H.K.: japan, hikikomori, manga, series, novel, english, 2007, released.
 

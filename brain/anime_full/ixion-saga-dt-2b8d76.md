@@ -1,0 +1,4 @@
+Ixion Saga DT. Source: https://en.wikipedia.org/wiki/Ixion_Saga_DT
+Ixion Saga Dimensional Transfer is a Japanese anime television series based on the online game Ixion Saga by Capcom. It began airing on October 6, 2012, and ended on March 30, 2013. It also was adapted into two manga series and a light novel series.
+
+One day as Kon Hokaze is playing an MMORPG, he receives a request from a female character in the game. He thinks that he has lucked out and found a girlfriend online, but suddenly he finds himself transported into the world of Mira where he accidentally saves a young princess, Ecarlate, by landing on her attacker with his swivel chair. With no idea how he got there nor how to get back to his own world, Kon tags along with the princess as part of her honor guard while a militant faction of the princess's own country seeks to capture her before she can complete her arranged marriage.

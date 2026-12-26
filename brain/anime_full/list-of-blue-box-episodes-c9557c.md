@@ -1,0 +1,6 @@
+List of Blue Box episodes. Source: https://en.wikipedia.org/wiki/List_of_Blue_Box_episodes
+Blue Box is an anime television series based on Kouji Miura's manga series of the same name. An anime series adaptation, planned and produced by TMS Entertainment, with animation production by Telecom Animation Film, was announced in November 2023. It is directed by Yūichirō Yano, with serving as series composer and screenplay writer, and acting as chief animation director and character designer. The series aired for two consecutive cours from October 3, 2024, to March 27, 2025, on TBS and its affiliates. Netflix licensed the series and is streaming it worldwide.
+
+For the first cours, the opening theme song is "Same Blue" performed by Official Hige Dandism, and the ending theme song is "Teenage Blue" performed by Eve; for the second cours, the opening theme song is "Saraba" performed by, and the ending theme song is "Contrast" performed by Tomoo.
+
+A second season was announced immediately following the airing of the finale episode of the first season, with Daisuke Sakō taking over as director and animated by Electric Circus. It premiered on TBS on October 4, 2026. The opening theme is "Anata no Hana no Iro" by Aiko, and the ending theme is "Blue In" by.

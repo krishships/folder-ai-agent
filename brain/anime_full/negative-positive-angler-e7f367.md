@@ -1,0 +1,4 @@
+Negative Positive Angler. Source: https://en.wikipedia.org/wiki/Negative_Positive_Angler
+Negative Positive Angler is an original Japanese anime television series produced by NUT. It is directed by Yutaka Uemura, written by Tomohiro Suzuki, and features character designs by Hiromi Taniguchi, and music composed by Tomoki Kikuya. The series aired from October 3 to December 19, 2024, on AT-X and other networks. The opening theme song is "Ito", performed by Van de Shop, while the ending theme song is "Shōnin Yokkyū", performed by 96Neko. Crunchyroll streamed the series.
+
+The series follows Tsunehiro Sasaki, a university student who was recently diagnosed with a terminal illness and is given two years to live. After accidentally falling into the sea, he forms a friendship with his rescuer Hana Ayukawa, whom together with her friend Takaaki Tsutsujimori, develops an interest in fishing.

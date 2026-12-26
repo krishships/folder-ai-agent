@@ -1,0 +1,4 @@
+Ryūsei Nakao. Source: https://en.wikipedia.org/wiki/Ryūsei_Nakao
+Tomoharu Takeo, known by his stage name Ryūsei Nakao, is a Japanese actor, voice actor and singer from Tokyo attached to 81 Produce. He worked under the name of Tomoharu Minamiya and is married with two children, a son and daughter.
+
+His distinctive voice lands him in the roles of characters with high-pitched voices and sadistic personalities. As a voice actor, he is best known for the roles of Baikinman in Let's Go! Anpanman, Frieza, Tambourine, Cooler, Chilled, and Frost in Dragon Ball, Ishami Nishimura in Touch, Porori in Niko Niko Pun, Resshi in Do-Re-Mi-Fa Donuts, Echikettojii-san in Hotch Potch Station, Sniff in Moomin, the titular character in Topo Gigio, Mayuri Kurotsuchi in Bleach, Caesar Clown and Dr. Indigo in One Piece, and Takashi Shirogane in Beast King GoLion.

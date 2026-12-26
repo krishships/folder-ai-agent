@@ -1,0 +1,10 @@
+Shino & Ren. Source: https://en.wikipedia.org/wiki/Shino_&_Ren
+Shino & Ren is a Japanese yuri manga series written and illustrated by Minori Chigusa. It began serialization on Chigusa's social media in November 2021, and has been compiled into six volumes by Media Factory as of August 2026. A light novel adaptation written by Tsuzuro Hibi and illustrated by Chigusa is published by Fujimi Shobo under their Fujimi Fantasia Bunko imprint, with two volumes released as of October 2025.
+
+Shino Saotome and Ren Shirayuki are two schoolmates in a same-sex relationship. Shino is a beautiful student with an introverted personality, while Ren has a more tomboyish and fashionable look. Despite their contrasts, the two love each other very much, wanting the other to be happy.
+
+The series is written and illustrated by Minori Chigusa, who posted its chapters and artwork on her Twitter account beginning on November 1, 2021. It was later picked up for publication by Media Factory under its MF Comics label, which has compiled the chapters and art into volumes. The series' chapters are also released on Kadokawa's KadoComi web service. The first volume was released on August 23, 2023; six volumes have been released as of August 21, 2026. The series is licensed in English by Yen Press, which released the first volume physically on May 26, 2026; it is also published digitally on Kadokawa's BookWalker website from February 13, 2026.
+
+A light novel adaptation titled Shino & Ren: Future written by Tsuzuro Hibi and illustrated by Chigusa is published by Fujimi Shobo under their Fujimi Fantasia Bunko imprint. It is a sequel to the original manga, following Shino and Ren's lives as adults. The first volume was released on February 20, 2025, and the second volume was released on October 18, 2025. The light novel is also licensed in English by Yen Press, which will release the first volume physically in December 2026.
+
+It was reported on the light novel adaptation's official website that the series had over 120,000 copies in circulation.

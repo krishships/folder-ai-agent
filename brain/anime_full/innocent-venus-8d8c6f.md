@@ -1,0 +1,10 @@
+Innocent Venus. Source: https://en.wikipedia.org/wiki/Innocent_Venus
+Innocent Venus is a Japanese anime television series which began broadcasting on the Wowow network in Japan on July 26, 2006, at midnight. The series makes use of some 3D cel-shaded animation, which achieves a more "hand drawn" look than traditional 3D animation. At Anime Boston 2007, ADV Films announced they licensed for the show. On July 11, 2008, ADV announced that it was discontinuing printing of the DVDs.
+
+In the near future, after the world population and economy is devastated by a series of simultaneous hypercanes, many different factions and fledgling nations appear. In Japan, an elite class called Logos appears, controlling special zones in the country which have most of the wealth and resources. These special zones were created with the help of Power Assist Technology, which allowed Japan to recover from the consequences of the worldwide disaster, albeit to a strictly limited degree. The Logos exercise control over the Revenus, a lower class who mostly live in devastated and often poverty stricken zones and areas known as Levinas and who struggle from day to day to stay alive. The Revenus are generally restricted from entering the special zones, causing tension which creates a resistance movement which fights back against the Logos.
+
+With the tagline "A Near Future Late-Shogunate Action Animation", the story draws analogies with 19th-century Japan at the end of the Tokugawa Shogunate period, just before the Boshin War.
+
+The story proper is mainly set in 2035 AD. Jō and Jin defect from Phantom, an elite Japanese military special operations group which is used to help control the Revenus. When they escape, they take a young girl named Sana with them. The series follows them as they work to avoid being caught by Phantom and the regular military forces of the Logos. However, there are more to things than meet the eye.
+
+The opening theme is "Noble Roar" by Yōsei Teikoku while the ending theme is "Brand New Reason" by Fleet.

@@ -1,0 +1,8 @@
+Sangatsu no Phantasia. Source: https://en.wikipedia.org/wiki/Sangatsu_no_Phantasia
+In 2016, the unit made its major debut with the release of the single "Hajimari no Sokudo", the title track of which was used as the ending theme to the anime television series Kiznaiver. Their second single "Gunjō Sekai" was released in December of the same year. Their third single "Fairy Tail" was released in February 2017; the title track was used as the ending theme to the anime television series Interviews with Monster Girls. Their first album Ano Toki no Uta ga Kikoeru was released on March 8, 2017.
+
+The unit's fourth single, "Rubicon", was released on August 30, 2017; the title track was used as an ending theme to the anime television series Re: Creators. Their fifth single, "Kaze no Koe o Kikinagara/Collage" was released on March 7, 2018; "Kaze no Koe o Kikinagara" was used as the ending theme to the anime television series Slow Start. Their sixth single "Pink Lemonade" was released on November 21, 2018; the title track was used as the opening theme to the anime television series As Miss Beelzebub Likes. Their second album, Girl's Blue, Happy Sad was released on November 21, 2018.
+
+The unit released its third album Blue Pop wa Nari Yamanai on September 30, 2020. They released their seventh single "101/Yakō" on July 21, 2021; "101" was used as the opening theme to the anime television series The Honor Student at Magic High School.
+
+In addition to producing music, the unit also writes novels. Some of their songs, such as "Hoshi no Namida", have received novelizations. In 2018, vocalist Mia began writing novels; since then, some of the unit's songs have been based on her novels.

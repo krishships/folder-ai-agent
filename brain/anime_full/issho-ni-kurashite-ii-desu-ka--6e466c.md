@@ -1,0 +1,6 @@
+Issho ni Kurashite Ii desu ka?. Source: https://en.wikipedia.org/wiki/Issho_ni_Kurashite_Ii_desu_ka?
+Issho ni Kurashite Ii desu ka? Issho ni Kurashite Ii desu ka? is a Japanese manga series written and illustrated by Kei Sasuga. It was originally serialized in Shueisha's Grand Jump Mucha magazine from February to October 2023, before transferring to Grand Jump magazine in November of that year. Nine volumes have been published as of August 2026.
+
+The series follows Hiromi Sonoda, a 27-year old who was recently fired from his job then dumped by his girlfriend and kicked out of their shared apartment. Having no place to live, he checks out Cloris Condo, a share house that interested him owing to its low rent. However, he learns that the share house is intended for women, with his application being accepted as he was mistaken for being a woman due to his feminine name. Despite the circumstances, he decides to stay at the share house, wanting to experience the feeling of being loved by a family.
+
+Issho ni Kurashite Ii desu ka? is written and illustrated by Kei Sasuga. It initially began serialization in Shueisha's Grand Jump Mucha magazine, where it ran from February to October 2023. The series transferred to Shueisha's Grand Jump magazine in November of that year. The series has been compiled into nine volumes as of August 2026.

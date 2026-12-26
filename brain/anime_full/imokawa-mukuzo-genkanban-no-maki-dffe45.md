@@ -1,0 +1,4 @@
+Imokawa Mukuzo Genkanban no Maki. Source: https://en.wikipedia.org/wiki/Imokawa_Mukuzo_Genkanban_no_Maki
+The Story of the Concierge Mukuzo Imokawa was once considered to be the first professional Japanese animated film ever made. It was made by Ōten Shimokawa in 1917 to be shown in a cinema, in this case, in the Asakusa Kinema Kurabu, a theater in Tokyo managed directly by the film company Tenkatsu. It was preceded by Shimokawa's early work, 凸坊新画帳・名案の失敗 and 凸坊新畫帖 芋助猪狩の巻 from January 1917.
+
+In 1916, Tenkatsu, or Tennenshoku Katsudō Shashin Kabushiki Gaisha, began experimenting with animation with the manga artist Hekoten/Oten Shimokawa. Shimokawa produced the animation by drawing with a chalk on a blackboard, redrawing as necessary to create the animation effect. Mukuzo Imokawa was a manga character that Shimokawa used in his manga.

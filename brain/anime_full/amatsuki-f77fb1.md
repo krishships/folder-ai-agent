@@ -1,0 +1,8 @@
+Amatsuki. Source: https://en.wikipedia.org/wiki/Amatsuki
+Amatsuki is a manga series by Shinobu Takayama, serialized in Monthly Comic Zero Sum. A 13 episode anime adaptation produced by Studio Deen premiered on April 4, 2008.
+
+Tokidoki is a Japanese high school student who, when he fails his history class, is sent to a high-tech history museum that virtually recreates the Edo period to do make-up work. However, what was supposed to be a simple school project becomes more complicated when he is attacked by two supernatural beings known as "the nue" and "the yakou" and loses the vision in his left eye. After he is saved from the nue by a girl named Kuchiha, he realizes that he is no longer wearing the simulation goggles, and is trapped in the virtual Edo. Meanwhile, in the real world, Sensai Corporation, the virtual reality company who made the virtual museum Tokidoki is trapped in, is seen throughout the story.
+
+An anime television series is directed by Kazuhiro Furuhashi and produced by Studio Deen. 13 episodes were produced.
+
+Writing in the third edition of The Anime Encyclopedia, Jonathan Clements and Helen McCarthy praised Amatsuki for its attractive visual design and competent screenplay, which drew on both Japanese legends and earlier anime. They compared the motif of a girl harboring a dog deity to elements of Inuyasha, The Hakkenden and Naruto, while the premise of school friends trapped in an unfamiliar world reminded them of El-Hazard and 11eyes. They noted that the series ended after thirteen episodes with its storyline unresolved, leaving room for a second season that had not materialized.

@@ -1,5 +1,5 @@
 Stop!! Hibari-kun!. Source: https://en.wikipedia.org/wiki/Stop%21%21_Hibari-kun%21
-Hibari-kun! is a Japanese manga series written and illustrated by Hisashi Eguchi. It was serialized in Shueisha's shōnen manga magazine Weekly Shōnen Jump from October 1981 to November 1983, and the chapters were published in four tankōbon volumes. The series has been praised for its overall light and pop literary style, and the delicate touch in how Hibari is drawn has been described as so attractive that it makes the reader forget that it is a gag manga.
+Stop!! Hibari-kun! is a Japanese manga series written and illustrated by Hisashi Eguchi. It was serialized in Shueisha's shōnen manga magazine Weekly Shōnen Jump from October 1981 to November 1983, and the chapters were published in four tankōbon volumes. The series has been praised for its overall light and pop literary style, and the delicate touch in how Hibari is drawn has been described as so attractive that it makes the reader forget that it is a gag manga.
 
 Topics of Stop!! Hibari-kun!: series, hibari, manga, chapters, nen, weekly, published, described.
 

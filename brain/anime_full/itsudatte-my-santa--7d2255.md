@@ -1,0 +1,10 @@
+Itsudatte My Santa!. Source: https://en.wikipedia.org/wiki/Itsudatte_My_Santa!
+Itsudatte My Santa! is a Japanese manga written and illustrated by Ken Akamatsu. It ran in Weekly Shōnen Magazine in 1997, before Akamatsu's Love Hina. A two-episode anime OVA adaptation was released in Japan on December 8, 2005. The OVA was licensed for North America by Funimation. Funimation's 2007 DVD release was recalled over a content-rating misprint, and the OVA received mixed reviews.
+
+In the story, a girl called Mai appears before a boy who happens to dislike Christmas. As it turns out he was born on December 24 and thus was named Santa, causing him to hate the holiday. Moreover, as a child, he never had any festive occasions, such as birthday parties. With the power of Christmas, Mai is given the mission to improve his luck and change his views for the better.
+
+Itsudatte My Santa! ran in Weekly Shōnen Magazine in 1997 and was collected in a single volume by Kodansha. It was later published in German by Egmont Manga & Anime and in French by Pika.
+
+The OVA, directed by Noriyoshi Nakamura at the studio TNK, was released in Japan on December 8, 2005. Funimation released it in the United States on December 11, 2007, but recalled the DVD after a printing error labeled it TV-PG instead of the intended TV-MA rating.
+
+Reviews of the OVA were mixed. Writing for Anime News Network, Theron Martin gave the Funimation DVD an overall C− for the English dub and C for the Japanese version, judging it too flawed "to be worth watching it even as part of the Christmas spirit"; he praised Aya Hirano's voice acting and songs but criticized the forced sentiment, the verbose dialogue, the frenetic pacing, and a weak musical score, and considered it inferior to the Christmas-themed bonus episode of Ai Yori Aoshi. John Sinnott of DVD Talk was more favorable, calling the two episodes "fun, light shows that are very enjoyable to watch" with "so much humor and wacky action that it's well worth picking up", and rated the disc Recommended. Davidson of IGN rated the DVD 7 out of 10.

@@ -1,0 +1,12 @@
+A Nobody's Way Up to an Exploration Hero. Source: https://en.wikipedia.org/wiki/A_Nobody's_Way_Up_to_an_Exploration_Hero
+A Nobody's Way Up to an Exploration Hero is a Japanese light novel series written by Kaitō and illustrated by Almic. It began serialization online in April 2019 on the user-generated novel publishing website Shōsetsuka ni Narō. It was later acquired by Hobby Japan, who have published thirteen volumes since July 2021 under their HJ Bunko imprint. A manga adaptation with art by Terio Teri has been serialized in Akita Shoten's seinen manga web magazine Dokodemo Young Champion since August 2021 and has been collected in six volumes. An anime television series adaptation produced by Gekkou aired from July to September 2024.
+
+In an alternate version of the modern world featuring fantasy dungeons and other role-playing video game mechanics, Kaito Takagi is a high school student who hunts weak slime monsters on the first floor of a dungeon as a part-time job. One day, he defeats a golden slime that drops an extremely rare Servant Card, allowing him to summon Sylphy, a Valkyrie with powerful magic.
+
+Written by Kaitō, A Nobody's Way Up to an Exploration Hero began serialization on the user-generated novel publishing website Shōsetsuka ni Narō on April 9, 2019. It was later acquired by Hobby Japan which began releasing it in July 2021 under its HJ Bunko imprint with illustrations by Almic. Fourteen volumes have been released as of September 1, 2026.
+
+A manga adaptation illustrated by Terio Teri began serialization in Akita Shoten's seinen manga web magazine Dokodemo Young Champion on August 24, 2021. Its chapters have been collected into six volumes as of March 2026.
+
+In November 2026, Titan Manga announced that it had licensed the manga for English publication, with the first volume set to release in June 2027.
+
+An anime television series adaptation was announced in December 2023. It is produced by Gekkou and directed by Tomoki Kobayashi, with Kazuyuki Fudeyasu handling series composition, Shoko Yasuda designing the characters, and Keiji Inai composing the music. The series aired from July 6 to September 21, 2024, on Tokyo MX and other networks. The opening theme song is "Up Start" performed by Amatsuki, while the ending theme song is "Strobe Fantasy" performed by May'n. Crunchyroll streamed the series. Muse Communication licensed the series in Southeast Asia.

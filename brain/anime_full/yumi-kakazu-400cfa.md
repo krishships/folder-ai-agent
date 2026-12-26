@@ -1,0 +1,26 @@
+Yumi Kakazu. Source: https://en.wikipedia.org/wiki/Yumi_Kakazu
+Yumi Kakazu is a Japanese voice actress affiliated with Aoni Production.
+
+Born in Iruma, Saitama Prefecture, Japan on June 18, 1973, she hadn't always dreamed of becoming a voice actress since childhood. Unable to decide on a specific career path, she attended a domestic science junior college. At the time, she had only a vague idea about her future, thinking it might be nice to work in the apparel industry, perhaps with children's clothing.
+
+Initially, she wanted to become an actress, and while attending junior college, she worked part-time jobs—including customer service, event announcer, and telemarketing—during which she discovered the joy of self-expression. She had asked herself what she really wanted to do, and turned down a job offer in the service industry and decided to pursue her dream of becoming an actress, so began attending acting rehearsals and workshops.
+
+Around that time, she met someone who introduced her to people at an agency, and she ended up signing with them. Driven by a passion to work in TV dramas and films, she sought out and applied for opportunities through audition magazines, which she gained valuable experience from as a background extra actor.
+
+While she was taking various auditions, she happened to meet someone who was well-versed in the anime industry. One of the auditions this person brought her to was for a voice-acting role, which gave her the opportunity to audition as a voice actress, and in April 1996, she made her voice-acting debut as Sala Tyrell in After War Gundam X.
+
+In 1997, she served as a reporter on local travel programs and other shows. Since regular anime recording sessions are typically held once a week, which makes it difficult to balance with on-location filming, she decided to focus on work as a reporter and stepped away from anime for a year.
+
+In 1998, she told to keep working as a reporter, but around that time, she was also auditioning for anime roles and had been cast in a few. Realizing she found the appeal of acting and thought, "If I work hard, maybe I can do this for a long time", she agonized over the decision before ultimately deciding to choose the path of voice acting. Her family's support was a major factor in her decision. She spoke with her mother, an avid radio listener, who pushed her forward telling her, "It's wonderful to express yourself through your voice."
+
+As of April 2005, she has been the voice of the female protagonist Shizuka Minamoto in the Doraemon franchise, replacing Michiko Nomura, starting with the third Doraemon television anime series. The offer to audition was sent over to her talent agency at the time and she initially auditioned for the roles of Doraemon, Suneo, and Gian, but her performances came out so funny that it caused everyone to laugh. She then tried to audition for Nobita as well, but in the end it was decided on Shizuka as the only choice for her and sent over her audio tape. At that time, she felt like she was just taking an exam for the experience and was just happy and excited to be involved with Doraemon. Because the series was so massive, she never imagined she would end up being chosen. During the final audition, she was the only one asked about her age by the judges during the Q&A session. Since age had never been brought up in voice auditions before, she found it strange and instinctively shot back, "Does my age affect the evaluation? "That confident side of me fit Shizuka's image," she said, adding that she has "nothing but gratitude" for the judge who asked about her age. "He later told me that my attitude during the final interview was one of the reasons he chose me, saying, 'Shizuka has a bit of a strong-willed side, and that's exactly what I liked about her.'" When she was chosen, she felt anxious, wondering, "Will my voice be okay?" because she could not produce the exact same voice as the Shizuka she had heard up until then.
+
+She was affiliated with until August 2009. After working as a freelancer, she joined on October 1, 2011, and has been affiliated with Aoni Production as of April 1, 2022.
+
+She got married on June 1, 2004. Her husband was a non-celebrity, with no personal details having been made public.
+
+Her first son was born in late August 2005. Before his birth, she herself was already aware of her maternity leave around the spring of that year. However, she was busy as a series of new jobs were lined up during the spring programming reshuffle, delaying her announcement.
+
+Because she wanted to "raise her children in nature," she began living in Saitama after marriage, but as mentioned earlier, once she was cast in a long-running TV show, she began commuting to Tokyo more frequently. Because her husband was also working in Tokyo, balancing childcare, work, and commuting became a challenge, so consequently, they chose to settle down in Tokyo.
+
+Her second son was born in 2008. However, shortly after the first birthday of her second son, her husband suddenly died from a cerebral hemorrhage at the age of 42. Devastated and shocked by the event, she chose to not make it public for four years until finally revealing it on her Twitter in June 2013. Her second son was too young to understand what was happening at the time, so has almost no memory of his father.

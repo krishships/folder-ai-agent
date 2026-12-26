@@ -1,0 +1,16 @@
+Sailor Moon Sailor Stars. Source: https://en.wikipedia.org/wiki/Sailor_Moon_Sailor_Stars
+The fifth and final season of the Sailor Moon anime series, Sailor Moon Sailor Stars, was produced by Toei Animation and directed by Takuya Igarashi. It premiered on TV Asahi on March 9, 1996, and ended on February 8, 1997, lasting 34 episodes. Toei later released the season on DVD in six compilations of five episodes between September 26 and November 21, 2005.
+
+Sailor Stars consists of two story arcs. The first six episodes are an original arc in which the Sailor Guardians encounter Queen Nehelenia once again. The remaining episodes adapt the "Stars" arc of the Sailor Moon manga series by Naoko Takeuchi, in which the Sailor Guardians meet up with the Sailor Starlights, led by Princess Kakyuu. They discover that Sailor Galaxia, leader of the Shadow Galactica organization and a corrupted Sailor Guardian, plans to increase her powers and rule the Milky Way.
+
+Sailor Stars was excluded from the initial English-language broadcast of Sailor Moon in the 1990s and early 2000s. In May 2014, Viz Media announced they had licensed the entire Sailor Moon series, including Sailor Stars, for an updated English release produced by Studiopolis. The first episode of Sailor Stars streamed on Hulu in the United States on December 14, 2015, followed by a streaming release of the entire series on Tubi TV in Canada on July 15, 2016. The first 17 episodes of Sailor Stars were released on Blu-ray and DVD in a bilingual format on June 18, 2019. The following 17 episodes were released on November 12, 2019.
+
+Three pieces of theme music were used: one opening theme and two ending themes. The opening theme, "Sailor Star Song", is performed by Kae Hanazawa, while the ending theme for the first 33 episodes, "Kaze mo Sora mo Kitto...", is performed by Alisa Mizuki. The series finale uses the long-time opening theme of the anime, "Moonlight Densetsu", as its ending theme.
+
+From the beginning of its production, it was known that Sailor Stars would be the show's final season. A writer for Animedia magazine reported in April 1996 that the season's first six episodes, which focus on Queen Nehelenia's return, act as a prologue; the story proper begins with the seventh episode, which was broadcast in May. In a retrospective of the series, an Animage writer highlighted that Sailor Stars follows a two-part structure that is similar to Sailor Moon R, the show's second season. Episode 167 through 172 make up the anime-original storyline "Resurrection of Nehelenia Arc", while the remainder of the season contains the "Sailor Galaxia Arc" based on the manga.
+
+Sailor Stars premiered on March 9, 1996, on TV Asahi, with new episodes airing every Saturday at 7:00 pm.
+
+Animage magazine praised the "Resurrection of Nehelenia Arc" for the return of the Outer Guardians and pairing up Mercury with Uranus, Mars with Neptune, and Venus with Pluto, which was viewed as unique; however, the writer lamented the arc's short length.
+
+Manga creator Naoko Takeuchi was displeased with the depiction of Sailor Starlights. In the manga, the characters are women, while the anime depicts them a female in their Sailor form and male in their civilian form.

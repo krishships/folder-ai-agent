@@ -1,0 +1,22 @@
+Patlabor EZY. Source: https://en.wikipedia.org/wiki/Patlabor_EZY
+Patlabor EZY is a Japanese mecha anime series produced by J.C.Staff and directed by Yutaka Izubuchi, with scripts and series composition by Kazunori Itō. Part of the Patlabor franchise, it continues the continuity established by the franchise's television anime.
+
+Set in 2033 Japan, the series follows a new generation of officers in the Tokyo Metropolitan Police Department's Special Vehicle Section 2 dealing with Labor crimes and accidents, even as Labors are becoming obsolete from the increase in AI-driven automation. The series consists of eight episodes released in Japan as three theatrical installments by Shochiku & Bandai Namco Filmworks and on home video via Emotion from 2026–2027.
+
+In 2033, it has been decades since the rise of humanoid work machines known as Labors and the creation of the Tokyo Metropolitan Police Department's Special Vehicle Section 2. Over the last few decades, Japan has faced a shrinking workforce and rapid AI-driven automation: even as they became integrated in to the country's daily infrastructure, the once-advanced piloted Labors were increasingly replaced by autonomous robots.
+
+Labor-related crimes and accidents continue to require police invention from the new SV2 — but also manifest in distinctly modern ways, such as going viral on social media or being aggravated by shoddy AI. The AV98Plus's new pilot Towa Kuga and her backup Kippei Atori are the protagonists of EZY, but, like the original Patlabor series, all of the SV2 play roles.
+
+After Mamoru Oshii's live-action The Next Generation: Patlabor aired in 2014–2015, several of Headgear's other members such as Itō, Izubuchi, and Yūki reunited to create a new animated Patlabor series as a response. "We wanted to do it properly as an anime again," Izubuchi said. The short film Patlabor Reboot, which aired at Animator Expo, was seen as testing the waters for this new animated series. Patlabor EZY was formally announced at Annecy International Animated Film Festival in June 2017, and a two-minute pilot debuted in 2022 at special screenings and before the anniversary screenings of Patlabor the Movie in Japan.
+
+The title "EZY" comes from the metric prefix initials of "Exa", "Zetta", and "Yotta"; the large scale these prefixes represent are meant to embody the idea of a future that hasn't yet arrived for Patlabor. Similarly, the production team also set about creating new characters for SV2 rather than bringing back the original cast so that the new series wouldn't feel "set in 1998 all over again."
+
+As part of EZYs promotional events, the robotics company MOVeLOT developed a full-scale Ingram 98 Plus, which opened to the public in 2024. The model Ingram is large enough to allow a pilot to sit in the cockpit, and its arms and hands can be manipulated via gloves with attached Wi-Fi sensors.
+
+The first part was released in theaters on May 15, 2026 and on home media the following week on May 22; the second part was released theatrically on August 14 and on home media on August 21. The third and final part is scheduled for a March 2027 release. Studio J.C.Staff is creating the anime, with Yutaka Izubuchi as director, Kazunori Itō as scriptwriter, Masami Yūki as character designer, Takamitsu Satou as animation director, Akemi Takada as costume designer, and Kenji Kawai as composer. The theme song "Reimei Compass", is performed by Mori Calliope.
+
+Patlabor EZY consists of eight standalone episodes released as three theatrical films, with the first film comprising the first three episodes, the second film comprising the following three episodes, and the third and final film comprising the final two episodes. The first six episodes are in an anthology format while the last two episodes tell a continuous story.
+
+Richard Eisenbeis from Anime News Network praised File 1 for its grounded portrayal of mecha as ordinary industrial machinery, its workplace comedy, and its effective blend of animation styles. They also praised the music from Mori Calliope, but criticized the characters as somewhat one-dimensional. Matt Schley of The Japan Times wrote that File 1 was a fitting continuance for fans of the original Patlabor series, and that Episode 2 especially was "classic Patlabor at its best".
+
+File 1, which showed at 70 theaters throughout Japan, debuted at eighth place in the Japanese box office during its opening weekend, and in total made a box office gross of over ¥200 million.

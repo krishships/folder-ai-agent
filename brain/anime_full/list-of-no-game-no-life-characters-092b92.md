@@ -1,0 +1,6 @@
+List of No Game No Life characters. Source: https://en.wikipedia.org/wiki/List_of_No_Game_No_Life_characters
+This is a list of characters of the light novel series No Game No Life.
+
+The are an animal-eared race with high physical abilities; their nation is known as the.
+
+Dhampirs are a species with similar characteristics to vampires: they drink body fluids from other species for nourishment; excel at transformation, illusion, and dream magic; and are weak to sunlight. Their weakness to sunlight can be spread through bites which deters the other species from sharing blood with them. Meanwhile, Siren are an all female species with the body of a mermaid. They require the life of a male from another species in order to reproduce; their magic allows them to seduce anyone of their choosing. Both species live in a nation called Oceand. Centuries ago, the Dhampirs and Sirens used the Ten Covenants to create a mutual relationship between the two; the dhampirs were allowed to feed on the sirens and in return, a male Dhampir is to mate with the queen of the Sirens who can reproduce without killing. Eight hundred years prior, the queen went into hibernation and the mating rituals killed all but a single male Dhampir.

@@ -1,0 +1,24 @@
+Maboroshi. Source: https://en.wikipedia.org/wiki/Maboroshi
+Mifuse is a steel mill town in rural Japan. In January 1991, a catastrophic explosion at the mill isolates the town from the outside world, trapping it in an eternal winter. Mamoru Sagami, a mill worker and head priest, declares the disaster divine punishment for mining a sacred mountain. He convinces the townspeople to maintain their pre-disaster identities, submitting periodic ID forms, as he claims they are bound to a "sacred machine. Meanwhile, fissures occasionally open in the sky, only to be sealed by the mill's smoke.
+
+Masamune Kikuiri, a student, discovers a feral girl, who he names Itsumi, in the steel mill blast furnace under the care of his classmate, Mutsumi. While bonding with Itsumi, Masamune learns conflicting theories about her origins, with Sagami claiming she is a "woman of the gods" and his uncle Tokimune hinting she doesn't belong in their world. As Masamune continues visiting Itsumi, the town's surreal nature becomes increasingly apparent.
+
+The arrival of summer imagery through sky fissures coincides with escalating tensions. During a school test of courage, Masamune's classmate Sonobe starts to crack and vanishes when enveloped by mill smoke, sparking more doubts about the town's reality. Sagami asserts that their world, created by the sacred machine, is perfect and eternal. Tokimune, however, argues it is doomed to collapse.
+
+Through revelations in his father's diary, Masamune learns Itsumi's true identity: Saki Kikuiri, a girl transported from the real world, and the town itself is a constructed reality. Determined to free Saki, Masamune enlists his classmates and disrupts Sagami's ritual to offer her to the sacred machine. During an Obon festival visible through the fissures, Masamune and Mutsumi rescue Saki and place her on a freight train bound for the real world. After a climactic chase, Mutsumi leaps off the train to reunite with Masamune, allowing Saki's train to escape.
+
+Years later, Saki returns as an adult to a deserted Mifuse. Reflecting on her past as Itsumi, she visits the steel mill's remnants, where farewell messages and memories of her previous life remain preserved.
+
+Maboroshi is produced by MAPPA, written and directed by Mari Okada, with Yuriko Ishii designing the characters, and Masaru Yokoyama composing the music. Much of the animation staff from Maquia: When the Promised Flower Blooms worked on the film.
+
+The film was distributed by Warner Bros. Pictures Japan, who released the film in theaters on September 15, 2023. Miyuki Nakajima performed the film's main theme, "Shin-on". Netflix has acquired the global rights to the film and released it, as simply Maboroshi, on their platform on January 15, 2024.
+
+Okada wrote a novelization of the film, which Kadokawa Shoten published under their Kadokawa Bunko imprint on June 13, 2023.
+
+On Decider, Brittany Vincent gave the film a "Stream It" recommendation, praising its "intriguing setup, excellent animation, and gorgeous visual style," while noting that its mature and mysterious narrative provides a "well worth it" payoff. Joshua Fox of Screen Rant gave the film a score of 4 out of 10, writing: "Maboroshi is a complete and utter mess of a film," praising its phenomenal art, animation, and music, but heavily criticizing its "hackneyed melodrama, terrible placing, and bad writing."
+
+Elijah Gonzalez for The A.V. Club gave it a mixed-to-positive review, praising its "visceral bildungsroman" narrative, "thorny" characters, and MAPPA's effective visualization of a "stifling" backdrop, but ultimately feeling the final stretch faltered by trading its oppressive specificity for a conventional romance and a "particularly objectionable fixation. Richard Eisenbeis of Anime News Network praised the film as "visually stunning" with a "solid cast of characters", highly commending its detailed '90s setting and how it uses a surreal thought experiment to dive deeply into human nature, though he noted it is not the absolute best anime Mari Okada has ever written.
+
+Stevens of Anime UK News praised the film as a "fascinating" and "gloriously unfiltered" work of an auteur, highly commending its tightly written script, three-dimensional characters, and studio MAPPA's "stunning" animation, though he noted its transgressive themes make it a "cinematic curio" that will not be for everyone. Allen Moody of THEM Anime Reviews found it to be more "allegorical than science fiction per se," noting that while director Mari Okada's projects are always interesting, Maboroshi is hampered by "myriad narrative contradictions, a disorienting setup, and a sudden personality transformation for heroine Mutsumi" that felt like a mere plot contrivance.
+
+Maboroshi won the Mainichi Film Award for Best Animation Film in 2023. In March 2024, the film won a Kabuku Award at the Niigata Int'l Animation Film Festival.

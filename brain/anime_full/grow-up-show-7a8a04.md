@@ -1,0 +1,6 @@
+Grow Up Show. Source: https://en.wikipedia.org/wiki/Grow_Up_Show
+During the 1950s, Japan experienced a circus boom in response to its booming economy, with circuses around the country aiming to be part of the prestigious Circus Collection festival. The Sunflower Circus is one such circus, but has been suffering from financial issues. Things change when Mizuka Tsurumaki joins the Sunflower Circus, with her arrival bringing optimism to the circus and boosting their drive to make it to Circus Collection.
+
+Caitlin Moore of Anime News Network described the series as "pretty good, but forgettable", noting that while the non-circus visuals are "bright, colorful, and pleasing to the eye" and the adult performers Svetlana and Shizuku are "at least somewhat believable as human beings with multiple dimensions," the show suffers heavily from an abbreviated 13-episode run that leaves most of the cast "largely forgettable" and fails to make either its 1950s setting or its circus performances "come alive. She also stated that although there are "flashes of brilliance around the trapeze animation", the narrative rushes through major second-half plot twists without giving the ensemble "some time to breathe", concluding that the series needed "at least twice as many episodes to reach its full potential."
+
+A manga anthology was released by Media Factory on August 21, 2026.

@@ -1,0 +1,8 @@
+My Hero Academia: Team-Up Missions. Source: https://en.wikipedia.org/wiki/My_Hero_Academia:_Team-Up_Missions
+My Hero Academia: Team-Up Missions is a Japanese manga series written and illustrated by Yōkō Akiyama. It is a spin-off to Kōhei Horikoshi's manga series My Hero Academia. It was serialized in Shueisha's Saikyō Jump from July 2019 to January 2025, with its chapters, which are released on a monthly basis, additionally collected into eight volumes.
+
+My Hero Academia: Team-Up Missions follows Izuku Midoriya and the rest of his classmates at U.A. High School as they are paired up with students from other hero schools and even Pro Heroes to participate in specially-requested missions as part of the "Team-Up Missions Program".
+
+Written and illustrated by Yōkō Akiyama, My Hero Academia: Team-Up Missions began serialization in Shueisha's Saikyō Jump on August 2, 2019, with a prologue chapter debuting in Jump GIGA on March 4, 2019. The final chapter was published in the magazine's February issue on January 4, 2025. Shueisha collected its chapters in eight individual volumes, released from March 4, 2020, to May 2, 2025. A special one-shot manga was published in the magazine's next issue on December 4, 2025. In July 2020, Viz Media announced that My Hero Academia: Team-Up Missions would be licensed for the English-language release in North America.
+
+In a review of the first volume, Alex Lukas of Comic Book Resources stated that My Hero Academia: Team-Up Missions "is a decent popcorn read, fails to be a fresh take on the young heroes of U.A. High School", although he commented the premise has "undeniable" potential.

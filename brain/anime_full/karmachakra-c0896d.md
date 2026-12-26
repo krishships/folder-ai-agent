@@ -1,0 +1,4 @@
+Karmachakra. Source: https://en.wikipedia.org/wiki/Karmachakra
+Karmachakra also known as Karmachakra: Episode Zero is an anime-influenced original mystery drama Indian animated film produced by Studio Durga. Billed as the first independent Indian anime production, the project was first announced in 2017. Production was completed in 2020. Karmachakra: Episode Zero is planned to be the first of a series of three Karmachakra films.
+
+Set in urban Indian state West Bengal's capital city of Kolkata, an orphaned girl Ganga is embodied into finding her parents and her roots while coping up with her present situations. What starts out as a search for the past begins digging up more sinister fragments of mysticism, psychology and cryptography. Battling the unanswered questions, Ganga is sworn to find the truth of her ordeal and events leading to her mystery, which might also reveal several webs of connections en route.

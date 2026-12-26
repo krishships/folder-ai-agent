@@ -1,0 +1,4 @@
+Fire Force season 1. Source: https://en.wikipedia.org/wiki/Fire_Force_season_1
+The first season of the Fire Force anime television series is based on the manga series Fire Force by Atsushi Ohkubo. The season was produced by David Production and directed by Yuki Yase. Yamato Haijima handled the scripts, designed the characters, and Kenichiro Suehiro composed the music. It aired from July 6 to December 28, 2019, on the Super Animeism programming block on all JNN affiliates, including its flagship stations MBS and TBS.
+
+The first opening theme song is, performed by Mrs. Green Apple, while the first ending theme song is "", performed by Keina Suda. The second opening theme song is "Mayday", performed by Coldrain featuring Ryo from Crystal Lake, while the second ending theme song is, performed by.

@@ -1,0 +1,4 @@
+Goblin Slayer season 1. Source: https://en.wikipedia.org/wiki/Goblin_Slayer_season_1
+Goblin Slayer is an anime television series based on the light novel series of the same title written by Kumo Kagyu and illustrated by Noboru Kannatuki. The 12-episode first season was produced by White Fox and aired from October 7 to December 30, 2018 on AT-X, Tokyo MX, SUN, and BS11. The series is directed by Takaharu Ozaki, with scripts penned by Hideyuki Kurata and Yōsuke Kuroda, character designs handled by Takashi Nagayoshi and music composed by Kenichirō Suehiro. The opening theme song is "Rightfully" performed by Mili, while the ending theme song is "Gin no Kisei" performed by Soraru.
+
+Funimation licensed and produced an English dub for the anime, with Crunchyroll simulcasting the series internationally outside of Asia.

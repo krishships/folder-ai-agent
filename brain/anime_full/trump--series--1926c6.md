@@ -1,0 +1,8 @@
+Trump (series). Source: https://en.wikipedia.org/wiki/Trump_(series)
+Trump is a Japanese stage play series created by Kenichi Suemitsu. It started with the first stage play running in 2009, and other plays, short stories, and concerts have since been followed. A manga adaptation with art by Hamaguri was serialized in Kadokawa Shoten's seinen manga magazine Young Ace from November 2020 to December 2023, with its chapters collected in five volumes. An anime television series adaptation set years before the manga by J.C.Staff titled Delico's Nursery aired from August to November 2024.
+
+A manga adaptation illustrated by Hamaguri was serialized in Kadokawa Shoten's manga magazine Young Ace from November 5, 2020, to December 4, 2023. Its chapters were collected in five volumes from June 2021 to February 2024.
+
+A prequel manga series by the same illustrator, titled Cocoon, was set to begin serialization in the same magazine in Q2 2024, but was delayed due to Hamaguri's health. It later began serialization on September 4, 2024.
+
+An anime television series adaptation titled Delico's Nursery was announced on August 4, 2023. It is produced by J.C.Staff and directed by Hiroshi Nishikiori, with scripts written by Kenichi Suemitsu, character designs by Yōko Itō based on Kо̄ya's original designs, and music composed by Shunsuke Wada. The series was originally scheduled for July 2024, but was later delayed due to "production circumstances", and eventually aired from August 8 to November 28, 2024, on Tokyo MX and other networks. The opening theme song is "Unfair" performed by Mika Nakashima, while the ending theme song is "Prayer" performed by Anonymouz. Crunchyroll streamed the series.

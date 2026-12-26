@@ -1,0 +1,4 @@
+Kaori Mizuhashi. Source: https://en.wikipedia.org/wiki/Kaori_Mizuhashi
+Kaori Mizuhashi is a Japanese voice actress who is employed by Arts Vision. Her major voice roles include Meiru Sakurai in Megaman NT Warrior, Mami Tomoe in Puella Magi Madoka Magica, Kuki Shinobu in Genshin Impact, Lava and May in Arknights, Vivio Takamachi in Magical Girl Lyrical Nanoha ViVid, Laharl in Disgaea: Hour of Darkness, Minami Shimada in Baka and Test, Ōgi Oshino in Monogatari, and Miyako in Hidamari Sketch.
+
+Mizuhashi was born in Sapporo, Hokkaido. As a child, she liked reading books aloud, especially lines of dialogue. When her turn to read script at Japanese language class came, Mizuhashi felt strangely motivated. She debuted in 1996 with the game Legend of the Valkyrie. In October 2000, Mizuhashi landed her first regular anime role in Hiwou War Chronicles. In the 2001 NHK anime Kasumin, her recognition received a boost when she starred as the leading role Kasumi Haruno.

@@ -1,0 +1,4 @@
+Rebecca Shoichet. Source: https://en.wikipedia.org/wiki/Rebecca_Shoichet
+Rebecca Shoichet is a Canadian voice actress who has voiced in English dubs of Japanese anime and other shows for Ocean Productions in Vancouver, having moved there from Victoria in 2000. She took over Saffron Henderson's role of Sota Higurashi in Inuyasha after Henderson had moved to Los Angeles to do anime dubbing work in the United States. Other major roles include Mayura Labatt in Mobile Suit Gundam Seed and Nana Osaki in Nana. In animation, she voices Sunset Shimmer and sings for her and Twilight Sparkle in the My Little Pony: Friendship Is Magic series. Outside of voice acting, she has sung in the local bands Mimosa, Side One and Soulstream. She is also active in the theater productions at Vancouver Playhouse.
+
+Shoichet also serves as a part-time instructor at the On the Mic Training voice-over training school in Vancouver.

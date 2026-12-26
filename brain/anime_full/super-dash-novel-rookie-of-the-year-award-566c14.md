@@ -1,0 +1,6 @@
+Super Dash Novel Rookie of the Year Award. Source: https://en.wikipedia.org/wiki/Super_Dash_Novel_Rookie_of_the_Year_Award
+The Super Dash Novel Rookie of the Year Award is an annual award given by Shueisha's Super Dash Bunko imprint for the best new light novel of the year. The award was first presented in 2001. Submissions are accepted until October 25 each year, and announced on April 25 of the following year.
+
+Super Dash Bunko is a Shueisha publishing imprint established in July 2000 for publishing light novels aimed at teenage boys. In April 2001, the label inherited a strong lineup from the discontinued Super Fantasy Bunko label, in addition to inheriting all of their school life and slapstick light novel series. The label also administers the Super Dash Novel Rookie of the Year Award, given out since 2001. Original novel series released under the label include Read or Die by Hideyuki Kurata, Happy Seven by Hiroyuki Kawasaki, Ginban Kaleidoscope by Rei Kaibara, Kure-nai by Kentarō Katayama, and Akikan!
+
+The selection committee for the first five years consisted of science fiction and fantasy author Motoko Arai, anime director, screenwriter, and producer Ryōsuke Takahashi, video game designer Yūji Horii, and Akutagawa Prize-winning author Kazushige Abe. In 2006, Abe was replaced on the panel by novelist Kō Nakamura.

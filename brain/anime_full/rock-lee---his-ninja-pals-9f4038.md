@@ -1,0 +1,20 @@
+Rock Lee & His Ninja Pals. Source: https://en.wikipedia.org/wiki/Rock_Lee_&_His_Ninja_Pals
+Rock Lee & His Ninja Pals, known in Japan as is a Japanese anime television series based on the Naruto spin-off manga Rock Lee no Seishun Full-Power Ninden by Kenji Taira. The series is a spin-off of Naruto and Naruto: Shippuden, and it acknowledges their continuity although it does not follow the main story. It was produced by Pierrot, Shueisha, and TV Tokyo, with Masahiko Murata and Gorou Sessha serving as series directors.
+
+The series chronicles the daily life and training of the titular character Rock Lee, a ninja of Konoha who is proficient at taijutsu, but has no skill in ninjutsu, kenjutsu, or genjutsu. In addition to Lee, other characters from throughout the Naruto anime also appear in recurring roles.
+
+The series premiered on TV Tokyo in Japan on April 3, 2012, and concluded on March 26, 2013, with 51 episodes. Crunchyroll simulcast the series as it aired online and has each episode available for streaming.
+
+Rock Lee is an energetic ninja from the village of Konoha who cannot use ninjutsu or genjutsu, so he tries to become a "splendid ninja" by relying entirely on intense physical training of his taijutsu, and sheer willpower. He is joined by his strict yet goofy mentor Might Guy, his brooding teammate Neji Hyuga, and his weapons expert teammate Tenten. In contrast to the more serious, story-driven tone of Naruto: Shippuden, the spin-off series focuses on absurd and fast-paced gags, with chibi-style character designs, day-to-day mishaps, and parodies of the main story. Each episode of Rock Lee & His Ninja Pals consists of two segments featuring comical scenes and mini-skits to emphasize the characters' goals and thought processes.
+
+The manga series Rock Lee no Seishun Full-Power Ninden by Kenji Taira was launched in December 2010 as a comedy spin-off of Masashi Kishimoto's highly-successful manga Naruto. In November 2011, Shueisha revealed that an anime project centered on the popular Naruto character Rock Lee was being developed, which was later announced to be a television series adaptation of Taira's spin-off manga. Pierrot was announced to be producing the series by February 2012, while the original voice cast reprise their roles from the Naruto anime. Kento Shimoyama developed the series composition, while Masahiko Murata acted as director until episode 26, and Gorou Sessha took over the role starting episode 27.
+
+The music of Rock Lee & His Ninja Pals was composed by Jun Abe and arranged by Seiji Muto. An original soundtrack for the series was released on August 1, 2012.
+
+The series features six different theme songs: two openings and four endings. The first opening theme song used from episode 1 to 26 is "Give Lee Give Lee Rock Lee", performed by Animetal USA and Hironobu Kageyama, while the second opening used from episode 27 onwards is "Love Song", performed by Okamoto's. The first ending theme song used from episode 1 to 13 is "Twinkle Twinkle", performed by Secret, while the second ending used from episode 14 to 26 is "Go! Here We Go!", performed by Shiritsu Ebisu Chugaku. The third ending used from episode 27 to 39 is, performed by, while the fourth ending used from episode 40 onwards is, performed by HAPPY BIRTHDAY.
+
+Rock Lee & His Ninja Pals premiered on April 3, 2012 on TV Tokyo, replacing Bleach in its 6 p.m. It aired for 51 episodes and concluded on March 26, 2013.
+
+Rock Lee & His Ninja Pals was broadcast in the Indian subcontinent on Sonic Nickelodeon in 2014, under the title Naruto Rock Lee. An English dub produced by Viz Media was added to the streaming service Neon Alley on November 28, 2014. As of March 2015, all 51 episodes are available for online streaming in the U.S. Rock Lee & His Ninja Pals through Hulu and Crunchyroll in English-dubbed and subtitled formats. In Southeast Asia, Rock Lee & His Ninja Pals was broadcast on Disney XD. Global TV aired the series in Indonesian dubbing starting July 6, 2015.
+
+The series was released by Aniplex on Region 2 DVD in Japan with three episodes per disc. The first DVD was released on July 18, 2012.

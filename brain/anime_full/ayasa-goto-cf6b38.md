@@ -1,0 +1,2 @@
+Ayasa Goto. Source: https://en.wikipedia.org/wiki/Ayasa_Goto
+Ayasa Goto is a Japanese voice actress from Aichi Prefecture who is affiliated with 81 Produce. She started her voice acting career after being selected as one of the winners of a 2017 audition by the talent agency 81 Produce; she formally joined the agency in 2020. She voiced her first main role as Ayaka Hoshimi in the anime special Sorairo Utility in 2021; she and her co-stars also performed the special's theme song "Gunjō Love Theory". She also reprised the role of Ayaka in its 2025 anime television series.

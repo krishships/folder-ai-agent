@@ -1,0 +1,10 @@
+Kunisaki Izumo no Jijō. Source: https://en.wikipedia.org/wiki/Kunisaki_Izumo_no_Jijō
+Kunisaki Izumo no Jijō is a Japanese manga series written and illustrated by. It was serialized in Shogakukan's Weekly Shōnen Sunday magazine from January 2010 to March 2014, with its chapters collected in 19 volumes. Two drama CDs were released in 2011 and 2012, respectively.
+
+Izumo Kunisaki, a boy often mistaken as a girl, is an actor in the Japanese traditional stage play kabuki. The series follows Izumo's school and actor life. Izumo performs some of the most famous roles in kabuki, solving problems and gaining friends along the way.
+
+Kunisaki Izumo no Jijō published a prototype one-shot of the series in Weekly Shōnen Sunday in 2009. It was a battle story, in which the hero Izumo transforms into a battle form of Izumo no Okuni, a who is believed to have invented the theatrical art form of kabuki. This prototype was republished in Shōnen Sunday Super on January 25, 2011. Kunisaki Izumo no Jijō is labeled as an otokonoko series in the obi strip and media sources introducing the manga. On the other hand, this series highlights the Japanese traditional performing art kabuki, which is rather rare to be a manga theme. Hirakawa stated that kabuki is a theme she always wanted to write about. She was born and raised in Shimane Prefecture, believed to be the birthplace of Izumo no Okuni. She became interested in kabuki when she participated in a play about Izumo no Okuni when she was in junior high school. The series was put on hiatus in November 2011, due to Hirakawa's health issues, and resumed in February 2012.
+
+Written and illustrated by, Kunisaki Izumo no Jijō was first published as a prototype one-shot in Shogakukan's Weekly Shōnen Sunday in 2009. The manga was serialized in Weekly Shōnen Sunday from January 13, 2010, to March 26, 2014. Shogakukan collected its chapters in 19 volumes, released from April 16, 2010, to May 16, 2014.
+
+A drama CD was released as a bundle for the limited edition of Volume 7 of the manga on October 14, 2011. Another CD was bundled with Volume 11 on October 16, 2012.

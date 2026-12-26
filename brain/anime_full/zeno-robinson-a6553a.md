@@ -1,0 +1,2 @@
+Zeno Robinson. Source: https://en.wikipedia.org/wiki/Zeno_Robinson
+Zeno Anthony Robinson is an American voice actor. His most notable roles include Cyborg/Victor Stone in Young Justice, Hawks in My Hero Academia for which he won Best Voice Artist Performance at the 2021 Crunchyroll Anime Awards, Goh in Pokémon Journeys: The Series, Sethos in Genshin Impact, Remy Remington in Big City Greens, Hunter/Golden Guard in The Owl House, and as Jabber Wonger in Gachiakuta.

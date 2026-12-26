@@ -1,0 +1,4 @@
+Horimiya: The Missing Pieces. Source: https://en.wikipedia.org/wiki/Horimiya:_The_Missing_Pieces
+Horimiya: The Missing Pieces is a Japanese anime television series produced by CloverWorks, based on Daisuke Hagiwara's Horimiya manga series adaptation of HERO's webcomic Hori-san to Miyamura-kun. The series aired for 13 episodes, from July to September 2023. It centers on the developing relationship between two students, Kyouko Hori and Izumi Miyamura.
+
+Horimiya: The Missing Pieces was first announced at AnimeJapan on March 25, 2023. It adapts chapters from the manga that were not adapted in the previous anime. The series aired from July 1 to September 23, 2023. The opening theme song is "Shiawase" performed by Omoinotake, while the ending theme song is "URL" performed by Ami Sakaguchi. Crunchyroll streamed the series under the title Horimiya: The Missing Pieces.

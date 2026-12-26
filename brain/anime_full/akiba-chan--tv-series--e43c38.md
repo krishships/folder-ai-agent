@@ -1,0 +1,6 @@
+Akiba-chan (TV series). Source: https://en.wikipedia.org/wiki/Akiba-chan_(TV_series)
+Akiba-chan is a Japanese original television series of ten anime comedy short films that were broadcast on Kids Station in mid-2008.
+
+Akiba-chan is the name of the main character, a posable figurine. Her name refers to the otaku obsession with collecting anime figurines and other merchandise. She lives in an apartment house named Maison de Akiba. Four other girls share her easy-going, comic adventures. The anime uses a combination of computer animation and a stop-motion technique named "figumation". The moe character design is by Akio Watanabe.
+
+The series received poor critical response. CBR lists it among the worst Slice of Life animation shows, describing it as follows: "another rather stereotypical one, featuring again a cast of female characters. In Akiba-chan viewers are introduced to the titular Akiba-chan and her four fellow TV and game fans, all living in the Maison de Akiba apartments. What makes this show stand out is the fact that the whole thing is acted out entirely with dolls and CG effects. The individual episodes have self-contained stories that are cute but shallow, with minimal character development and stiff animation to round out this not-so-satisfying treat."

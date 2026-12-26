@@ -1,0 +1,6 @@
+One Piece: Grand Adventure. Source: https://en.wikipedia.org/wiki/One_Piece:_Grand_Adventure
+One Piece: Grand Adventure is a video game for the PlayStation 2 and the GameCube based on the One Piece manga series and its anime adaptation. It was created as a sequel to One Piece: Grand Battle! One Piece: Grand Adventure and its gameplay remains mostly unchanged. Grand Adventure adds more characters, levels, and features. The game was released exclusively for North America, Europe, Australia and Korea.
+
+The main mode of Grand Adventure is Adventure Mode, in which the player must beat 10 levels to complete an adventure. The player uses the Going Merry to sail the Grand Line and visit various islands. On these islands, the player will engage in combat against other characters. Characters defeated this way may join your character's crew, or play in various mini-games. Characters gain experience points by being used and can level up, increasing certain stats of the character. The game includes 24 characters to choose from, plus almost 50 support characters.
+
+The game was met with average reception upon release. GameRankings and Metacritic gave it a score of 74% and 70 out of 100 for the GameCube version, and 68% and 66 out of 100 for the PlayStation 2 version.

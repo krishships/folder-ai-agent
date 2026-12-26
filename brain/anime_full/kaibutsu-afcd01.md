@@ -1,0 +1,26 @@
+Kaibutsu. Source: https://en.wikipedia.org/wiki/Kaibutsu
+Kaibutsu is a song by Japanese duo Yoasobi from their second EP, The Book 2. It was released as a single through Sony Music Entertainment Japan on January 6, 2021, the same date as the duo's debut EP, The Book. As an opening theme for the second season of the anime television series Beastars, "Kaibutsu" is about a carnivore trying to coexist with herbivores in a cruel world, based on Jibun no Mune ni Jibun no Mimi o Oshi Atete, written by the anime's writer Paru Itagaki.
+
+Commercially, "Kaibutsu" peaked at number two on the Billboard Japan Hot 100, and number 87 on the Global 200. The double A-side CD single with "Yasashii Suisei", released on March 24, debuted at number two on the Oricon Singles Chart. The song earned four wins for both download and streaming categories of Song of the Year and Best 5 Songs at the 36th Japan Gold Disc Award, and received diamond streaming certification from Recording Industry Association of Japan. It was featured on Time 10 Best Songs of 2021 list, becoming the only Japanese song on it.
+
+On November 5, 2020, it was announced that Yoasobi would perform the opening theme for the second season of the anime television series Beastars, titled "Kaibutsu". The TV-size version was previewed in the trailer released the same day. The song was based on the short story Jibun no Mune ni Jibun no Mimi o Oshi Atete, written by Paru Itagaki, who also wrote and illustrated the manga.
+
+"Kaibutsu" was released to digital music and streaming platforms January 6, 2021. The song was released as a double A-side CD single, together with "Yasashii Suisei" on March 24. The single came in 2 versions: limited edition and fan club limited edition for members of "Club Yoasobi", Yoasobi's official fan club website. Both versions included the original songs, TV-size version songs, and non-credit opening and ending video from Beastars. The fan club limited edition also included the acoustic session of "Tabun" and "Ano Yume o Nazotte". Later, the song was included on their second EP The Book 2, released on December 1.
+
+Yoasobi announced the release of the English version of "Kaibutsu", titled "Monster", on July 30, alongside the accompanying music video, and aired the full song for the first time on their radio show Yoasobi's All Night Nippon X on July 27. It is the duo's third English song after "Into the Night, and "RGB". Later, the song was included on the duo's first English-language EP E-Side, released on November 12.
+
+"Kaibutsu" is an upbeat fast-paced song with a catchy chorus, tells about a carnivore trying to coexist with herbivores in a cruel world. Although this idea is unrealistic, it still protects the herbivore. To adhere to its ideals, it decides to become strong and confront the whole world. The song is in the key of G minor on the verses and break, E major on the first chorus, D major on the bridge and in F major in the final chorus, and is at 170 beats per minute with a running time of 3 minutes and 26 seconds.
+
+American magazine Time ranked "Kaibutsu" number five on its list of the 10 Best Songs of 2021, becoming the only song from a Japanese act on the list, and being described as a "seamless" integration of "a giant pop hook with furious math rock riffs", "jazzy chromatic runs", and "a seismic EDM-esque drop". Additionally, critics said that the song gave "yearning", and "cinematic nature" and was "wholly unsurprised" to be served as the theme song to the anime Beastars.
+
+"Kaibutsu" debuted at number 14 on the Billboard Japan Hot 100 of January 18, 2021 and peaked at number 2 on the chart of March 31, due to the CD single release. The song also peaked at number 87 on the Billboard Global 200 and number 39 on the Billboard Global Excl. US of January 30. "Kaibutsu" was certified diamond for streaming by Recording Industry Association of Japan on December 26, 2023, surpassing 500 million streaming, the third song to do so after "Yoru ni Kakeru" and "Gunjō".
+
+The CD single "Kaibutsu / Yasashii Suisei" debuted and peaked at number 2 on the Oricon Singles Chart for the chart issue date of April 5, 2021, selling 23,761 copies, and also number 2 on the Billboard Japan Top Single Sales chart, selling 27,275 copies for the chart issue date of March 31, 2021.
+
+The music video "Kaibutsu" was premiered on January 13, 2021, directed by Rina Mitsuzumi, with 2D animation by Kaori Onishi and motion graphics by Jun Matsuda and Cafuu. The music video depicts the conflict and determination of the main character, Legoshi, that wears a sense of speed and darkness. The music video surpassed 100 million views on June 22 and 200 million views on April 4, 2022.
+
+Live performance and cover
+
+Yoasobi premiered the live performance "Kaibutsu" at their first online concert—Keep Out Theater on February 14, 2021, where the song was the fifth. The duo gave a television debut performance of the song at the 63rd Japan Record Awards on December 30, alongside "Yasashii Suisei", and "Moshi mo Inochi ga Egaketara".
+
+On February 4, 2021, A cover of "Kaibutsu" by Japanese singer Masayuki Suzuki was released as a promotional single from his 35th anniversary cover greatest hit album Discover Japan DX, scheduled for release on February 23.

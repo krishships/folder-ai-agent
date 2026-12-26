@@ -1,0 +1,4 @@
+Sae (given name). Source: https://en.wikipedia.org/wiki/Sae_(given_name)
+Sae, former percussionist for Japanese heavy metal music ensemble Hanabie.
+
+Sae, a character in the manga series Hidamari Sketch Sae, a character from the manga and anime Twin Star Exorcists Sae Chabashira, a character from the light novel and anime series Classroom of the Elite Sae Itoshi, a character in the manga and anime series Blue Lock Sae Iwata, the main protagonist of the manga and anime series A Star Brighter Than the Sun Sae Kashiwagi, a character in the manga and anime series Peach Girl Sae Kirino, a character in the video game and anime series Little Battlers Experience Sae Kurosawa, a character from the horror video game Fatal Frame II: Crimson Butterfly Sae Niijima, a character in the video game Persona 5 Sae Taiga, a character in the tokusatsu series Hyakujuu Sentai Gaoranger

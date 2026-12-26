@@ -1,0 +1,2 @@
+All-Con. Source: https://en.wikipedia.org/wiki/All-Con
+All-Con is a four-day convention held annually in the Dallas, Texas, area. All-Con provides an umbrella of content supporting fans of science fiction, fantasy, Renaissance, anime, costuming, theater/performing arts, mystery, art, crafts, collecting, and filmmaking. To help give back, there are several charity events at the convention every year. The All-Con motto is "We Serve The Fan Community. Since 2007, the anime programming has been provided by members of Mu Epsilon Kappa's University of North Texas chapter.

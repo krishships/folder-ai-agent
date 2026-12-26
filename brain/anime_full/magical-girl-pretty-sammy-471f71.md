@@ -1,0 +1,16 @@
+Magical Girl Pretty Sammy. Source: https://en.wikipedia.org/wiki/Magical_Girl_Pretty_Sammy
+Magical Girl Pretty Sammy is a Japanese original video animation series produced by Pioneer LDC and animated by AIC. The series spawned 3 episodes released direct-to-video between 1995 and 1997. It features character Sasami from the Tenchi Muyo! Magical Girl Pretty Sammy series as a magical girl, and is noted for recasting the Tenchi Muyo! Magical Girl Pretty Sammy characters in new roles. It has been dubbed into English by Pioneer USA. It also spawned two television series – Magical Project S, and Sasami: Magical Girls Club.
+
+Magical Girl Pretty Sammy originated not in animation but in voice drama, beginning in 1993 with the release of Tenchi Muyo! Ryo-ohki CD Special 1. Here, Washu's newest invention, the Dimensional Controller, is glitched by the girls, creating several parallel Tenchi! Stories from the drama would later be adapted for Tenchi Universe's "Time and Space Adventures" arc. A second CD release, Tenchi Muyo! Ryo-ohki's Christmas, incorporated ideas revisited again in the series, drawing on Tsunami as the source of Pretty Sammy's magical powers.
+
+The music video for "Pretty Sammy, the Magical Girl", originally part of the Tenchi Muyo! Soundfile, marked Pretty Sammy's anime debut. After having a kiss between her and Tenchi interrupted by the villainous Kiyone, Sasami must transform into her magical alter-ego to save her love and teach his kidnappers a lesson. Though the Soundfile was never released officially in the U.S. Magical Girl Pretty Sammy this short can be seen during the end credits of the Mihoshi Special.
+
+The Mihoshi Special OVA was the first time Sammy was ever featured as a full-fledged character in the animated medium, and after her appearance in Episode 12 of Tenchi Universe Tenchi Muyo! TV: Time and Space Adventures Part 2 in a costume that more resembles Sailor Moon's than her original outfit, the magical girl would go on to star in OVA specials and television series of her own.
+
+Sasami Kawai is a cute young Japanese girl who is asked by magical queen-to-be Tsunami of Juraihelm to become "Magical Girl Pretty Sammy", a champion of justice. She is constantly harassed by Pixy Misa, an evil, but friendly magical girl created by a rival candidate for queen of the magical world, Ramia. Sasami is unaware that Pixy Misa is actually her best friend, Misao Amano, who herself is unaware of the transformation forced on her via hypnosis by Ramia's brother, Rumiya.
+
+Collectively, the various Pretty Sammy vehicles spoof the magical girl genre of anime, using the characters from AIC's popular Tenchi Muyo! Ryo-Ohki who is a male in both of the Pretty Sammy series, but a female in Tenchi Muyo! Magical Girl Pretty Sammy material is Pretty Sammy's assistant and plays the same role that Luna has done, including keeping the fact he can talk a secret.
+
+Both the OVAs and the TV series are notable for the quality of the musical tracks. Many of the tracks are parodies of popular karaoke tunes.
+
+The other major characters of Tenchi Muyo! Magical Girl Pretty Sammy appear in various roles in the OVA. They include: Tenchi, Washu, Mihoshi, Kiyone, Ayeka, and Ryoko.

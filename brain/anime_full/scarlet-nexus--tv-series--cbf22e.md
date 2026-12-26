@@ -1,0 +1,8 @@
+Scarlet Nexus (TV series). Source: https://en.wikipedia.org/wiki/Scarlet_Nexus_(TV_series)
+Scarlet Nexus is a Japanese anime television series adaptation of the video game of the same name. It is produced by Sunrise and aired from July to December 2021.
+
+Set in the near future and an alternate reality where humanity develops technology and forms society based on the substances found in human brains. These substances also grant humans extrasensory superpowers. The Other Suppression Force recruits members with psionic abilities to protect humanity from the Others, mindless mutants descending from the Extinction Belt.
+
+On March 18, 2021, an anime television series adaptation produced by Sunrise was announced and streamed by Funimation outside of Asia. Following Sony's acquisition of Crunchyroll, the series was moved to Crunchyroll. Medialink licensed the anime in South and Southeast Asia. Hiroyuki Nishimura directed the series and Yōichi Katō, Toshizō Nemoto and Akiko Inoue wrote the series' scripts, with Nishimura and Yuji Ito designing the characters, and Hironori Anazawa composing the series' music. The series aired from July 1 to December 23, 2021. From episodes 1–13, the first opening theme is "Red Criminal" by The Oral Cigarettes, who previously performed the game's theme song, "Dream In Drive", while the first ending theme is "Fire" by Yamato. From episodes 14–26, the second opening theme is "MACHINEGUN" by The Oral Cigarettes, while the second ending theme is "Stranger" by Ayumu Imazu.
+
+On August 5, 2021, Funimation premiered an English dub of the series on their streaming service.

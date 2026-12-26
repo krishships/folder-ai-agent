@@ -1,0 +1,8 @@
+Girls with guns. Source: https://en.wikipedia.org/wiki/Girls_with_guns
+Girls with guns is a subgenre of action fiction that portrays a female protagonist engaged in shootouts. The genre typically involves gun-play, stunts and martial arts action.
+
+The 1985 Hong Kong film Yes, Madam, directed by Corey Yuen and starring Michelle Yeoh and Cynthia Rothrock, was described by film and gender scholar Lisa Funnell as the first "girls with guns" film. The 1987 Hong Kong film Angel has also been credited with establishing the genre. More films of the subgenre were produced until 1994, featuring the likes of Yukari Oshima, Moon Lee, Cynthia Khan and Sharon Yeung.
+
+In the early 2000s, a "girls with guns revival" occurred and more films of the genre were produced. These include Hong Kong films like Martial Angels, The Wesley's Mysterious File, and So Close. The 2002 Japanese film Gun Crazy: A Woman from Nowhere and its sequel episode Gun Crazy 2: Beyond the Law are also of this genre. American films of the revival include Lara Croft: Tomb Raider, Quentin Tarantino's Kill Bill: Volume 1 and Kill Bill: Volume 2, and D.E.B.S.
+
+The subgenre has also permeated the anime space. Some examples include Akiba Maid War, Aria the Scarlet Ammo, Black Lagoon, Blue Archive, Bubblegum Crisis, Dirty Pair, Girls' Frontline, Gunsmith Cats, Gunslinger Girl, Lycoris Recoil, Noir, Madlax, El Cazador, Ghost in the Shell and Ghost in the Shell: Stand Alone Complex as well as Yasuomi Umetsu's works Kite, Mezzo Forte, Mezzo DSA, Kite: Liberator, and Virgin Punk. Chrono Crusade has a "nun with a gun" as its protagonist.

@@ -1,0 +1,10 @@
+Tamaki Nakanishi. Source: https://en.wikipedia.org/wiki/Tamaki_Nakanishi
+Tamaki Nakanishi was a Japanese actress and singer from Okinawa Prefecture, affiliated with 81 Produce. She starred as Shin in Prétear, Itsuki Akiba in I"s, Tomoe Tobise in Memories Off 2nd, Nagatsuki Kuron in Happy Lesson, Tsubaki Minashiro in Fafner in the Azure, and Neneko in Yumeria, and she was one of the singers of Yumerias opening song, "24-Jikan Aishiteru".
+
+Tamaki Nakanishi, a native of Okinawa Prefecture, was born on February 13, 1976. After voicing characters in Gravitation, Hamtaro and Bōken Jidai Katsugeki Goemon in 2000, she starred as Shin in Prétear and Itsuki Akiba in I"s. She starred as Tomoe Tobise in the 2001 visual novel Memories Off 2nd, reprising her role in the 2003 anime, in Memories Off Mix, and Memories Off After Rain. She starred as Nagatsuki Kuron in Happy Lesson Advanced, Tsubaki Minashiro in Fafner in the Azure, and as Neneko in Yumeria, and she was one of the singers of the latter's opening song, "24-Jikan Aishiteru". She voiced Carbuncle and Yu in Puyo Pop Fever, Puyo Puyo! 15th Anniversary, and Puyo Puyo 7.
+
+Nakanishi reprised her role as Tsubaki Minashiro in the 2010 film Fafner in the Azure: Dead Aggressor: Heaven and Earth and the 2015 anime sequel Fafner in the Azure: Dead Aggressor: Exodus, also voicing Orihime Minashiro in the latter. She reprised her role as Neneko in the 2012 crossover game Project X Zone. In addition to voicing Razania in Kyo Kara Maoh! Kuroko Tetsuyanagi in Love Get Chu, Ete in Prism Ark, Ai Nanao in Kanokon, and Asato Luca in Accel World, she also voiced minor characters in Paranoia Agent, IGPX, Loveless, D.Gray-man, Powerpuff Girls Z, and Renkin 3-kyū Magical? Nakanishi also worked in stage acting; she was part of the theatrical trio Carne, which had its first performance at Akashi Studio, Kōenji, in October 2008.
+
+Nakanishi listed illustration as a hobby and skill.
+
+Nakanishi died under medical care on March 14, 2020. Her funeral services were privately held and attended only by her family.

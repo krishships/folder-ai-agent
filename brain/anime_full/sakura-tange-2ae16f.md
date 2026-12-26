@@ -1,0 +1,4 @@
+Sakura Tange. Source: https://en.wikipedia.org/wiki/Sakura_Tange
+Sakura Tange is a Japanese voice actress, singer and writer who was born in Ichinomiya, Aichi. She is best known for providing the voice of Sakura Kinomoto in the anime series Cardcaptor Sakura and before that, she voiced some of SNK's characters, such as Yuri Sakazaki in drama CD adaptation of The King of Fighters '94, Cham Cham in drama CD adaptation of Samurai Shodown II and Sakura Mitsukoshi in the Neo Geo puzzle game Money Puzzle Exchanger.
+
+Tange has done voice acting for anime, radio shows, computer games and live events. She worked for Aoni Production and Konami, and had retired from voice acting for a period since 2000, but announced her return to being an anime voice actress in September 2009. She has released music under several artist names, including Little Seraph, Angelic Alice, Angel, and Sakura.

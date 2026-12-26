@@ -1,0 +1,4 @@
+Coicent. Source: https://en.wikipedia.org/wiki/Coicent
+Coicent is a 2000 Japanese CG anime original video animation release. The OVA was written and directed by Shuhei Morita and produced by Sunrise. This story takes place in 2710, when a boy named Shinichi follows a white deer and meets a strange girl. It is licensed in North America by Sentai Filmworks, and was released alongside another Sunrise produced OVA Five Numbers! Coicent on DVD and Blu-ray on November 22, 2011.
+
+In 2710, a boy named Shinichi is on a school field trip to a rebuilt 21st century version of the city Nara. When he wanders from his class, he spots a talking white deer and it steals his bag. Shinichi follows the deer and sees a strange girl named Toto and falls in love with her. She is being pursued by two brothers and they try to get away from them.

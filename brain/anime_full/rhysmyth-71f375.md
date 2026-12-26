@@ -1,0 +1,10 @@
+Rhysmyth. Source: https://en.wikipedia.org/wiki/Rhysmyth
+Rhysmyth is an original English-language manga series created by writer Anthony Andora and artist Lincy Chan.
+
+Although classified under Romance by Tokyopop, Rhysmyth can be described as a mixture of shōnen-style sports manga, comedy, and high school drama through the lens of underdog heroine Elena.
+
+Lincy Chan, veteran of several Rising Stars of Manga contests, placed in the top-20 a year prior to pitching Rhysmyth.
+
+Volume 1 was published in May 2007 and made the final list for the Young Adult Library Services Association 2008 Popular Paperbacks for Young Adults under the "Anyone Can Play" sports category. It was also nominated for "Great Graphic Novels" for teens.
+
+"As a comic, it feels like an Archie Comics title, but without the familiarity of the characters."—Leroy Douresseaux, Comic Book Bin. "I can see this book finding a welcome audience among young women, particularly if they're avid gamers."—A. "A more likeable cast of characters with believable motives could make Rhysmyth a lot more fun than it actually is."—Nadia Oxford, Mania. "Rhysmyth feels formulaic, despite being a cool idea for a game."—Clara Yamasaka, Newtype USA. "The characters and their wacky hijinks are clichéd and the art is stiff and blocky, but that can be forgiven if volume two continues to build on the tension created during the showdown between Elena and Taylor."—Eva Volin, Teenreads.com.

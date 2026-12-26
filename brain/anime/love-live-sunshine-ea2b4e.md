@@ -1,5 +1,5 @@
 Love Live! Sunshine!!. Source: https://en.wikipedia.org/wiki/Love_Live%21_Sunshine%21%21
-Sanshain!! is a Japanese multimedia project co-developed by ASCII Media Works' Dengeki G's Magazine, music label Lantis, and animation studio Sunrise. The project is the second series of the Love Live! An anime television series was directed by Kazuo Sakai at Sunrise; the first season aired between July and September 2016 while the second season aired between October and December 2017.
+Love Live! Sunshine!! is a Japanese multimedia project co-developed by ASCII Media Works' Dengeki G's Magazine, music label Lantis, and animation studio Sunrise. The project is the second series of the Love Live! An anime television series was directed by Kazuo Sakai at Sunrise; the first season aired between July and September 2016 while the second season aired between October and December 2017.
 
 Topics of Love Live! Sunshine!!: anime, project, music, series, love, live, japanese, sunrise.
 

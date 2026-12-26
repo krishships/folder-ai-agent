@@ -1,0 +1,10 @@
+Circlet Princess. Source: https://en.wikipedia.org/wiki/Circlet_Princess
+Circlet Princess is a Japanese role-playing browser game developed by DMM Games. An anime television series adaptation by Silver Link aired from January 8 to March 26, 2019.
+
+Many years into the future, advances in technology and virtual reality have changed Japan, leading to many applications in the real world, such as security, businesses, transportation and even the development of a new sport called Circlet Bout, an event played by many schools across the country. Mixed Reality, the technology used in Circlet Bout, can be used to store data about the players, such as their academic skills, and generate weapon for matches.
+
+By sheer coincidence, Yuka Sasaki gets involved in a Circlet Bout match against Chikage Fujimura, the best player in Japan. Despite her inexperience, Yūka holds her own against Chikage and both players develop a respect for one another. Yūka gets inspired to become a CB player and, two years later, she transfers to a school in Tokyo in order to accomplish her dream. Upon her arrival, she finds out the school's CB club has been closed down, so she sets out to re-open it with her new friends.
+
+DMM Games released the role-playing browser game in 2018. The game's world and scenario were created by Nachi Kio, character designs were provided by, and Elements Garden produced the game's sound.
+
+An anime television series adaptation was announced on August 9, 2018. The series is directed by Hideki Tachibana and written by Nachi Kio, with animation by studio Silver Link. Kazuyuki Yamayoshi is adapting the character designs from saitom's original illustrations. The series' music is composed by Yōichi Sakai and produced by Lantis. The series aired from January 8 to March 26, 2019, on Tokyo MX and AT-X. The series' opening theme song is "HEAT: Moment." by Miyuki Hashimoto while the series' ending theme song is "Circle-Lets Friends!" by Hashimoto, Sayaka Sasaki, Aki Misato, CooRie, Yozuca*, and Minami. The series ran for 12 episodes.

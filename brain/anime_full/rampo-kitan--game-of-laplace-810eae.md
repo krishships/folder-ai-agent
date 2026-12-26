@@ -1,0 +1,6 @@
+Rampo Kitan: Game of Laplace. Source: https://en.wikipedia.org/wiki/Rampo_Kitan:_Game_of_Laplace
+Rampo Kitan: Game of Laplace is a Japanese anime television series produced by Lerche, directed by Seiji Kishi, and written by Makoto Uezu. The series aired on Fuji TV's Noitamina programming block from July 2 to September 17, 2015. The anime is inspired by the works of author Edogawa Ranpo and commemorates the 50th anniversary of his death in 1965.
+
+The story begins at a middle school where the murder and dismemberment of a teacher has taken place. Kobayashi, a boy who goes to this school and the lead suspect in the case, meets the genius detective Akechi, who comes to the school to investigate. After being cleared of the crime, Kobayashi takes an interest in Akechi and, in spite of his friend Hashiba's worries, volunteers to be Akechi's assistant.
+
+The anime television series produced by Lerche, directed by Seiji Kishi, and written by Makoto Uezu premiered on Fuji TV's Noitamina programming block on July 2, 2015. The anime is licensed by AnimeLab in Australia and New Zealand and is being simulcast on their website as it airs in Japan. The opening theme is "Speed to Masatsu" by Amazarashi and the ending theme is "Mikazuki" by Sayuri. The broadcast of the ninth episode was delayed one week due to a scheduling conflict with a sports program.

@@ -1,0 +1,6 @@
+Kinokoinu: Mushroom Pup. Source: https://en.wikipedia.org/wiki/Kinokoinu:_Mushroom_Pup
+Kinokoinu: Mushroom Pup is a Japanese manga series by Kimama Aoboshi. It was serialized in Tokuma Shoten's seinen manga magazine Monthly Comic Ryū from July 2010 to February 2022 and was collected in fifteen volumes. The manga is licensed in North America by Digital Manga Publishing. An anime television series adaptation produced by C-Station aired from October to December 2024.
+
+Written and illustrated by Kimama Aoboshi, Kinokoinu: Mushroom Pup was serialized in Tokuma Shoten's seinen manga magazine Monthly Comic Ryū from July 17, 2010, to February 28, 2022. Its chapters were collected into fifteen volumes from October 13, 2011, to May 13, 2022. The series is licensed in English by Digital Manga Publishing.
+
+An anime television series adaptation was announced on May 13, 2024. It is produced by C-Station and directed by Kagetoshi Asano, with Jin Tanaka handling series composition, Daisuke Endō designing the characters and Akiyuki Tateyama composing the music. The series aired from October 3 to December 19, 2024, on AT-X and other networks. The opening theme song is "Kinokoinu", performed by HY, while the ending theme song is "Heart B-b-beat!!", performed by Iberis&. Crunchyroll streamed the series.

@@ -1,0 +1,14 @@
+List of Genesis of Aquarion characters. Source: https://en.wikipedia.org/wiki/List_of_Genesis_of_Aquarion_characters
+This is a list of characters from the anime series Genesis of Aquarion.
+
+The Elements are youngsters with special powers are gathered from around the world and trained by DEAVA, in order to pilot the Vector Machines.
+
+DEAVA is the organization that created the Aquarion mecha.
+
+Once there was even a winged creature that could have been a Shadow Angel pet, it looked a bit like a cross between a fox and a dog. It is revealed in the second season that this creature is named Pollon and was Apollonius' pet who later reincarnated into Apollo.
+
+In the process of Unification, the process that combines the Vectors into Aquarion, each Vector is able to transform into a head section, a back section or a leg section. Thus, when the three Vectors combine to form Aquarion, they make a leg/back/head formation with the head being the leading section, and ultimately identifying the form of Aquarion the vectors make as well. The Unification, the process of "merging," also combines the souls of the Elements to some degree, as each supplies one of the supposed three aspects of their soul into one when Aquarion is formed. During Unification, the Elements experience an influx of power and energy, which in classic Japanese fan-service style is shown to be a feeling of wondrous power for the men, while for the women it is blatantly orgasmic in nature. In all three forms, Aquarion weighs 88 tons.
+
+The following are other forms the Aquarion can take, but only appear in specific situations:
+
+The Assault Type Aquarion is a copy of the original Aquarion, constructed in a joint operation between DEAVA and the New United Nations using Shadow Angel DNA collected by force. It follows the same basic architecture of the original with a couple of physical differences and uses massive versions of conventional weaponry of cannons, rockets and machine guns as opposed to the original's weapons of bow and arrows, sword and Infinity Punch. Because of the size of its weapons, it is capable of both fighting and defeating the Cherubim. This Aquarion is normally piloted by one Shadow Angel DNA-infused mentally reprogrammed element or even a normal human being, while the other two corresponding Vectors are AI-controlled. It can configure into six different forms and is composed of three Vectors that are colored mostly in gray/black and look very much like the originals. The Vectors are a red Vector named Alpha, a green Vector named Delta, and a blue Vector named Omega, which corresponds to the Vector Sol, Vector Luna and the Vector Mars, respectively. These Vectors are compatible with normal elements and the original Aquarion Vectors and they are mass-produced by the New United Nations.

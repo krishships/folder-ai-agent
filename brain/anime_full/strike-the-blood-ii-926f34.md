@@ -1,0 +1,2 @@
+Strike the Blood II. Source: https://en.wikipedia.org/wiki/Strike_the_Blood_II
+Strike the Blood is an anime series adapted from the light novel series of the same title written by Gakuto Mikumo with illustrations by Manyako. The second OVA series based on the 9th light novel, co-produced by Silver Link and Connect and with returning director Hideyo Yamamoto, was released between November 21, 2016, and May 24, 2017. The opening theme song is "Blood on the EDGE" by Kishida Kyōdan & The Akeboshi Rockets and the ending theme song is "Fortune Number 0405" by Risa Taneda.

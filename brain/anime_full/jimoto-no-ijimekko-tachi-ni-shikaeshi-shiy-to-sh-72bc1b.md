@@ -1,0 +1,8 @@
+Jimoto no Ijimekko-tachi ni Shikaeshi Shiyōto Shitara, Betsu no Tatakai ga Hajimatta. Source: https://en.wikipedia.org/wiki/Jimoto_no_Ijimekko-tachi_ni_Shikaeshi_Shiyōto_Shitara,_Betsu_no_Tatakai_ga_Hajimatta
+Jimoto no Ijimekko-tachi ni Shikaeshi Shiyōto Shitara, Betsu no Tatakai ga Hajimatta is a Japanese manga series written and illustrated by Kengo Matsumoto. It was originally published as a webcomic on Matsumoto's Twitter account in October 2022. It later began serialization on the Nico Nico Seiga website under Kodansha's Suiyōbi no Sirius brand in March 2023. An anime television series adaptation produced by Gekkou is set to premiere in 2027.
+
+The story follows Kotarō Hinode, who transfers to Ginsen Academy High School to get revenge on three childhood acquaintances, Kanae Oborozuki, Akira Mikazuki and Shigure Mangetsu, who tormented him with various punishment games in the past. Although Kotarō believed his former bullies were boys, he discovers upon arriving that they have grown into three beautiful girls who each develop an intense crush on him.
+
+Written and illustrated by Kengo Matsumoto, Jimoto no Ijimekko-tachi ni Shikaeshi Shiyōto Shitara, Betsu no Tatakai ga Hajimatta was originally published as a webcomic on Matsumoto's Twitter account on October 1, 2022. It was later acquired by Kodansha and began serialization on the Nico Nico Seiga website under its Suiyōbi no Sirius brand on March 7, 2023. Its chapters have been compiled into ten volumes as of December 2026.
+
+On November 20, 2026, an anime television series adaptation was announced. It will be produced by Gekkou and directed by Chihiro Kumano, with Kazuho Hyodo handling series composition and Yusaku Nakamura designing the characters. The series is set to premiere in 2027.

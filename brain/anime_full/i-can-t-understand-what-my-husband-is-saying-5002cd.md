@@ -1,0 +1,6 @@
+I Can't Understand What My Husband Is Saying. Source: https://en.wikipedia.org/wiki/I_Can't_Understand_What_My_Husband_Is_Saying
+I Can't Understand What My Husband Is Saying is a Japanese 4-panel manga series by Coolkyousinnjya. The chapters are released online and then published in print by Ichijinsha. The first volume was released on December 29, 2011, and the fifth volume was released on August 4, 2015. An anime adaptation began airing in Japan on October 4, 2014, and finished airing on December 25, 2014. A second season began airing on April 2, 2015, and finished airing on June 25, 2015.
+
+The series centers around the daily lives of Kaoru, a hard working office lady, and her husband Hajime, who is an otaku, an obsessed fan of anime and manga culture, and who works as a blogger. Using popular anime and otaku tropes and in-jokes, the characters explore the conflicts and similarities between daily life and otaku culture in urban Japan. The witty dialogue accentuates the animation and sometimes slips into manzai-style humor.
+
+An anime television series adaptation began airing in October 2014. Crunchyroll began streaming the series on October 4, 2014. The episodes are approximately three minutes long. The thirteenth episode announced that the series had been green-lit for a second season, which premiered in April 2015.

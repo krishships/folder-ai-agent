@@ -1,0 +1,16 @@
+Hiro Shimono. Source: https://en.wikipedia.org/wiki/Hiro_Shimono
+Hiro Shimono is a Japanese voice actor and singer affiliated with I'm Enterprise.
+
+Shimono's notable roles include Connie Springer in Attack on Titan, Shinichi Handa in Inazuma Eleven, Ayato Kamina in RahXephon, Akihisa Yoshii in Baka and Test, Haruka Kasugano in Yosuga no Sora, Keima Katsuragi in The World God Only Knows, Syo Kurusu in the Uta no Prince-sama series, Nai in Karneval, Hanzō Urushihara in The Devil Is a Part-Timer! Norifumi Kawakami in Ace of Diamond, Dabi in My Hero Academia, Rex in Xenoblade Chronicles 2, Zenitsu Agatsuma in Demon Slayer: Kimetsu no Yaiba, Nacht Faust in Black Clover, Ryunosuke Naruhodo in The Great Ace Attorney: Adventures, Rindou Haitani in Tokyo Revengers, adult Kozuki Momonosuke in One Piece, and Nabiiyu in Princession Orchestra.
+
+Shimono is the second child and only son of four siblings, with one older sister and two younger sisters. According to his mother, he has enjoyed being the center of attention since around the age of one, later inventing stories to tell his friends and read books aloud to them. At the age of five, after watching reruns of the television series Ultraman, he dreamed of becoming the titular character himself. Later, Shimono became fascinated by police cars and aspired to be a police officer. When he was six, his father bought him a famicom and became completely absorbed in playing it.
+
+In Grade 1 of elementary school, Shimono made funny scenes from a recorded anime with his younger sisters, recording his voice onto cassette tapes using a microphone and imitating people he saw on television. In middle school, Shimono loved to play video games that he rushed home as quickly as possible. However, because joining a school club was mandatory, Shimono chose the art club, a group with very little activity where he could essentially be a "ghost member" without facing any reprimand. After school, Shimono would head straight home to play games or visit the homes of friends who also shared his interest in gaming.
+
+In the first year of middle school, Shimono watched anime with great enthusiasm when he was in his first year of junior high school. Shimono was inspired to be a voice actor after watching The Irresponsible Captain Tylor. In the second year, he discovered magazines dedicated to voice actors and realized there were many characters of different personalities. Listening to radio shows hosted by voice actors and drama CDs made him realize what a fun world it was, leading him to pursue a career as a voice actor. In a 2005 interview, Shimono described this as a fateful encounter, stating: "Could this be divine guidance? I'm absolutely overwhelmed with emotion!"
+
+Voice actors Yoshitsugu Matsuoka and Maaya Uchida have noted that Shimono takes great care of those younger than him and possesses a particularly strong devotion to his agency. For instance, Matsuoka stated: "I can let loose because Shimono is on set. While appearing as a guest on Matsuoka's radio show, Shimono asked that he "can't just leave Matsuoka to his own devices" and "Matsuoka is special".
+
+On July 2, 2021, it was announced that Shimono had tested positive for COVID-19 and was undergoing treatment. On July 12, it was announced that he had recovered and resumed activities.
+
+Shimono is married and has two children.

@@ -1,0 +1,2 @@
+List of anime based on video games. Source: https://en.wikipedia.org/wiki/List_of_anime_based_on_video_games
+This is a list of anime based on video games. It includes anime that are adaptations of video games or whose characters originated in video games. Many anime are based on Japanese video games, particularly visual novels and JRPGs. For example, the Pokémon TV series debuted in 1997 and is based on the Pokémon video games released in 1996 for the Game Boy.

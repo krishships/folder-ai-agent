@@ -1,0 +1,14 @@
+Christopher Sabat. Source: https://en.wikipedia.org/wiki/Christopher_Sabat
+Christopher Robin Sabat is an American voice actor, voice director, ADR engineer, and line producer. He is best known for his extensive English-language dubbing work for Funimation across anime and video games, most notably in the Dragon Ball franchise as Vegeta, Piccolo, Yamcha, Shenron, and numerous supporting characters.
+
+Sabat's other prominent voice roles include Roronoa Zoro in One Piece, Toshinori "All Might" Yagi in My Hero Academia, Alex Louis Armstrong in Fullmetal Alchemist and Fullmetal Alchemist: Brotherhood, Kazuma Kuwabara in YuYu Hakusho, Yami Sukehiro in Black Clover, Daisuke Jigen in Lupin the Third, and Ayame Sohma in Fruits Basket. In addition to performing, he has served as an ADR director and line producer on numerous productions and is the founder and director of the Richardson, Texas-based audio production studio OkraTron 5000.
+
+Before entering voice acting, Sabat worked in the early 1990s as a radio DJ for stations in Houston and Galveston, Texas, while studying opera and vocal performance at the University of North Texas. In 1998, he auditioned for Funimation Productions, landing his first anime role as Yamcha in the direct-to-video Dragon Ball film Sleeping Princess in Devil's Castle. He then went on to voice Piccolo and Vegeta. He has also voiced Shenron and other characters in the franchise. He helped adapt the English script of Dragon Ball Z: Broly – The Legendary Super Saiyan, which he described as his first and last attempt at anime writing. For Dragon Ball Super: Super Hero, he voiced Piccolo and Vegeta and served as voice director of the English dub. He returned to the franchise for Dragon Ball Daima.
+
+His other anime roles include Roronoa Zoro in the Funimation dub of One Piece and Daisuke Jigen in Lupin the Third, as well as Kazuma Kuwabara in YuYu Hakusho and Alex Louis Armstrong in Fullmetal Alchemist. He has also voiced Giroro in Sgt. Frog, Tatsumi Saiga in Speed Grapher, Kurogane in Tsubasa: Reservoir Chronicle, Yami Sukehiro in Black Clover, Elfman Strauss in Fairy Tail, Arthur Watts in RWBY, Grip in Assassination Classroom, Ayame Soma in Fruits Basket and Shio Sakaki in History's Strongest Disciple Kenichi.
+
+Sabat voices All Might in My Hero Academia. In the film My Hero Academia: You're Next, he also voiced the antagonist Dark Might.
+
+In video games, Sabat has voiced Alex D in Deus Ex: Invisible War, Rundas in Metroid Prime 3: Corruption, Garland in Dissidia Final Fantasy, and Captain Smiley and Star in Comic Jumper. Later roles include Askal in Freedom Planet 2, Stronghoof in Them's Fightin' Herds and Banyue in Zenless Zone Zero.
+
+Sabat is the founder of OkraTron 5000, an audio production studio in Texas whose services include dubbing and voice acting workshops. In 2018, he said the studio was typically working on two or three video game voice-over projects at any given time.

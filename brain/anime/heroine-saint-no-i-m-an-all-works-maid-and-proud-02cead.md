@@ -3,6 +3,6 @@ No, I'm an All-Works Maid ! It began serialization on the user-generated novel p
 
 Topics of Heroine? Saint? No, I'm an All-Works Maid (and Proud of It)!: novel, series, illustrated, began, serialization, under, adaptation, nico.
 
-Īe, Ōruwākusu Meido Desu ! is a Japanese light novel series written by Atekichi and illustrated by Yukiko.
+Īe, Ōruwākusu Meido Desu ! Heroine? Saint? No, I'm an All-Works Maid (and Proud of It)! is a Japanese light novel series written by Atekichi and illustrated by Yukiko.
 
 An anime television series adaptation produced by EMT Squared aired from July to September 2026.

@@ -1,0 +1,8 @@
+List of animated series with LGBTQ characters: 2020–2024. Source: https://en.wikipedia.org/wiki/List_of_animated_series_with_LGBTQ_characters:_2020–2024
+The depiction of LGBTQ characters in animated series in the 2020s changed from the 2010s, accelerating, especially when it came to Western animation. In Western animation this included series such as The Owl House, Kipo and the Age of Wonderbeasts, Helluva Boss, Star Trek: Lower Decks, Adventure Time: Distant Lands, High Guardian Spice, Arcane, The Legend of Vox Machina, Dead End: Paranormal Park, Scott Pilgrim Takes Off, and Hazbin Hotel.
+
+In anime, LGBTQ characters appeared in various productions, including Adachi and Shimamura, Otherside Picnic, The Executioner and Her Way of Life, Mobile Suit Gundam: The Witch from Mercury, The Magical Revolution of the Reincarnated Princess and the Genius Young Lady,, I'm in Love with the Villainess, Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?! , and Whisper Me a Love Song.
+
+This list only includes recurring characters, otherwise known as supporting characters, which appear frequently from time to time during the series' run, often playing major roles in more than one episode, and those in the main cast are listed below. LGBTQ characters which are guest stars or one-off characters are listed on the pages focusing exclusively on gay, lesbian, non-binary, and bisexual animated characters, and on pages listing fictional trans, pansexual, asexual, and intersex characters.
+
+The entries on this page are organized alphanumerically by duration dates and then alphabetically by the first letter of a specific series.

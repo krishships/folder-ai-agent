@@ -1,0 +1,2 @@
+Shungiku Nakamura. Source: https://en.wikipedia.org/wiki/Shungiku_Nakamura
+Shungiku Nakamura is a Japanese manga artist. She is most famous for creating Junjo Romantica: Pure Romance. Nakamura's distinct style of manga has been identified largely throughout Japanese and English yaoi fanbases. Her works usually include large age gaps between the characters, who often have careers in the publishing industry. She often cowrites with Fujisaki Miyako, who authored the novels of Yoshino Chiaki no baai in Sekai-ichi Hatsukoi.

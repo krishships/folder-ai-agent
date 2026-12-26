@@ -1,0 +1,8 @@
+Toshie Kihara. Source: https://en.wikipedia.org/wiki/Toshie_Kihara
+Toshie Kihara is a Japanese manga artist and a member of the Year 24 Group. She made her professional debut in 1969 with the short story in Bessatsu Margaret. She is best known for her manga series, serialized from 1977 to 1984 in LaLa, which follows a romance between two young men at the start of the Shōwa era. Several of her manga series have inspired musicals performed by the all-female Takarazuka Revue, including Angélique, an adaptation of the novels by Anne Golon;, an adaptation of the Heian era tale; and.
+
+In 1985, Kihara won the 30th Shogakukan Manga Award in the Shōjo manga category for, a multi-volume collection of short stories with themes.
+
+In 2017, to commemorate Kihara's 48th anniversary as a manga artist, Kawade Shobo Shinsha published a book containing a chronological list of all of her works; a lengthy interview with Kihara about her career; a round-table discussion between Kihara and her fellow Year 24 Group members, Moto Hagio and Yasuko Aoike; and contributions from other celebrated manga artists, such as Riyoko Ikeda and Yasuko Sakata.
+
+The same year, Kihara's first solo art exhibition was held at the Span Art Gallery in Ginza, Tokyo, Japan, from November 3 to November 14, 2017. The exhibition was also held at the Niigata City Manga House in Niigata, Japan, from June 21 to October 9, 2018. Another exhibition dedicated solely to was held at the Span Art Gallery in two parts: first, from April 26 to May 8, 2019, and second, from June 22 to July 9, 2019. During its run, Kihara made several appearances at the gallery to sign autographs.

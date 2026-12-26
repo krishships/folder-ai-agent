@@ -1,0 +1,12 @@
+Runa Narumi. Source: https://en.wikipedia.org/wiki/Runa_Narumi
+Runa Narumi is a Japanese former voice actress and singer from Onomichi, Hiroshima Prefecture. Until her retirement on New Year's Eve 2021, she was part of her agency Stardust Promotion's voice actor unit and voiced Yuika Mitsumine in The Idolmaster Shiny Colors.
+
+Runa Narumi, a native of Onomichi, Hiroshima Prefecture, was born on 19 November 1995. While in high school deciding on what job to get afterwards, she discovered her love of anime and games, and after her high school graduation, she enrolled in the voice acting and anime song course at 's Hiroshima campus. Inspired by her Yoyogi classmates, she transferred to Yoyogi's Tokyo campus during her second year after a successful audition. After she graduated from Yoyogi, she joined Stardust Promotion.
+
+During the start of her voice acting career, she aimed to become "a multi-talented voice actor who could sing and dance", but eventually moved on to a new intention to "become a voice actor that you wouldn't get tired of". In September 2019, she was cast as Aoi Nekogahora in Bushiroad's Rebirth anime shorts. She had minor roles in Jingai-san no Yome, Rifle Is Beautiful, Argonavis from BanG Dream! Interspecies Reviewers, and Yatogame-chan Kansatsu Nikki.
+
+She voiced Yuika Mitsumine, one of the five members of the unit L'Antica, in The Idolmaster Shiny Colors, a spinoff of The Idolmaster franchise. As part of the franchise, she performed in several of L'Antica's singles, two of which reached the Top 10 in the Oricon Singles Chart. She was also part of her agency's voice actor unit.
+
+On 6 October 2021, about thirty minutes before a Shiny Colors live broadcast she was scheduled to appear in, it was announced that she would be canceling her appearance due to health issues. On 15 October, her agency announced that she would be on an indefinite career hiatus due to health issues. On 18 October, it was announced that she would be leaving SoundOrion due to "difficulties" with the group, and that several of their events would be cancelled, including the 27 October release of their first album Märch and related events. On 29 December 2021, her agency announced that she would be retiring on 31 December.
+
+Following her retirement, some of her characters received replacement voice actors. In January 2022, it was announced that Shio Kisui would replace her as the voice actress for Yuika Mitsumine. Sachika Misawa was recast as Narumi's replacement as the voice actor for the Onsen Musume character Mikasa Sengokuhara.

@@ -1,0 +1,2 @@
+Shannon Conley. Source: https://en.wikipedia.org/wiki/Shannon_Conley
+Shannon Conley is an American voice actress and musician based in New York City. She has done voice work in English dubs of Japanese anime for Central Park Media and NYAV Post. She is also the former lead vocalist for the all-female tribute band, Lez Zeppelin. She made her Broadway debut in Hedwig and the Angry Inch as the understudy for the role of Yitzhak.

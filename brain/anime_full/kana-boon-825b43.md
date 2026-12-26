@@ -1,0 +1,42 @@
+Kana-Boon. Source: https://en.wikipedia.org/wiki/Kana-Boon
+KANA-BOON is a Japanese rock band formed in 2008. They made their major debut with Ki/oon Music in 2013. Ever since, they've had four albums reach the top ten on the weekly Oricon Albums Chart, with Doppel being their best-charting album, reaching the third place on the chart. They have also had five singles reach the top ten on the weekly Oricon Singles Chart, with "Full Drive" being their best-charting single, reaching the sixth place on the chart. Three of their singles have been used in the Naruto franchise, with "Silhouette" being used as the 16th Naruto: Shippuden opening theme, and "Diver" as the theme song for Boruto: Naruto the Movie and "Baton Road" as the first season opening for Boruto: Naruto Next Generations. The B-side for "Diver", "Spiral", was the theme song for Naruto Shippuden: Ultimate Ninja Storm 4 video game.
+
+This group also made a single for the anime The Perfect Insider titled "Talking". Their single "Fighter" was chosen to be the fourth opening of Mobile Suit Gundam: Iron-Blooded Orphans. Later, their song "Starmarker" was used as the second opening of the fourth season of My Hero Academia, "Torch of Liberty" as the second opening of the second season of Fire Force, and "Song of the Dead" as the first season opening of Zom 100: Bucket List of the Dead.
+
+The group was initially formed in 2006 as part of Osaka Prefectural Izumisougou Senior High School's light music club in Sakai, Osaka, and officially formed as a band in 2008. Maguro Taniguchi initially invited Takahiro Koizumi to join the club, and later invited Hayato Koga and Yuuma Meshida. The band's name derives from popular internet slang and their music was inspired by popular bands like Alice In Chains, Arctic Monkeys, and Beastie Boys. The band began performing live at the Mikunigaoka Fuzz live house in Osaka from 2010. During August to September 2011, bassist Hiroaki Hirose left the band, with Yuuma Meshida replacing Hirose. In December 2011, the band won the eo Music Try special prize award.
+
+In April 2012, Kana-Boon won the Ki/oon 20 Years Audition out of 4000 contestants, and served as the opening act for Asian Kung-Fu Generation. On April 13, 2013, the band released their first music video, "Naimononedari", directed by Shinta Yamagishi, and announced their first nationally distributed work, Boku ga CD o dashitara, for release on April 24, 2013 through their management Hip Land Music. The album performed successfully, placing 14th on the Oricon Charts.
+
+2013–2024: Major label debut; hiatuses and departure of band members
+
+On August 5, 2013, the band announced it had signed with onto the major label Ki/oon Music, and announced their first major label single, "Jousha Hissui No Kotowari, Okotowari", and their first major label album, Doppel. The first song for the album, "1.2. Kana-Boon step to you", was used in commercials for Docomo's dHits service in April 2014. On February 26, 2014, the band released their second single "Kesshōsei", a re-recording of their 2011 independently-released song of the same name. On May 21, 2014, the band released their third single, "Full Drive", becoming the band's best performing single, placing 6th on the Oricon Charts. On August 27, 2014, the band released their fourth single "Ikiteyuku". On September 8, 2014, Weekly Shōnen Jump revealed that Kana-Boon's fifth single, "Silhouette, would be used as the sixteenth opening theme for the anime series Naruto: Shippuden, and was released on November 26, 2014. On December 11, 2014, the band announced that they would be releasing their second album, Time, on January 21, 2015.
+
+On March 23, 2015, it was revealed that their sixth single, "Nandemonedari", would be used in commercials for Shiseido's Anessa cosmetics, and would be released on May 13, 2015. On June 15, 2015, it was announced that the band's seventh single, "Diver, would be used as the theme song for the anime film Boruto: Naruto the Movie, and on June 29, 2015, it was announced the B-side track, "Spiral", would be used as the theme song for the video game Naruto Shippuden: Ultimate Ninja Storm 4. "Diver" was released on August 5, 2015. On September 3, 2015, it was announced that the band would be performing the opening theme song for the anime series The Perfect Insider titled "talking". "talking" was a rearrangement of the band's independently-released single "Kuchi o tozashite" from 2013. The song was released as a split single with Scenarioart, who performed the ending theme song for the series, on November 11, 2015. In 2018, they released the first best album, containing most of B-side album "KBB vol.1" and a PV collection "KANA-BOON MOVIE 05 / KB CLIPS ~Sanagi kara Mozo Mozo-hen~" on March 14, as the first part of their fifth anniversary plan. They released the albums Origin in 2016, and Namida in 2017.
+
+On 13 June 2019, bassist Meshida was reported missing with his bandmates being unable to contact him. The band's upcoming show on 15 June was subsequently cancelled. On 16 June, Meshida was found safe, however the band would be suspending all activities and enter a hiatus. On 12 November 2019, Meshida officially left the band due to his mental health concerns.
+
+On 22 October 2020, Taniguchi stepped away from band activities citing health problems, effectively placing the band on hiatus. He returned to the band in April 2021.
+
+Fifth studio album Honey & Darling was released in 2022.
+
+In May 2023, it was revealed that the band would provide the opening to new anime Zom 100: Bucket List of the Dead. The opening, titled "Song of the Dead" was released a single on 20 September.
+
+On December 11, 2023, the band announced that drummer Koizumi and guitarist Koga would leave the band due to private issues. Taniguchi will continue working with Endō as a two-piece band, however all remaining activities for the year were suspended.
+
+2024–Present: Reborn as a two-piece; a new era
+
+On 19 April 2024, the band announced a return to live performances, with a one-man live titled "SUPER PHOENIX" in May in Osaka and Tokyo. Furthermore, they made appearances at music festivals including 04 Limited Sazabys' YON FES 2024 and FLOW THE FESTIVAL 2024 in June.
+
+On 25 September 2024, the band released their first song since becoming a two-piece band with "Love & MasterPeace". They then embarked on a national tour called "SOARING 'THE PHOENIX' TOUR" over October and November.
+
+On 10 July 2025, the band digitally pre-released their new single "SUPERNOVA", which is the 7th opening of the Dr. Stone anime. The music video features their support members at the time, Yuriko Seki and Takayuki Yokoi, for the first time.
+
+On 24 September 2025, Kana-Boon released a digital single in collaboration with Non called "GwGw". It was their second collaboration together, after she had appeared in the music video for "Song of the Dead". Featuring vocals and guitar by Non, the song was made for the Pokémon Music Collective, and was produced and written by Kana-Boon who sampled various sounds from the franchise, in the song.
+
+From around September–October 2025, Kana-Boon's fifth single "Silhouette" had a revival due to its use on social media platforms, particularly on TikTok where dancing to the song became popular. By November, the song had topped Japan's TikTok music chart for three consecutive weeks. The song also re-entered the Billboard charts and achieved nine consecutive weeks in the top 10 of Billboard's JAPAN Hot Animation charts, as well as entering the top 10 of the Global Japan Songs Excl. Japan chart, result in ranking 20th on Billboard Japan Hot 100 first half of 2026. Additionally, it topped the Oricon Weekly Streaming Soaring ranking in November, which ranks songs based on the rate of increase in their average number of plays per day.
+
+On 23 December 2025, the band announced that they would officially return to four members from 1 January 2026, with support members Seki and Yokoi joining the band full-time.
+
+Following the announcement, the band returned to perform on The First Take, with a version of "Silhouette" subtitled "New Go-Line ver." featuring the new lineup premiering on 24 December. This version included an extra verse and guest appearances from Kenji Mihara, Asahi & Mossa,, Anri Endo, and Yuho Kitazawa.
+
+The band will be embarked on a nationwide 47-prefecture tour titled "CRITICAL HIT PARADE" starting in February 2026 in Tokyo, and ending in July in Osaka.

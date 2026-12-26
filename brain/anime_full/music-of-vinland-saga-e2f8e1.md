@@ -1,0 +1,14 @@
+Music of Vinland Saga. Source: https://en.wikipedia.org/wiki/Music_of_Vinland_Saga
+Vinland Saga is a Japanese anime television series based on Makoto Yukimura's manga series Vinland Saga. The anime uses multiple opening and closing themes as well as two soundtracks.
+
+The first opening theme is "Mukanjyo" by Survive Said the Prophet, while the first ending theme is "Torches" by Aimer. Yosh from Survive Said the Prophet said he the band found the theme comfortable to play thanks to their relationship with Yabuta while Aimer instead wanted to portray the emotions Thorfinn and Thors share in the early episodes in an attempt to "pass the torch". The second opening theme is "Dark Crow" by Man with a Mission, and the second ending theme is "Drown" by Milet. "Dark Crow" is intended to follow the Viking theme while Milet said that the overlapping music in "Drown" is meant to immerse listeners into Thorfinn's new conflicting world.
+
+For the second season, the first opening theme is "River" by Anonymouz, while the first ending theme is "Without Love" by LMYK. Anonymouz wanted to portray through her songs the weakened Thorfinn and what new emotions the protagonist could obtain as a slave. LMYK expressed similar desires but in a more tragic nature as the song is meant to show the hopelessness and regrets the character suffered. The second opening theme is "Paradox" by Survive Said the Prophet, and the second ending theme is "Ember" by haju: harmonics. Yosh was inspired to write more stylish lyrics with far more hopes. Music of Vinland Saga haju: harmonics, meanwhile, wanted to portray courage and hope with her song.
+
+The soundtrack of the series was composed by Yutaka Yamada while the sound effects director was Shoji Hata. Inspired by the manga, Yamada wanted the music to represent the psychological states of Thorfinn and other characters. Yabuta and Hata often had discussions in regards to what kind of music they should use. In testing, Yamada provided Yabuta with a demo of 26 songs, made to represent and amplify the emotion a character was displaying. Yabuta was impressed with Yamada's works, giving for example the first season finale where the music elevates Thorfinn's mental breakdown at Askeladd's death. While Hata helped Yamada in the first season, for the second season he worked alone. Yamada's favorite theme was the piano theme in the first episode which he felt fit the story and visuals. This led to the next season having more piano tracks.
+
+TV Animation Vinland Saga Original Soundtrack was composed by Yutaka Yamada, and released on February 19, 2020, by.
+
+The original soundtrack album contains 43 tracks and was released on February 19, 2020. The second original soundtrack album contains 20 tracks and was released on July 14, 2023.
+
+TV Animation Vinland Saga Season 2 Original Soundtrack was composed by Yutaka Yamada, and released on July 14, 2023, by.

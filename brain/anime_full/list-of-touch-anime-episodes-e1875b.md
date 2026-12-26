@@ -1,0 +1,4 @@
+List of Touch anime episodes. Source: https://en.wikipedia.org/wiki/List_of_Touch_anime_episodes
+Touch is a 101 episode anime television series that aired on Fuji TV in Japan from March 24, 1985, until March 22, 1987. It was one of the highest-rated anime television shows ever in Japan, with episodes consistently rated 30+ percentage points during parts of its run. In a 2005 poll by TV Asahi of the top 100 animated television series, Touch was ranked ninth.
+
+The series tells the story of twins, Tatsuya and Katsuya Uesugi, who live next door to Minami Asakura. Their parents built a playhouse between their properties so the children could play together there. As they grew older, they noticed that one of them was a girl. The story picks up when they are in junior high school just before they graduate and move to high school.

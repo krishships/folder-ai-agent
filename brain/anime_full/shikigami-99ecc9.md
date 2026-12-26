@@ -1,0 +1,12 @@
+Shikigami. Source: https://en.wikipedia.org/wiki/Shikigami
+Shikigami is the term for a being from Japanese folklore. According to the Shinto scholar Inoue Nobutaka, it is thought to be some sort of, represented by a small ghost. The belief of shikigami originates from Onmyōdō. According to the tradition of Onmyōdō, shikigami is a symbol of onmyōjis power because onmyōji can freely use shikigami with magical powers. It has been associated with "curses" since the 1000s of the Heian period, and was often depicted as a bird or a child in Japanese literature and Emakimono.
+
+Shikigami are conjured beings, made alive through a complex ceremony. Their power is connected to the spiritual force of their master, where if the invoker is well introduced and has much experience, their shiki can possess animals and even people and manipulate them, but if the invoker is careless, their shikigami may get out of control in time, gaining its own will and consciousness and can even raid its own master and kill them in revenge. Usually shikigami are conjured to exercise risky orders for their masters, such as spying, stealing and enemy tracking. Shikigami are said to be invisible most of the time, but they can be made visible by binding them into small, folded and artfully cut paper effigies. There are also shikigami that can show themselves as animals.
+
+In the Izanagi-ryū folk religion, the most elite onmyōji could also conjure an exceptionally powerful type of shikigami called a shikiōji to ward off disasters or demons that cause sickness. Regular mystics could not attempt to summon it without risking losing control of it due to its oni-like nature.
+
+Within the realm of the manga and anime series Jujutsu Kaisen, shikigami play a pivotal role in the arsenal of jujutsu sorcerers, notably Megumi Fushiguro. The supernatural entities are conjured through the manipulation of cursed energy, typically facilitated by talismans and summoning magic.
+
+The Touhou Project series of bullet hell shoot-'em-ups features two shikigami characters: Ran Yakumo, a kitsune servant of the powerful yōkai Yukari Yakumo, and Chen, Ran's nekomata shikigami.
+
+In March 2025, Japanese figure skater and two-time Olympic champion Yuzuru Hanyu portrayed a shikigami serving Abe no Seimei in a special rendition of his signature program SEIMEI, performed in collaboration with Kyōgen actor Mansai Nomura during the ice show Yuzuru Hanyu notte stellata 2025.

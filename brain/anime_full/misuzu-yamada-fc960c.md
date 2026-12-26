@@ -1,0 +1,8 @@
+Misuzu Yamada. Source: https://en.wikipedia.org/wiki/Misuzu_Yamada
+Misuzu Yamada is a Japanese voice actress from Tottori Prefecture who is affiliated with Link Plan. She started her career in 2020, and in 2021 played her first main role as Koshi Nagumo in the anime television series Mother of the Goddess' Dormitory. She is also known for voicing Earnest Flaming in Classroom for Heroes and Michela McFarlane in Reign of the Seven Spellblades.
+
+During her high school years, Yamada was a member of her school's archery and broadcasting clubs. Her first involvement in the voice acting industry came in 2015 when, during her second year of high school, she was selected to represent Tottori Prefecture in a national voice acting competition. Prior to starting her voice acting career, she worked as a nursery school teacher in Tokyo. She became affiliated with the talent agency Link Plan after training at a voice acting school run by the agency Pro-Fit.
+
+In 2021, Yamada played her first main role in an anime series, voicing the protagonist Koshi Nagumo in Mother of the Goddess' Dormitory. The following year, she was cast as Weronika in the multimedia franchise D4DJ, Weronika being a member of the unit Abyssmare. That same year, she gave a talk to elementary school students in Tokyo about the voice acting profession. In 2023, she was cast as the characters Earnest Flaming in Classroom for Heroes and Michela McFarlane in Reign of the Seven Spellblades.
+
+Yamada's hobbies include watching stage musicals and performances, as well as origami and kendama. She also has a teaching license and is qualified to teach nursery and kindergarten.

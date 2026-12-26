@@ -1,0 +1,20 @@
+Darwin's Game. Source: https://en.wikipedia.org/wiki/Darwin's_Game
+Darwin's Game is a Japanese manga series written and illustrated by FLIPFLOPs. It was serialized in Akita Shoten's Bessatsu Shōnen Champion magazine from December 2012 to October 2023. An anime television series adaptation produced by Nexus aired from January to March 2020. A live-action film adaptation is set to premiere in March 2027.
+
+17-year-old high school sophomore Kaname Sudō accepts an online invitation from a friend to play an app game called Darwin's Game, unaware that it involves a fight between life and death. Those who play the game are given a Sigil, an ability that varies from player to player. Trapped in this game of relentless murder and conquest, Kaname determines to clear the game, and to seek out and kill the Game Master.
+
+It is revealed later in the series that the Game Master is one of many in the multiverse and is actually benevolent, albeit in the greater good way. Monsters called Greed are infiltrating worlds and eating and replacing people, bringing about repeated Armageddon. Darwin's Game is meant to train Champions to eliminate them.
+
+It is clan founded/led by Kaname and his allies in Darwin's Game. After taking control of Shibuya, they established it as a safe territory where Darwin's Game is forbidden.
+
+FLIPFLOPs launched the series in the January 2013 issue of Akita Shoten's manga magazine Bessatsu Shōnen Champion which was published on December 12, 2012. The series was compiled into 30 volumes from June 2013 to January 2024. The manga entered its final arc on January 11, 2020. The manga ended serialization in October 2023.
+
+In March 2026, Titan Comics announced that they had licensed the series for English publication in a 3-in-1 omnibus release in October later in the year.
+
+A manga adaptation of the Flag Game novel illustrated by Guuno is set to begin serialization in Bessatsu Shōnen Champion in October 2026.
+
+A live-action film adaptation was announced on July 10, 2026. It will be directed by Fumihiko Sori, based on a screenplay by Hayato Miura and Sori. Toei Company will distribute the film. The film is set to premiere in March 12, 2027.
+
+The series had 10 million copies in circulation by January 2024.
+
+Anime News Network had four editors review the first episode of the anime: James Beckett was critical of the premiere's "extended running time" being filled with "overdramatic slow motion shots and dubstep music" for a story that insists on its "edgy coolness" without being "exceptionally novel or interesting" besides emitting "hardcore Future Diary or Big Order vibes," calling it "a well-animated and decently directed slice of nothing, and it almost put me to sleep, making it the first show of the season I wholeheartedly recommend skipping. Theron Martin commended the episode for not having the "common hallmarks" that King's Game was riddled with by having "more interesting and immediately likable characters", and praised Yoshinobu Tokumoto for supplying the premise with a "techno and rock-based musical score, inventive scene framing and perspectives, and surprising good action animation". He noted that it gets bloody throughout the runtime, saying, "If you can handle that, though, then this series has more promise than I would have expected. Rebecca Silverman praised the premiere for elevating both "plot and production values" than other survival game stories, but was critical of several suspensions of disbelief moments throughout the runtime, concluding that: "If it is a genre you enjoy, however, this is definitely trying to put its best foot forward. Nick Creamer was positive towards the "efficient and energetic " pacing through the premise's rules and the battles having "dramatic appeal", highlighting the second fight for its "solid action animation" and "sense of urgency and discovery," but felt it was indistinguishable in terms of "worldbuilding or narrative setup" and the characterizations of both Kaname and Shuka, concluding that: "If you're a fan of battle royales, and characters like Shuka aren't a dealbreaker for you, I'd give it a shot."

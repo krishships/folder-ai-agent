@@ -1,0 +1,2 @@
+Shin Aomori. Source: https://en.wikipedia.org/wiki/Shin_Aomori
+Shin Aomori is a Japanese actor, voice actor and narrator from Aomori Prefecture. Previously affiliated with Tokyo Actor's Consumer's Cooperative Society and Sigma Seven, he is attached to Aoni Production. His birth name is Kazuo Ichinohe. With his distinctive grim voice, he is best known as the Japanese voice of Doctor Drakken in Kim Possible and Kibito in Dragon Ball Z.

@@ -1,0 +1,4 @@
+Cluster Edge. Source: https://en.wikipedia.org/wiki/Cluster_Edge
+Cluster Edge is an anime television series created by Masashi Ikeda and Sunrise, set around the students that attend a prestigious school.
+
+Agate Fluorite is the new transfer student at the elite school, "Cluster E.A.", in which the sons of many prestigious families from different countries gather to study together. Soon after, Agate's unexpected antics and enthusiasm in life impress many of his schoolmates, including Beryl Jasper, an honor student who hates his family, but when it is discovered that Agate was involved in a fight, helping a known artificial soldier sympathizer Agate finds himself on the run and eventually without all of his memories intact. Unknown to Agate, he was born with a secret power that can create miracles. With his ability to create miracles not only is the military but the religious sect is after him.

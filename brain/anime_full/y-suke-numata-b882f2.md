@@ -1,0 +1,4 @@
+Yūsuke Numata. Source: https://en.wikipedia.org/wiki/Yūsuke_Numata
+Yūsuke Numata, also known by the stage name Hiroaki Yamada, is a Japanese voice actor who is affiliated with Aoni Production.
+
+When he was in the 4th grade of elementary school, he saw "The Galaxy Express 999" and was so impressed that he became aware of voice work. In junior high school, he became obsessed with idols such as Akina Nakamori, but in high school, "Lupin III: The Castle of Cagliostro" and his involvement in the Kyudo club led him to pursue voice acting again. After graduating from high school, he went on to attend the Broadcasting Arts Academy College and moved to Tokyo at the age of 21. Graduated from the 10th term of Seiji Juku Tokyo School. He made his debut in the anime "Dragon Quest. He has since continued his career with minor roles, and played his first leading role as Masato Kaneda in "Super Electric Robot Tetsujin 28-go FX".

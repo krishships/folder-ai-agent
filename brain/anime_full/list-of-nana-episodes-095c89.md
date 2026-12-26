@@ -1,0 +1,6 @@
+List of Nana episodes. Source: https://en.wikipedia.org/wiki/List_of_Nana_episodes
+This is a list of episodes of Japanese anime television series Nana, based on a manga of the same name, which premiered in 2006 with 47 episodes total.
+
+All vocal songs featured in the show were performed by Anna Tsuchiya, who provided Nana Osaki's singing voice, and Olivia Lufkin, who provided Reira Serizawa's singing voice. They were credited as "Anna Tsuchiya inspi' Nana " and "Olivia inspi' Reira " respectively. The opening theme songs are "Rose" by Tsuchiya, "Wish" by Lufkin, and "Lucy" by Tsuchiya. The ending theme songs are "A Little Pain" by Lufkin, "Starless Night" by Lufkin, "Kuroi Namida" by Tsuchiya, "Winter Sleep" by Lufkin and "Stand by Me" by Tsuchiya. The first episode aired to a 6.2% audience share in Japan.
+
+The anime has been licensed for a North American release by Viz Media, which they first announced at San Diego Comic-Con in 2007. It was first available in North America on the Funimation Channel. A dubbed version was later added to iTunes. The first eleven episodes were released with subtitles on Hulu prior to a DVD release. The first English DVD box set was released on September 8, 2009, while the second was released two months later on November 24.

@@ -1,0 +1,4 @@
+Egumi Legacy. Source: https://en.wikipedia.org/wiki/Egumi_Legacy
+Egumi Legacy is a Japanese card game featuring original character design by voice actor Takuya Eguchi. The game was released as the 10th project in TAKALAKA & Eguchi's collaborative EGUMI brand in summer 2022. An anime television series based on the game's characters started airing in July 2024.
+
+An anime television series was announced on April 19, 2024. The series is produced by Studio Outrigger and directed by Masa Mori, Masa Mori is also writing the script with Katsuya Kitano. Takuya Eguchi designed the original characters, and Kyohei Matsuno composing the music. The series premiered on July 9, 2024, on AT-X. The ending theme song is "P-P-P-PERO", performed by GNJB. Medialink licensed this series and streaming this anime worldwide excluding Japan on Ani-One Asia YouTube channel.

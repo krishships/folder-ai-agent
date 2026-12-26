@@ -1,0 +1,10 @@
+Rasen no Yume. Source: https://en.wikipedia.org/wiki/Rasen_no_Yume
+"Rasen no Yume" is a single by Japanese visual kei band SID, released on August 2, 2017, by Ki/oon Music. It is the first opening theme of Altair: A Record of Battles anime. Voice actor Ayumu Murase, who plays the anime's main character, covered the song for the tribute album Sid Tribute Album -Anime Songs-.
+
+The single was released in three editions: regular, limited and anime limited edition. The regular edition has only the CD with two tracks, "Rasen no Yume" and its instrumental version, while the limited edition comes with a DVD containing the music video and its making-of. The anime edition is the longest in length and has a different cover, showing the main character of Altair: A Record of Battles. It contains the TV shortened version of the song on the CD, as well as the music video and the anime's opening video without the credits.
+
+The lyrics for "Rasen no Yume" were written by vocalist Mao, as usual, and the music was composed by bassist Aki. The song was created especially for the anime, matching the story, after Mao read the manga. Aki said that a demo was already in preparation before being chosen as the anime's soundtrack, with a "normal" melody. After choosing, they rearranged the work and its melody to better fit the theme.
+
+CD Journal website stated that the song has a "fast-paced melody" and "clear vocals". Real Sound said that the story of the song is reminiscent of the Middle Ages, as well as Altair: A Record of Battles, and addresses the emotions of the manga such as battles. Regarding the song, he called the drums "danceable" and the bass line "tight", saying that the song in general plays with "light strings" and mentioned the guitar solo at the end. The website also mentioned that "Rasen no Yume" has a unique pop style, matching the "charm" of visual kei. Ayumu Murase and Real Sound praised SID's ability to faithfully express the anime's themes.
+
+The single reached number 18 on weekly Oricon Albums Chart and stayed on chart for three weeks.

@@ -1,0 +1,12 @@
+Danjo-hi 1:5 no Sekai demo Futsū ni Ikirareru to Omotta?. Source: https://en.wikipedia.org/wiki/Danjo-hi_1:5_no_Sekai_demo_Futsū_ni_Ikirareru_to_Omotta?
+Danjo-hi 1:5 no Sekai demo Futsū ni Ikirareru to Omotta? Gekiomoi Kanjō na Kanojo-tachi ga Mujikaku Danshi ni Honrō Saretara is a Japanese light novel series written by Kōtarō Mifuji and illustrated by Jimmy. It was originally serialized as a web novel on the online publication platforms Shōsetsuka ni Narō and Kakuyomu beginning in May 2022, before ASCII Media Works began publishing it as a light novel under its Dengeki Bunko imprint in February 2024; six volumes have been published as of August 2026. A manga adaptation illustrated by Yui Momoki began serialization in Kadokawa Shoten's Monthly Shōnen Ace magazine in October 2024, with five volumes released as of December 2026.
+
+Masato Katasato, a recent high school graduate, finds himself transported to an alternate world with a 1:5 male-to-female ratio. Because of this, women became interested in the limited men in this world. Masato finds himself being the object of attraction of multiple women, all while trying to live normally despite the circumstances of his new world.
+
+The series is written by Kōtarō Mifuji, who originally began posting it as a web novel on the online publication platform Shōsetsuka ni Narō on May 15, 2022, under the pen name Tarotaro; the series was originally posted under the title Teisō Kannen Gyakuten Sekai Dakedo Futsū ni Ikirareru to Omoikonderu Yatsu: Danjo-hi 1:5 no Sekai Demo Futsū ni Ikirareru to Omotta?. The series also began serialization on Kadokawa's Kakuyomu service three days later.
+
+The series was later picked up for publication by Kadokawa's subsidiary ASCII Media Works, which began publishing it as a light novel under their Dengeki Bunko imprint, featuring illustrations by Jimmy. The first volume was released on February 9, 2024; six volumes have been released as of August 7, 2026.
+
+A manga adaptation illustrated by Yui Momoki began serialization in Kadokawa Shoten's Monthly Shōnen Ace magazine on October 25, 2024. The first volume was released on April 25, 2025; five volumes have been released as of December 24, 2026. Two promotional videos featuring Hikaru Tono were released to promote the first volume.
+
+The manga adaptation ranked 9th in a list of the most popular manga serialized on the Niconico service for the first half of 2025.

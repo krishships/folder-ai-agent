@@ -1,0 +1,46 @@
+Cat's Eye (manga). Source: https://en.wikipedia.org/wiki/Cat's_Eye_(manga)
+Cat's Eye is a Japanese manga series written and illustrated by Tsukasa Hojo. It was serialized in Shueisha's manga magazine Weekly Shōnen Jump from 1981 to 1985, with its chapters collected in 18 volumes. The story follows the adventures of the three Kisugi sisters—Hitomi, Rui, and Ai, who are formidable art thieves trying to collect all the works belonging to their missing father.
+
+The manga was made into a televised anime series of the same name originally broadcast in 1983 to 1984 on Nippon Television, with a second season in 1985. It has also received three live-action adaptations; a TV film in 1988, a theatrical film in 1997, and a French TV series since 2024. A crossover original net animation with Lupin III produced by TMS Entertainment, titled Lupin the 3rd vs. Cat's Eye, premiered on Amazon Prime Video in 2023. A new ONA adaptation produced by Liden Films premiered on Disney+ and Hulu in 2025.
+
+Cat's Eye is one of Weekly Shōnen Jump's best-selling manga series of all time, with over 20 million copies sold.
+
+Hitomi Kisugi, along with her older sister Rui and her younger sister Ai, run a café called "Cat's Eye" in Tokyo. The sisters lead a double life as a trio of highly skilled art thieves, stealing works of art which primarily belonged to their long-missing father, Michael Heinz, who was a famous art collector during the Nazi regime. Hitomi's fiancé is Toshio Utsumi, a clumsy young police officer who is investigating the Cat's Eye case. Despite being a frequent visitor to the café he is unaware of the double life of the girls. Hitomi regularly informs the police in advance about her next job using a signature "Cat's Eye" calling card, and then uses Toshio's research about the security surrounding the target to help plan the job.
+
+At the end of the series, Heinz leaves a note for his daughters stating that he cannot reveal himself yet because the mafia may kill him, but he may appear in five years' time. However, the "Heinz" turns out to be the sisters' treacherous uncle Cranaff, who betrayed Michael years earlier. After losing a final bet to Cat's Eye, Cranaff decides to atone for his sin by setting fire to the museum, killing himself. Hitomi eventually admits to Toshio that she is part of Cat's Eye and flees before he can arrest her. Toshio vows to track her down, attempting to "arrest" Hitomi at the airport with a wedding ring. He resigns from the police force and travels to America to find Hitomi, but finds that she has lost her memory due to viral meningitis. Toshio spends time with her until her memories come back, and the two rekindle their relationship.
+
+Tsukasa Hojo's Cat's Eye was serialized in Weekly Shōnen Jump from September 14, 1981, to October 15, 1984, with the chapters collected in 18 volumes by Shueisha. It was later re-released as 10 aizōban volumes in 1994, 10 volumes in 1996, and 15 volumes between 2005 and 2006. The release was published by Tokuma Shoten.
+
+Coamix started publishing the manga digitally in English on the Imagineer's MangaHotto digital platform in July 2024. In April 2025, Abrams ComicArts announced that it will start releasing the manga in an omnibus edition in print under its Kana imprint on September 9 of the same year. Kana is using a new English translation for the release.
+
+A remake manga of the series written by Sakura Nakameguro and drawn by Shingo Asai, also titled Cat's Eye, began publication in the debut issue of Tokuma Shoten's Monthly Comic Zenon anthology, which was published on October 25, 2010. It was serialized until January 25, 2014, and its chapters were collected in eight volumes.
+
+In December 1996, a novel by Hideo Takayashiki was published.
+
+On March 22, 2000, Parrot: Blessed Person – Tsukasa Hōjō Short Story Collection was published. It was written by Tsukasa Hojo with digital work by Futoshi Nagata.
+
+Cat's Eye was adapted into an anime series by Tokyo Movie Shinsha and directed by Yoshio Takeuchi. 36 episodes were broadcast from July 11, 1983, to March 26, 1984. A second series was later produced that ran for 37 episodes from October 8, 1984, to July 8, 1985.
+
+In 2007, ImaginAsian broadcast the first season of the first anime on ImaginAsian TV, and then gave the first half of the series its first North American home video release. Cat's Eye (manga) announced that they licensed the entire series in 2013 and would release it on DVD under their Nozomi label. The entire anime series was released in North American on two DVDs in July and November 2014. In April 2019, it was announced that the Right Stuf license expired. In December 2021, Discotek Media announced the rights to the anime series for release on Blu-ray, releasing it on two sets on April 26 and November 29, 2022.
+
+On November 21, 2024, a new original net animation adaptation was announced. The series was produced by Liden Films and directed by Yoshifumi Sueda, with scripts written by Hayashi Mori, characters designed by Yosuke Yabumoto who also served as chief animation director, and music composed by Yuki Hayashi. It streamed on Disney+ under the Star Originals brand as a worldwide exclusive; the first six episodes were released weekly from September 26 to October 31, 2025, while the remaining six were released from December 26, 2025, to January 30, 2026.
+
+The series is streaming on Hulu in the United States. Starting on October 8, 2025, the series' worldwide release outside of Japan was moved following Star's rebrand as Hulu.
+
+In 2019, the Kisugi sisters appeared in the animated film City Hunter: Shinjuku Private Eyes as a crossover with City Hunter. Chika Sakamoto and Keiko Toda reprised their respective roles from the 1980s anime series as Ai and Hitomi, with Toda also voicing Rui due Toshiko Fujita's death in 2018.
+
+In September 2022, TMS Entertainment announced a CGI-based crossover anime with Lupin III: Lupin the 3rd vs. Cat's Eye. The anime was directed by Kōbun Shizuno and Hiroyuki Seshita, with Keisuke Ide serving as assistant director, Shūji Kuzuhara writing the scripts, Yuji Ohno and Kazuo Otani composing the music, and Haruhisa Nakata and Junko Yamanaka designing the characters. Keiko Toda reprised her role of Hitomi Kisugi. On December 6, 2022, it was revealed that Chika Sakamoto and Yoshito Yasuhara would reprise their respective roles as Ai and Toshio, with Rika Fukami taking over the role of Rui. The anime premiered on Amazon Prime Video as a worldwide exclusive on January 27, 2023.
+
+In 2023, the Kisugi sisters appeared in the animated film City Hunter: Angel Dust, with Keiko Toda, Rika Fukami, and Chika Sakamoto reprising their roles.
+
+On August 27, 1997, the live-action movie adaptation Cat's Eye was released. The film is directed by Kaizo Hayashi and starring Yuki Uchida and Norika Fujiwara.
+
+On March 9, 2023, the newspaper Le Parisien reported that a French live-action drama version of the series was in development for TF1 and would be directed by Alexandre Laurent. The series is produced by Big Band Story and TF1 Production in association with Amazon Prime Video for the first season, and Disney+ for the second season. The series, set in Paris, stars Camille Lou, Constance Labbé, and Claire Romain as the sisters, and took the names used for the characters in the French dubbing of the 1983 anime series, which already used French names despite taking place in Japan. The first season, which consists of eight 49–59 minutes episodes, premiered in France on TF1 on November 11, 2024, and in select regions on December 18 on Amazon Prime Video.
+
+On February 13, 2025, TF1 announced that the series was renewed for a second season, which premiered on October 12, 2026, and was later released on Hulu and Disney+'s Hulu hub.
+
+The Cat's Eye manga has had over 20 million copies in circulation.
+
+Allen Moody of THEM Anime Reviews gave the anime adaptation a rating of 3 out of 5 stars. He praised the story and how the heists were set up, comparing it to the Mission: Impossible TV series, however he noted that it gets very repetitive as the series progresses. He also handed out praise for the three main female leads and their character development, but criticized the poor treatment of the main male lead, Toshio. He also criticized the ending for not being as satisfying as the manga's, but over noted that "most of all, the oceans of guilt, and flashes of passion, that lurk just below the surface of the Hitomi/Toshio relationship, and very occasionally pop into view, are fascinating."
+
+Rebecca Silverman of Anime News Network handed out a B rating for season one, and a C− rating for season two. She praised the first season for its animation, voice acting, character development, and story, but criticized the plot for being too repetitive and the soundtrack for being too grating after a while. For season two, she called it "campy fun", and praised the increased role for Ai, the voice acting, as well as the catchy ending theme. However, she criticized the plot for being too repetitive like the first season, the lack of progression in Toshio and Hitomi's relationship, reusing animation clips in most episodes, and an uncomfortable episode about the Holocaust.

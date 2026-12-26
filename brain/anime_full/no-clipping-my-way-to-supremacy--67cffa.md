@@ -1,0 +1,12 @@
+No-Clipping My Way to Supremacy!. Source: https://en.wikipedia.org/wiki/No-Clipping_My_Way_to_Supremacy!
+No-Clipping My Way to Supremacy! No-Clipping My Way to Supremacy! is a Japanese web novel series written by Nikita Kitagawa. It was originally posted on the online publishing platform Shōsetsuka ni Narō in February 2021, before being published as a light novel series by Kodansha under its Kodansha Ranobe Books imprint between June 2022 and May 2024; the novels feature illustrations by Meto Sasame. A manga adaptation illustrated by Yui Hata began serialization in Kodansha's Magazine Pocket service in June 2022, and has been compiled into twelve volumes as of July 2026. An anime television series adaptation produced by Durandal and Tengu Kobou is set to premiere in 2027.
+
+The series follows Henri Cleats, an adventurer who only has a single skill: Evasion. Wanting to take care of his sickly younger sister Colette, he joins a party. However, due to weak attack power and lack of skills, he is expelled from this party. However, it turns out that his evasion skill comes with a bonus: he is able to pass through walls and reach the end of dungeons without defeating the boss. Thus, he is able to claim a dungeon's First Clear bonus more than once. With his newfound knowledge, Henri sets out to clear as many dungeons as he can while also leveling up his power.
+
+Nikita Kitagawa originally posted the series as a web novel on the online publishing platform Shōsetsuka ni Narō on February 24, 2021, with the most recent chapter being posted on August 30, 2023. It was later picked up for publication by Kodansha, which began publishing it under its Kodansha Ranobe Books imprint, featuring illustrations by Meto Sasame. Two volumes were released between June 2, 2022, and May 2, 2024.
+
+A manga adaptation illustrated by Yui Hata began serialization in Kodansha's Magazine Pocket service on June 24, 2022. The first volume was released on September 8, 2022; twelve volumes have been released as of July 9, 2026.
+
+The manga's chapters are published in English on Kodansha's K Manga app.
+
+An anime television series adaptation was announced in the eleventh volume of the manga adaptation released on December 9, 2025. The series will be produced by Durandal and Tengu Kobou and directed by Haruki Kasugamori, with Hiroshi Hosokawa handling series composition, Hiroshi Miyamoto and Sumakidori designing the characters, and Kyōhei Matsuno composing the music. It is set to premiere in 2027.

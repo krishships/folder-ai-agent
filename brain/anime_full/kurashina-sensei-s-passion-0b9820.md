@@ -1,0 +1,4 @@
+Kurashina Sensei's Passion. Source: https://en.wikipedia.org/wiki/Kurashina_Sensei's_Passion
+Kurashina Sensei's Passion is a Japanese manga written and illustrated by Natsuho Shino. It is licensed in North America by Digital Manga Publishing, which released the first volume through its imprint June Manga, on 9 September 2009, the second volume on 16 December 2009, and the third volume 24 March 2010.
+
+Rachel Bentham felt all the characters were likeable, and enjoyed the "energy" of the first volume. Leroy Dessaroux enjoyed that the plot was character-driven. Kurashina Sensei's Passion felt that although the manga was "pleasant", that it broke no new ground, and that the characters were stereotypical. Matthew Warner felt that the characters seemed to have been left to develop in later volumes, but enjoyed the cliffhanger ending of the first volume.

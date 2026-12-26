@@ -1,0 +1,12 @@
+Kaori Maeda. Source: https://en.wikipedia.org/wiki/Kaori_Maeda
+Kaori Maeda is a Japanese voice actress and singer from Kitakyushu who is affiliated with Amuse. She began her activities in 2016 after passing an audition, and played her first main role as Mari Tachibana in the anime television series Back Street Girls in 2018. She is also known for her roles as Aria Futaba in Aikatsu Stars! Yomi Takeda in Tamayomi, Shizuku Ōsaka in Love Live! Nijigasaki High School Idol Club, and Lilysa Amano in 2.5 Dimensional Seduction.
+
+Maeda was born in Kitakyushu on April 25, 1996. As a child she was interested in fantasy, and she would write stories while she was in elementary school. During her high school years, she had an interest in music, and was a member of a band that covered songs by LiSA, Chatmonchy, and other artists. Her interest in voice acting began when she read the manga Voice Over! Seiyu Academy; she was also influenced by her enjoyment of plays from an early age.
+
+In 2016, Maeda participated in a voice acting audition, where she won the grand prize. She began her acting career the following year after becoming affiliated with the talent agency Amuse. Among her earliest roles were Aria Futaba in the anime television series Aikatsu Stars! Kaori Maeda and Nice Nature in the multimedia franchise Umamusume: Pretty Derby. Nice Nature was the first role she got via an audition. In 2018, she played Mari Tachibana in the anime series Back Street Girls and Selka Zuberg in Sword Art Online: Alicization. In 2019, she played Yuzu Midorikawa in Kandagawa Jet Girls. In 2020, she played Yomi Takeda in the anime series Tamayomi and Shizuku Ōsaka in Love Live! Nijigasaki High School Idol Club.
+
+On November 25, 2022, she made her solo singer debut under Amuse Inc. Kaori Maeda with her debut single "Hikatta Koin ga Shimesu Hou", releasing on March 15, 2023. The song was used at the opening theme song for the anime, Saving 80,000 Gold in Another World for My Retirement. In 2023, she and Miku Itō voiced an instructional video for the Pokémon Home service. In 2024 she voiced Lilysa Amano in 2.5 Dimensional Seduction, also singing the series' ending themes with her co-stars.
+
+On April 27, 2025, she had her first solo concert, "Are You Ready?" at LINE CUBE SHIBUYA.
+
+She previously worked part-time at a Mister Donut outlet, and cites "Mister Donut fortune telling" as one of her hobbies.

@@ -1,0 +1,4 @@
+List of How a Realist Hero Rebuilt the Kingdom volumes. Source: https://en.wikipedia.org/wiki/List_of_How_a_Realist_Hero_Rebuilt_the_Kingdom_volumes
+How a Realist Hero Rebuilt the Kingdom is a Japanese light novel series written by Dojyomaru and illustrated by Fuyuyuki. The series originally started as a web novel in 2014 on Shōsetsuka ni Narō, but it was subsequently deleted and resumed on Pixiv. The series was later acquired by Overlap, who published twenty volumes of it as a light novel under their Overlap Bunko from May 25, 2016, to December 25, 2024. Digital English light novel publisher J-Novel Club announced their acquisition of the series on February 23, 2017. The print version is published by Seven Seas Entertainment.
+
+A manga adaptation of the series by Satoshi Ueda began serialization on Overlap's Comic Gardo website on July 10, 2017. The series is also licensed in North America by J-Novel Club. As of June 2026, fifteen volumes have been released.

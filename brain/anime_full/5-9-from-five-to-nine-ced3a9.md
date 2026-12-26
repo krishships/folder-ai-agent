@@ -1,0 +1,4 @@
+5→9 From Five to Nine. Source: https://en.wikipedia.org/wiki/5→9_From_Five_to_Nine
+5-ji Kara 9-ji Made: Watashi ni Koi Shita Obōsan is a 2015 Fuji TV Japanese television drama series starring Satomi Ishihara and Tomohisa Yamashita. The drama is based on the manga series From Five to Nine by Miki Aihara. It aired from 12 October 2015 to 14 December 2015 with a total of 10 episodes. The first episode received a viewership rating of 12.6% in the Kantō region.
+
+Junko Sakuraba is a 29-year-old English teacher who dreams of working in New York. One day, she causes an embarrassing accident resulting in her encountering a handsome Buddhist priest during a funeral service at a temple. Hoping to never see him again, she is later deceived by her family and forced to go to a matchmaking session. The other party is none other than that priest, Takane Hoshikawa.

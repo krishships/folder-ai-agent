@@ -1,0 +1,2 @@
+Kyōko Hikami. Source: https://en.wikipedia.org/wiki/Kyōko_Hikami
+Kyōko Hikami is a Japanese voice actress. Her major roles include title character Momoko Hanasaki in the anime Wedding Peach, Hikaru Usada / Rabi~en~Rose in Di Gi Charat, Hebi no Yuki in Angel Tales, Tsubaki Takamura in Sakura Wars, and Urara Kasuga in Sakura Diaries. Recent roles include Sakagami-sensei in Love Lab and Yuki Sakurakōji in Code: Breaker. She is part of the voice actress trio Furil, which also consists of Wedding Peach voice castmates Yūko Miyamura and Yukana.

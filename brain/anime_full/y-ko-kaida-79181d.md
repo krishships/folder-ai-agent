@@ -1,0 +1,2 @@
+Yūko Kaida. Source: https://en.wikipedia.org/wiki/Yūko_Kaida
+Yūko Kaida is a Japanese actress and voice actress who is affiliated with Ken Production. Her most known roles include Shimei Ryomō in Ikki Tousen, Tsukuyo in Gintama, Chasca in Genshin Impact, Kyō Takamimori in Potemayo, Amane Ōtori in Strawberry Panic! Minako Tsukiyama in Maria-sama ga Miteru, Maeda Matsu in Sengoku Basara, and Isabella in The Promised Neverland.

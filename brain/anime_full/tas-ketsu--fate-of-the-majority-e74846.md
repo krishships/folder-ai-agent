@@ -1,0 +1,8 @@
+Tasūketsu: Fate of the Majority. Source: https://en.wikipedia.org/wiki/Tasūketsu:_Fate_of_the_Majority
+Tasūketsu: Fate of the Majority is a Japanese manga series written and illustrated by Taiga Miyakawa. It began serialization online on Comic Smart's Ganma! Tasūketsu: Fate of the Majority website in September 2013 and consists of four parts. As of December 2020, Micro Magazine has released six volumes. A 7-minute original video animation adaptation, titled Tasūketsu: Judgement Assizes and produced by Imagica Lab, was released in January 2021. An anime television series adaptation produced by Satelight aired from July to December 2024.
+
+A 7-minute original video animation adaptation titled Tasūketsu: Judgement Assizes, created through a crowdfunding campaign and directed by Rabbit Machine at Imagica Lab, was released on January 29, 2021. The OVA's theme song is "Jesus Knows" performed by Exina.
+
+An anime television series adaptation was announced in January 2024. It is produced by Satelight, and directed and written by Tatsuo Sato, with Tōru Hamazaki serving as assistant director, Nami Hayashi designing the characters, and R.O.N composing the music. The series aired from July 2 to December 25, 2024, on Nippon TV's programming block and other networks. For the first cour, the opening theme song is "Emperor Time", performed by Vivarush, while the ending theme song is "Game Over", performed by Issey. For the second cour, the opening theme song is "Fly Higher", performed by Travis Japan, while the ending theme song is "Reasons", performed by Aina Aiba. Crunchyroll streamed the series.
+
+The series ranked second on AnimeJapan's "Most Wanted Anime Adaptation" poll in 2019; it ranked seventh on the same poll in the following year.

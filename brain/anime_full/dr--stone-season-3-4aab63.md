@@ -1,0 +1,8 @@
+Dr. Stone season 3. Source: https://en.wikipedia.org/wiki/Dr._Stone_season_3
+Dr. Stone is an anime television series produced by TMS Entertainment based on the manga series of the same name written by Riichiro Inagaki and illustrated by Boichi. Set 3,700 years after a mysterious light turns every human on the planet into stone, genius boy Senku Ishigami emerges from his petrification into a "Stone World" and seeks to rebuild human civilization from the ground up.
+
+The third season, titled Dr. Stone: New World, aired in two split season cours consisting of 11 episodes each. The first cours aired from April 6 to June 15, 2023, while the second cours aired from October 12 to December 21 of the same year. The season premiered on Tokyo MX and KBS in a dual simulcast, with other networks following at later timeslots. It focuses on the story of the "New World" arc from the manga series. The season is streamed by Crunchyroll worldwide outside of Asia, with multiple language dubs to follow two weeks after airing. The English dub for the first cours of New World aired on Adult Swim's Toonami programming block from June 4 to August 27, 2023. The second cours aired on Toonami from November 12, 2023, to February 4, 2024.
+
+Immediately following the season finale, a fourth and final season, titled Dr. Stone: Science Future, was announced.
+
+For the first cours, the opening theme song is performed by Huwie Ishizaki, while the ending theme song is "Where Do We Go?" performed by Okamoto's. For the second cours, the opening theme song is performed by Ryujin Kiyoshi, while the ending theme song is performed by Anly.

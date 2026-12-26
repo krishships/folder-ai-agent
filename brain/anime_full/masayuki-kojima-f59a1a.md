@@ -1,0 +1,14 @@
+Masayuki Kojima. Source: https://en.wikipedia.org/wiki/Masayuki_Kojima
+Masayuki Kojima is a Japanese animator, storyboard artist, and director, best known for directing the acclaimed anime series Monster and Made in Abyss.
+
+Kojima, a native of Yamanashi, Yamanashi, was born on March 11, 1961. He decided to enter the anime industry due to his love for visual media; although he could have worked in live-action media, he also drew manga and felt that animation offered the most direct way to combine his own drawings with visual storytelling. He enrolled at with the goal of becoming an animation director. After graduating, he joined an animation production company.
+
+In 1982, he made his directorial debut with the tenth episode of Gyakuten! Ippatsuman, produced at Tatsunoko Production. He went on to direct episodes for various Tatsunoko Production titles as well as series such as Moomin. During this time, his involvement was in television products mostly as an episode director. After joining Madhouse in the 1990s, he took part in dozens of productions as an animator, as well as helming several TV series, two films, a theatrical short, and a TV special. He has since left the studio and joined Kinema Citrus in 2011.
+
+Since coming to work for Madhouse, Kojima has been primarily a drama director, and one who specializes in lengthy series. He has directed two adaptations of Naoki Urasawa's manga, Master Keaton and Monster, both of which have received critical acclaim. He directed a full-length theatrical film, Piano no Mori, which was released in Japan on July 21, 2007 and received a nomination for the 2008 Japan Academy Film Prize for Animation of the Year. In 2011, he joined several other Madhouse crew members for the film Tibetan Dog, which he directed. In 2017, he directed the first season of the anime Made in Abyss, while also storyboarding nine of the season's episodes. He later led it through its second season, which was released in 2022. He also directed the 2020 film Made in Abyss: Dawn of the Deep Soul.
+
+Kojima attended Anime Central 2019 in Rosemont, Illinois.
+
+Kevin Cirugeda of SakugaBlog called him a "chameleonic creator", remarking that "adaptability is his forte". Dominic Laeno of THEM Anime Reviews praised Kojima's directorial expertise on Monster, citing his ability to convey storytelling, animation, and character personality and designs. Carl Kimlinger of Anime News Network similarly praised both Kojima's faithfulness to the original Monster manga and use of live-action dubbers as voice actors. Bamboo Dong, also of Anime News Network, stated that Kojima's involvement in Black Bullet was a rare upside of an otherwise weak anime. A study by University of Arkansas-Fayetteville doctoral student Tsutomu Doiguchi assigned Kojima with a director HC of 181, the highest in a sample of anime films from 2000 to 2022, for Made in Abyss: Dawn of the Deep Soul.
+
+Kojima cites Hayao Miyazaki and Isao Takahata as influences.

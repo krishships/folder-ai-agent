@@ -1,0 +1,4 @@
+Anata o Tamotsu Mono. Source: https://en.wikipedia.org/wiki/Anata_o_Tamotsu_Mono
+Anata o Tamotsu Mono is a song recorded by Japanese singer Maaya Sakamoto and Japanese musician Cornelius. It was released as a double A-side single alongside the song "Mada Ugoku" by FlyingDog on June 17, 2015. It was written by Shintaro Sakamoto of the band Yura Yura Teikoku and composed by Cornelius, who produced and arranged the track as well as playing all the music. The song served as the opening theme to the Tokyo MX anime Ghost in the Shell: Arise – Alternative Architecture.
+
+The single entered the daily Oricon Singles Chart at number 15. It peaked at number 10 on the daily chart. The single debuted at number 18 on the weekly Oricon Singles Chart, with 4,000 copies sold. It charted for four consecutive weeks, selling a reported total of 6,000 copies.

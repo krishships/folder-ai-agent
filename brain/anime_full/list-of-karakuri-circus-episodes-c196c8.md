@@ -1,0 +1,6 @@
+List of Karakuri Circus episodes. Source: https://en.wikipedia.org/wiki/List_of_Karakuri_Circus_episodes
+Karakuri Circus is a Japanese anime television series based on the manga series Karakuri Circus by Kazuhiro Fujita. The 36-episode anime television series adaptation aired from October 11, 2018, to June 27, 2019, on Tokyo MX and BS11.
+
+The series is animated by Studio VOLN and directed by Satoshi Nishimura, with series composition by Toshiki Inoue and Kazuhiro Fujita and character designs by Takahiro Yoshimatsu. Yuki Hayashi composed the series' music and Twin Engine produced the series. The episodes were collected in three Blu-ray sets released by VAP between June 19 and October 23, 2019. Bump of Chicken performed the series' first opening theme song, "Gekkō", and performed the first ending theme song "Marionette". The second opening theme song is "Haguruma", performed by Kana-Boon, and the series' second ending theme song is "Yūdachi", performed by. The third opening theme song is "Over Me", performed by Lozareena, while the third ending is the previous first opening song "Gekkō" by Bump of Chicken.
+
+The series was simulcast exclusively on Amazon Video worldwide. In February 2021, Sentai Filmworks announced that they had licensed the series for home video and digital release. It was released on Blu-ray Disc on May 18, 2021.

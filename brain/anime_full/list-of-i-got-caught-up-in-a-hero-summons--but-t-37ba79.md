@@ -1,0 +1,6 @@
+List of I Got Caught Up in a Hero Summons, but the Other World Was at Peace! characters. Source: https://en.wikipedia.org/wiki/List_of_I_Got_Caught_Up_in_a_Hero_Summons,_but_the_Other_World_Was_at_Peace!_characters
+This article is a list of characters from I Got Caught Up in a Hero Summons, but the Other World Was at Peace! List of I Got Caught Up in a Hero Summons, but the Other World Was at Peace! characters a light novel and manga series, written by Toudai. The novels are based on a web novel, started in 2016, written by the same author, consisting of more than 2,100 chapters. The series revolves around a 21-year-old former third-year college student Kaito Miyama who was accidentally involved in a hero summoning and was brought to the Kingdom of Symphonia in the world of Trinia.
+
+To date, the series is compiled into 14 novels and 9 manga volumes. While the novels are only published in Japan, the manga received official localization in English and French.
+
+The character information are taken from the official English-localized version of the manga series published by Seven Seas Entertainment. Please note that despite each volume features a table of contents, the pages in the manga volumes are not numbered. Also be aware that information given from the manga can be different in the original source, the web and light novels.

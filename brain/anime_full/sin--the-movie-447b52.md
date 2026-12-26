@@ -1,0 +1,8 @@
+Sin: The Movie. Source: https://en.wikipedia.org/wiki/Sin:_The_Movie
+Sin: The Movie is a Japanese adult animated cyberpunk action horror film original video animation released in 2000 by ADV Films, adapted from the game of the same title.
+
+In the year 2027, the city of Freeport is on the verge of governmental collapse brought about by the creation of private industry security. John Blade, the cybernetic leader of the HARDCORPS, investigates a rash of mysterious kidnappings within the city. John runs across Elexis Sinclaire, brilliant biochemist whose company makes a drug called U4. Over the course of the investigation, the victims are revealed to be experiments for this mysterious drug and its mutagenic effects. Now, John must stop Elexis before she unleashes her mutagenic research on Freeport.
+
+Vision and Ritual Entertainment first made contact at the Electronic Entertainment Expo in 1998. At the time, Ritual had developed the first-person shooter Sin which had garnered significant hype and coverage within the game industry. This spurred dialogue between the two companies about turning the game into an anime movie, which was met with enthusiasm. Phoenix Entertainment, a studio that gained fame with Giant Robo: The Day the Earth Stood Still and Super Atragon, was hired to develop a story and animate it. Due to production and story issues, the film was delayed to the point it missed the launch of Sin. The film was produced on a budget of under $500,000.
+
+Sin: The Movie was released on VHS and DVD in 2000. The special edition DVD was released in 2003 with more extra features. In 2009, the film was re-released on DVD.

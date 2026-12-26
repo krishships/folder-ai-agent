@@ -1,0 +1,12 @@
+Akihiro Yamada. Source: https://en.wikipedia.org/wiki/Akihiro_Yamada
+Akihiro Yamada; born February 10, 1957, in Kōchi is a Japanese illustrator and manga artist. During his career, Yamada has branched out into making book covers, character design for video games, theatre costume and set design, concept design for live-action film, and more, though his passion continues to be working on manga. He is known for delicate images reminiscent of suiboku and depiction of fantasy subjects. His most popular work is perhaps with The Twelve Kingdoms franchise. He won the Seiun Award in 1996 in the Best Artist category. He currently lives in Kyoto.
+
+Early life and education
+
+Yamada was born on February 10, 1957, in Kōchi, Japan and attended Kochi Nishi High School. He entered Osaka University to study economics and published his debut comic, Padan Padan, in 1981 in the magazine Monthly OUT. He published Mermaid Changer the following year. Prior to finishing his degree, he left university to pursue a career in illustration.
+
+Yamada has produced art and character design for a wide range of media, including manga, video games, novels, and anime. Among his best known works are the art for Fuyumi Ono's The Twelve Kingdoms series and Mizuno Ryo's Record of Lodoss War. He has worked on anime such as RahXephon and the adaptation of The Twelve Kingdoms. He designed for PlayStation games Saiyuki: Journey West and Front Mission 3; various Might and Magic and Wizardry titles on PC Engine; and Mystic Ark and Castlevania on Super Famicom.
+
+Yamada worked on concept design for the live-action film Shinobi: Heart Under Blade and was art director for Koga Ninjutsu. He has also created covers for English-to-Japanese translations, including for The Dark Tower by Stephen King. Additionally, he did costume and set design for the theatre show GEAR. In 1996, he won the Seiun Award for Best Artist. In the 2010s, he was a visiting professor in Kyoto Seika University's manga department. Yumi Tamura has cited Yamada's work as one of her inspirations.
+
+Yadama's style is heavily influenced by Chinese gongbi and by the chivalry of medieval European artwork. Phoenix Television pointed out that his work contains elements from Gustave Doré's print lines and Alphonse Mucha's "decorative images" and describes his style as combining European swords and magic and the "delicacy of Eastern culture. In 2018, Sohu echoed many of these sentiments and described him as having a "unique fantasy style...

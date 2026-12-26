@@ -1,0 +1,10 @@
+Thumbelina (1978 film). Source: https://en.wikipedia.org/wiki/Thumbelina_(1978_film)
+Thumbelina is a 1978 Japanese anime fantasy film produced by Toei Animation and Tezuka Productions based on the fairy tale of the same name by Hans Christian Andersen. The film was first shown in Japan on 18 March 1978 in the Toei Manga Matsuri. The film saw "Father of Manga" Osamu Tezuka as character designer and former Mushi Production's animator Kazuko Nakamura as assistant animation director upon Tezuka's recommendation.
+
+It represents the second entry in Toei's World Masterpiece Fairy Tales film series, preceded by The Wild Swans and followed by Twelve Months, Swan Lake and Aladdin and the Wonderful Lamp. It is also the fourth Toei film to be based on Andersen's works, after The World of Hans Christian Andersen, Hans Christian Andersen's The Little Mermaid and the already mentioned The Wild Swans.
+
+Thumbelina, a girl no bigger than a thumb, is born from a tulip and raised by a childless lady. One day while she is playing with her best friend Buzzer the beetle, Thumbelina meets the Prince of Tulips who falls in love with her and rename her Maya. That same evening she is kidnapped by two frogs who want to give her in marriage to their son, but the young frog, moved to pity lets Thumbelina go away with Buzzer. With the arrival of winter she finds shelter underground in the lair of the kind mouse Mrs. Chumi. Here Thumbelina catches the attention of Mr. Mogul, a rich mole who asks for her hand in marriage. After various hardships, Thumbelina is able to find the prince she was looking so much for.
+
+The songs were composed by Shunsuke Kikuchi and performed by Columbia Orchestra, while lyrics were written by Etsuko Bushika.
+
+Like The Wild Swans, the film was dubbed in English in 1983 by Sound Shop Inc. Thumbelina (1978 film) in New York under the direction of Peter Fernandez, and released by Turner Program Services. It was later released on VHS in 1984 by RCA Columbia Pictures Home Video. The film was also released in Spanish, French, Italian, German, Hungarian, Polish, Russian and Arabic.

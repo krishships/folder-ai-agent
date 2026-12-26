@@ -1,0 +1,4 @@
+Hakuhodo DY Music & Pictures. Source: https://en.wikipedia.org/wiki/Hakuhodo_DY_Music_&_Pictures
+Hakuhodo DY Music & Pictures Inc. Hakuhodo DY Music & Pictures formerly and still commonly known as Showgate Inc. Hakuhodo DY Music & Pictures is a Japanese entertainment company. It is a subsidiary of Hakuhodo, a subsidiary of Hakuhodo DY Holdings. The company engages in the domestic acquisition of foreign films and dramas in Japan, as well as the production and distribution of anime and movies.
+
+The company was established as Amuse Video by the entertainment agency Amuse. It was later renamed Amuse Pictures, then became a subsidiary of Toshiba and was known as Toshiba Entertainment. Finally, as a subsidiary of Hakuhodo DY Media Partners, it became Showgate and is now Hakuhodo DY Music & Pictures.

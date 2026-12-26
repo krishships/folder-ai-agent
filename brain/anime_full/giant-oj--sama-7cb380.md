@@ -1,0 +1,10 @@
+Giant Ojō-sama. Source: https://en.wikipedia.org/wiki/Giant_Ojō-sama
+Giant Ojō-sama is a Japanese comedy manga series written and illustrated by Nikumura Q. It began serialization on Shogakukan's Sunday Webry manga website in July 2021. An anime television series adaptation produced by Tatsunoko Production is set to premiere in January 2027.
+
+Oriko Fujido is an heiress of the wealthy Fujido Zaibatsu conglomerate, whom was given ownership of a town for her fourth birthday. Several years later, a kaiju attacked the town. Her butler, Dr. Sebastian, gives her an experimental energy drink which turns her into a giantess to fight against it. She then declares that she will always defend the town as its giant protector. During the manga, it is stated that she does unintentionally cause damage to the town while doing so.
+
+Written and illustrated by Nikumura Q, Giant Ojō-sama was originally a web comic published on Shueisha's Jump Rookie manga website on December 17, 2020. It later began serialization on Shogakukan's Sunday Webry manga website on July 30, 2021. The first volume was later released on November 12. Its chapters have been collected into fourteen volumes as of December 2026.
+
+An anime television series adaptation was announced on March 3, 2025. The series will be produced by Tatsunoko Production and directed by, with Katsuya Ōshima serving as assistant director, Yū Satō handling the series composition and scripts, Hajime Mitsuda designing the characters and serving as chief animation director, and,, and Aira of composing the music. It is set to premiere on January 12, 2027, on TV Tokyo and BS NTV. The opening theme song is "Giant Heroine", performed by Masayoshi Ōishi, and the ending theme song is "Big Love", performed by HoneyWorks featuring Hakoniwalily. Sentai Filmworks licensed the series and it will simulcast on Hidive. Plus Media Networks Asia licensed the series in Southeast Asia for broadcast on Aniplus Asia.
+
+The series was nominated for the eighth Next Manga Awards in 2022. The series was ranked 5th in AnimeJapan's 6th "Most Wanted Anime Adaptation" poll in 2023.

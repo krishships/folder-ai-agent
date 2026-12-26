@@ -1,0 +1,14 @@
+The Oblivious Saint Can't Contain Her Power. Source: https://en.wikipedia.org/wiki/The_Oblivious_Saint_Can't_Contain_Her_Power
+The Oblivious Saint Can't Contain Her Power: Forget My Sister! Turns Out I Was the Real Saint All Along! The Oblivious Saint Can't Contain Her Power is a Japanese light novel series written by Almond and illustrated by Yoshiro Ambe. It was initially serialized on the user-generated novel publishing website Shōsetsuka ni Narō from 2020 to 2023, before being acquired and published by Earth Star Entertainment under their Earth Star Luna imprint from June 2021 to June 2023. A manga adaptation illustrated by Yona Etō began serialization on Earth Star Entertainment's Comic Earth Star manga website in April 2022. An anime television series adaptation produced by Magic Bus and Picante Circus aired from June to September 2026.
+
+The Duke has two daughters: Flora, who is beautiful and a candidate to become a saint, and Carolina, who is plain and lacking talent. One day, in order to improve relations with a neighboring country, Carolina is to be married to the second prince, despite rumors that he can be brutal and cruel. After getting married, they realized that Carolina was actually the more talented sister.
+
+Written by Almond, The Oblivious Saint Can't Contain Her Power: Forget My Sister! The Oblivious Saint Can't Contain Her Power was initially serialized on the user-generated novel publishing website Shōsetsuka ni Narō from 2020 to 2023. It was later acquired and published by Earth Star Entertainment under their Earth Star Luna imprint featuring illustrations by Yoshiro Ambe, in four volumes from June 16, 2021, to June 1, 2023.
+
+During their panel at Anime NYC 2023, J-Novel Club announced that they have licensed the series for English publication.
+
+A manga adaptation illustrated by Yona Etō began serialization on Earth Star Entertainment's Comic Earth Star manga website on April 28, 2022, with its chapters collected into nine volumes as of September 2026, which will end with the release of its tenth and final volume. The manga adaptation is also licensed in English by J-Novel Club.
+
+An anime television series adaptation was announced during the "Earth Star Novel 10th Anniversary Summer Festival" event on July 19, 2025. It is produced by Magic Bus and Picante Circus, and directed by Mitsutaka Noshitani, with series composition handled by Touko Machida, characters designed by Taihei Nagai, and music composed by Supa Love. The series aired from June 30 to September 15, 2026, on AT-X and other networks. The opening theme song is "Windmaker", performed by, while the ending theme song is "Unknown Me", performed by Utahime Dream All Stars. Crunchyroll streamed the series.
+
+The series won the encouragement award at the 2nd Earth Star Novel Award in 2020.

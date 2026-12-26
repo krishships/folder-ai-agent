@@ -1,0 +1,6 @@
+Bikini Warriors. Source: https://en.wikipedia.org/wiki/Bikini_Warriors
+Bikini Warriors is a Japanese media franchise. It primarily consists of a series of fantasy figures created by Hobby Japan and Megahouse, featuring character designs from multiple artists including Rei Hiroe, Hisasi, Saitom and Tony. A 12-episode anime television series based on the setting aired from July to September 2015. A manga series and a video game have also been announced.
+
+The series consists of a sequence of short stories describing the adventures of four female adventurers in a fantasy world teeming with dangerous monsters and hostile magicians. Clad in generously cut-out, yet effective bikini-type armor, the four women must learn to overcome the hazards of their world to meet their living expenses while at the same time trying to get comfortable with the idea of exposing too much of their curvaceous physiques.
+
+An anime television series based on the manga by studios Feel and PRA aired from July 8 to September 23, 2015. Madman Entertainment secured streaming rights in Australia & New Zealand, who simulcasted the series on AnimeLab. Funimation announced they had secured streaming rights within North America, and simulcasted the series on their service. Following Sony's acquisition of Crunchyroll, the series was moved to Crunchyroll.

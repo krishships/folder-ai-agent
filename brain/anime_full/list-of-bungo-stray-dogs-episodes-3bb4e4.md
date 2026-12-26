@@ -1,0 +1,14 @@
+List of Bungo Stray Dogs episodes. Source: https://en.wikipedia.org/wiki/List_of_Bungo_Stray_Dogs_episodes
+Bungo Stray Dogs is a Japanese anime television series based on Kafka Asagiri's manga series Bungo Stray Dogs. It focuses on individuals who are gifted with supernatural powers and use them for different purposes including holding a business, solving mysteries, and carrying out missions assigned by the mafia. The story mainly follows the members of the "Armed Detective Agency" and their everyday lives. It is produced by Bones was directed by Takuya Igarashi and written by Yōji Enokido. Nobuhiro Arai and Hiroshi Kanno served as the chief animation directors, while the former also served as character designer along with Ryō Hirata.
+
+Taku Iwasaki composed the series' music. Kazuhiro Wakabayashi was the series' sound director at Glovision. Additionally, Yumiko Kondou was the art director, Yukari Goto was the anime's colour designer, Tsuyoshi Kanbayashi was the director of photography, and Shigeru Nishiyama was the editor. Granrodeo performed the anime's opening theme, titled "Trash Candy", and Luck Life performed the anime's ending theme, titled "Namae wo Yobu yo". The first two seasons were released on DVD and Blu-ray between June 24, 2016, and August 4, 2017. Funimation licensed the series for English release, with the first compilation released on March 6, 2018.
+
+The first season, containing twelve episodes, aired from April 7 to June 23, 2016, on Tokyo MX, Teletama, Chiba TV, tvk, GBS, Mie TV, SUN, TVQ, and BS11. The second season, also containing twelve episodes, aired from October 6 to December 16, 2016. The series has been licensed for streaming by Crunchyroll. Screen Mode sung the opening theme titled "Reason Living" while Luck Life once again sung the ending theme titled "Kaze ga Fuku Machi".
+
+An original video animation was bundled with the 13th limited edition volume of the manga, which was released on August 4, 2017.
+
+In July 2018, it was announced that the series would receive a third season. The voice cast and staff reprised their roles from the past two seasons. The third season aired from April 12 to June 28, 2019, broadcasting on Tokyo MX, TVA, KBS, SUN, BS11, and Wowow. Granrodeo performed the third season's opening theme "Setsuna no Ai", while Luck Life performed the third seasons' ending theme "Lily".
+
+A fourth season was announced in November 2021. It aired from January 4 to March 29, 2023. Screen Mode performed the opening theme "True Story", and Luck Life performed the ending theme "Shirushi". After the broadcast of the fourth season's finale, a fifth season was announced. It aired from July 12 to September 20, 2023. The opening theme is "Kurogane no Ori" by Granrodeo, while the ending theme is "Kiseki" by Luck Life.
+
+The anime series is licensed in North America by Crunchyroll and in the United Kingdom by Anime Limited.

@@ -1,0 +1,28 @@
+Numazu. Source: https://en.wikipedia.org/wiki/Numazu
+Numazu is a city located in eastern Shizuoka Prefecture, Japan. Numazu the city had an estimated population of 189,486 in 91,986 households, and a population density of 1,014 persons per km2. The total area of the city is.
+
+Numazu is at the northwestern end of the Izu Peninsula, which is a leisure destination known for its numerous hot springs. Mount Fuji, Japan's tallest mountain, may also be seen from Numazu on clear days. Numazu is located west of Tokyo and is on the Tōkaidō Main Line, the main railway line from Osaka to Tokyo. Warmed by the Kuroshio Current, the area enjoys a warm maritime climate with hot, humid summers and mild, cool winters. The Kano River runs through the middle of the city. Mount Ashitaka is the highest point in the city.
+
+The city has a climate characterized by hot and humid summers, and relatively mild winters. The average annual temperature in Numazu is 15.9&nbsp;°C. The average annual rainfall is 1938&nbsp; mm with September as the wettest month. The temperatures are highest on average in August, at around 26.8&nbsp;°C, and lowest in January, at around 5.9&nbsp;°C.
+
+Per Japanese census data, the population of Numazu has been in slow decline over the past 30 years.
+
+Numazu is an ancient settlement, mentioned in Nara period records as the original provincial capital of Suruga Province before the separation of Izu Province from Suruga in 680 AD, and subsequent transfer of the provincial capital to the banks of the Abe River in what is now Shizuoka city. During the early part of the Tokugawa shogunate, Numazu was ruled as part of Odawara Domain, but with the construction of Numazu Castle in 1777, it became the separate Numazu Domain. Numazu prospered in the Edo period from its location on the Tōkaidō highway connecting Edo with Kyoto, with Numazu-juku and Hara-juku as two of the 53 post stations.
+
+After the Meiji Restoration, Numazu Station was opened on the Tōkaidō Main Line on February 1, 1889. With the establishment of the modern municipalities system of the early Meiji period in 1889, the area was reorganized into Numazu Town within Suntō District, Shizuoka From its seaside location, Numazu gained a reputation as a health resort, which was further enhanced by its selection as the location of an imperial villa built for Emperor Meiji in 1893. The area become popular with other members of the nobility, statesmen and writers. Numazu town expanded in 1923 by merger with Yanagihara village, becoming Numazu City on July 1, 1923.
+
+Central Numazu was destroyed by a fire in 1926. In 1944, the city further expanded through merger with neighboring Katahama, Kanaoka, Ooka and Shizuura villages. The city was a target for American air raids in World War II, and was largely destroyed by bombing on July 17, 1945.
+
+In 1955, the villages of Ashitaka, Oohira, Uchiura, and Nishiura merged with Numazu, and in 1968 Hara Town also merged with Numazu. In the year 2000, Numazu was designated a Special City by the central government with increased local autonomy. In April 2005, the village of Heda was merged into Numazu. In 2007, Numazu hosted the 29th WorldSkills International Championship.
+
+Numazu has a mayor-council form of government with a directly elected mayor and a unicameral city legislature of 28 members.
+
+Numazu is an industrial city and regional financial center, and its port is a major center of Shizuoka prefecture's commercial fishing industry. Numazu produces more dried Japanese horse mackerel than any other region in Japan. The city accounts for about half of Japan's total production. Agriculture is dominated by production of mandarin oranges and green tea, with Brussels sprouts, dairy products and rice as secondary products. Numazu is the location of the head office of Suruga Bank, Shizuoka Chuo Bank and Numazu Shinkin Bank.
+
+Numazu has 24 public elementary schools, 17 public middle schools and one public combined middle/high school operated by the city government. The city has four public high schools operated by the Shizuoka Prefectural Board of Education. There are also one private elementary school, one private combined middle/high school and five private high schools. The prefecture also operates three special education schools in Numazu for the handicapped.
+
+Numazu is a gateway to Mount Fuji, Hakone, and Izu Peninsula, which are major tourist attractions. The harbour area has seafood restaurants and features an anti-tsunami barrier with an observation floor on top that offers a panoramic view of the city and the surrounding area. There is a shopping street close to the main train station.
+
+Numazu has the longest coastline of any municipality in the prefecture. The Senbonhama seaside is considered one of the best places to view Osezaki, Nihondaira, or the southern Japan Alps against the background of Sembonmatsubara and Mount Fuji. Three aquariums are located in Numazu: Mito Sea Paradise, Awashima Marine Park and Numazu Deepblue Aquarium.
+
+Numazu is the main setting of the anime Love Live! Numazu and several characters live in Uchiura and Awashima Island. Various objects in the city, such as taxicabs, buses, ferries, and manhole covers, have special Love Live!-themed designs. As such, many tourists come to Numazu because of the anime. Anime Tourism Association noted that 181 locations in Shizuoka Prefecture are considered "pilgrimage" sites for Love Live! Numazu fans, including 40 percent of Numazu. A 2020 study by the Nippon Applied Informatics Society also found that tourism to Numazu has risen since the anime's premiere in 2016.

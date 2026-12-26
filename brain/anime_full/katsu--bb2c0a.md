@@ -1,0 +1,10 @@
+Katsu!. Source: https://en.wikipedia.org/wiki/Katsu!
+Katsu! is a Japanese manga series written and illustrated by Mitsuru Adachi. It was serialized in Shogakukan's manga magazine Weekly Shōnen Sunday from August 2001 to February 2005, with its chapters collected in 16 volumes. The story centers on freshman Katsuki Satoyama as he discovers his talent for boxing.
+
+Fifteen-year-olds Katsuki Satoyama and his best friend, Kyōta Kawakami, enroll in Mizutani Boxing Gym to get close to their tomboyish crush, Katsuki Mizutani, whose father owns the gym. However, Satoyama soon finds out that Mizutani is distant from her father. Even worse, she hates boxing. During a sparring match, Satoyama's hidden yet unpolished boxing skills are revealed. Satoyama learns that Mizutani loves boxing but disdains it because it is a sport for men, which she cannot participate in. Mizutani then decides to become Satoyama's trainer and manager to help him reach the championship belt. Satoyama agrees to this in order to be closer to her crush. Satoyama is the biological son of the late boxer Ryūsuke Akamatsu and was raised by former boxer "Rabbit" Sakaguchi—giving him the rare advantage of two fathers, one by blood and one by upbringing.
+
+The rest of the story chronicles Satoyama's transformation from using boxing to impress Mizutani, to loving and embracing the sport completely, to becoming a professional boxer. Throughout this journey, he is helped by a slew of rivals who later become friends and well-wishers.
+
+Written and illustrated by Mitsuru Adachi, Katsu! Katsu! was serialized in Shogakukan's manga magazine Weekly Shōnen Sunday from August 8, 2001, to February 16, 2005. Shogakukan collected its chapters in 16 volumes, released from February 18, 2002, to April 18, 2005.
+
+Faustine Lillaz of Planete BD praised the story, characters, and artwork; Lillaz also praised the use of humor. A columnist for Manga News liked the story and characters. They described the artwork as "both very simple and very precise".

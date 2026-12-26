@@ -1,0 +1,10 @@
+List of Digimon Adventure (2020 TV series) episodes. Source: https://en.wikipedia.org/wiki/List_of_Digimon_Adventure_(2020_TV_series)_episodes
+Digimon Adventure: is a Japanese anime television series, the eighth incarnation of the Digimon franchise, and a reboot of the original 1999 anime television series of the same name. The series is animated by Toei Animation.
+
+The anime adaptation of the series began airing on Fuji TV in Japan on April 5, 2020. Crunchyroll began streaming the series, starting on April 4. On April 19, Toei Animation announced that new episodes would be delayed due to the COVID-19 pandemic. Toei Animation later announced on June 19 that the series would resume broadcasting new episodes starting with Episode 4 on June 28 after episodes were rebroadcast from Episode 1 beginning June 7.
+
+In February 2022, it was announced that the series would receive an English dub. The first two episodes aired as a special preview at Toei Animation's booth at the Anime NYC 2022 event on November 19, 2022. All episodes were made available for purchase on the Microsoft Store on April 13, 2023.
+
+The opening theme for the series is "Mikakunin Hikousen", performed by Takayoshi Tanimoto in Japanese and by Hans Hessburg in English.
+
+In Japanese, the first ending theme from episodes 1–13 is "Kuyashisa wa Tane", performed by Chiai Fujikawa. The second ending theme from episodes 14–26 is "Q?", performed by Reol. The third ending theme from episodes 27–38 is "Mind Game", performed by Maica n. The fourth ending theme from episodes 39–54 is "Overseas Highway", performed by Wolpis Carter and Orangestar. The fifth and final ending theme from episodes 55–67 is "Dreamers", performed by Ateez. The English version, for the first time in series history, dubbed over songs from the original Japanese version rather than make their own songs. Rather than dub over all of them though, they only dubbed over two of the five ending songs and used those two songs during its duration rather than the five. "Kuyashisa wa Tane" was sung by Cristina Vee whilst "Overseas Highway" was sung by Jenny Karr.

@@ -1,0 +1,4 @@
+The Case Files of Biblia Bookstore (TV series). Source: https://en.wikipedia.org/wiki/The_Case_Files_of_Biblia_Bookstore_(TV_series)
+The Case Files of Biblia Bookstore is a Japanese television drama that aired on Fuji Television Monday nights at 9 pm from January 14 to March 25, 2013. It is based on a light novel series by En Mikami. The story revolves around a young woman who owns a used bookshop, who becomes involved in various mysteries concerning the books she sells.
+
+This story takes place at an antiquarian bookshop on a secluded corner of Kamakura, Japan's ancient capital, called Biblia Antiquarian Bookshop. The owner of the shop is Shioriko Shinokawa, a young and beautiful woman who is extremely shy and finds it difficult to converse upon meeting someone for the first time. The abundance of her knowledge in antiquarian books is second to none. When she speaks about these classic books, passion overcomes shyness and she becomes the most eloquent storyteller.

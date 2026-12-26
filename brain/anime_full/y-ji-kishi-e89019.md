@@ -1,0 +1,2 @@
+Yūji Kishi. Source: https://en.wikipedia.org/wiki/Yūji_Kishi
+Yūji Kishi is a Japanese actor and voice actor. He had his acting debut in the 1996 Super Sentai series, Gekisou Sentai Carranger, as Kyosuke Jinnai/Red Racer Since then, he has become a very prominent voice actor in both anime and video games. He is most known as the main voice actor for Ken Masters in the Street Fighter series of video games produced by Capcom.

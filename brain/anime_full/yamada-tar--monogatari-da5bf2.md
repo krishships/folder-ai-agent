@@ -1,0 +1,8 @@
+Yamada Tarō Monogatari. Source: https://en.wikipedia.org/wiki/Yamada_Tarō_Monogatari
+Yamada Tarō Monogatari is a Japanese manga series created by Ai Morinaga. The manga series, published by Kadokawa Shoten, ran from 1996 to 2000 with a total of fourteen volumes. After the regular series ended the author came out with another special volume about the other siblings within the Yamada Family called The Tale of the Yamada Family. A Japanese television drama series adaptation was broadcast in 2007.
+
+Tarō Yamada is smart, athletic, and very handsome. He seems perfect on the outside, but he's actually dirt poor due to his mother's reckless spending habits and his always-gone father. Although never once does he admit it, everyone at school thinks he is a very humble rich boy because of his good looks. However, at home, he must care for his six younger siblings, who share a one-bedroom place with him and his mother.
+
+The manga was adapted into a 45-episode Taiwanese drama titled Poor Prince starring Vic Zhou, Ken Chu, Annie Yi, Edward Ou and Will Liu. It was produced by Comic Ritz International Production and Angie Chai as producer. It was broadcast in Taiwan on free-to-air Chinese Television System from 11 August to 8 November 2001.
+
+From July to September 2007, Japanese television network TBS aired a dramatization of the story, starring Kazunari Ninomiya as Tarō and Shō Sakurai as Takuya, Tarō's wealthy best friend who occasionally offers Taro a helping hand. The Japanese version of the drama has received higher ratings and is generally more popular than the Taiwanese version. The opening theme song is "Happiness" by Arashi, the Japanese musical group, which the two stars are members of.

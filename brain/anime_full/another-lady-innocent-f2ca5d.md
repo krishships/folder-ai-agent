@@ -1,0 +1,8 @@
+Another Lady Innocent. Source: https://en.wikipedia.org/wiki/Another_Lady_Innocent
+Another Lady Innocent is the title of a hentai anime directed by Satoshi Urushihara and Kinji Yoshimoto in 2004, based on Urishihara's artbook Lady Innocent, and released in Japan under the title Front Innocent.
+
+During the Civil War, the powerful landowner Carson had a beautiful young daughter with an innocent heart, Faye. As Faye enjoys an intense sexual relationship with her friend John and her servant girl Sophia, the end of her innocent days draws near. The mysterious Lord Mark has set his eyes on her and will stop at nothing to get her.
+
+Carlos/Giancarla Ross of THEM Anime Reviews praised the quality of the animation and the attractive character designs, regarding Another Lady Innocent as an unusually accomplished production within the hentai genre. However, Ross criticized its underdeveloped plot, recycled animation and frequently absurd situations, noting that the principal antagonist received little attention outside the preview for the unproduced second episode. Ross acknowledged that the favorable assessment rested almost entirely on the strength of the animation.
+
+Writing in the third edition of The Anime Encyclopedia, Jonathan Clements and Helen McCarthy also criticized the narrative's lack of coherence, questioning the presence of a European aristocratic title in the setting of the American Civil War. They identified similar storytelling weaknesses in Satoshi Urushihara's earlier works, including Legend of Lemnear and Plastic Little, while praising his distinctive rendering of skin tones in his depictions of female nudity.

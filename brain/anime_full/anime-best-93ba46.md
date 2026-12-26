@@ -1,0 +1,2 @@
+Anime Best. Source: https://en.wikipedia.org/wiki/Anime_Best
+FLOW ANIME BEST is FLOW's third best album. It is a compilation of FLOW assembling all the songs released in anime. The album has two editions: regular and limited. The limited edition includes a Kira Kira☆BOX cover, a DVD with a short-anime featuring the band and Nana Mizuki, a special anime illustration book featuring various anime shows that FLOW did theme songs for, a special photo and illustration lyrics booklet and an event lottery ticket. It reached #5 on the Oricon charts and charted for 8 weeks.

@@ -1,0 +1,6 @@
+List of animated series with LGBTQ characters: 2005–2009. Source: https://en.wikipedia.org/wiki/List_of_animated_series_with_LGBTQ_characters:_2005–2009
+The number of animated series with LGBTQ characters, from 2005 to 2009, changed from those aired from 2000 to 2004, with the addition of various LGBTQ characters in Western animation. In the latter case, this included characters in series such as American Dad! The Cleveland Show, Superjail! Even so, most of the LGBTQ characters still appeared in anime. Prominently, LGBTQ characters appeared in Kashimashi: Girl Meets Girl, Simoun, Strawberry Panic! Canaan, Kanamemo, Sweet Blue Flowers, and Whispered Words.
+
+This list only includes recurring characters, otherwise known as supporting characters, which appear frequently from time to time during the series' run, often playing major roles in more than one episode, and those in the main cast are listed below. LGBTQ characters which are guest stars or one-off characters are listed on the pages focusing exclusively on gay, lesbian, non-binary, and bisexual animated characters, and on pages listing fictional trans, pansexual, asexual, and intersex characters.
+
+The entries on this page are organized alphanumerically by duration dates and then alphabetically by the first letter of a specific series.

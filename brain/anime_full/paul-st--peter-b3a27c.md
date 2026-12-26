@@ -1,0 +1,2 @@
+Paul St. Peter. Source: https://en.wikipedia.org/wiki/Paul_St._Peter
+Paul St. Peter is an American voice actor, who works on English-language productions of Japanese anime shows. He voiced Punch in Cowboy Bebop: The Movie, Mondego in Gankutsuou: The Count of Monte Cristo, Kurama in Naruto, Razor in Hunter × Hunter, Yammy in Bleach, Jorgun in Gurren Lagann, and Higa in Durarara!! Paul St. Peter and can be heard as various Digimon. Some of his notable roles in video games include Xemnas in the Kingdom Hearts series and Yuan Shao in Dynasty Warriors.

@@ -1,0 +1,2 @@
+Miki Nagasawa. Source: https://en.wikipedia.org/wiki/Miki_Nagasawa
+Miki Nagasawa is a Japanese voice actress. She was raised in Fukushima. Formerly affiliated for Haikyo, she is affiliated with Atomic Monkey. On anime roles, she voiced the eponymous character in Vampire Princess Miyu, Wedy in Death Note and Maya Ibuki in Neon Genesis Evangelion. In video games, she voiced Shelinda in Final Fantasy X and X-2, Kuyo in Genji: Dawn of the Samurai, Karin in Shadow Hearts 2, and Sleigh Presty in Super Robot Wars. Nagasawa attended Nan Desu Kan in 2009.

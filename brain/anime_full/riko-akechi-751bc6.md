@@ -1,0 +1,2 @@
+Riko Akechi. Source: https://en.wikipedia.org/wiki/Riko_Akechi
+Riko Akechi is a Japanese voice actress who is affiliated with 81 Produce. She started her career after passing an audition held by 81 Produce in 2020, receiving a Special Award, and formally joined them in April 2024. She voiced Anastasia in Chuhai Lips: Canned Flavor of Married Women and Angela Rose in The Beginning After the End in 2025. In 2026, she will play her first main role as Poemu Kohinata, the female lead of the anime television series The Klutzy Class Monitor and the Girl with the Short Skirt.

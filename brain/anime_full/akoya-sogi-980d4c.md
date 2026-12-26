@@ -1,0 +1,2 @@
+Akoya Sogi. Source: https://en.wikipedia.org/wiki/Akoya_Sogi
+Akoya Sogi is a Japanese voice actress currently associated with the Ricomotion voice actor agency. Sogi is noted for her role as Mai Shiranui in the Fatal Fury, Capcom vs. SNK and King of Fighters fighting game series. Although mainly only recognized for her role as Mai, Sogi is a prolific actress in various other entertainment fields. She has appeared in Japanese TV dramas, live-action movies and stage plays, and has made appearances in a few television commercials.

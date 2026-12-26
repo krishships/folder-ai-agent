@@ -1,0 +1,8 @@
+Sotsugyō Album no Kanojo-tachi. Source: https://en.wikipedia.org/wiki/Sotsugyō_Album_no_Kanojo-tachi
+Sotsugyō Album no Kanojo-tachi is a Japanese manga series written by Ghost Mikawa and illustrated by Takami Nobi. It began serialization on Kodansha's Magazine Pocket online service in February 2025, and has been compiled into six volumes as of December 2026. An anime television series adaptation has been announced.
+
+The series follows Meguru Kanae, a university student with an interest in movies. Looking back at his graduation album, he remembers girls he befriended in the past: his childhood friend Koyuki Onomine, track prodigy Manaka Muranaka, bookworm Takaho Takase. As none of these relationships advanced to romance, he decides to instead focus on his studies and the university's film club. During his second year, he and another member, Sora Ōtsuka, decide to quit their club due to creative disagreements. Sora informs him that she is starting a new film club and that three new members would be joining them: the three turn out to be Koyuki, Manaka, and Takaho. Now reunited with the three, Meguru must learn to deal with his relationships with them, while also dealing with his feelings for Sora.
+
+The series is written by Ghost Mikawa, who had previously written light novels such as My Friend's Little Sister Has It In for Me! Sotsugyō Album no Kanojo-tachi and Days with My Stepsister. It began serialization on Kodansha's Magazine Pocket service on February 2, 2025. The first volume was released on April 16, 2025; six volumes have been released as of December 7, 2026.
+
+On December 4, 2026, an anime television series adaptation was announced.

@@ -1,0 +1,2 @@
+List of series run in Weekly Shōnen Sunday. Source: https://en.wikipedia.org/wiki/List_of_series_run_in_Weekly_Shōnen_Sunday
+Weekly Shōnen Sunday, a manga magazine published by Shogakukan, has featured numerous series since its launch in 1959. The list is organized by decade, year, and issue number when the series began. It lists each series that appeared in the magazine, the author of each series, and, if the series has ended, the year and issue number it ended.

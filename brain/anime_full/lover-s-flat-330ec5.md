@@ -1,0 +1,4 @@
+Lover's Flat. Source: https://en.wikipedia.org/wiki/Lover's_Flat
+Lover's Flat is a Japanese manga written and illustrated by Hyouta Fujiyama. It is licensed in North America by Digital Manga Publishing, which released the manga through its imprint, Juné, on 1 August 2007. It looks at two couples who are neighbours in an apartment complex.
+
+Mania Entertainment's Julie Rosato described the characters as "endearing and entertaining", and enjoyed the parallels between the stories of the two couples. Katherine Farmar, writing for Comics Village, appreciated that there was not a 'blissful' ending after the couples confess their feelings, and appreciated the realistic problems in the relationships, and the realistic working through of those problems. Farmar notes that Lover's Flat is an early work by Fujiyama, and so it overuses screentone and does not have a settled style.

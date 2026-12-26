@@ -1,0 +1,2 @@
+Hideyuki Tanaka. Source: https://en.wikipedia.org/wiki/Hideyuki_Tanaka
+Hideyuki Tanaka is a Japanese actor, voice actor and narrator from Tokyo who is attached to Aoni Production. He is a graduate of the Toho Gakuen School of Music. He is most known for his roles in One Piece, Dokaben, Kinnikuman, Captain Tsubasa, Detective Conan, Transformers: Victory, Touch, Saint Seiya and narration, Metal Gear, F-Zero: GP Legend, Slam Dunk and the current voice actor of Zoffy in the Ultra Series.

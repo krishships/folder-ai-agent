@@ -1,0 +1,4 @@
+Full Metal Panic! season 1. Source: https://en.wikipedia.org/wiki/Full_Metal_Panic!_season_1
+Full Metal Panic! season 1 is a Japanese anime television series directed by Koichi Chigira and animated by Gonzo. They are based on the light novels of the same name, written by Shoji Gatoh and illustrated by Shiki Douji, using material from the first three novels of the series over 24 episodes. The series focuses on Sousuke Sagara, a Sergeant from the mercenary group Mithril who is assigned to enroll into a Japanese high school to protect Kaname Chidori, a student with a special gift. The first season premiered in Japan, on January 8, 2002, and ended on June 18.
+
+The opening theme song to Full Metal Panic! Full Metal Panic! season 1 is "Tomorrow", while its ending theme song is "Never Dying Flower", both performed by Mikuni Shimokawa. For the North American release, the series was licensed by ADV Films.

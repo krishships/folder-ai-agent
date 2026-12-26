@@ -1,0 +1,2 @@
+Rent-A-Girlfriend season 3. Source: https://en.wikipedia.org/wiki/Rent-A-Girlfriend_season_3
+Rent-A-Girlfriend is a Japanese anime television series based on the manga series of the same name by Reiji Miyajima. The third season features Shinya Une replacing as director. The season aired from July 8 to September 30, 2023. The opening theme song is, performed by Halca. The first ending theme song is "End Roll", while the second ending theme song is "End Roll ", both performed by. The season adapts manga content from the 13th volume to the 19th volume.

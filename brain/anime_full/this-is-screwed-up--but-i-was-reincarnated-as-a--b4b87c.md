@@ -1,0 +1,8 @@
+This Is Screwed Up, but I Was Reincarnated as a Girl in Another World!. Source: https://en.wikipedia.org/wiki/This_Is_Screwed_Up,_but_I_Was_Reincarnated_as_a_Girl_in_Another_World!
+This Is Screwed Up, but I Was Reincarnated as a Girl in Another World! This Is Screwed Up, but I Was Reincarnated as a Girl in Another World! is a Japanese light novel series written by Ashi with illustrations by Kaoming. It began serialization as a web novel published on the user-generated novel publishing website Shōsetsuka ni Narō in May 2017. It was acquired by Kodansha who began publishing it as a light novel under their Kodansha Ranobe Books imprint in February 2019. A manga adaptation illustrated by Keyaki Uchiuchi began serialization on Kodansha's Nico Nico Seiga-based Suiyōbi no Sirius website in October 2019.
+
+Written by Ashi, This Is Screwed Up, but I Was Reincarnated as a Girl in Another World! This Is Screwed Up, but I Was Reincarnated as a Girl in Another World! began serialization on the user-generated web novel publishing site Shōsetsuka ni Narō on May 16, 2017. The series was later acquired by Kodansha who began releasing the series with illustrations by Kaoming under its Kodansha Ranobe Books light novel imprint in February 2019. Six volumes have been released as of October 2025.
+
+A manga adaptation illustrated by Keyaki Uchiuchi began serialization on Kodansha's Nico Nico Seiga-based Suiyōbi no Sirius manga website on October 4, 2019. The first tankōbon volume was released on April 9, 2020. The manga's chapters have been compiled into thirty-three tankōbon volumes as of November 2026. The manga is licensed in English by Seven Seas Entertainment.
+
+The series has over 3.65 million copies in circulation as of August 2025.

@@ -1,0 +1,8 @@
+Case Closed: The Culprit Hanzawa. Source: https://en.wikipedia.org/wiki/Case_Closed:_The_Culprit_Hanzawa
+Case Closed: The Culprit Hanzawa, also known as Detective Conan: The Culprit Hanzawa, is a Japanese manga series written and illustrated by. It is a spin-off to the Case Closed manga series by Gosho Aoyama and stars the black-silhouetted "criminal" that appears in the main series to represent the mystery culprits. Kanba launched the manga in Shogakukan's Shōnen Sunday S in May 2017 and its chapters have been collected in ten volumes as of April 2026. An anime television series adaptation produced by TMS Entertainment aired from October to December 2022.
+
+Set in the crime-ridden city of Beika, the series depicts the daily life and encounters of Makoto Hanzawa, a mysterious figure who has moved to Tokyo from the countryside, as well as the string of incidents that plague the city. Alongside Hanzawa, the series features major characters from the Case Closed series, including Conan Edogawa.
+
+Written and illustrated by, Case Closed: The Culprit Hanzawa is a spin-off to the Case Closed manga series by Gosho Aoyama, and stars the black-silhouetted "criminal" that appears in the main series to represent the mystery culprits. The manga started in Shogakukan's Shōnen Sunday S on May 25, 2017. It is published intermittently in the magazine. Shogakukan has collected its chapters into individual volumes. The first volume was released on December 18, 2017. As of April 8, 2026, ten volumes have been released.
+
+The manga ranked fourteenth on the "Nationwide Bookstore Employees' Recommended Comics of 2018". By October 2018, the manga had over 1 million copies in circulation.

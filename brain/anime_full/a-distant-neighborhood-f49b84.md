@@ -1,0 +1,8 @@
+A Distant Neighborhood. Source: https://en.wikipedia.org/wiki/A_Distant_Neighborhood
+A Distant Neighborhood is a Japanese manga series by Jiro Taniguchi. It was adapted into a live-action French-Belgian film in 2010.
+
+Middle-aged salaryman Hiroshi Nakahara accidentally takes a train ride back to his old hometown to visit his mother's grave. Then, for reasons he cannot explain, Hiroshi is transported over 30 years into the past, reacquainting himself with the family he has since lost and the individual memories he has since forgotten.
+
+A Distant Neighborhood won one of the four Excellence Prizes in the manga category at the 3rd Japan Media Arts Festival in 1999. In 2003, it was awarded the Angoulême International Comics Festival Prize for Scenario. In Germany, a jury chose it as ″Comic des Jahres″ 2007; furthermore, A Distant Neighborhood won the Max und Moritz Award for best manga in 2008.
+
+Reviews of foreign editions were overwhelmingly positive: Katherine Dacey of MangaBookshelf ranks A Distant Neighborhood among the best manga of 2009 and calls it ″easily one of the most emotional, most intimate stories Taniguchi’s ever told″. Frank Plowright of The Slings & Arrows Graphic Novel Guide rates it 5 out of 5 stars, praises how Taniguchi is ″always contemplative, highlighting the quiet moments, and the result here is a touching meditation″ and calls him ″a master at work″. On Comics Worth Reading, Ed Sizemore says ″A Distant Neighborhood is an incredible book″ and ″Taniguchi’s art is amazing″. In the German newspaper Die Welt, Stefan Pannor sees in the success of A Distant Neighborhood in Germany a sign that people are beginning to realise that manga are allowed to be ′literary′ and to appeal to adult readers.

@@ -1,0 +1,8 @@
+Peter Lurie. Source: https://en.wikipedia.org/wiki/Peter_Lurie
+Peter Lurie is an American voice actor, sports anchor and television personality who has worked in television shows, movies, and dubbed anime, since the mid-1990s. He is most well known for his role as the voice of Vulcan Raven in the Metal Gear video game series, Marvel Comics supervillain Sabretooth and Paxton Fettel of F.E.A.R. He currently works as an HRTV, TVG Network anchor, and as an in-house host for Hoosier Park, and for Indiana Grand Racetrack as well.
+
+Early in his career, Lurie worked as a tour guide at Universal Studios Hollywood. The owner of the recording studio heard Lurie giving a tour, and recommended he try out voice acting. Six months later, Lurie got his first job as a sound engineer for ABC's Wild World of Kids. During this time, he continued to develop music with a band he co-founded called "Fourth Car Foreign". The group existed for 10 years, but was not a commercial success.
+
+Lurie was avid about horse racing, and started a horse racing venture with his ward and train Warren Sdut, dean of California Horse Racing, in the 1990s. The venture was moderately successful for approximately five years.
+
+Lurie later began to work as a jockey's agent. While working in this capacity, he was offered a job by a new horse racing channel, HRTV. Lurie has been part of the broadcast team since 2002. In addition to his HRTV success, Lurie had a successful voice-over career in the film industry, including his role in the Academy Award-winning animated short film The ChubbChubbs! Peter Lurie by Sony Pictures ImageWorks. He has also worked as an in-house host for Indiana Grand Racetrack since 2015.

@@ -1,0 +1,6 @@
+List of Kill la Kill episodes. Source: https://en.wikipedia.org/wiki/List_of_Kill_la_Kill_episodes
+Kill la Kill is a 2013 Japanese anime television series created and produced by Trigger. The series, directed by Hiroyuki Imaishi and written by Kazuki Nakashima, follows Ryuko Matoi, a girl seeking out the wielder of a scissor blade who murdered her father. Her search takes her to Honnouji Academy, where the student council, led by Satsuki Kiryuin, use powerful uniforms known as Goku Uniforms to rule the school and its city in fear. Teaming up with a living uniform named Senketsu, Ryuko fights against Satsuki and the student council in order to find the answers she seeks.
+
+The series uses four pieces of theme music: two opening themes and two ending themes. For the first fifteen episodes, the opening theme is "Sirius" by Eir Aoi, while the ending theme is "Gomen ne, Iiko ja Irarenai." by Miku Sawai. From episode sixteen onwards, the opening theme is "Ambiguous" by Garnidelia, while the ending theme is "Shin Sekai Kōkyōgaku" by Sayonara Ponytail.
+
+The title of each episode is named after a Japanese classical pop song selected from within the iTunes collection of Kill la Kill head writer Kazuki Nakashima, an idea which he came up with as he wrote the script.

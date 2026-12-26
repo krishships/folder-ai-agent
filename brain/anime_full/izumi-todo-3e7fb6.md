@@ -1,0 +1,2 @@
+Izumi Todo. Source: https://en.wikipedia.org/wiki/Izumi_Todo
+Izumi Todo is a collective pen name used by Toei Animation television producers when contributing to their various anime franchises. They are credited with creating series like Ojamajo Doremi and Pretty Cure. Pseudonyms used in a similar manner include Hajime Yatate from Sunrise and Saburo Yatsude for Toei Company's anime and tokusatsu television productions. The use of the pen name began with Ojamajo Doremi. Their name comes from "Tōei Dōga and Ōizumi Studio".

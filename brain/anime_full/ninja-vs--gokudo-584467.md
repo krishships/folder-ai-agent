@@ -1,0 +1,12 @@
+Ninja vs. Gokudo. Source: https://en.wikipedia.org/wiki/Ninja_vs._Gokudo
+Ninja vs. Gokudo is a Japanese manga series written and illustrated by Shinsuke Kondō. It began serialization on Kodansha's Comic Days website in January 2020. An anime television series adaptation produced by Studio Deen aired from October to December 2025.
+
+An ancient war between ninja and yakuza has raged for over three centuries, resurfacing across eras as societies rise and fall. In the modern age, Shinoha Tanaka, a young ninja traumatized by his past and is unable to laugh, encounters Kiwami Kimura, a seemingly ordinary office worker who secretly leads a powerful yakuza faction. Unaware of each other's true identities, the two form an unlikely bond through shared interests, creating a fragile sense of normalcy amid hidden danger. Their friendship unfolds as tensions between ninja clans and yakuza organizations escalate once more, reigniting the long-standing blood feud.
+
+Written and illustrated by Shinsuke Kondō, Ninja vs. Gokudo began serialization on Kodansha's Comic Days website on January 20, 2020. Its chapters have been collected in seventeen volumes as of April 2026.
+
+During their Anime Expo 2023 panel, Kodansha USA announced that they licensed the series, with the first volume releasing in Q2 2024.
+
+An anime television series adaptation was announced on February 24, 2025. It was produced by Studio Deen and directed by Toshinori Watanabe, with Keiichirō Ōchi handling series composition, Toshiyuki Matsutake designing the characters, and Keita Takahashi and Harikemu Wata composing the music. The series aired from October 8 to December 24, 2025, on Nippon TV's programming block, as well as BS NTV. The opening theme song is "Sweet Disaster", performed by Miyavi, while the ending theme song is "Until You Die Out", performed by Fear, and Loathing in Las Vegas. Amazon Prime Video is streaming the series worldwide.
+
+The series was ranked 9th at the 2020 Web Manga General Election poll. It was also ranked 8th in Takarajimasha's Kono Manga ga Sugoi! Ninja vs. Gokudo guidebook list for best manga for male readers in 2021. The series was ranked 13th in the Nationwide Bookstore Employees' Recommended Comics of 2021. It was also nominated for the 7th Next Manga Awards in the digital category and ranked 10th out of 50 nominees. The series was ranked 10th in AnimeJapan's 6th "Most Wanted Anime Adaptation" poll in 2023.

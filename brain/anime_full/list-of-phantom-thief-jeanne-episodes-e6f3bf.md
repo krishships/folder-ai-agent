@@ -1,0 +1,4 @@
+List of Phantom Thief Jeanne episodes. Source: https://en.wikipedia.org/wiki/List_of_Phantom_Thief_Jeanne_episodes
+The episodes of the anime series Phantom Thief Jeanne are based on the manga series of the same name written and illustrated by Arina Tanemura. The anime series is directed by Atsutoshi Umezawa at Toei Animation, written by Sukehiro Tomita, character designed by Hisashi Kagawa with Katsumi Tamegai as chief animation director, and music composed by Michiaki Kato. The first episode premiered in Japan on TV Asahi on February 13, 1999, where it aired for two seasons, comprising 44 episodes, until its conclusion on January 29, 2000.
+
+The series uses four pieces of theme music. For the first 27 episodes, "Piece of Love" by Shazna is used as the opening theme and "Haruka..." by Pierrot is used for the ending theme. For the remaining episodes, the opening theme is "Dive into Shine" by Lastier and "Till The End" by Hibiki is the ending theme.

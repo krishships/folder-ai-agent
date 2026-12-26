@@ -1,0 +1,6 @@
+Abby Trott. Source: https://en.wikipedia.org/wiki/Abby_Trott
+Abby Trott is an American voice actress. She started out by acting in puppet shows in Japan, before moving to the United States and joining Bang Zoom! Entertainment, where she has worked on numerous anime, animation, and video game series. Some of her major roles include Nezuko Kamado in Demon Slayer: Kimetsu no Yaiba, Momo Ayase in Dandadan, Shizuka Mikazuki in Zom 100: Bucket List of the Dead, Yoh Asakura in the Shaman King remake, Windblade in Transformers: Combiner Wars, and Maya Fey in Phoenix Wright: Ace Attorney – Spirit of Justice. She also performed the English version of the main theme music of Super Smash Bros.
+
+Abby Trott was born in Attleboro, Massachusetts. She graduated from Attleboro High School in 2004. Trott would later move to Tokyo, where she started professionally voice acting in puppet shows. In order to pursue a career in voice acting, she moved to New York City. In New York, she entered an online voice acting contest hosted by Bang Zoom! Entertainment, which she won. After winning, she moved to Los Angeles and began working as a voice actress.
+
+In 2018, she performed the English version of "Lifelight", the song used as the main theme for the video game Super Smash Bros.

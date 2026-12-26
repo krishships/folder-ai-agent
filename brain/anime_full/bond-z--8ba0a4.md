@@ -1,0 +1,4 @@
+Bond(z). Source: https://en.wikipedia.org/wiki/Bond(z)
+Bond is a Japanese manga anthology written and illustrated by Toko Kawai. It is licensed in North America by 801 Media which released the manga in April 2007, and in France by Taifu Comics.
+
+Julie Rosato, writing for Mania Entertainment, noted that Kawai's style seems to be "characterized by long noses, large mouths and thin eyes", and that the characters look too similar to each other. Rosato enjoyed the "mature" first story, and found the last two stories "precious and angsty". Christopher Butcher praised the first story as being "really, really well put together", and felt the others in the volume were also "strong". A Publishers Weekly reviewer described the characters in the manga as being "sexy, believable characters with complex problems". Holly Ellingwood, writing for Active Anime, felt the fantasy short "Kitan Garden" had the best art.

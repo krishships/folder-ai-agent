@@ -1,0 +1,4 @@
+Murder Mystery of the Dead. Source: https://en.wikipedia.org/wiki/Murder_Mystery_of_the_Dead
+Murder Mystery of the Dead is a Japanese murder mystery party board game developed by Cosaic and Group SNE and released in April 2021. An anime television series based on the game aired from November to December 2024.
+
+An anime television series adaptation produced by ABC Animation and Balus aired on ABC TV and Tokyo MX from November 14 to December 26, 2024. The series is animated by Ziine Studio and directed by Tomohiro Ishii, and its scripts are handled by Giggle Akiguchi and Teren Mikami, while the music is composed by Mayuko Kubota. The opening theme song is "Kyozō" performed by VTuber idol project Mixstgirls, while the ending theme song is "MAKE YOU CHANCE" performed by Virtual Athlete Gaming.

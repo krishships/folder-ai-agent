@@ -1,0 +1,4 @@
+Tom Wayland. Source: https://en.wikipedia.org/wiki/Tom_Wayland
+Tom Wayland is an American voice actor, voice director and producer who is the supervising director at 3Beep productions, which works on English-language dubs of Japanese anime and other global animations. He previously worked for Central Park Media and 4Kids Entertainment. He founded TripWire Productions, which has produced more than 200 different anime titles and overseen the voice direction of many animation titles. He is also a graduate of NYU's Tisch School of the Arts. He was best known as the voice director for Pokémon, Mew Mew Power, ShootFighter Tekken, G.I. Joe: Sigma 6 and The World of Narue. He has also worked with related New York studios at DuArt Film and Video, NYAV Post, Real Recording, Matlin Recording, Beatstreet Studios and Audioworks Producers Group.
+
+Live action series and film

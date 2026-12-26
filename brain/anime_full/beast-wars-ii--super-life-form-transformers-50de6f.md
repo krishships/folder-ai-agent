@@ -1,0 +1,12 @@
+Beast Wars II: Super Life-Form Transformers. Source: https://en.wikipedia.org/wiki/Beast_Wars_II:_Super_Life-Form_Transformers
+Beast Wars II: Super Life-Form Transformers is a 1998 Japanese Transformers anime series, spawning a movie and a toyline. It was broadcast on TV Tokyo from April 1998 to January 1999, and was the first Transformers anime to be produced by Nihon Ad Systems and animated by the studio Ashi Productions. The series was preceded by Beast Wars: Transformers, and was followed by Super Life-Form Transformers: Beast Wars Neo. The series has a much lighter tone and is aimed more toward children, whereas the more accessible Beast Wars was intended for a wider age-range. The anime uses conventional animation rather than the CGI of its predecessor. With the exception of the faction leaders, all of the characters within the toy-line are either remolds, reissues, or recolors of earlier Beast Wars or Generation 2/Machine Wars toys.
+
+In addition to the 43 episodes, there is also a 50-minute movie, Beast Wars II: Lio Convoy's Close Call! Beast Wars II: Super Life-Form Transformers which takes place sometime between episodes 32 and 38, and a manga adaptation by Shōji Imaki that was serialized in Comic BomBom from July 1998 to February 1999, also localized in Korea by Daewon Media. The anime was also released in Korea, and it was broadcast on SBS.
+
+Beast Wars II tells the story of a battle waging between Lio Convoy's team of Cybertrons and Galvatron's army of Destrons on the planet Gaia. As Lio Convoy and Galvatron fight over the mysterious energy source known as Angolmois Energy, many strange occurrences and mysterious properties of Angolmois Energy begin to arise.
+
+The series was primarily repaints of non-show Beast Wars figures and repaints of Generation 2 figures, including two unreleased Autoroller figures and the black Dreadwing/Smokecreen repaint, planned for the cancelled 1996 assortment of figures. In both cases the items were recolored and slightly remolded; repainted versions of five of the Seacons also served as new Predacon characters.
+
+The series did feature new molds for Lio Convoy and Galvatron, as well as the Tako Tank. Generation 1 Trypticon, and Beast Wars Dinobot, Cybershark, Wolfang, and Waspinator were remolded as "upgraded" versions of Megastorm, Starscream, BB, Dirge and Thrust.
+
+The remolded Cybershark saw release as Overbite in the U.S.

@@ -1,0 +1,20 @@
+Jump Super Stars. Source: https://en.wikipedia.org/wiki/Jump_Super_Stars
+Jump Super Stars is a 2D crossover fighting game for the Nintendo DS, based on Weekly Shōnen Jump characters. It was developed by Ganbarion and published by Nintendo. The game was released on August 8, 2005, in Japan and accompanied the release of a red Nintendo DS. A sequel, Jump Ultimate Stars, was released in Japan on November 23, 2006.
+
+Jump Super Stars features characters from the Japanese manga magazine Weekly Shōnen Jump. The game supports 2-4 players in multiplayer and features over 75 missions.
+
+Koma is the term for the characters that the player can use in the game. Each koma uses from 1 to 7 squares of the koma deck at the bottom screen of the Nintendo DS. The deck has 20 squares for the player to place their koma.
+
+There are three types of koma: help koma, support koma and battle koma.
+
+The player can build and store up to ten koma decks, and each deck must have at least one help koma, one support koma and one battle koma to be valid for use in battle. There are also a set of predefined decks that the player can use, but the player cannot change or delete those. It is also possible to exchange decks between friends, but they won't be able to edit the decks.
+
+Ally boosting is done by placing koma next to each other in the deck maker. If the koma placed next to each other are "compatible", their attributes will go up. Battle characters can get a longer health bar, or increase the maximum number of special attack gauges.
+
+This is a list of represented series in Jump Super Stars. Most of the main characters from each series appear as characters within the games. There are 27 series in total.
+
+Jump Super Stars was first revealed in an issue of Weekly Shōnen Jump. Ganbarion was commissioned to develop the game by Hitoshi Yamagami, the head of Nintendo SPD at the time, and the development team had less than a year to finish the title. Jump Super Stars was later shown at Jump Festa 2005, the same event where Nintendo revealed plans to release games based on Eyeshield 21.
+
+Video game company Tommo had exclusive distribution rights to sell Jump Super Stars in North America through retailers such as Best Buy and Fry's Electronics. Many small business received minimal stock of these games.
+
+Jump Super Stars garnered "generally favorable reviews", according to review aggregator site Metacritic. The game sold between 202,139 and 220,912 copies in its first week of availability on the market, according to Famitsu and Media Create. It became one of Japan's best-selling games in 2005, selling between 464,076 and 549,265 copies during its lifetime.

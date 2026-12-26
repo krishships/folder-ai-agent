@@ -1,0 +1,12 @@
+Moeyo Ken (franchise). Source: https://en.wikipedia.org/wiki/Moeyo_Ken_(franchise)
+Moeyo Ken, known in Japan as is a Japanese multimedia franchise consisting of a PlayStation 2 video game, an original video animation series, and a television anime series. The franchise was created by multimedia developer Oji Hiroi and features character designs by prominent manga artist Rumiko Takahashi.
+
+The property originated as a tactical strategy role-playing video game developed and published by Enterbrain and released in Japan on December 26, 2002. The success of the game led to a four-episode OVA adaptation produced by Picture Magic and Trinet Entertainment and released between November 19, 2003, and February 18, 2004. A subsequent 13-episode anime television series followed in 2005 which was broadcast from July 1 to September 23. The OVA series was later licensed for an English-language home video release by ADV Films at a price of $43,335. This license officially took effect on September 25, 2006.
+
+The story is set in an alternate-universe Meiji era Kyoto in 1882 where, under the laws of the alternate Meiji government, all supernatural entities residing with humans must be formally licensed. Rogue spirits known as mononoke cause civil unrest in the era of ultra-rapid modernization depicted.
+
+To restore public order, the Kyoto Prefectural Police establishes a special paramilitary unit called the "Mobile Shinsengumi" to act as the primary enforcers of the registration system. Heavily debt-ridden from its founding costs, the unit is staffed by Yuko Kondo, Toshie Hijikata, and Kaoru Okita, daughters of the original historical Shinsengumi leaders, who must slay supernatural monsters to maintain the peace and pay off the organization's debts.
+
+The primary narrative follows the arrival of Ryunosuke Sakamoto, the son of the organization's director, who travels from Shanghai, China, to Kyoto. Ryunosuke is accompanied by Nekomaru, his properly-licensed companion bakeneko.
+
+The Tsubame Group serves as the primary antagonistic faction in the series. Operating during the alternate Meiji era, they oppose the newly established government's monster registration laws and attempt to return the localized supernatural entities to their untamed, original states. The trio's dynamic, repetitive schemes and comedic failures heavily mirror classic antagonist teams like Team Rocket from the Pokémon franchise.

@@ -1,0 +1,2 @@
+Sunday vs Magazine: Shūketsu! Chōjō Daikessen. Source: https://en.wikipedia.org/wiki/Sunday_vs_Magazine:_Shūketsu!_Chōjō_Daikessen
+Sunday VS Magazine: Shūketsu! Chōjō Daikessen is a fighting game developed by Konami Computer Entertainment Aomori and Hudson Soft and published by Konami for the PlayStation Portable. The game celebrates the 50th anniversaries of shōnen manga magazines Weekly Shōnen Sunday and Weekly Shōnen Magazine published by Shogakukan and Kodansha, respectively, featuring prominent manga characters from both publications as playable fighters.

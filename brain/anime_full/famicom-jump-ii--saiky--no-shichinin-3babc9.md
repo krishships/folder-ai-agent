@@ -1,0 +1,4 @@
+Famicom Jump II: Saikyō no Shichinin. Source: https://en.wikipedia.org/wiki/Famicom_Jump_II:_Saikyō_no_Shichinin
+Famicom Jump II: Saikyō no Shichinin is an action role-playing game for the Family Computer developed by Chunsoft and published by Bandai on December 2, 1991. The sequel to Famicom Jump: Hero Retsuden 『ファミコンジャンプ 英雄列伝』（published in 1989）, the game features seven main characters from different Weekly Shōnen Jump manga serialized at the time. Only four of the 16 represented titles from the original are brought back, while the remaining three are new to the sequel. There would not be another crossover game until the release of Jump Super Stars and Jump Ultimate Stars.
+
+The player may begin the game with any of these seven characters. The player character chosen reflects the path the player will take through the characters' universes- starting from the selected character's home universe.

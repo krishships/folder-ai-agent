@@ -1,0 +1,10 @@
+A Playthrough of a Certain Dude's VRMMO Life. Source: https://en.wikipedia.org/wiki/A_Playthrough_of_a_Certain_Dude's_VRMMO_Life
+A Playthrough of a Certain Dude's VRMMO Life is a Japanese light novel series written by Shiina Howahowa and illustrated by Yamaada. It began serialization online in January 2013 on the user-generated novel publishing website Shōsetsuka ni Narō, and it moved to the AlphaPolis website in August 2016. It was also later acquired by AlphaPolis, who have published 33 volumes since February 2014. A manga adaptation illustrated by Shūya Rikudō began serialization online via AlphaPolis' manga website in June 2014, and has been collected in fourteen volumes. The manga is published digitally in English through Alpha Manga. An anime television series adaptation produced by Maho Film aired from October to December 2023.
+
+A 38-year-old office worker decides to start playing a new virtual reality massively multiplayer online role-playing game as an underpowered character so he can have a leisurely time increasing his character's skills without attracting attention from more dedicated players.
+
+An anime television series adaptation was announced on February 10, 2023. The series is produced by Maho Film and directed by Yuichi Nakazawa, with Touko Machida handling series composition, Yūko Watabe and Yūko Oba designing the main characters, and Technoboys Pulcraft Green-Fund composing the music. It was premiered at the filmstudio in Babelsberg, Germany, where the first two episode were shown. It aired from October 3 to December 19, 2023, on Tokyo MX and other networks. Saji performed the opening theme song "Magic Writer", while Miho Okasaki performed the ending theme song "Kibō no Recipe". Muse Communication licensed the series in Southeast Asia. Crunchyroll streamed the series outside of Asia.
+
+The series won "The AlphaPolis 6th Fantasy Novel Grand Prize" reader award, and has 1.5 million copies in circulation.
+
+Volumes of the manga adaptation have ranked on the Oricon bestseller chart.

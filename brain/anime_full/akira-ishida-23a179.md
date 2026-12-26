@@ -1,0 +1,4 @@
+Akira Ishida. Source: https://en.wikipedia.org/wiki/Akira_Ishida
+Akira Ishida is a Japanese actor who specializes in voice acting.
+
+For his portrayal of Setsuna Aoki in Sakura Wars, and Athrun Zala in Mobile Suit Gundam SEED, Mobile Suit Gundam SEED Destiny and Mobile Suit Gundam SEED Freedom and Masahiro Sanada in Tenjō Tenge, he was chosen as the most popular voice actor in the Animage Anime Grand Prix in 2004, and won the Best Supporting Character award at the 1st Seiyu Awards in 2007. He is best known for his roles as Akaza in Demon Slayer: Kimetsu no Yaiba, Gaara in Naruto, Zeref in Fairy Tail, Cho Hakkai in Saiyuki, Kaworu Nagisa in Neon Genesis Evangelion, Makoto Yuki in Persona 3, Byakuya Togami in Danganronpa, Kuja in Final Fantasy, Otto Apocalypse in Honkai Impact 3rd, Luocha in Honkai: Star Rail, Kamisato Ayato in Genshin Impact, Katsura Kotarou in Gintama & Eishi Tsukasa in Food Wars Shokugeki no Sōma.

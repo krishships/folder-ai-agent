@@ -1,0 +1,6 @@
+Norimitsu Kaihō. Source: https://en.wikipedia.org/wiki/Norimitsu_Kaihō
+Norimitsu Kaihō is a Japanese light novel writer and translator. Born in Kanagawa prefecture. He is from Keio University Fantasy Study Group. When he was a college student, he posted a coterie translation of an English tabletop RPG "TORG" supplement to Shinkigensha, which was publishing a translated version of this game at the time, and became a member of the translation team because of his ability. Since then, he has expanded his range of activities to translating American comics and writing novels.
+
+Kaihō has had experience teaming up with Kazutaka Kodaka. While the original plot for the anime Danganronpa 3: The End of Hope's Peak High School was planned by Kodaka, Kaihō was in charge of revising the scripts to adapt them into the anime series. Kaihō was chosen by Lerche to write the anime based on his knowledge with the franchise. For Akudama Drive, Kaihō and Kodaka had multiple talks in the making of the anime's script and left it to director Tomohisa Taguchi to decide how to handle it once finishing it. In an Anime Trending poll, Kaihō won the "Best in Original Screenplay" award.
+
+Series head writer is denoted in bold.

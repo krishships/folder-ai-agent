@@ -1,0 +1,14 @@
+The Red House Mystery. Source: https://en.wikipedia.org/wiki/The_Red_House_Mystery
+The Red House Mystery is a whodunnit by A. Milne, published in 1922. It was Milne's only mystery novel.
+
+The setting is an English country house, where Mark Ablett has been entertaining a house party consisting of a widow and her marriageable daughter, a retired major, a wilful actress, and Bill Beverley, a young man about town. Mark's long-lost brother Robert, the black sheep of the family, arrives from Australia and shortly thereafter is found dead, shot through the head. Mark Ablett has disappeared, so Tony Gillingham, a stranger who has just arrived to call on his friend Bill, decides to investigate. Gillingham plays Sherlock Holmes to his younger counterpart's Doctor Watson; they progress almost playfully through the novel while the clues mount up and the theories abound.
+
+Literary significance and criticism
+
+The Red House Mystery was immediately popular; Alexander Woollcott called it "one of the three best mystery stories of all time", though Raymond Chandler, in his essay The Simple Art of Murder, criticised Woollcott for that claim, referring to him as "rather a fast man with a superlative". Chandler wrote of Milne's novel, "It is an agreeable book, light, amusing in the Punch style, written with a deceptive smoothness that is not as easy as it looks Yet, however light in texture the story may be, it is offered as a problem of logic and deduction. If it is not that, it is nothing at all. There is nothing else for it to be. If the situation is false, you cannot even accept it as a light novel, for there is no story for the light novel to be about."
+
+In his introduction to the 1926 UK edition, A. Milne said he had "a passion" for detective stories, having "all sorts of curious preferences" about them: though in real life the best detectives and criminals are professionals, Milne demanded that the detective be an unscientific amateur, accompanied by a likable Watson, rubbing shoulders with an amateur villain against whom dossiers and fingerprints are of no avail.
+
+Chandler's essay rejects this model, declaring: "It is the ladies and gentlemen of what Mr. Howard Haycraft calls the Golden Age of Detective Fiction that really get me down. He uses The Red House Mystery to illustrate the problems he saw in many mystery stories of this type, particularly the central puzzle and the fact that the amateur detective's chance to shine comes only because the police are incompetent and surprisingly willing to put up with a "brash amateur" romping through their territory.
+
+Chandler noted that The Red House Mystery seemed to have been in print in the US for about 16 years. "That happens to few books of any kind. By 1948, 23 editions had been published in the UK. The most recent UK reprint was the Hatchard's limited edition in cloth binding, stylish dust jacket and beautiful endpapers, published in 2022.

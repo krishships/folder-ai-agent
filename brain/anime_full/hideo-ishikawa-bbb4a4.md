@@ -1,0 +1,2 @@
+Hideo Ishikawa. Source: https://en.wikipedia.org/wiki/Hideo_Ishikawa
+Hideo Ishikawa is a Japanese voice actor and narrator from Hyōgo Prefecture, Japan. He is currently affiliated with Aoni Production. He is known for being the voice of Kicchō Fukuda in Slam Dunk, Jūshirō Ukitake in Bleach, Auron in Final Fantasy X, Itachi Uchiha in Naruto, Squall Leonhart in the Final Fantasy and Kingdom Hearts series, Pierre de Chaltier in Tales of Destiny, and Ryoma Nagare in Getter Robo and Super Robot Wars.

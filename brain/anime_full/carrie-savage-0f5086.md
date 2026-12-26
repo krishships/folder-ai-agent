@@ -1,0 +1,2 @@
+Carrie Savage. Source: https://en.wikipedia.org/wiki/Carrie_Savage
+Carrie Anne Savage is an American voice actress. Her anime roles included Rakka in Haibane Renmei, Solty Revant in SoltyRei, the Mokonas in xxxHolic and Tsubasa: Reservoir Chronicle, Miu Fūrinji on Kenichi: The Mightiest Disciple, Hakufu Sonsaku in Ikki Tousen, Kaede Fuyou in Shuffle! Nancy in R.O.D The TV, Penny in Crayon Shin-chan and Asta in Trinity Blood. She has charitable work in countries such as Africa, Mexico and the Philippines.

@@ -1,0 +1,22 @@
+Yu-Gi-Oh! (1998 TV series). Source: https://en.wikipedia.org/wiki/Yu-Gi-Oh!_(1998_TV_series)
+Yu-Gi-Oh! (1998 TV series) is a 1998 Japanese anime television series produced by Toei Animation, based on the manga series of the same name written and illustrated by Kazuki Takahashi. It is the first animated adaptation of the manga and was directed by Hiroyuki Kakudō. Like the manga, this series is centered on Yugi Mutou, who becomes host to an ancient gambling spirit after solving the Millennium Puzzle. This series loosely adapts the first 59 chapters of the manga while adding several original events and characters; fans commonly refer to it as "Season 0" to distinguish it from the later Yu-Gi-Oh!
+
+The series was broadcast on TV Asahi from April 4, 1998, to October 10, 1998, and was followed by a theatrical short film released on March 6, 1999. The opening theme is "A Dry Yell" by Field of View while the ending theme is "Even If You Were to Break Tomorrow" by Wands.
+
+The Toei series made Miho Nosaka, a minor character in the manga, into a main character.
+
+Yu-Gi-Oh! (1998 TV series) ended on October 10, 1998 after 27 episodes. A short animated film, also titled Yu-Gi-Oh! Yu-Gi-Oh! (1998 TV series) was released theatrically in Japan on March 6, 1999 and serves as a continuation of the series.
+
+In a May 2026 interview with Kaishi Professional University, Yoshiro Kataoka said that Shueisha planned to adapt another Yu-Gi-Oh! Yu-Gi-Oh! (1998 TV series) series from the manga they published in Weekly Shōnen Jump after the first series was canceled by Dentsu due to low ratings. Toei Animation refused to give Jump back the rights of Yu-Gi-Oh! Yu-Gi-Oh! (1998 TV series) under the rules of the broadcasting industry that the episodes from the first series would air in repeats for two and a half years on TV Asahi. Kazuhiko Torishima, then the editor-in-chief of Jump threatened to revoke Toei's secondary usage rights from adapting Jumps Dragon Ball and use the clout of Jump to pull all of TV Asahi's shows off the air, prompting them to return Yu-Gi-Oh!. The voice cast from the first series would not reprise their roles. Yugi Mutou was voiced by Megumi Ogata, who is known for playing male roles and boyish female roles. Kataoka decided against hiring female actors and sought out male actors for the role of Yugi. With help from Johnny Kitagawa, Shunsuke Kazama was cast in the lead role. The second series, Yu-Gi-Oh! Duel Monsters, produced by Studio Gallop, premiered on TV Tokyo in April 2000. Unlike Duel Monsters and its metaseries, the first series was not dubbed in English, nor has it aired outside of Japan.
+
+While the Duel Monsters series would follow on the manga story where the first series left off and act as a continuation of sorts, it retools story elements from the first series, putting them in different continuities.
+
+Timothy Donohoo of Comic Book Resources characterized the series as "noticeably darker" compared to other Yu-Gi-Oh! Some stories from the original manga are expanded, while others were not covered in this series. Some violence was reduced compared to the original work. Duel Monsters, the Duel Monsters card game is less of a focal point in this series, which was adapted from the earlier chapters.
+
+The Toei series has a different visual style than Yu-Gi-Oh! Duel Monsters, as it was referenced from earlier manga volumes. Laura Thornton, also of CBR, described the art style as "extremely saturated and bright" although background imagery has a "notably muted palette with dull colors". Seto Kaiba has green hair in this show, although the sequel film associated with this series uses brown hair for Kaiba.
+
+In 1998, Bandai published Yu-Gi-Oh! Yu-Gi-Oh! (1998 TV series) trading cards through Japanese Carddass vending machines not to be confused with the Yu-Gi-Oh! Trading Card Game released by Konami Digital Entertainment in 1999. They feature duel monsters and characters like Miho Nosaka from the Toei series.
+
+A video game, Yu-Gi-Oh! Monster Capsule: Breed and Battle Yū-Gi-Ō! Monsutā Kapuseru: Burīdo ando Batoru, was developed and published by Konami for the PlayStation in Japan on July 23, 1998. Although it was released the same year that the Toei series aired, the game is based directly on the manga. However, it features the voice cast and Kaiba's green hair from the Toei anime.
+
+The game was a modest success, selling over a quarter million copies.

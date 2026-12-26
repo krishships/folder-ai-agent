@@ -1,0 +1,4 @@
+God's S.T.A.R.. Source: https://en.wikipedia.org/wiki/God's_S.T.A.R.
+"God's S.T.A.R." is an insert song featured in the 2016 anime series Uta no Prince-sama: Maji Love Legend Star, the fourth season of the Uta no Prince-sama anime series. The song is performed by Quartet Night, a fictional Japanese idol boy band consisting of the characters Ranmaru Kurosaki, Ai Mikaze, Reiji Kotobuki, and Camus. The song was released on December 21, 2016.
+
+The single ranked #1 on the Oricon Weekly Singles Chart, selling over 108,000 physical copies within the first week of sales. "God's S.T.A.R." was ranked #2 on Billboard Japan Hot 100, selling 11,477 copies within the first week of sales. "God's S.T.A.R." was also ranked #1 on Billboard Japan Hot Animation. The single was certified gold by the Recording Industry Association of Japan.

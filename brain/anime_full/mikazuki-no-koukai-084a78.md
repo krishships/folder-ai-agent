@@ -1,0 +1,6 @@
+Mikazuki no Koukai. Source: https://en.wikipedia.org/wiki/Mikazuki_no_Koukai
+Mikazuki No Koukai is the debut studio album by Japanese pop singer and songwriter Sayuri. It was released on May 17, 2017, by Ariola Japan.
+
+The album was released on May 17, 2017, in Japan. The album was also available as a limited edition Blu-ray/DVD combination, the Blu-ray edition featured all music videos and the DVD edition featured a live digest video. All singles, except "Ru-Rararu-Ra-Rurararu-Ra-", were available on CD and DVD. Singles were released in different editions, consist of three editions: regular edition, limited edition type A & B and limited anime edition.
+
+Three songs were used as ending theme songs for anime, "Mikazuki", "Sore wa Chiisana Hikari no Youna" and "Parallel Line" for Rampo Kitan: Game of Laplace, Erased and Scum's Wish respectively. The first single from the album was "Mikazuki" and it was released on August 25, 2015. The single reached number 20 in the Oricon Chart. The single was followed by "Sore wa Chiisana Hikari no Youna", "Ru-Rararu-Ra-Rurararu-Ra-", "Furaregai Girl" and "Parallel Line". "Parallel Line" reached number 10 in the Oricon and Japan Hot 100, making it the highest-charting single in both chart for her to date. The album itself charted at number 3 in the Oricon chart and 4 in the Japan Hot Album.

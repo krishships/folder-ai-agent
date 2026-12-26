@@ -1,0 +1,6 @@
+Lilim Holic. Source: https://en.wikipedia.org/wiki/Lilim_Holic
+Lilim Holic is a Japanese manga series written and illustrated by Musawo. It began serialization in Kodansha's Weekly Shōnen Magazine in May 2026, and has been compiled into a single volume as of August 2026.
+
+Hayato Yui, a high school student, is friends with Emu Kato. Widely considered among the most popular girls in class, Emu is a succubus, the two of them living in a world where humans and succubi coexist. The two of them bond over their shared interest in manga, with Emu being a fujoshi and Hayato aiming to become a manga artist. With their frequent interactions, Hayato is unable to believe that he has become close to such a popular student. However, as he develops feelings for her, Emu develops an interest on him too, having to reconcile the role of succubi in the Reiwa era with her desire to do erotic things with him.
+
+The series is written and illustrated by Musawo, who had previously serialized the manga Love and Lies on the Manga Box service from 2014 to 2022. It began serialization in Kodansha's Weekly Shōnen Magazine on May 16, 2026. The first tankōbon volume was released on August 17, 2026; a promotional video featuring Fairouz Ai was posted to YouTube to promote the volume's release.

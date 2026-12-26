@@ -1,0 +1,4 @@
+Baby Love (manga). Source: https://en.wikipedia.org/wiki/Baby_Love_(manga)
+Baby Love is a shojo manga series by Ayumi Shiina. Part of the story has been adapted into an OVA. In 2026, the series became licensed digitally in English on Shueisha's Manga Million platform.
+
+Seara is a mature young girl that fell in love with Shuhei Seto when she was still very young. Telling him that she would be his bride when she grew up, Shuhei told her that if she grew up to be a beautiful young woman, that he would think about it. Four years later, Seara comes to live with Shuhei while her parents move to America. She grew up to be a beautiful young woman, just to be with Shuhei. She drank milk every day for the past four years and looks a lot more mature than any girls her age. She is also much bigger than them and prefers to be on her own. It is said that she's afraid of people, although it is not said so in the OVA.

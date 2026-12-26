@@ -1,0 +1,6 @@
+Warriors of Tao. Source: https://en.wikipedia.org/wiki/Warriors_of_Tao
+Warriors of Tao, known in Japan as Toma, is a Japanese manga series by Shinya Kuwahara.
+
+"Survival of the fittest" is a universal truth, one that Toma learns the hard way outside of the classroom. Chosen to fight on behalf of the Earth in an interplanetary tournament, Toma realizes that the loser will end up as dead meat – literally. According to the universal plan, there will be "Feeders" and there will be "Food", with the beings of one world feeding on the blood and meat of the others. Only one planet can survive... Warriors of Tao who will be on the menu?
+
+The series received mostly negative reviews. Jason Thompson in the book Manga: The Complete Guide said it "quickly becomes really disgusting" and "ends abruptly". He concluded: "Weepy subplots amid the gore drag the rating even lower, although like Arm of Kannon, it's a worthy read for anyone who likes a good gross-out". Liann Cooper of Anime News Network wrote, "I didn't think it was possible, but I think I may have found a manga bad enough to be the companion to Evil's Return. Evil's Return is a manhwa, whose Cooper's review stated: "I'm desperately trying to find something... ANYTHING good to say about Evil's Return, but I can't."

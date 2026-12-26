@@ -1,0 +1,4 @@
+World Trigger season 2. Source: https://en.wikipedia.org/wiki/World_Trigger_season_2
+World Trigger is a Japanese anime television series based on Daisuke Ashihara's manga series of the same name. During Jump Festa '20, it was announced that the series would receive a second season, with the cast reprising their roles. Toei Animation returned to produce the anime. Morio Hatano replaced Kouji Ogawa as series director, while the rest of the staff are reprised their roles. The second season aired on TV Asahi's NUMAnimation programming block from January 10 to April 4, 2021. The opening theme song is "Force" performed by Tomorrow X Together, while the ending theme song is performed by "Kami wa Saikoro o Furanai".
+
+On October 8, 2021, it was announced the English dub of season 2 would released in 2022. On September 28, 2022, Toei Animation announced via Twitter that the English dub of both seasons two and three would begin streaming on October 4, 2022.

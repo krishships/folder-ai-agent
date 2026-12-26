@@ -1,0 +1,16 @@
+AmaLee. Source: https://en.wikipedia.org/wiki/AmaLee
+AmaLee has also provided vocals for many independent video game soundtracks and theme songs – including a collaboration with Porter Robinson on "Fellow Feeling". In early 2017, she released her debut album, Nostalgia, which brought together English-language versions of 12 songs beloved by gaming and anime fans. The album charted at No. 6 on Billboard Heatseekers Albums, No. 27 on Billboard Independent Albums, No. 43 on Billboard Top Rock Albums, and No. 12 on UK Independent Album Breakers.
+
+In 2006, AmaLee began posting homemade videos of her covers of tunes popular with anime followers and gamers. Later in 2010, she and her friend Annalie created a YouTube channel called LeeandLie. According to AmaLee, their channel name is a combination of "Lee" from her name, and "Lie" from her friend Annalie's name. On December 14, 2010, LeeandLie uploaded their first video, a cover of the song "Scarlet" from the anime Ayashi no Ceres, translated and performed by AmaLee.
+
+In 2011, AmaLee joined AX Idol, a singing competition hosted by Bang Zoom! Entertainment and Viz Media, affiliated with Anime Expo, a convention for anime fans held annually in Los Angeles and won the grand prize. Since then, she has also had the occupation of providing her voice to shows and titles such as Dragon Ball Xenoverse 2, One Piece, Yandere Simulator, Gosick, Rio: Rainbow Gate! AmaLee and Show by Rock!! Amanda has also provided vocals for many independent video game soundtracks and theme songs – including a collaboration with Porter Robinson. She is also known for singing the English version of "Lagrima", the eleventh ending theme of Dragon Ball Super.
+
+On September 2, 2012, they uploaded their most viewed video, a cover of the song "Crossing Field" from the anime Sword Art Online, with over 23 million views as of July 2022. In 2014, Annalie left the channel, leaving it the sole property of AmaLee, though the channel name remains "LeeandLie".
+
+On January 7, 2017, she released her first album, Nostalgia, which brought together English-language versions of 12 songs beloved by gaming and anime fans. 27 on Billboard Independent Albums, and No. 43 on Billboard Top Rock Albums. On September 22, 2017, she released an EP titled Hourglass which contains five original songs.
+
+In July 2017, Lee performed in Los Angeles Convention Center as part of the 2017 Anime Expo. On August 22, 2017, it was announced that AmaLee would be joining YouTube stars NateWantsToBattle and MandoPony on "The Cool and Good Tour" across America. AmaLee provides vocals and lyrics on multiplayer online battle arena game League of Legends 2019 Ranked Season trailer.
+
+On December 11, 2021, AmaLee debuted as her own new VTuber character named "Monarch" on Twitch. On January 26, 2025, it was announced that she joined the VTuber talent agency VShojo, before terminating her contract six months later amid various controversies with the agency.
+
+In July 2026, Amalee, alongside Ironmouse, Dokibird, and Rin Penrose, announced the launch of their music project The Wildcard Club during OffKai Expo with creative support from Hybe, which serves as platform supporting independent VTubers for live performances, music video, original songs and album production.

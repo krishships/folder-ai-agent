@@ -1,0 +1,16 @@
+A Terrified Teacher at Ghoul School!. Source: https://en.wikipedia.org/wiki/A_Terrified_Teacher_at_Ghoul_School!
+A Terrified Teacher at Ghoul School! A Terrified Teacher at Ghoul School! is a Japanese manga series written and illustrated by Mai Tanaka. It began serialization in Square Enix's Monthly GFantasy magazine in November 2014. An anime television series adaptation produced by Satelight aired from October 2024 to March 2025.
+
+Following a bad experience teaching at a public high school that resulted in a break from working, crybaby and timid novice teacher Haruaki Abe eagerly takes up a new job at Hyakki Academy. Despite his cowardice, the novice teacher is motivated to do better this time around. However, his mind quickly changes when he finds out that everyone at the school is actually a supernatural being known as a youkai, leaving him glaringly out of place as the only human around. Facing his class as its new homeroom teacher, Abe immediately becomes a target for the students' antics due to his quick-to-scare nature. While being tossed around by their supernatural powers known as youjutsu, he comes to know he has youkai exorcism power. Though as the man starts to learn more about the creatures, as well as himself, getting along with the unruly group might not be as hard as he originally thought as their school lives begin to get more vibrant.
+
+Written and illustrated by Mai Tanaka, A Terrified Teacher at Ghoul School! A Terrified Teacher at Ghoul School! began serialization in Square Enix's Monthly GFantasy magazine on November 18, 2014. Its chapters have been compiled into twenty-two volumes as of December 2026.
+
+During their panel at Sakura-Con 2017, Yen Press announced that they licensed the manga for English publication.
+
+A spin-off manga centered around Mamekichi Maizuka's freshman year, titled The Terrifying Students at Ghoul School! A Terrified Teacher at Ghoul School! began serialization on the Pixiv Comic website under Square Enix's PFantapy brand on March 1, 2018. The spin-off's chapters have been collected into two volumes as of June 2023.
+
+The spin-off is published in English on Square Enix's Manga Up! Global app under the title A New Student at Ghoul School!. During their panel at MCM London Comic Con 2025, Yen Press announced that they had licensed the spin-off.
+
+The Terrifying Students at Ghoul School!
+
+An anime television series adaptation was announced on December 15, 2023. It is produced by Satelight and directed by Katsumi Ono, with Deko Akao handling series composition, Natsuki designing the characters, Hiroyuki Taiga handling monster design, and music composed by Takahiro Inafuku. The series aired from October 8, 2024, to March 25, 2025, on Tokyo MX and other networks. The first opening theme song is "Ebi Zori Turn!", performed by Four Eight 48, while the first ending theme song is "Bokurashisa", performed by Yuika. The second theme song is "Bakesōu na Kokoro", performed by Sou, while the second ending theme song is "Yōkai Rendezvous", performed by Real Akiba Boyz. Crunchyroll streamed the series worldwide outside of East Asia. Medialink licensed the series in Southeast Asia and streams it on Ani-One Asia's YouTube channel.

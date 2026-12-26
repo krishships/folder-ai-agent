@@ -1,0 +1,4 @@
+Down Town / Yasashisa ni Tsutsumareta Nara. Source: https://en.wikipedia.org/wiki/Down_Town_/_Yasashisa_ni_Tsutsumareta_Nara
+Down Town / Yasashisa ni Tsutsumareta Nara is Maaya Sakamoto's nineteenth single. "Down Town" is used as an opening theme for the anime series And Yet the Town Moves while "Yasashisa ni Tsutsumareta Nara" is the opening theme for the OVA Tamayura. The original version of this song was released in 1974 by Yumi Arai, who was also its composer and lyricist, and was used as the ending song for Kiki's Delivery Service. It is Sakamoto's first single to come in CD+DVD and CD only editions.
+
+All three tracks from this single are covers of 1970s hit songs. "Down Town" is originally sung by Japanese musical group Sugar Babe, "Yasashisa ni Tsutsumareta Nara" is a Yumi Arai cover while "Kanashikute Yarikirenai" was first performed by The Folk Crusaders.

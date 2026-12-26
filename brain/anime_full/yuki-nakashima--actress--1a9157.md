@@ -1,0 +1,14 @@
+Yuki Nakashima (actress). Source: https://en.wikipedia.org/wiki/Yuki_Nakashima_(actress)
+Yuki Nakashima is a Japanese actress, voice actress, model, singer, and bassist from Wakayama Prefecture who is affiliated with Beffect. She began her career as a child model and actress, appearing in magazines and commercials, before passing a voice acting audition and becoming a member of the idol group Earth Star Dream. In 2018, she was cast as the character Lisa Imai in the multimedia franchise BanG Dream! Yuki Nakashima (actress) as part of her responsibilities, she plays the bass for the band Roselia.
+
+Nakashima was born in Wakayama Prefecture on September 12, 1997. She had been interested in entertainment from an early age, and she wanted to do something involving singing, acting, or dancing. While in junior high school, she joined a jazz music club where she learned how to play the bass guitar. She then became interested in voice acting after watching the anime series Gin Tama, an interest that would later grow after becoming familiar with the anime series Teekyu.
+
+Nakashima began her career as a child model, appearing in the magazine JS Girl. She also appeared in a number of television commercials and dramas while affiliated with the talent agency Amuse. In 2014, at the urging of her mother, she participated in a voice acting audition held by the publishing company Earth Star Entertainment. She and Kanon Takao won the competition, beating 3,000 other contestants. Following the competition, she, Takao, and some of other the participants became part of the idol group Earth Star Dream. The following year, she made her voice acting debut in Teekyu.
+
+In 2017, Nakashima was cast as Yūki Otokura in The Idolmaster Cinderella Girls. Later that year, she announced that she would leave Earth Star Dream and begin solo activities. Although she initially announced that she would remain with Earth Star Entertainment, she left the company in April 2018 after they announced that they would cease artist management activities. She then joined the talent agency Beffect. In May 2018, it was announced that she would be replacing Yurika Endō, who had announced her retirement from the entertainment industry, as the voice actor of the character Lisa Imai in the multimedia franchise BanG Dream!. As part of her new role, she joined the band Roselia as its bassist.
+
+On December 23, 2020, Nakashima made her solo artist debut under NBCUniversal Entertainment Japan with the release of her first album, Chapter I.
+
+Nakashima's interests include listening to music and playing the bass guitar. She had been interested in promoting Wakayama Prefecture, and in 2018 she became an ambassador for a campaign to promote the prefecture's orange industry. In 2019, she was appointed as a public relations officer by the prefectural government to further promote the area.
+
+Since 2019 she maintains a gaming channel with her Roselia bandmate Megu Sakuragawa.

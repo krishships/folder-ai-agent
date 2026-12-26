@@ -1,0 +1,4 @@
+Bungo Stray Dogs season 4. Source: https://en.wikipedia.org/wiki/Bungo_Stray_Dogs_season_4
+The fourth season of the Bungo Stray Dogs anime television series is produced by Bones, directed by Takuya Igarashi and written by Yōji Enokido. Based on the manga series of the same name written by Kafka Asagiri and illustrated by Sango Harukawa, the story focuses on individuals with supernatural abilities who use their powers for various purposes, including running businesses, solving mysteries, and completing missions assigned by the mafia. The series primarily follows the members of the "Armed Detective Agency" and their daily lives.
+
+A fourth season anime was announced on November 7, 2021, and premiered on January 4, 2023, concluding on March 29, 2023. The opening theme "True Story" was performed by Screen Mode, while Luck Life performed the ending theme "Shirushi".

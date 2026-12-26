@@ -1,0 +1,4 @@
+John Burgmeier. Source: https://en.wikipedia.org/wiki/John_Burgmeier
+John Burgmeier is an American voice actor and ADR script writer who provides voices for English versions of Japanese anime series and video games. As a voice actor, he is best known as the voice of Kurama from YuYu Hakusho, Tien from the Dragon Ball series, Shigure Sohma from Fruits Basket, Eyes Rutherford from Spiral, and Switzerland from Hetalia: Axis Powers. Burgmeier is also the son of voice actress Linda Young. Burgmeier was the head writer at Funimation for several years before retiring from the role in 2018. During his tenure, he worked as head writer for the English dub version of One Piece and voiced several minor characters.
+
+Burgmeier is also a musician and member of the rock band El Gato. He plays guitar, keyboard, and other instruments across the band's two albums and EP. While the members of El Gato are not currently active, they will still occasionally play a show.

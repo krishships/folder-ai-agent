@@ -1,5 +1,5 @@
 Seiyu's Life!. Source: https://en.wikipedia.org/wiki/Seiyu%27s_Life%21
-Japanese: それが声優!, Hepburn: Sore ga Seiyū!, lit. That is a Voice Actor! is a Japanese four-panel dōjin manga series. The manga is written by voice actress Masumi Asano, with art by Kenjiro Hata, and is released under the circle name Hajimemashite.
+Japanese: それが声優!, Hepburn: Sore ga Seiyū!, lit. That is a Voice Actor! Seiyu's Life! is a Japanese four-panel dōjin manga series. The manga is written by voice actress Masumi Asano, with art by Kenjiro Hata, and is released under the circle name Hajimemashite.
 
 Topics of Seiyu's Life!: manga, japanese, voice, series, comiket, hepburn, sore, seiy.
 

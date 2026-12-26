@@ -1,0 +1,8 @@
+Max Mittelman. Source: https://en.wikipedia.org/wiki/Max_Mittelman
+Maxwell Mittelman is an American voice actor who provides various voices for English versions of anime, animation and video games.
+
+He attended the University of Southern California theatre department.
+
+Mittelman's major roles include Saitama in One-Punch Man, Kousei Arima in Your Lie in April, Hikari Sakishima in A Lull in the Sea, King from The Seven Deadly Sins, Ritsu Kageyama in Mob Psycho 100, Inaho Kaizuka in Aldnoah. Zero, Atsushi Nakajima in Bungo Stray Dogs and Io Flemming in Mobile Suit Gundam Thunderbolt, Kira Yamato in Mobile Suit Gundam SEED Remastered and Mobile Suit Gundam SEED Destiny Remastered, Nacht Faust from Black Clover, Haruto Kurosawa in Coppelion and Plagg from Miraculous: Tales of Ladybug & Cat Noir. In video games, he voices McBurn and Lechter Arundel in The Legend of Heroes: Trails of Cold Steel II, Shigure Rangetsu in Tales of Berseria, Ryuji Sakamoto in Persona 5, Troy Calypso in Borderlands 3, Peter Boggs in Grounded, Fidel Camuze in Star Ocean: Integrity and Faithlessness, Claude Wallace in Valkyria Chronicles 4, Louis in Code Vein, Red XIII in the Final Fantasy VII Remake series, Arataki Itto in Genshin Impact and Chuck E. Cheese in Chuck E. Cheese Minisodes, replacing Nathan Kress.
+
+In 2018, Mittelman and fellow voice actors Ray Chase and Robbie Daymond formed video game company Sassy Chap Games. In 2025, they released Date Everything! Max Mittelman a dating sim where Chase served as the lead designer and voiced several of the characters. The game had over 100 voice actors on the project.

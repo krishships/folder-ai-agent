@@ -1,0 +1,4 @@
+Mamare Touno. Source: https://en.wikipedia.org/wiki/Mamare_Touno
+Daisuke Umezu, better known as Mamare Touno, is a Japanese author of light novels and manga. He has written the series Log Horizon and Maoyu, both of which have been adapted into anime. He is also the author of a manga series titled Trattoria After School.
+
+In 2015, Touno was charged with tax evasion for reportedly violating the Corporate Tax Law. Reports claim that Tōno: "allegedly failed to file 120 million yen in royalties from the printed versions of his Maoyu and Log Horizon novels for his income tax report in a three-year period ending the previous year. According to the prosecutor's office, Touno owes the Japanese government 30 million yen in taxes". Some time after, Touno apologized to his fans and stated on his official website that he had filed his taxes, concluding the investigation.

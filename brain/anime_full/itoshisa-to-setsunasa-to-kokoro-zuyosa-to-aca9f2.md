@@ -1,0 +1,8 @@
+Itoshisa to Setsunasa to Kokoro Zuyosa to. Source: https://en.wikipedia.org/wiki/Itoshisa_to_Setsunasa_to_Kokoro_Zuyosa_to
+"Itoshisa to Setsunasa to Kokoro Zuyosa to" is the fourth single by Japanese singer Ryōko Shinohara, released on July 21, 1994, by Epic Records/Sony Music Entertainment Japan under the Tokyo Performance Doll label Cha-Dance. Written and produced by Tetsuya Komuro, the song was used in the Japanese release of the 1994 anime film Street Fighter II: The Animated Movie during the scene where Ryu and Ken Masters team up to fight Vega/M. The B-side is "GooD-LucK", which was also featured in the film as the ending theme. An instrumental version of the song plays in the secret "Dramatic Battle" mode in the original Japanese version of Street Fighter Alpha, which also involves a team battle in which Ryu and Ken face Bison at the same time.
+
+The single was Shinohara's breakthrough hit, staying at No. 1 on Oricon's singles chart for two weeks and peaking at No. 3 on Oricon's year-ending singles chart. It also made Shinohara the first female artist in Japan to sell two million singles. The song received the Excellence Award and the Arrangement Award at the 36th Japan Record Awards, the Wired Music Excellence Award at the 27th Japan Cable Awards, and the Best 5 Singles Award at the Japan Gold Disc Awards. Shinohara performed the song on the 45th and the 73rd Kōhaku Uta Gassen.
+
+In 2019, the song was nominated for the Movie Theme Song Award for the years 1989 to 1999 at Sony Music Entertainment Japan's Heisei Anison Awards. In 2022, Shinohara and Komuro reunited to re-record the song as the Japanese image song for Street Fighter 6.
+
+All music is composed and arranged by Tetsuya Komuro.

@@ -1,0 +1,14 @@
+Gods' Games We Play. Source: https://en.wikipedia.org/wiki/Gods'_Games_We_Play
+Gods' Games We Play is a Japanese light novel series written by Kei Sazane and illustrated by Toiro Tomose. It began serialization online in September 2020 on Kadokawa's user-generated novel publishing website, Kakuyomu. It was later published by Media Factory, with nine volumes under the MF Bunko J imprint since January 2021. A manga adaptation with art by Kapiko Toriumi was serialized in Media Factory's manga magazine Monthly Comic Alive from August 2021 to December 2025. It has been collected in six volumes. An anime television series adaptation produced by Liden Films aired from April to June 2024.
+
+"Play of the Gods" is the battle of wits created by gods who grow bored and have too much free time. The people who have received Arise, a special power, are known as Apostles, and they are allowed to compete in the "Play of the Gods", if they can achieve ten victories, they will be granted a wish. However, there has yet to be a victor. Leoleshea, a former Goddess, awakes from a long slumber and declares, "Bring forth the person who is the best in this era! Fay, a human who is currently undefeated, has achieved three straight victories in the game, and who is expected to be the "best rookie in recent years", is nominated. He decides to team up with Leoleshea and take on the "Play of the Gods". Thus, the battle of wits between Fay and Leoleshea begins.
+
+Written by Kei Sazane, the series began serialization online in September 2020 on Kadokawa's user-generated novel publishing website, Kakuyomu. It was later published as a light novel with illustrations by Toiro Tomose by Media Factory under their MF Bunko J imprint from January 25, 2021. As of November 2024, nine volumes have been released.
+
+At Sakura-Con 2022, Yen Press announced that they licensed the series for English publication.
+
+A manga adaptation with art by Kapiko Toriumi was serialized in Media Factory's manga magazine Monthly Comic Alive from August 27, 2021, to December 26, 2025.
+
+On January 21, 2022, an anime adaptation was announced with a promotional video narrated by Saki Miyashita. On July 24 of the same year, during the "Natsu no Gakuensai 2022" event for MF Bunko J, it was announced that the anime would be a television series produced by Liden Films and directed by Tatsuya Shiraishi, with scripts written by NTL, character designed by Yoshihiro Watanabe, and music composed by Gin from Busted Rose. The series aired from April 1 to June 24, 2024, on AT-X and other networks. The opening theme song is "NewGame", performed by rock band AliA, and the ending theme song is "I'm Game!", performed by Hina Tachibana. Crunchyroll is streaming the series.
+
+In the 2022 edition of Takarajimasha's annual light novel guide book Kono Light Novel ga Sugoi! Gods' Games We Play the novel series ranked 15th in the category, and 9th in the new work category.

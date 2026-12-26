@@ -1,0 +1,4 @@
+Satoshi Hashimoto. Source: https://en.wikipedia.org/wiki/Satoshi_Hashimoto
+Satoshi Hashimoto is a Japanese actor and voice actor currently affiliated with the Horipro voice actor agency. Hashimoto is noted for his roles as Terry Bogard and Kim Kaphwan in the Fatal Fury and The King of Fighters fighting game series, reprising his role as Terry in The King of Fighters: Another Day anime. In addition, he has also had voiceover experience voicing Fire Convoy in the original Japanese version of Transformers: Robots in Disguise, entitled "Car Robots".
+
+Although not hugely active in the Japanese anime industry, Hashimoto is a prolific actor in various other entertainment fields. He has done many live-action movies, TV dramas, and stage plays, and has made appearances in several television commercials.

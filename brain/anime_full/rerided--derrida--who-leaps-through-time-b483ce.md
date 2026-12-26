@@ -1,0 +1,6 @@
+RErideD: Derrida, who leaps through time. Source: https://en.wikipedia.org/wiki/RErideD:_Derrida,_who_leaps_through_time
+RErideD: Derrida, who leaps through time is a Japanese anime television series by director Takuya Satō and illustrator Yoshitoshi Abe. The series aired in Japan from October 3 to December 19, 2018.
+
+After spending 10 years in stasis, a robotics engineer awakens to a war-torn world and a fight for his life against machines that he and his father had a hand in creating.
+
+Kadokawa originally announced the series at its Anime Expo booth on July 1, 2017, under the working title "Project D". The series was directed by Takuya Satō, written by Kenji Konuta, and animated by studio Geek Toys. Illustrator Yoshitoshi Abe provided the character designs for the series, while Koji Watanabe adapted the designs for animation. The series' music was composed by Maiko Iuchi and produced by Kadokawa. Sound for the series was directed by Yukio Nagasaki at Half HP Studio. The opening theme, "Paradox", was performed by Quadrangle, and the ending theme "Toki no Tsubasa" was performed by M.A.O and Himika Akeneya under their character names. The series consists of 12 episodes. Some characters' names allude to historical and literary figures, such as French philosopher Jacques Derrida and Chrétien de Troyes' novel Yvain, the Knight of the Lion.

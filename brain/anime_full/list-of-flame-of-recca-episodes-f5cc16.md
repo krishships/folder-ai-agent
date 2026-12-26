@@ -1,0 +1,6 @@
+List of Flame of Recca episodes. Source: https://en.wikipedia.org/wiki/List_of_Flame_of_Recca_episodes
+Flame of Recca is a Japanese anime television series, based on the manga series Flame of Recca by Nobuyuki Anzai. The story follows Recca Hanabishi, a teenage ninja with the ability to manipulate fire and a descendant of the Hokage, a ninja clan wiped out centuries ago. The series was produced by Studio Pierrot and directed by Noriyuki Abe, with series composition handled by. It aired for 42 episodes from July 19, 1997, to July 10, 1998, on Fuji TV. Pony Canyon has released the entire series on DVD and laserdisc, while Geneon released it in two DVD boxsets on April 22 and June 24, 2005.
+
+The series aired in Southeast Asia on AXN and Animax Asia. In North America, the series was licensed for an English release by Viz Media, which released it in ten DVD sets between October 26, 2004, and January 9, 2007. Discotek Media re-licensed the series in 2014 and released it on DVD on February 24, 2015. Discotek Media released the series on Blu-ray on May 27, 2025.
+
+The series feature background music composed by. The series's opening theme song is, performed by. The first ending theme song is "", performed by Hikaru Nishida, while the second ending theme song is, performed by Yuki Masuda.

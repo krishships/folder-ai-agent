@@ -1,0 +1,4 @@
+List of The Magical Revolution of the Reincarnated Princess and the Genius Young Lady episodes. Source: https://en.wikipedia.org/wiki/List_of_The_Magical_Revolution_of_the_Reincarnated_Princess_and_the_Genius_Young_Lady_episodes
+The Magical Revolution of the Reincarnated Princess and the Genius Young Lady is a 12-episode anime television series. It was produced by Diomedéa under the direction of Shingo Tamaki, with scripts written by Wataru Watari, character designs handled by Naomi Ide, creature designs by Tsutomu Miyazawa, and music composed by Moe Hyūga.
+
+The series aired in Japan from January to March 2023. The opening theme song is "Arc-en-Ciel" by Hanatan, while the ending theme song is "Only for You" by Sayaka Senbongi and Manaka Iwami. Crunchyroll streamed the series outside of Asia. Muse Communication licensed the series in South and Southeast Asia.

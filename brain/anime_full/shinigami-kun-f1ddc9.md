@@ -1,0 +1,4 @@
+Shinigami-kun. Source: https://en.wikipedia.org/wiki/Shinigami-kun
+Shinigami-kun is a Japanese television drama series based on the manga of the same name by Koichi Endo. The screenwriter is Hiroshi Hashimoto who is known for Thermae Romae 2 and Flying Colors. Satoshi Ohno, who is a member of the Japanese idol group Arashi, played the lead role. Mirei Kiritani also appeared in a supporting role. It received an average viewership rating of 9.7%.
+
+Shinigami-kun, also known as Shinigami-kun #413, is a rookie grim reaper whose job is to inform people of their impending death and to bring their souls to the spirit world upon their death. He appears with his signature phrase "Congratulations! I'm here to call on you. However, because he is a rookie reaper, he has a tendency to make biased decisions toward the human side, breaking the rule of his world and causing him to get reprimanded by his superior.

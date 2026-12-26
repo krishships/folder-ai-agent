@@ -1,0 +1,8 @@
+Chaser Game (manga). Source: https://en.wikipedia.org/wiki/Chaser_Game_(manga)
+Chaser Game is a Japanese manga series written by Hiroshi Matsuyama and illustrated by Yukitaro Matsushima. It began serialization online via Famitsu on December 18, 2018. The series draws from Matsuyama's own experience working at CyberConnect2 as the story follows its protagonist Tatsuya Shindo, a game designer who is promoted to a senior position at CyberConnect2, who learns to deal with his new responsibilities. In 2022 a live-action television drama adaptation of the series was produced by TV Tokyo.
+
+In 2024 a spin-off television drama titled "Chaser Game W" was produced by TV Tokyo featuring an original story that centered around two lesbians working in the game industry.
+
+Written by Hiroshi Matsuyama and illustrated by Matsushima Yukitaro, Chaser Game was released online via Famitsu from December 18, 2018, to November 1, 2021. The first seven volumes are considered the "first season", with volume eight containing a short manga that Matsuyama drew during the airing of the first season of the live-action adaptation. A "second season" of the manga began after this and is collected from volume nine onward. The series has been collected into fifteen volumes.
+
+A live-action television drama adaptation was announced in August, 2022. The series was produced by TV Tokyo and directed by Isamu Ohta, Masayuki Yamaguchi and Katsuya Mitsuoka, with Atsushi Asada and Isamu Ota writing the scripts. The series starred Keisuke Watanabe in the lead role. It premiered on TV Tokyo's Thursday Drama 24 slot from September 9, 2022, to October 28, 2022. The opening theme, Chaser Game, featured Maaya Uchida.

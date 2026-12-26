@@ -1,0 +1,10 @@
+Mirage (Creepy Nuts song). Source: https://en.wikipedia.org/wiki/Mirage_(Creepy_Nuts_song)
+"Mirage" is a song by Japanese hip-hop duo Creepy Nuts. It was released as a single through Onenation and Sony Music Associated Records on July 4, 2025. The song is the duo's first release since their fourth studio album, Legion, and serves as an opening theme for the second season of anime series Call of the Night.
+
+In 2022, Creepy Nuts previously performed the opening theme of the first season of anime adaptation of manga series Call of the Night, titled "Daten", and insert song "Losstime". Their 2018 song "Yofukashi no Uta" was also used for the anime series as its ending theme, which the song title inspired the manga's Japanese title, according to the manga's writer and illustrator Kotoyama.
+
+On June 6, 2025, it was announced that Creepy Nuts would return to be in charge of an opening theme for the second season of Call of the Night, titled "Mirage", alongside its release date July 4. The snippet of the song was teased via the main trailer. The duo released the double A-side CD single of the song and the anime's ending theme "Nemure" on September 10.
+
+In an interview with Weekly Shōnen Sunday, DJ Matsunaga revealed that he started working for the song after finishing their fourth studio album, Legion. Musically, the song is a reggaeton and dancehall track with elements of flute and steelpan. Writing for Real Sound, Tomoyuki Mori described "Mirage" that has strong "Latin flavors" influence and are based on the theme of "staying up late at night". The lyrics reflect the feeling of longing and yearning to reconnect with someone who is always out of reach, metaphorized as "mirage".
+
+On July 3, 2025, ahead of the single release, Creepy Nuts premiered the performance video of "Mirage" on digital billboards on buildings around Shibuya Scramble Crossing, Tokyo. The song's accompanying music video, directed by Kazuma Ikeda, uploaded on July 15. The visual expresses the world of mirage, which seems to wander between fantasy and reality. The collaborative music video with the anime was released later on July 25.

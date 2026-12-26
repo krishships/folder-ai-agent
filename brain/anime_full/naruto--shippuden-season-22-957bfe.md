@@ -1,0 +1,6 @@
+Naruto: Shippuden season 22. Source: https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_22
+The twenty-second and final season of the Naruto: Shippuden anime television series is based on Part II of Masashi Kishimoto's Naruto manga series. The first four episodes are anime–exclusive material that examine the childhoods of some main characters under the title Nostalgic Days, while the rest of the season was set over two years after the Fourth Great Ninja War and covers stories based on light novels set after the manga's ending, respectively titled Sasuke Shinden: Book of Sunrise, Shikamaru Hiden: A Cloud Drifting in Silent Darkness, and Konoha Hiden: The Perfect Day for a Wedding. The episodes are directed by Osamu Kobayashi, Chiaki Kon, Toshinori Watabe, and Masahiko Murata, and produced by Pierrot and TV Tokyo. The season aired from October 2016 to March 2017.
+
+The season would make its English television debut on Adult Swim's Toonami programming block and premiere on March 10 and finished on September 1, 2024.
+
+The season contains three musical themes, including one opening and two endings. The opening theme song, performed by Anly, is used from episodes 480–500. The first ending theme song, performed by Ayumikurikamaki, is used from episodes 480–488. The second ending theme song, performed by Swimy, is used from episodes 489–500.

@@ -1,0 +1,4 @@
+Tona-Gura!. Source: https://en.wikipedia.org/wiki/Tona-Gura!
+Tona-Gura! is a Japanese romantic comedy manga written and illustrated by Hidetaka Kakei. It is centered on four childhood friends and the romantic relationship between two of them. It was serialized in Comic Rush from 2004 to 2011. An anime television series adaptation was broadcast in 2006.
+
+Kazuki Arisaka is excited that her childhood crush and next-door neighbor Yuji Kagura and his family are moving back after being away for ten years. However, her dreams of confessing her love for Yuji are shattered, when Yuji turns out to be a huge pervert. With the Arisaka and Kagura parents away overseas, they must deal with living together. Kazuki eventually realizes that Yuji has not really changed that much, but that she had ignored his behavior back then.

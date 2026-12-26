@@ -1,0 +1,12 @@
+Plus-Sized Misadventures in Love!. Source: https://en.wikipedia.org/wiki/Plus-Sized_Misadventures_in_Love!
+Plus-Sized Misadventures in Love! Plus-Sized Misadventures in Love! is a Japanese manga series written and illustrated by Mamakari. It began serialization on NTT Solmare's digital magazine Koisuru Soirée in September 2019, with its chapters being collected into thirteen digital volumes and five print volumes. A television drama adaptation aired from November to December 2022. An anime television series adaptation produced by Marvy Jack aired from October to December 2025.
+
+The story follows Yumeko Kōda, a plus-sized young woman who wakes up in the hospital with amnesia after an accident. The accident is deemed a suicide attempt, since Yumeko fell from four stories high and was known to be depressed due to bullying and self hatred about her size. The fall left her with a whole new positive attitude about her looks, shocking her parents. She returns back to work at the planning department of a sweets company and tackles problems with new found energy and self-love, which also spreads to her co-workers. But the accident may not have been a suicide attempt after all, and Yumeko is left to solve a possible murder mystery while trying to regain her memories, all while juggling work, love and life as plus-sized.
+
+Written and illustrated by Mamakari, Plus-Sized Misadventures in Love! Plus-Sized Misadventures in Love! began serialization on NTT Solmare's Koisuru Soirée digital magazine on September 27, 2019. The series' chapters have been collected into thirteen digital volumes as of June 2025, and five print volumes as of December 2022.
+
+The series is published in English on NTT Solmare's MangaPlaza website and app.
+
+A television drama adaptation, directed by Ryuichi Honda and written by Aya Watatane, aired on Tokyo MX from November 7 to December 26, 2022.
+
+An anime television series adaptation was announced on November 17, 2023. It is produced by Marvy Jack and directed by Kazuomi Koga, with series composition and episode screenplays handled by Aya Watatane, character designs by Atsuko Takahashi and music composed by Satoshi Hōno and Kaori Nakano. The series aired from October 6 to December 22, 2025, on Tokyo MX and other networks. The opening theme song is "Happy Yummy Lucky Yummy", performed by Gang Parade, while the ending theme song is "Watashi de Yokatta!!!", performed by Yuma Uchida. Crunchyroll is streaming the series.

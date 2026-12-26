@@ -7,4 +7,4 @@ Really? Really! series created by Navel for Microsoft Windows. It is a continuat
 
 Really? Really! visual novel, and has a linear plot. The limited edition was released on November 24, 2006, at a retail price of ¥9,240.
 
-On The Stage for Shuffle! of Really? It was localized by MangaGamer and released on June 6, 2014.
+On The Stage for Shuffle! It was localized by MangaGamer and released on June 6, 2014.

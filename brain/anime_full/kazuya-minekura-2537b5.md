@@ -1,0 +1,10 @@
+Kazuya Minekura. Source: https://en.wikipedia.org/wiki/Kazuya_Minekura
+Kazuya Minekura is a Japanese manga artist, known for the Saiyuki series.
+
+Kazuya Minekura was born in Kanagawa Prefecture and still resides there. Her other manga series include Wild Adapter, Shiritsu Araiso Koto Gakko Seitokai Shikkobu, and Stigma. Stigma is notable for being a full-color work, unusual as manga is generally drawn in black and white. Minekura portrays herself as a naked chibi character with brown hair, in the Artist's Talk section of her manga. She had an illness that affected her writing from 2004 to 2007, which caused her to have a hysterectomy. On September 28, 2010, she went on hiatus to undergo surgery for ameloblastoma on the right half of her upper jawbone. On December 31, 2010, she reported the surgery successfully removed the tumor and is currently resting and being fitted with artificial prosthetics to reconstruct the area where her bones were removed.
+
+She resumed her manga Wild Adapter in 2015. On April 16, 2021, Minekura revealed that she had been diagnosed with spinal canal stenosis. Minekura also said that she had also been suffering from multiple medical problems.
+
+Before becoming a professional she created doujinshi. Everything that she created from her time as a doujinshi artist was converted into the major works that she is known for today. She wrote the scripts for the drama CDs produced of her works, and wrote the lyrics for the opening theme in Saiyuki Reload Burial.
+
+Her works fall into the fantasy, school life, and "hard-boiled" genres. Most of her works involve action. She has a fixation with the depiction of the male body and friendships. As a lover of smoking, many of the characters that appear in her works are smokers. Her works involve a lot of violence and grotesque scenes. Her characters also use dirty jokes often. She uses a lot of shadow screen tones; one example is the hard-boiled series Bus Gamer. She uses Copic markers when coloring, but in recent years has been using CG as well.

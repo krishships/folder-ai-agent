@@ -1,0 +1,4 @@
+List of Canvas 2: Niji-iro no Sketch episodes. Source: https://en.wikipedia.org/wiki/List_of_Canvas_2:_Niji-iro_no_Sketch_episodes
+Canvas 2: Niji-iro no Sketch is a 24-episode anime television series directed by Itsuro Kawasaki, based on a Japanese visual novel called Canvas 2: Akane-iro no Palette, which has made transitions into many media other than an anime, such as manga, light novels, and drama CDs. The anime is produced by studio ZEXCS, and aired on Chiba TV, TV Saitama, and others between October 3, 2005, to March 27, 2006. Canvas 2: Niji-iro no Sketch is licensed in North America by Kadokawa Pictures USA. The episodes were sold in two separate box sets, containing twelve episodes each.
+
+The opening theme is "Plastic Smile" by Honey Bee, and the ending theme is "NA NA IRO" by Sweets Tankentai.

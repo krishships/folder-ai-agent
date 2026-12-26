@@ -273,14 +273,18 @@ function rankPages(q){
   const res=[];
   for(const [path,title,kw] of pages){
     const tt=new Set(tokens(title)),kt=new Set(kw);
-    let sc=0;
-    for(const t of qt){if(tt.has(t))sc+=4;else if(kt.has(t))sc+=1;}
-    if(sc)res.push([sc,path]);
+    let hit=0,kwHit=0;
+    for(const t of qt){if(tt.has(t))hit++;else if(kt.has(t))kwHit++;}
+    if(!hit&&!kwHit)continue;
+    let sc=hit*4+kwHit+(hit===tt.size&&tt.size<=qt.length+1?6:0)-Math.max(0,tt.size-hit)*0.5;   // a short exact title beats a long one
+    res.push([sc,path]);
   }
   return res.sort((a,b)=>b[0]-a[0]).slice(0,3).map(x=>x[1]);
 }
+let prefPath="";
 async function ensurePages(q){
   const paths=rankPages(q);let changed=false;
+  prefPath=paths[0]||"";
   for(const p of paths){if(!loadedPages.has(p)){await loadPage(p);changed=true;}}
   if(changed)reload();
   return paths.length;
@@ -291,10 +295,11 @@ function warmPredictor(){   // a few pages in idle time so the next-word chips h
   const step=()=>{if(i>=n)return;loadPage(pages[i++][0]).then(()=>{if(i%8===0)reload();idle(step,{timeout:1200});});};
   idle(step,{timeout:1500});
 }
-function search(q,k=5){
+function search(q,k=5,only){
   const qt=[...new Set(tokens(q))],res=[];
   if(!qt.length)return res;
   for(const c of chunks){
+    if(only&&c.s!==only)continue;
     if(/^Topics of /.test(c.t))continue;          // keyword lists are never an answer
     let score=0,matched=0;
     for(const t of qt){
@@ -325,10 +330,16 @@ function isDefinition(s,qs,c){
   return /\s(is|are|was|were|refers to|means|describes|consists of)\s/.test(w);
 }
 function answer(q,loose){
-  const qs=new Set(tokens(q)),hits=search(q,8);
-  if(!hits.length||hits[0][0]<MIN_SCORE)return{text:UNKNOWN,src:[]};
-  if(!loose&&hits[0][2]<0.6)return{text:UNKNOWN,src:[]};   // the question's words must really be in the text
-  const top=hits[0][1];
+  const qs=new Set(tokens(q));
+  let hits=search(q,8);
+  if(!hits.length)return{text:UNKNOWN,src:[]};
+  let pref=null;
+  if(prefPath){const own=search(q,8,prefPath);   // the page whose title matches the question wins
+    if(own.length&&own[0][0]>=MIN_SCORE&&(loose||own[0][2]>=0.6)){hits=own;pref=own[0];}}
+  const first=pref||hits[0];
+  if(first[0]<MIN_SCORE)return{text:UNKNOWN,src:[]};
+  if(!loose&&first[2]<0.6)return{text:UNKNOWN,src:[]};   // the question's words must really be in the text
+  const top=first[1];
   const named=[...qs].some(t=>top.st.has(t))||(top.o===1&&[...qs].some(t=>tokens(top.t.slice(0,260)).includes(t)));
   if(!named)return{text:UNKNOWN,src:[]};   // no page is about this word: look it up instead of quoting a mention
   const page=chunks.filter(c=>c.s===top.s).sort((a,b)=>a.o-b.o);   // the whole page, in reading order

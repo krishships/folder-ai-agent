@@ -1,0 +1,6 @@
+Yu-Gi-Oh! Go Rush!! season 2. Source: https://en.wikipedia.org/wiki/Yu-Gi-Oh!_Go_Rush!!_season_2
+Yu-Gi-Oh! Go Rush!! season 2 is the seventh spin-off anime series in the Yu-Gi-Oh! Yu-Gi-Oh! Go Rush!! season 2 franchise and the eleventh anime series overall. It is produced by Bridge and broadcast on TV Tokyo. The series is directed by Nobuhiro Kondo. Toshimitsu Takeuchi is in charge of series' scripts, and Kazuko Tadano and Hiromi Matsushita are designing the characters. This season follows Yudias, Yuhi and Yuamu as they face several new threats including the Ryugu Brothers and Kuaidal Velgear, as they discover the origins of the Velgearians and their eventual fate.
+
+This season uses three theme songs. From Episodes 52–102, the opening theme is "Soul Galaxy" by BRADIO. From episodes 52-77, the first ending theme is Cosmos" by Taichi Mukai. From episodes 78–102, the second ending theme is "Song of Departure" by 175R.
+
+An edited English dub of the second season premiered on ITVX in the United Kingdom on August 11, 2026. The season premiered on Disney XD in the United States on October 3, 2026, followed by the first 17 episodes of the season being added to DisneyNow and Hulu on October 19 of that year.

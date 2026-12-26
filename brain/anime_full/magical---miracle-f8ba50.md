@@ -1,0 +1,4 @@
+Magical × Miracle. Source: https://en.wikipedia.org/wiki/Magical_×_Miracle
+Magical × Miracle is a Japanese josei manga series created by Yuzu Mizutani. It was serialized in Ichijinsha's Monthly Comic Zero Sum manga magazine between May 2002 and March 2006, and was collected into six bound volumes. The English version is available in North America from Tokyopop.
+
+Fourteen-year-old Merleawe comes to Viegald to learn magic. On her way to her first day of school, she is kidnapped by a man named Vaith and taken to a castle. She learns that Viegald is in danger because of the disappearance of the Great Sylthfarn, the master wizard, who's the most important person in the country. Merleawe is asked to impersonate Sylthfarn, to preserve and protect Viegald and its peace with neighboring countries. Throughout the series she struggles to do her best on the quest to find out the identity of Sylthfarn and herself.

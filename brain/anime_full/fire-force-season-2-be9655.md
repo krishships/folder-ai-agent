@@ -1,0 +1,4 @@
+Fire Force season 2. Source: https://en.wikipedia.org/wiki/Fire_Force_season_2
+The second season of the Fire Force anime television series is based on the manga series Fire Force by Atsushi Ohkubo. It was announced following the broadcast of the first season finale, which was also produced by David Production. The season was directed and written by Tatsuma Minamikawa, who respectively replaced Yuki Yase and Yamato Haishima in those positions from the previous season. It aired from July 4 to December 12, 2020, on the Animeism programming block on MBS, TBS, BS-TBS, and several other JNN affiliates.
+
+The first opening theme song is "", performed by Aimer, while the first ending theme song is "ID", performed by. The second opening theme song is "Torch of Liberty", performed by Kana-Boon, while the second ending theme song is "Desire", performed by.

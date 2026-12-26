@@ -1,0 +1,6 @@
+List of animated series with LGBTQ characters: 2010–2014. Source: https://en.wikipedia.org/wiki/List_of_animated_series_with_LGBTQ_characters:_2010–2014
+The years of 2010 to 2014 saw LGBTQ characters premiere in various animated series, part of the decade that changed animation going forward. This included characters prominently featured in Adventure Time, My Little Pony: Friendship is Magic, Young Justice, The Awesomes, Steven Universe, RWBY, and BoJack Horseman. On the other hand, Yuri Seijin Naoko-san, Mayo Chiki! Wandering Son, and YuruYuri were among the anime series with LGBTQ characters. These stories set the stage for those to come in the later part of the decade, 2015–2019.
+
+This list only includes recurring characters, otherwise known as supporting characters, which appear frequently from time to time during the series' run, often playing major roles in more than one episode, and those in the main cast are listed below. LGBTQ characters which are guest stars or one-off characters are listed on the pages focusing exclusively on gay, lesbian, non-binary, and bisexual animated characters, and on pages listing fictional trans, pansexual, asexual, and intersex characters.
+
+The entries on this page are organized alphanumerically by duration dates and then alphabetically by the first letter of a specific series.

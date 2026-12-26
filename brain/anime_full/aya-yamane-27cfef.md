@@ -1,0 +1,12 @@
+Aya Yamane. Source: https://en.wikipedia.org/wiki/Aya_Yamane
+Aya Yamane is a Japanese voice actress and singer affiliated with Aoni Production. She is known for voicing Shisel in Magatsu Wahrheit: Zuerst, Ruhuyu in Show by Rock!! Mikoto Aketa in The Idolmaster Shiny Colors, Daitaku Helios in Umamusume: Pretty Derby, Sui Yamada in World's End Harem, Benisumomo in In the Heart of Kunoichi Tsubaki, Subaru Hoshina in The Fragrant Flower Blooms with Dignity, Riho Tsukishima in The Café Terrace and Its Goddesses, and Cathy in Sugar Apple Fairy Tale.
+
+Yamane was born on 4 February 1997 in Yokohama. She is of Chinese descent, with her father being half-Chinese and her mother being one-fourth Chinese. She was educated at a high school near Yokohama Station and Amusement Media Academy, where she was part of the 2016 graduating class. She was an assistant personality for Yū Kobayashi's radio show Kobayashi Yu Weekly.
+
+In September 2020, she was cast as Shisel in Magatsu Wahrheit: Zuerst. In December 2020, she was cast as Sui Yamada in World's End Harem. In March 2022, she was cast as Benisumomo in In the Heart of Kunoichi Tsubaki. In September 2022, she was cast as Freya Chocolate in Sylvanian Families: Freya's Happy Diary. In November 2022, she was cast as Riho Tsukishima in The Café Terrace and Its Goddesses. In December 2022, she voiced Cathy in Sugar Apple Fairy Tale. In August 2023, she was cast as Noir in Rail Romanesque.
+
+She voiced Mikoto Aketa, one of the two members of the unit SHHis, in The Idolmaster Shiny Colors, a spinoff of The Idolmaster franchise. Previously, she had unsuccessfully auditioned for Shiny Colors and Cinderella Girls, including for Shiny Colors characters Tōru Asakura and Hinana Ichikawa, and she chose Mikoto over Luca Ikaruga because she "saw a future where we could walk together". She performed in two SHHis singles: Layered Wing 08 and Panorama Wing 08.
+
+She voiced Ruhuyu as part of Mashumairesh!! Aya Yamane an in-universe singing unit in Sanrio's Show by Rock!! She voiced the character in the anime adaptation Show by Rock!! Aya Yamane and the game Show by Rock!! Fes A Live, and she performed in Mashumairesh!!'s 2021 single Trigger Rock. She voices Daitaku Helios in the Umamusume: Pretty Derby franchise; she reprised the role in the anime, video game, and 2023 stage play.
+
+She is a member of the seiyū vocal unit, where she portrays the in-group role of Hirona.

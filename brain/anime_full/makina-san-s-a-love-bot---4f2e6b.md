@@ -1,0 +1,10 @@
+Makina-san's a Love Bot?!. Source: https://en.wikipedia.org/wiki/Makina-san's_a_Love_Bot?!
+Makina-san's a Love Bot?! Makina-san's a Love Bot?! is a Japanese manga series written and illustrated by Yoshimi Sato. It began serialization on Futabasha's manga magazine Monthly Action in October 2022. After the magazine's disbandment in February 2024, it was transferred to the Web Comic Action website in April of the same year, and ended in December 2025. An anime television series adaptation produced by aired from April to June 2025.
+
+Eita Akutsu is a shy robot enthusiast who pines for his popular classmate Makina Agatsuma. One day, Makina is caught in an apartment bombing. She reveals to Eita that she is an advanced lifelike android and instructs him on how to repair her. She starts living with him and constantly tries to seduce him.
+
+Written and illustrated by Yoshimi Sato, Makina-san's a Love Bot?! Makina-san's a Love Bot?! began serialization in Futabasha's manga magazine Monthly Action on October 25, 2022. After the final issue of the Monthly Action magazine was published on February 24, 2024, the series was transferred to the Web Comic Action website on April 2 the same year. The series ended on December 2, 2025. The series' chapters were collected into six volumes released from April 12, 2023, to January 15, 2026.
+
+In March 2025, Seven Seas Entertainment announced that they had licensed the series for English publication.
+
+An anime television series adaptation was announced on May 10, 2024. The series was produced by in cooperation with Wolfsbane and directed by Masayoshi Nishida, with Yōhei Kashii handling series composition, Yusaku Nakamura designing the characters, Kentaro Iino serving as assistant director, and Kyohei Matsuno composing the music. It aired from April 7 to June 23, 2025, on Tokyo MX and BS Fuji. The opening theme song, "Ie de Yeah! Makina-san's a Love Bot?! tte Age Tiger", was performed by Serena Kōzuki, while the ending theme song, "Android ni Kubittake", was performed by Brave Mental Orchestra. WWWave Corporation licensed the series for streaming on OceanVeil.

@@ -1,0 +1,4 @@
+Liar Game: Season 2. Source: https://en.wikipedia.org/wiki/Liar_Game:_Season_2
+Liar Game: Season 2 is the second season of the Japanese television drama series Liar Game, adapted from a manga of the same name. In April 2009, a second season of the drama adaptation and a live action movie were announced. The second season began airing in November 2009 and concluded on January 19, 2010. A movie sequel, Liar Game: The Final Stage, debuted on March 6, 2010.
+
+Two years after the events from the previous season, the naive Kanzaki Nao and "genius swindler", Akiyama Shinichi, go back to their normal lives until they receive an invitation to resume the Liar Game and compete for entrance to The Final Stage. Besides Kanzaki and Akiyama, the flamboyant Fukunaga returns to the Liar Game and a mysterious but talented psychology professor, Katsuragi Ryo, enters the Liar Game as Akiyama and Kanzaki's new opponent.

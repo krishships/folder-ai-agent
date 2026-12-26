@@ -1,0 +1,14 @@
+Duklyon: Clamp School Defenders. Source: https://en.wikipedia.org/wiki/Duklyon:_Clamp_School_Defenders
+Duklyon: Clamp School Defenders is a manga created by Clamp, a Japanese artistic group of four women. It ran from 1991 to 1993 in Newtype Comic Genki.
+
+The story features two teenagers on Clamp Campus, Kentarou Higashikunimaru and Takeshi Shukaido, who are called upon occasion to become monster-battling superheroes while wearing armored outfits in this comic parody of typical superhero action based manga for boys. They are ordered about by Eri Chusonji, their team leader and informant who has a violent tendency to strike the heads of her subordinates with a mallet. Additional humor results from the story's primary villain falling madly in love with Eri.
+
+Like Clamp School Detectives, Man of Many Faces and X/1999, the story takes places on the pentagram shaped Clamp campus, founded by the Imonoyama family.
+
+Kentarou, Takeshi, and Eri all appear in a chapter of Tsubasa, another manga by Clamp. They also have cameos in a few episodes of Clamp School Detectives and appear in the Clamp in Wonderland anime video. Yasha, the main character's father from Clamp's first manga RG Veda, makes a very brief appearance as a teacher in one of the later chapters of Duklyon.
+
+Duklyon is the name of a bakery at the elite Clamp School. But behind the scenes it's the headquarters for a trio of superheroes also known as Duklyon. When music blares over the loudspeakers the heroes jump down a chute inside an oven to their secret lair. Kentarou Higashikunimaru and Takeshi Shukaido are childhood friends who excel in different areas of athletics and they do most of the physical work. The group is headed by Eri Chusonji, who rarely gets her hands dirty but is all too ready to beat up Kentarou and Takeshi over their antics by hitting them on their heads with a mallet. Then there's the mysterious General, who issues out Duklyon's missions.
+
+Duklyon battles the evil Imonoyama Shopping District, whose goal is world domination. This group is headed by Kotobuki Sukiyabashi, a shy good-natured classmate of Kentarou and Takeshi. The Imonoyama Shopping District goes to unique ways to ensure their goals; taking various classes hostage, hijacking the lunch room, and even kidnapping Utako Okawa, the Elementary School's student body president. But Duklyon always shows up to save the day.
+
+Both Kentarou and Takeshi dress up in Metal Hero-esque outfits while they're fighting. However, they don't go by codenames and frequently yell each other's names in battle. Eri dresses in a skimpy space suit and Kotobuki wears a large elaborate outfit. Even the General is very obviously Nokoru Imonoyama, though wearing a large pair of sunglasses. Despite this, all of them manage to keep their secret identities a secret from the general public.

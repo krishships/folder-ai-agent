@@ -1,0 +1,16 @@
+Orient (manga). Source: https://en.wikipedia.org/wiki/Orient_(manga)
+Orient is a Japanese manga series written and illustrated by Shinobu Ohtaka. It was serialized in Kodansha's Weekly Shōnen Magazine from May 2018 to January 2021 and later transferred to Bessatsu Shōnen Magazine, where it ran from February 2021 to October 2024, with its chapters collected in 22 volumes. Kodansha USA licensed the manga for English release in North America. A 24-episode anime television series adaptation by A.C.G.T aired from January to September 2022.
+
+The story revolves around a fifteen-year-old boy named Musashi and takes place during Japan's Sengoku period. At the time, Japan is ruled by Oni, and Bushi are considered taboo. Musashi is blending in as a miner along with others, who are brainwashed into thinking that the demons are their saviors and fed lies about the samurai being evil. However, Musashi knows the truth. He wants to confront the demons with his certain special power.
+
+Written and illustrated by Shinobu Ohtaka, Orient was serialized in Kodansha's Weekly Shōnen Magazine from May 30, 2018, to January 6, 2021. The manga was then transferred to Kodansha's Bessatsu Shōnen Magazine on February 9, 2021, and finished on October 9, 2024. Kodansha collected its chapters in 22 volumes, released from August 17, 2018, to November 8, 2024.
+
+In March 2020, Kodansha USA announced the acquisition of the manga for English language digital release, with the first volume being released on April 7, 2020. Kodansha USA also announced the print release of the manga starting on January 26, 2021.
+
+On January 4, 2021, it was announced that the series will receive an anime television series adaptation. The series is animated by A.C.G.T and directed by Tetsuya Yanagisawa, with Mariko Kunisawa handling the scripts, Takahiro Kishida designing the characters, and Hideyuki Fukasawa composing the series' music. It aired from January 6 to March 24, 2022, on TV Tokyo and AT-X. The series' opening theme song is "Break Out", performed by Da-ice, while the ending theme song is "Nani Iro", performed by Wataru Hatano. Crunchyroll streamed the series outside of Asia.
+
+At the end of the twelfth episode, a second cours was announced, which aired from July 12 to September 27, 2022. The opening theme song is "Break It Down", performed by Sōta Hanamura from Da-ice and Lil' Fang from Faky, while the ending theme song is "Irochigai no Itotaba", performed by Gakuto Kajiwara.
+
+Medialink licensed the series in Southeast Asia and South Asia; they released it on Ani-One Ultra YouTube channel for membership subscribers, iQIYI and Animax Asia. On January 13, 2022, Crunchyroll announced that the series would receive an English dub, which premiered on February 23.
+
+In a dual review for Anime News Networks "Spring 2020 Manga Guide", Rebecca Silverman gave the first volume three-and-a-half out of five stars, praising its use of Buddhist imagery in demon designs and the maturing of author Ohtaka's art style, which avoided the juvenile humor of her earlier works. Conversely, Faye Hopper rated the same volume two-and-a-half stars, commending the artwork but criticizing the narrative as disorganized and poorly paced, with underdeveloped characters and a lack of tension that caused the series to lose its initial momentum.

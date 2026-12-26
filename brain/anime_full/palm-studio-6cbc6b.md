@@ -1,0 +1,4 @@
+Palm Studio. Source: https://en.wikipedia.org/wiki/Palm_Studio
+Palm Studio was a Japanese animation studio located in Suginami, Tokyo.
+
+The studio was founded in March 1999 by Triangle Staff former member Katsumi Yamaguchi and its first production was the film A Tree of Palme in 2001. Directed by Takashi Nakamura, the film was an official selection of the 2002 Berlin Film Festival. After having minor roles in 2002 TV series Saikano and Monkey Typhoon, Palm was the main studio under the production of Tetsujin 28-go and Genshiken, both in 2004. The studio produced Genshiken spin-off OVA series Kujibiki Unbalance. In 2006 it was the animation studio responsible for the TV version of Bartender. In 2007 it co-produced the TV series Master of Epic: The Animation Age with Gonzo and animated the film Tetsujin 28-go: Hakuchū no Zangetsu.

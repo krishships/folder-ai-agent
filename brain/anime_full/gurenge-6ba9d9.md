@@ -1,0 +1,8 @@
+Gurenge. Source: https://en.wikipedia.org/wiki/Gurenge
+Gurenge is a song by Japanese pop singer Lisa from her fifth studio album Leo-Nine. It was released as her fifteenth single digitally on April 22, 2019, and received a physical release on July 3, 2019. Commercially, the single peaked at number three on the Oricon Singles Chart, and number two on Billboard Japan Hot 100. It was used as the first opening theme song for the Japanese anime series Demon Slayer: Kimetsu no Yaiba.
+
+"Gurenge" reached number three on the Oricon Singles Chart, two on the Billboard Japan Hot 100, and one on the Japan Hot Animation. In May 2019, "Gurenge" was certified gold by the Recording Industry Association of Japan for 100,000 full-track digital music downloads.
+
+In July 2020, "Gurenge" was certified million by the Recording Industry Association of Japan for 1,000,000 full-track digital music downloads. "Gurenge" became the first single by female artist to surpass 1 million downloads in the history of Oricon Digital Single Chart. The single also become the third overall single in the chart's history to do so, after Kenshi Yonezu's 2018 single "Lemon", and his 2019 single "Uma to Shika".
+
+The music video for "Gurenge" was directed by Masakazu Fukatsu. Gurenge and produced by Hiroshi Takayama. The video features Lisa using red scarf & black cloth as motifs, wearing a white sleeveless shirt and red shorts, dancing alongside two demons. Sometimes the scenes would show the demons with black and red effect. The video ends with Lisa donning a demon mask. The demons are played by Shinji Kanazawa and Mai Shimizu.

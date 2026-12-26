@@ -1,0 +1,6 @@
+Revisions (TV series). Source: https://en.wikipedia.org/wiki/Revisions_(TV_series)
+Revisions is an anime television series directed by Gorō Taniguchi and animated by Shirogumi. The series aired from January to March 2019 on Fuji TV's +Ultra programming block.
+
+Daisuke Dojima is a student who was kidnapped when he was a child. Now he and his friends are involved in one of the "Shibuya Drift" strange events, travelling 300 years into the future. There, the enemy known as "Revisions" fight using giant mechanical monsters. Daisuke and his friends are fighting to defeat the enemy and recover their present.
+
+Writing for Monsters and Critics, writer Patrick Frye compared the science fiction anime to the isekai genre "except that an entire city is thrown into a new world via time travel. Although the character development, plot twists, and CGI animation were praised, it's claimed the "biggest negatives centered around the protagonist Daisuke who suffers from an obsessive hero complex for most of the first season... Revisions (TV series) which made watching the first eight episodes feel grating or insufferable. In May 2019, Anime News Network listed Daisuke one of the most, "scrubbiest scrublord protagonists".

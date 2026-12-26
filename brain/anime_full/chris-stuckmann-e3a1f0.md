@@ -1,0 +1,20 @@
+Chris Stuckmann. Source: https://en.wikipedia.org/wiki/Chris_Stuckmann
+Christopher Michael Stuckmann is an American YouTuber, filmmaker, author, and film critic. Stuckmann has over 2 million subscribers and over 791&nbsp; million views on the platform as of December 2025. On review aggregation website Rotten Tomatoes, he is an approved critic and a member of the Critics Choice Association. In mid-2021, it was announced that Stuckmann had signed to write and direct his full feature debut Shelby Oaks with Paper Street Pictures and producer Aaron B.
+
+Stuckmann was born in Boston Heights, Ohio, growing up with two older sisters. Stuckmann is partly of German descent. He took an interest in film criticism from a young age, writing brief reviews of films as early as age fourteen. His primary inspiration among professional film critics was Roger Ebert, particularly the television-program Siskel & Ebert & the Movies which Ebert co-hosted with Gene Siskel. He writes that by watching these reviews, he "discovered the idea of a debate on a film, but a respectful one".
+
+Stuckmann cites his experience watching Signs in theaters as a child as his primary inspiration for becoming a filmmaker. Filmmakers Stuckmann has cited as having heavily influenced him include George Lucas, Steven Spielberg, M. Night Shyamalan, and Christopher Nolan. Throughout high school, Stuckmann wrote and directed numerous homemade movies and short films with friends and family.
+
+Beginnings and YouTube success
+
+He published his first book, The Film Buff's Bucket List: The 50 Movies of the 2000s to See Before You Die, in 2016. A year later, he directed and wrote the short film Auditorium 6. In April 2018, Stuckmann published his second book titled Anime-Impact: The Movies and Shows that changed the World of Japanese Animation.
+
+Stuckmann has become among the most popular film critics on the website, having a following of over 2.03 million subscribers as of December 2025. Stewart Fletcher of Moviepilot ranked Stuckmann's YouTube channel as the number one channel that movie fans should subscribe to, citing Stuckmann's passionate and coherently written reviews as the reason.
+
+On July 6, 2021, it was announced that Stuckmann had recently signed with Gotham Group with multiple horror-scripts in the works. His full-length directorial debut, the horror-film Shelby Oaks, was planned to enter principal photography in late 2021 in Stuckmann's native Ohio. Stuckmann announced that filming was pushed back to 2022, due to insufficient funds and a potential strike between the International Alliance of Theatrical Stage Employees and the Alliance of Motion Picture and Television Producers. He also announced that they would be launching a Kickstarter fundraising project for the film so as to give him the creative leeway to better execute his vision.
+
+The Kickstarter, which was launched in March 2022, quickly became the most-funded horror film on the site mere weeks after launch, while also surpassing the film's initial $250,000 goal. The final fundraising campaign ended on March 27, with $1,390,845 raised. In May 2024, Mike Flanagan, Trevor Macy, and Melinda Nishioka were revealed to be executive producers on the film, under their production company Intrepid Pictures. Shelby Oaks had its world premiere at the 28th Fantasia International Film Festival on July 20, 2024. In June 2024, Stuckmann signed with The Gersh Agency, for representation in film, including Shelby Oaks.
+
+In July 2024, Neon acquired worldwide distribution rights to the film, later scheduling it for a theatrical release on October 24, 2025.
+
+Stuckmann has been married to his wife Samantha Elizabeth since 2014. He is also a former Jehovah's Witness and in January 2021 he uploaded a video in which he detailed his negative experiences with the religion, and how he eventually left the faith in his early twenties to pursue filmmaking. In the same video, he also publicly came out as pansexual. On November 21, 2021, Stuckmann announced that Liz had given birth to twin boys on July 7, 2021.

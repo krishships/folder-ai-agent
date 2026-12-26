@@ -1,0 +1,4 @@
+Asuka (magazine). Source: https://en.wikipedia.org/wiki/Asuka_(magazine)
+Asuka, formerly Monthly Asuka, is a bimonthly Japanese manga magazine published by Kadokawa Shoten which targets women in their 20s and older. The magazine was established in 1985. It is released on the 24th of every odd-numbered month as of May 2021. Much like its sibling publication Shōnen Ace, it places some emphasis on anime tie-ins and spinoffs. The magazine also emphasizes human drama featuring characters who are captivating not only in their romantic relationships, but also in their dedication to their work, hobbies, and other pursuits, and generally works that women can enjoy, relate to, and be inspired by. Manga serialized in Asuka are published in format under the Asuka Comics imprint.
+
+Notable manga artists and series featured in Asuka

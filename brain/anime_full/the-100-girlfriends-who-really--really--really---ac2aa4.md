@@ -1,0 +1,4 @@
+The 100 Girlfriends Who Really, Really, Really, Really, Really Love You season 1. Source: https://en.wikipedia.org/wiki/The_100_Girlfriends_Who_Really,_Really,_Really,_Really,_Really_Love_You_season_1
+The first season of the The 100 Girlfriends Who Really, Really, Really, Really, Really Love You anime television series was produced by Bibury Animation Studios. It was directed by, with series composition by, character designs by, and music composed by,, and. The season aired from October 8 to December 24, 2023, on Tokyo MX and other networks.
+
+The opening theme song is, performed by Kaede Hondo, Miyu Tomita, Maria Naganawa, Asami Seto and Ayaka Asai as their main characters, while the ending theme song is "Sweet Sign", performed by Nako Misaki. The ending theme song for episode 11 is, performed by Sumire Uesaka as her character. Crunchyroll licensed the series outside of Asia. Muse Communication licensed the series in both South and Southeast Asia.

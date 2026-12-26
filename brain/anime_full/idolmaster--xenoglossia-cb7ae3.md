@@ -1,0 +1,24 @@
+Idolmaster: Xenoglossia. Source: https://en.wikipedia.org/wiki/Idolmaster:_Xenoglossia
+Idolmaster: Xenoglossia is a 26-episode anime television series by Sunrise, based on the Namco Bandai Games series The Idolmaster. It aired between April 4 and September 24, 2007, on Kansai TV and various other UHF television stations. The series was also broadcast over the Internet on the Japanese website @nifty. The series has been licensed by Sentai Filmworks in North America. The word Xenoglossia in the title is a term taken from Greek for using a language that is completely unknown to the user.
+
+Idolmaster: Xenoglossia centers around mecha and re-imagines the ten prospective idols from The Idolmaster as fighter pilots of those robots, with eight of them also posing as students. The large robots are called Immortal Defender of Legatee and their pilots are called Idolmasters. IDOL pilots have to be girls, and they have to be chosen by the IDOL itself. The Moon was destroyed 107 years prior to the beginning of the story in an event called Lost Artemis. This event caused numerous fragments to fall onto the Earth, which killed about one quarter of the Earth's total population. The remaining fragments of the Moon which orbit around the Earth are called Kompeito or Confeito. Once a fragment falls onto Earth, it is called a Drop. If the Drop is big, resulting in a moderate threat to the Earth, then it will be called Mint Drop or Lemon Drop according to sizes. Humans found a special silicon on Earth, probably from fallen Drops, and started research to turn that silicon into IDOL cores, of which there are five. The IDOLs are named after Lunar maria.
+
+Haruka Amami, initially unsure of herself, passes an audition to be a singing idol and she is sent to Tokyo to start a career in the entertainment. She does not know that the agency that recruited her is actually a front for a big task force called Mondenkind which uses the IDOLS to save the Earth from falling fragmented pieces of the Moon. Mondenkind's job is to handle any Drop that is bigger than Lemon–class. While the other countries of the world have missiles to handle Drops, Japan is currently the only country which uses IDOLs to destroy Drops. Yukiho Hagiwara and Iori Minase, who also want to be idols, are also taken into the same task force.
+
+IDOLs are robots used to destroy "Drop"s, remnants of the destruction of the Moon 107 years previous during an event called the "Lost Artemis". Humans found a special silicon on Earth, probably from fallen Drops, and started research to turn that silicon into IDOL cores. There are a total of five cores.
+
+Normally, Drops are dealt with using missiles; however, since Japan does not have a missile system because they cannot build a nuclear warhead under the Three Non-Nuclear Principles, they were assigned and approved to use IDOLs in order to destroy Drops. IDOL pilots have to be girls, and they have to be chosen by the IDOL itself; those people are called Idolmasters.
+
+The IDOLs are named after lunar features.
+
+The Shuko, mentioned only in passing by a side character, was to become the main focus of the show, however a budget cut meant that a core element to the overarching story arc was left out.
+
+The 26-episode anime television series is produced by Sunrise and directed by Tatsuyuki Nagai. The scenario was written by Jukki Hanada, and Hiroshi Takeuchi based the character design used in the series on Toshiyuki Kubooka's original designs. The mechanical design was handled by Junichi Akutsu and Hiroyuki Ōkawa. The art director for the series was Toshiyuki Tokuda. The sound director was Yōta Tsuruoka, and the music in the series was composed by Tsuneyoshi Saito. The first opening theme is "Binetsu S.O.S!!" by Miyuki Hashimoto and the second opening theme is "Zankoku yo Kibō to Nare" by Aira Yūki. The ending theme is "Yūkyū no Tabibito ~ Dear boy" by Snow*.
+
+A manga adaptation was serialized in Kadokawa Shoten's Comp Ace between volumes 12 and 23 sold between February 26, 2007, and January 26, 2008. A single volume was released on September 26, 2007. It is not a direct adaptation from the anime and features a different storyline.
+
+There are two light novels based on Idolmaster: Xenoglossia. The first, Idolmaster: Xenoglossia ~Bonds~, was published in Fujimi Shobo's Gekkan Dragon Magazine between the July and November 2007 issues. The second, Idolmaster: Xenoglossia Iori Sunshine! Idolmaster: Xenoglossia was published in Hobby Japan's Charano! Idolmaster: Xenoglossia between the August 2007 and February 2008 issues.
+
+An Internet radio show to promote the series called Haruka and Yayoi in the Spring-style Radio broadcast 51 episodes between March 9, 2007, and February 22, 2008. It was hosted by Yuka Iguchi and Ami Koshimizu and produced by Lantis Radio, Beat Net Radio!
+
+On April 20, 2026, The Idolmaster: Xenoglossia appeared in Super Robot Wars Y as part of DLC 3

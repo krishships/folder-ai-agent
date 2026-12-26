@@ -1,0 +1,20 @@
+AnimEigo. Source: https://en.wikipedia.org/wiki/AnimEigo
+AnimEigo is an American entertainment company that licenses and distributes anime, samurai films and Japanese cinema. Founded in 1988 by Robert Woodhead and Roe R. Adams III, the company was one of the first in North America dedicated to licensing anime and helped give anime a noticeable following in the region. Over its history, the company has released many anime titles, such as Urusei Yatsura, You're Under Arrest, Vampire Princess Miyu, Otaku no Video, the original Bubblegum Crisis OVA series, and Kimagure Orange Road.
+
+The company was founded in 1988 in Ithaca, New York, by Robert Woodhead and Roe R. Adams III while they were working on Wizardry IV: The Return of Werdna as a joke. Their first release was Metal Skin Panic Madox 01. The company later relocated to Wilmington, North Carolina, where it was run by Natsumi Ueki, Woodhead's wife. In July 2003, the company signed a deal with Koch Entertainment to help market and distribute their titles in the United States and Canada.
+
+Between 2010 and 2013, the company lost a lot of its titles. For example, in February 2010, they announced they lost the rights to the Oh My Goddess! In April 2010, the company announced they were unable to license the remaining episodes of Yawara!. They later lost the rights to the episodes they had previously licensed. In February 2011, the company announced they had lost the rights to Urusei Yatsura, one of their more popular titles. The company also lost the rights to the You're Under Arrest and Battle Royal High School anime series, as well as the Zatoichi, Lone Wolf and Cub, and Portrait of Hell live action movies.
+
+In October 2013, AnimEigo launched their first Kickstarter campaign to crowdfund a new release, specifically to re-release Bubblegum Crisis as a limited edition Blu-ray. The Kickstarter was successfully funded in October 2013, and the Blu-ray was subsequently released in December 2014. They also successfully kickstarted re-releases of Otaku no Video, Riding Bean, A.D. Police Files, Gunsmith Cats, Megazone 23, Metal Skin Panic MADOX-01, and Macross II: Lovers Again.
+
+In February 2024, MediaOCD, a post-production firm owned by Anime News Network founder Justin Sevakis, acquired AnimEigo's video distribution business. Woodhead and Ueki stayed on to assist in the transition and oversaw the completion of existing projects before they retired.
+
+The company streams their titles on Hoopla, RetroCrush, Tubi, and CONtv. Some of their titles were on Hulu and VRV, but they have been removed.
+
+The company is well known for the quality of its translation and subtitles, and pioneered such techniques as multi-color subtitles, overlapping dialogue, and supertitles that explain important cultural, linguistic and historical tidbits. They also include comprehensive cultural and linguistic liner notes with their releases. Alert viewers will often find subtle references to pop culture and current events hidden in the subtitles when they match what the characters are actually saying. Sometimes the references are blatant; in episode 18 of Super Dimension Fortress Macross, the dying Roy Fokker not only repeats the famous words of Mr. Spock from Star Trek II: The Wrath of Khan – "The needs of the many outweigh the needs of the few..." but adds Captain Kirk's reply – "or the one".
+
+They also licensed two Lupin III films: Lupin III: The Fuma Conspiracy and Lupin III: Legend of the Gold of Babylon. Because of legal issues surrounding the Lupin name, which was used by author Monkey Punch without permission from the estate of Maurice Leblanc, the titles were released as Rupan III, which is the romaji pronunciation of Lupin. Even after the Lupin name passed into public domain in the 1990s, they continued to distribute the films as Rupan III.
+
+Since 2024 AnimEigo has a partnership with Anime Sugoi, which distributes their titles in the German speaking area.
+
+Releases are only listed if the subtitling, dubbing, or other production work was handled by AnimEigo; rather than being licensed or redistributed from prior versions.

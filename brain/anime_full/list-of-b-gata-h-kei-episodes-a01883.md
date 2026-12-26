@@ -1,0 +1,4 @@
+List of B Gata H Kei episodes. Source: https://en.wikipedia.org/wiki/List_of_B_Gata_H_Kei_episodes
+B Gata H Kei, titled Yamada's First Time: B Gata H Kei in the English dub, is an anime television series from the manga of the same title written by Yoko Sanri. It was produced by Hal Film Maker. It premiered on the KBS and Tokyo MX television network on April 2, 2010, and ran weekly for 12 episodes. FUNimation has licensed the anime series, releasing it on DVD and Blu-ray on January 31, 2012, and later broadcasting it on the Funimation channel and uploading it to various broadband services.
+
+The opening theme song for the series was "Oshiete A to Z" and its ending theme was "Hadashi no Princess". Both theme songs are performed by Yukari Tamura, who voices the title character Yamada. A maxi single containing the two themes was released on April 28, 2010.

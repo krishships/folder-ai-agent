@@ -1,0 +1,8 @@
+Necronomico and the Cosmic Horror Show. Source: https://en.wikipedia.org/wiki/Necronomico_and_the_Cosmic_Horror_Show
+Necronomico and the Cosmic Horror Show is an original Japanese anime television series produced by Cygames and animated by Studio Gokumi. The series aired from July to September 2025.
+
+The series follows Miko Kurono, a junior high school student who streams under the name Necronomico. She becomes involved in a virtual reality game show hosted by a group of Cthulhu Mythos deities, which she explores along with her childhood friend Mayu Mayusaka and her rival Kanna Kagurazaka.
+
+The series was produced by Cygames and animated by Studio Gokumi. It was directed by Masato Matsune and features series composition by Makoto Uezu based on his story concepts, character designs by Hiroshi Kosuga based on Jirō Suzuki's original designs, and music composed by Evan Call. The series aired from July 1 to September 16, 2025, on Tokyo MX and other networks. The opening theme song is "Kakushō-ron", performed by the VTuber, while the ending theme song is "PANDORA feat. Noa " performed by Vell. Crunchyroll is streaming the series.
+
+Anime News Network noted that the series' official English subtitles had numerous translation errors, and in one line of the German subtitle script, it contained the phrase "ChatGPT said:" prefixing the dialogue, suggesting that ChatGPT had been used to produce the subtitles. Rebecca Silverman criticized the use of ChatGPT in the subtitling, describing the result as "nowhere near acceptable for a professional product". Crunchyroll responded on July 3, 2025, saying that the use of AI for the subtitles violated agreements with the third-party vendor who had supplied them, and that they were working to resolve the issue.

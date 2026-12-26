@@ -1,0 +1,2 @@
+Ayaka Asai. Source: https://en.wikipedia.org/wiki/Ayaka_Asai
+Asai became a member of the Seinenza Film Company on January 1, 2013. She graduated from the General Institute of Amusement Media. She voiced Okada in No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!. In 2015, she voiced the title character Mio Naruse in the anime adaptation of The Testament of Sister New Devil. In 2016, she voiced Laura Sakuraba in Aikatsu Stars!. On October 1, 2017, she became a member of Toei Company's Toei Movie Studios.

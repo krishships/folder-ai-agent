@@ -1,0 +1,14 @@
+Scooped Up by an S-Rank Adventurer!. Source: https://en.wikipedia.org/wiki/Scooped_Up_by_an_S-Rank_Adventurer!
+Scooped Up by an S-Rank Adventurer! Scooped Up by an S-Rank Adventurer! is a Japanese light novel series written by Sora Suigetsu and illustrated by DeeCHA. It began serialization online in March 2020 on the user-generated novel publishing website Shōsetsuka ni Narō. It was later acquired by Futabasha, who have published nine volumes since November 2020 under their M Novels imprint. A manga adaptation with art by Wasabi Mukuno has been serialized online via Futabasha's Gaugau Monster website since January 2021 and has been collected in twelve volumes. An anime television series adaptation produced by Felix Film aired from July to September 2025.
+
+Lloyd, a white mage who has become an adventurer and a member of the hero's party, is one day deemed useless and unceremoniously fired; however, since he is a support magic user who believes he is merely average, he is unaware of how he will eventually become peerless. Now, in search of a job, Lloyd is snapped up for a quest by an S-rank party which has recently lost their own mage. At that time, no one knows that, as a result of losing Lloyd's support magic, the hero's party would soon collapse and that Lloyd and his new party would gain success and fame.
+
+Written by Sora Suigetsu, Scooped Up by an S-Rank Adventurer! Scooped Up by an S-Rank Adventurer! began serialization on the user-generated novel publishing website Shōsetsuka ni Narō on March 12, 2020. It was later acquired by Futabasha who began publishing the series with illustrations by DeeCHA under their M Novels light novel imprint on November 30, 2020. Nine volumes have been released as of July 2026.
+
+During their panel at New York Comic Con 2025, J-Novel Club announced that they had also licensed the light novel series for English publication.
+
+A manga adaptation illustrated by Wasabi Mukuno began serialization on Futabasha's Gaugau Monster website on January 22, 2021. The manga's chapters have been collected into twelve volumes as of December 2026.
+
+During their panel at Anime Expo 2025, J-Novel Club announced that they had licensed the manga adaptation for English publication.
+
+An anime adaptation was announced on July 29, 2024, which was later confirmed to be a television series produced by Felix Film and directed by Hiroshi Tamada, with series composition handled by Akihiko Inari, characters designed by Yuta Ito, and music composed by Hiroaki Tsutsumi and Tsubasa Handa. The series aired from July 11 to September 26, 2025, on Tokyo MX and other networks. The opening theme song is "Junjō de Are", performed by Gakuto Kajiwara, while the ending theme song is "Hikaru Sasu Tobira", performed by ChouCho. Crunchyroll is streaming the series. Medialink licensed the series in Southeast Asia and Oceania for streaming on Ani-One Asia's YouTube channel.

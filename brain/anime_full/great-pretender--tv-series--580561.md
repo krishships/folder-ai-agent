@@ -1,0 +1,10 @@
+Great Pretender (TV series). Source: https://en.wikipedia.org/wiki/Great_Pretender_(TV_series)
+Makoto Edamura is a small-time Japanese con artist who claims to be Japan's greatest swindler. After attempting to scam a seemingly naive French tourist in Asakusa with his partner Kudo, Makoto discovers that he has been outplayed and targeted by the police. The tourist is revealed to be Laurent Thierry, a far more skilled and internationally connected con man, who draws Makoto into the world of high-stakes fraud. Fleeing Japan, Makoto follows Laurent to Los Angeles, where he becomes entangled in elaborate confidence schemes targeting powerful criminal figures, including major mafia bosses. As Makoto is drawn deeper into Laurent's operations, his assortment of associates, and a network of international con schemes, he realizes he got more than he bargained for as each operation pushes the limits of his abilities.
+
+During Anime Expo 2019, Wit Studio revealed announced the 23-episode original anime television series, directed by Hiro Kaburagi, written by Ryōta Kosawa, character designs by Yoshiyuki Sadamoto and music composed by Yutaka Yamada. Yamada also composed its theme song "G.P.", while its ending theme is a cover of the song "The Great Pretender" performed by Queen lead vocalist Freddie Mercury, originally recorded by The Platters.
+
+The anime series aired on Fuji TV's +Ultra anime programming block and BS Fuji from July 8 to December 16, 2020.
+
+A sequel original net animation, titled Great Pretender: Razbliuto, was released in four episodes, from February 23 to March 15, 2024, on DMM TV, following its North America cinema screenings on January 9 and 10. Crunchyroll licensed the sequel and released it in full on February 23, 2024.
+
+A manga adaptation by Daichi Marui began releasing on Mag Garden's Mag Comi and LINE Manga from June 10, 2020. The manga series has been licensed in North America by Seven Seas Entertainment. The series went on hiatus on September 10, 2020, due to Marui's poor health.

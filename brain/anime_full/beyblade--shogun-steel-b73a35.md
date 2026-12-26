@@ -1,0 +1,10 @@
+Beyblade: Shogun Steel. Source: https://en.wikipedia.org/wiki/Beyblade:_Shogun_Steel
+Beyblade: Shogun Steel, also known as Metal Fight Beyblade Zero-G, is a Japanese manga by Takafumi Adachi that was based on Takara Tomy's Beyblade franchise. It was published between April 2012 and December 2012 in CoroCoro Comic, and serves as the conclusion to the Beyblade Metal Saga, whereas the previous installments focused on metal parts, the line of Beyblades in Shogun Steel focused on zero gravity battles with the advent of a new stadium system.
+
+Furthermore, this manga was adapted into an anime season that aired on TV Tokyo and its affiliates in Japan from April 8, 2012, to December 23, 2012, and marks the seventh overall anime series in the franchise. The entire season was released on DVD on February 12, 2019, from Cinedigm.
+
+For the first time ever in the series, the manga, anime and toyline were planned and released simultaneously.
+
+Seven years have passed since the God of Destruction met his end at the hands of a Legendary Blader. A new era of Beyblade has begun, bringing with it new Blades. When Zyro Kurogane witnessed this final battle with the lord of destruction years ago, a fire began to burn within him to push forward to a new future – while Zyro is the champion in his hometown, he wants to test himself and seek out more significant opponents. Thus, he heads to Metal Bey City, Gingka's hometown. When Zyro arrives and discovers that Gingka is nowhere to be found, he learns that Bladers from all over the world have come to test themselves against the Cyclone Bey stadium. Wanting to push his skills to the next level, Zyro takes part in the new era of Beyblade and tests his might against the Cyclone stadium. In this series, Zyro is also guided by Gingka to become a true Blader.
+
+As with previous entries in the franchise, Shogun Steel was localized into English by Nelvana. The series premiered on YTV in Canada and Cartoon Network in the United States on September 17, 2015. It would be the final series to be dubbed by Nelvana. The series started rerunning on Disney XD on January 3, 2021.

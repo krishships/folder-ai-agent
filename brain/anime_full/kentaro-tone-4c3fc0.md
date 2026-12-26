@@ -1,0 +1,12 @@
+Kentaro Tone. Source: https://en.wikipedia.org/wiki/Kentaro_Tone
+Kentaro Tone is a Japanese voice actor from Hiroshima Prefecture, affiliated with I'm Enterprise. He made his voice acting debut in digital content made for a 2006 exhibition at The Museum of Modern Art, Ibaraki, and he later starred as Akita Hattori in Bakuman, Tetsuo Kinoshita in Danchi Tomoo, Oshtor and Haku in Utawarerumono, the President in This Art Club Has a Problem! Kentaro Tone and Zion Kunikida in Ingress.
+
+Kentaro Tone, a native of Hiroshima Prefecture, was born on May 29, 1982. As a young child, he lived in the United States due to his father's work. After returning to Japan, he was educated at, where he was part of the broadcasting club. He later spent seven years in the Tokyo University of Foreign Studies, where he majored in Tagalog.
+
+TUFS did not have a broadcasting club at the time, so Tone had to join a drama club, where he knew actor Ryohei Suzuki. He then enrolled in the in his second year at TUFS, and he joined I'm Enterprise during his second year at the Institute. He made his voice acting debut in 2006 when he discussed paintings for digital content made for the Mayonaka no Bijutsukan exhibition at The Museum of Modern Art, Ibaraki.
+
+In 2011, it was announced that he would voice Shun Izuki, a main character in Kuroko's Basketball. He later voiced Takayanagi in Young Black Jack, John Gordon in Joker Game, and Club President in This Art Club Has a Problem! In 2018, he voiced Uriyanedi in Angolmois: Record of Mongol Invasion, Zion Kunikida in Ingress, and Takuma Yoshikiri in Nil Admirari no Tenbin. He later voiced Carlos Ali in Maesetsu! , Booze Man in To Your Eternity, Dir in Banished from the Hero's Party, and Jürgen Borisovich Volk in The Prince of Tennis II: U-17 World Cup. In 2023, he was cast as Tokita-kun in The Girl I Like Forgot Her Glasses and Liu Shenqiang in Mobile Suit Gundam SEED Freedom.
+
+He voices Oshtor in the Utawarerumono franchise, reprising his role in the 2015 anime adaptation Utawarerumono: The False Faces. After Keiji Fujiwara's death in 2020, he succeeded him as the voice of Haku in the 2021 spin-off Utawarerumono: Zan 2. He reprised both roles in the 2022 anime Utawarerumono: Mask of Truth.
+
+On June 15, 2019, it was confirmed on both his and voice actress Yuka Takakura's Twitter accounts that they had married. Their first child, a girl, was born on December 24, 2021.

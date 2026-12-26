@@ -1,0 +1,8 @@
+List of Hell Teacher: Jigoku Sensei Nube episodes. Source: https://en.wikipedia.org/wiki/List_of_Hell_Teacher:_Jigoku_Sensei_Nube_episodes
+This is a list of all episodes that have aired in Japan.
+
+For the 1996 series, the opening theme is Baribari Saikyou No. 1 by Feel So Bad. From episodes 1-29, the first ending theme is Mienai Chikara ~Invisible One~ by B'z. From episodes 30–47, the second ending theme is Spirit by Pamelah. For episode 48, the third ending theme is Baribari Saikyou No. 1. For the OVAs, the opening theme is News na Gakkou by Sigetaka Takayama & Himawari Kids while the ending theme is Hurt by Cash.
+
+For the 2025 series, the new anime television series adaptation was announced back in July 2024. It is produced by Studio Kai and directed by Yasuyuki Ōishi, with Yoshiki Ōkusa handling series composition, Yū Yoshiyama designing the characters, and Evan Call composing the music. The series, airing in split-cours, aired its first cours from July 2 to September 24, 2025, with the second cours premiered on January 7, 2026, on the brand new IMAnimation W programming block on TV Asahi and its affiliates. For the first cours, the opening theme song is "P0WER-AkuryoTaisan-", performed by Shintenchi Kaibyaku Shudan: Zigzag, while the ending theme song is "Sunflower", performed by Chilli Beans. For the second cours, the opening theme song is "Erase", performed by the Oral Cigarettes, while the ending theme song is "Magical", performed by.
+
+Remow licensed the series for streaming on the "It's Anime" YouTube channel in selected territories, including North America alongside other platforms, such as Netflix in Asian territories, Aniverse, Anime Generation, Anime Onegai, as well as MOD and Hami Video.

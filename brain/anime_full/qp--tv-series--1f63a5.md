@@ -1,0 +1,16 @@
+QP (TV series). Source: https://en.wikipedia.org/wiki/QP_(TV_series)
+QP is a 2011 Japanese twelve-episode action television series based on the manga QP外伝 by Hiroshi Takahashi. Despite its title, it is not an adaptation of the main QP manga series, but rather an adaptation of a side story series titled QP外伝 focused on the character Ryo Azuma. It is set in the same universe as Takahashi's Crows and Worst manga series. Five episodes were directed by Takashi Miike, 4 episodes were directed by Takeshi Watanabe, 2 episodes were directed by Shintarō Sugawara, and 1 episode was directed by Kyōsuke Yabe. The series originally aired from October 6, 2011, to December 29, 2011. No episode was aired on Thursday, December 15.
+
+Aspiring boxer Misaki Gen must retire from the sport after sustaining an injury to his hand. Out of work and desperate, he encounters the charismatic Ryo Azuma and joins his yakuza clan, the Tenrou-kai, in which Tom, Jerry, and Hiko are also members. The Tenrou-kai becomes embroiled in conflict with two other yakuza clans, Yokomizo-gumi and the Furuwa-gumi.
+
+The opening theme was "Looking Back on Love" by Lenny Kravitz. The closing theme was "Black ¥ Power G-Men Spy" by Maximum the Hormone.
+
+The series debuted on Nippon Television on Thursday, October 6, 2011, at 1:29 AM. Subsequent episodes aired every Thursday at 0:59 AM. The final episode aired on December 29, 2011.
+
+A soundtrack album, QP Original Soundtrack, was released on December 7, 2011, during the original run of the television series.
+
+A comic adaptation of the TV drama, QP外伝 我妻涼, written by Kyōsuke Yabe and Masa Nakamura and featuring Ryo Azuma as the main character, was released a low-priced book at convenience stores around the same time that the drama was airing. It was initially published up to issue 8, but the comic series was left unfinished when it was discontinued. In 2013, the magazine Play Comic published by Akita Shoten announced that it would reprint the original 8 issues and that it would create new comic adaptations of the rest of the episodes of the series starting from episode 9.
+
+Nippon Television released a DVD box and Blu-ray box of the episodes in widescreen format with an 8-page booklet. Bonus features include a collection of promotional videos produced by director Takashi Miike.
+
+Reviewing the first episode for the website Asian Movie Pulse, reviewer Panos Kotzathanasis wrote that "the script seems to stray quite away from the original. The reviewer noted the high production values and apparent high budget of the series, writing, "Evidently, NTV did not cut down on expenses with this one, as, apart from Miike, the cast comprises of Takumi Saito as Azuma and Kippei Shiina as the leader of the Yokomizo clan, the production values are of the highest level, and the episode even includes a song by Lenny Kravitz. Overall, the title points more to a movie than a TV episode, both technically and aesthetically. The reviewer also noted that "seems to adore Saito, who looks cooler than ever, with the fact that he says very little also adding to that sense, while the sequence of him under pain and naked is as sensual as possible, despite the lack of full nudity."

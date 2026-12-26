@@ -1,0 +1,10 @@
+Sean Schemmel. Source: https://en.wikipedia.org/wiki/Sean_Schemmel
+Sean Schemmel is an American voice actor, ADR director, and screenwriter known chiefly for his work in cartoons, anime, and video games. Since 1999, he has served as the adult voice for Son Goku in the English dub of the Dragon Ball franchise.
+
+Initially, Schemmel never planned on becoming a voice actor; he trained to be a classical French horn player. When a friend persuaded him to audition for Dragon Ball Z, he tried out for a minor character who was going to be killed in the first season of the show. He had been recording for two weeks before he was told that he was going to be the lead. Since being cast as Son Goku by Funimation in 1999, he has been the most consistent English voice actor for the main protagonist of the Dragon Ball franchise, having voiced the character's older teen and adult incarnations in every anime series produced to date and most Dragon Ball animated movies and video games, as well as other characters such as King Kai and Goku Black.
+
+Besides voicing Goku, Schemmel has lent his voice to several other anime characters including Amidamaru in Shaman King, Lucario in Pokémon and Elliot Grant in Mew Mew Power. His other roles in animation include Firefly in G.I. Joe: Sigma 6, Gonard in Kappa Mikey and Hawkman in DC Super Friends. In video games, Schemmel has provided his voice to Makuta in Bionicle, Black Doom in Shadow the Hedgehog, Maxwell in Bullet Witch, Horace in Skullgirls, Batman in The Dark Knight Rises, Sun Wukong in Smite, and Marc Wilson in Fallout 4.
+
+In addition to his voice acting career, Schemmel was also an ADR Director and scriptwriter for NYAV Post, where he had directed and adapted for English dubs of several Japanese anime series. In the field of narration, he has won two awards for his audiobook recordings.
+
+Schemmel was married to Melissa Cox, from 1993 to 1998. He married actress Melodee Lenz in 1998. The marriage ended nearly three years later. In a 2018 interview, Schemmel mentioned that he is on the autism spectrum.

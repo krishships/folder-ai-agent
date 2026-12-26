@@ -1,0 +1,10 @@
+Days of Love at Seagull Villa. Source: https://en.wikipedia.org/wiki/Days_of_Love_at_Seagull_Villa
+Days of Love at Seagull Villa is a Japanese yuri manga series written and illustrated by Naoko Kodama. The manga was serialized in Ichijinsha's Comic Yuri Hime from January 2019 to August 2020 and is licensed for an English-language release by Seven Seas Entertainment.
+
+When Mayumi loses her fiancé to her only friend she leaves everything behind, running away to make fresh start as a junior high school teacher in the countryside where she does not know anyone. But when she arrives there she gets tangled up with a Rin, a brash but kind single mother who runs the boarding house Mayumi is staying at, after they end up falling into the ocean together. While the two women may not have a lot in common, they are still drawn to each other, and the relationship growing between them is deeper than either expects.
+
+Written and illustrated by Naoko Kodama, Days of Love at Seagull Villa, was serialized in Ichijinsha's yuri manga magazine Comic Yuri Hime January 18, 2019, to August 18, 2020. The series was collected in three volumes from May 2019 to September 2021.
+
+The series is licensed for an English release in North America by Seven Seas Entertainment.
+
+The series has received generally positive reviews. Anime News Network gave the first volume of Days of Love at Seagull Villa an overall C+ rating, remarking that the series "feels like it may be biding its time a bit, and with the unsettling end to this book and the groundwork it lays down, this may be one of those series that gets better as it goes on. Erica Friedman of Yuricon noted in her review of volume one that "without landlady Rin's jocularity, this story could and probably would have bogged down" but was overall positive towards the series. However, by its final volume Friedman felt that the story could have been explored further "it feels like a book that could have become another deeply disturbing series, but was cut off early? Days of Love at Seagull Villa perhaps, I can't tell and given a happy ending."
