@@ -242,7 +242,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;if(qlistDirty){qlistDirty=false;buildQuestions();}scheduleNext();showPred();
-  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v26 (2026-12-26)";
+  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v27 (2026-12-26)";
 }
 
 /* ---------- pages are fetched only when a question needs them ---------- */
@@ -444,6 +444,7 @@ async function wikiLearn(topic){
     const groups=[];for(let i=0;i<c.points.length;i+=3)groups.push(c.points.slice(i,i+3).join(" "));
     const paras=[t+". Source: "+url+"\n"+c.summary.join(" "),"Topics of "+t+": "+c.kw.join(", ")+"."].concat(groups);
     store.push({url,title:t,chunks:paras.map(p=>({s:"wikipedia: "+t,t:p}))});
+    lastLearned=t;
     if(++added>=2)break;
   }
   while(store.length>MAXLEARN)store.shift();
@@ -617,7 +618,7 @@ async function slash(v){
 const PERSONA=[
  [/^(hi+|hello+|hey+|yo+|sup|hola|ohayo|konnichiwa|good (morning|afternoon|evening))\b[\s!.,a-z]{0,14}$/,
   "Ohayo, senpai! (≧▽≦) Folder-senpai is here — ask me anything about anime, manga, science or code."],
- [/\b(who|what) are you\b|\byour name\b|introduce yourself|about you\b|\bwho is this\b/,
+ [/^(who|what) are you\b[\s?!.]*$|\byour name\b|^introduce yourself\b|^about you\b|^who is this\b/,
   "I'm Folder-senpai — a wandering anime nerd who lives inside this page! I've read a whole library of Wikipedia pages and a pile of GitHub repos, and I answer from them in my own words. Ask me 'what is anime?', 'who is Naruto?' or 'what is Docker?' — if I don't know, I sprint off to Wikipedia and learn it on the spot!"],
  [/what can you do|what do you do|how do you work|what do you know/,
   "I read everything in my brain — anime, manga, science, GitHub tools — and answer in my own words. Ask 'what is …?' or 'who is …?', or type /help for commands. Don't know something? I look it up on Wikipedia and remember it for next time. Dattebayo!"],
@@ -676,21 +677,61 @@ function permanentLink(topic){
   const d=bubble("ai","Saved on this device. To keep it for good on every device: ");
   const a=document.createElement("a");a.href=href;a.target="_blank";a.rel="noopener";a.textContent="tap here, then Submit new issue";d.appendChild(a);
 }
-async function lookup(v,topic){
-  setAct("Looking it up on Wikipedia…");bubble("ai","Looking that up on Wikipedia…");
+let lastLearned="";
+function htmlToText(h){
+  const d=document.createElement("div");d.innerHTML=h;
+  return (d.textContent||"").replace(/\s+/g," ").trim();
+}
+async function seLearn(query){          // trusted Q&A site: English Stack Exchange
   try{
-    const n=await wikiLearn(topic);
+    const base="https://api.stackexchange.com/2.3";
+    const sr=await fetch(base+"/search/advanced?order=desc&sort=relevance&site=english&pagesize=5&answers=1&q="+encodeURIComponent(query));
+    if(!sr.ok)return 0;
+    const sj=await sr.json();
+    const q=(sj.items||[]).find(x=>x.is_answered&&x.answer_count>0);
+    if(!q)return 0;
+    const ar=await fetch(base+"/questions/"+q.question_id+"/answers?order=desc&sort=votes&site=english&filter=withbody&pagesize=2");
+    const aj=await ar.json();
+    const a=(aj.items||[])[0];
+    if(!a)return 0;
+    const body=htmlToText(a.body).slice(0,1800);
+    if(body.length<80)return 0;
+    const store=ls(LEARN_KEY);
+    if(store.some(x=>x.url===q.link))return 0;
+    store.push({url:q.link,title:q.title,chunks:[{s:"stackexchange: "+q.title,t:q.title+". Source: "+q.link+"\n"+body}]});
+    lastLearned=q.title;
+    lsSet(LEARN_KEY,store);
+    return 1;
+  }catch(e){return 0;}
+}
+async function lookup(v,topic,qaFirst){
+  setAct(qaFirst?"Searching a trusted Q&A site…":"Looking it up on Wikipedia…");
+  bubble("ai",qaFirst?"Searching a trusted Q&A site…":"Looking that up on Wikipedia…");
+  try{
+    let got=0;
+    if(qaFirst)got=await seLearn(v);          // phrase with no searchable word: a Q&A site first
+    if(!got)got=await wikiLearn(topic);
     renderLog();
-    if(!n){
-      const r0=answer(expand(v),true);          // already known: try again with the weaker match
+    if(!got){
+      const r0=answer(expand(v),true);
       if(r0.src.length){await say(r0.text,r0.src);return;}
+      const m=await seLearn(v);
+      if(m){reload();const r1=answer(expand(v),true);if(r1.src.length){await say(r1.text,r1.src);return;}}
       return say("I couldn't find a good article for that. Try a shorter topic name.");
     }
     reload();
-    const r=answer(expand(v),true);   // we just read about this topic, so accept a weaker match
-    if(r.src.length){await say(r.text,r.src);permanentLink(topic);}
-    else await say("I read about it but still can't answer that. Try rephrasing.");
-  }catch(err){renderLog();await say("I couldn't reach Wikipedia right now.");}
+    let r=answer(expand(v),true);
+    if(!r.src.length&&!tokens(v).length&&lastLearned)r=answer(lastLearned,true);
+    if(r.src.length){await say(r.text,r.src);if(!qaFirst)permanentLink(topic);}
+    else{
+      setAct("Searching a trusted Q&A site…");
+      const m=await seLearn(v);
+      if(m){reload();let r2=answer(expand(v),true);
+        if(!r2.src.length&&!tokens(v).length&&lastLearned)r2=answer(lastLearned,true);
+        if(r2.src.length){await say(r2.text,r2.src);return;}}
+      await say("I read about it but still can't answer that. Try rephrasing.");
+    }
+  }catch(err){renderLog();await say("I couldn't reach the lookup sites right now.");}
 }
 let busy=false;
 $("f").addEventListener("submit",async e=>{
@@ -706,7 +747,10 @@ $("f").addEventListener("submit",async e=>{
       if(pa){await say(pa);return;}
       const it=intent(v);
       if(it){await say(it);return;}
-      if(!tokens(v).length){await say("That has no word I can look up. Ask something like \"what is anime?\" or type /help.");return;}
+      if(!tokens(v).length){
+        if(v.trim().split(/\s+/).length>=2){await lookup(v,v.replace(/[?!.]+$/,""),true);return;}   // a real phrase: Q&A site first
+        await say("That has no word I can look up. Ask something like \"what is anime?\" or type /help.");return;
+      }
       if(v.length>200||(/^(build|create|make|write|fix|add|implement|debug|generate|refactor|set ?up|install)\b/i.test(v.trim())&&!/\?$/.test(v.trim()))){
         await say("That sounds like a job for the coding agent, senpai — I only answer questions from the pages I've read. Try the agent at krishships.github.io/folder-ai-agent/agent, or ask me something like \"what is Godot?\" or \"what is a platformer?\"");
         return;
