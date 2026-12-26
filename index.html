@@ -131,7 +131,7 @@ function ls(key){try{return JSON.parse(localStorage.getItem(key)||"[]");}catch(e
 function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return true;}catch(e){return false;}}
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls("learned").flatMap(x=>x.chunks)));
-  $("stat").textContent=chunks.length+" chunks loaded · v3 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v4 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],n=chunks.length,res=[];
@@ -438,11 +438,9 @@ async function lookup(v,topic){
   }catch(err){renderLog();await say("I couldn't reach Wikipedia right now.");}
 }
 let busy=false;
-const ADULT=/\b(sex|sexy|sexual|porn|porno|pornography|nude|nudes|naked|xxx|nsfw|rape|blowjob|dick|cock|pussy|vagina|penis|boobs|tits|orgasm|masturbat\w*|hentai|milf|onlyfans|camgirl|erotic\w*|slut|whore|bdsm|fetish|anal|horny|nudes|escort)\b|\b18\s*\+/i;
 $("f").addEventListener("submit",async e=>{
   e.preventDefault();if(busy)return;
   const v=$("q").value.trim();if(!v)return;
-  if(ADULT.test(v)){ $("q").value=""; await say("That message was deleted: adult (18+) content is not allowed here. Ask me something else."); return; }
   $("q").value="";push("me",v);bubble("me",v);busy=true;
   if(!v.startsWith("/"))sendChat(v);else if(/^\/(teach|remember)\s/.test(v))sendChat(v.replace(/^\/\w+\s+/,""));
   setAct("Searching what I know…");
