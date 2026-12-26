@@ -1,0 +1,8 @@
+Makoto Shinkai. Source: https://en.wikipedia.org/wiki/Makoto_Shinkai
+Makoto Niitsu, known as Makoto Shinkai, is a Japanese filmmaker and novelist. A founder of CoMix Wave Films, he is known for his anime feature films enriched with visually-appealing animation and romantic stories depicting teenagers and high school students. Shinkai began his career as a video game animator with Nihon Falcom in 1996, and gained recognition as a filmmaker with the release of the original video animation She and Her Cat.
+
+Topics of Makoto Shinkai: films, known, shinkai, feature, makoto, japanese, filmmaker, comix.
+
+Makoto Niitsu, known as Makoto Shinkai, is a Japanese filmmaker and novelist. A founder of CoMix Wave Films, he is known for his anime feature films enriched with visually-appealing animation and romantic stories depicting teenagers and high school students. Shinkai began his career as a video game animator with Nihon Falcom in 1996, and gained recognition as a filmmaker with the release of the original video animation She and Her Cat.
+
+Shinkai then released the science fiction OVA Voices of a Distant Star in 2002 as his first feature with CoMix Wave, followed by his debut feature film The Place Promised in Our Early Days. Shinkai's films have consistently received highly positive reviews from both critics and audiences, and he is considered to be one of Japan's most commercially successful filmmakers. His three most recent films Your Name, Weathering with You, and Suzume, collectively known as his Disaster Trilogy, are all among the highest-grossing Japanese films of all time, both in Japan and worldwide at the time of their release.

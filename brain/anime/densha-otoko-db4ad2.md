@@ -1,0 +1,8 @@
+Densha Otoko. Source: https://en.wikipedia.org/wiki/Densha_Otoko
+Train Man) is a Japanese movie, television series, manga, novel, and other media, all based on the purportedly true story of a 23-year-old otaku who intervened when a drunk man started to harass several women on a train. This led to the compilation of the relevant threads in a book, followed by several manga versions, a movie, a theatrical play later released as a DVD, and finally a TV series. Densha Otoko is a popular example of the "nice guy" class of Japanese geeks who wish to lead normal lives, but are too shy to find a girlfriend, or speak openly only online.
+
+Topics of Densha Otoko: japanese, series, train, man, movie, television, manga, otaku.
+
+Train Man) is a Japanese movie, television series, manga, novel, and other media, all based on the purportedly true story of a 23-year-old otaku who intervened when a drunk man started to harass several women on a train. The otaku ultimately began dating one of the women. The event, and the man's subsequent dates with the woman, who became known as "Hermès", were chronicled on the Japanese mega-BBS 2channel.
+
+This led to the compilation of the relevant threads in a book, followed by several manga versions, a movie, a theatrical play later released as a DVD, and finally a TV series. Densha Otoko is a popular example of the "nice guy" class of Japanese geeks who wish to lead normal lives, but are too shy to find a girlfriend, or speak openly only online. The television series uses a large number of computer-bound extras.

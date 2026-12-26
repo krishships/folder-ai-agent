@@ -1,0 +1,12 @@
+Inukami!. Source: https://en.wikipedia.org/wiki/Inukami%21
+Dog Gods!) is a Japanese light novel series written by Mamizu Arisawa, with illustrations by Kanna Wakatsuki. The series originally started serialization in volume seventeen of ASCII Media Works' now-defunct light novel magazine Dengeki hp on April 18, 2002. Four more chapters were published until the first bound novel of the series was released, though more chapters were later serialized in the magazine.
+
+Topics of Inukami!: novel, series, released, inukami, between, dog, japanese, light.
+
+Dog Gods!) is a Japanese light novel series written by Mamizu Arisawa, with illustrations by Kanna Wakatsuki. The series originally started serialization in volume seventeen of ASCII Media Works' now-defunct light novel magazine Dengeki hp on April 18, 2002. Four more chapters were published until the first bound novel of the series was released, though more chapters were later serialized in the magazine.
+
+Fourteen main novels, plus two additional bonus novels with illustrations by Mari Matsuzawa, were published by ASCII Media Works under their Dengeki Bunko label between January 10, 2003, and December 10, 2008. The series revolves around a dog goddess named Yōko and her master Keita Kawahira as they fight against various troublesome spirits. A manga adaptation by Mari Matsuzawa was serialized in MediaWorks' now-defunct Dengeki Comic Gao!
+
+The manga has been licensed by Seven Seas Entertainment for distribution in North America; the first volume was released in November 2008. A twenty-six episode anime adaptation of the series produced by Seven Arcs aired between April and September 2006 on TV Tokyo in Japan. An Internet radio show was also produced, along with a visual novel released by ASCII Media Works, and a twenty-five-minute-long film released in Japanese theaters in April 2007.
+
+Another light novel entitled Inukami Special Edition was only released as a promotional gift for the animated film. The word inukami appears to be a corruption of the word inugami, a type of Japanese spirit that literally means "dog god". The only difference between the two words is the lack of a dakuten in "inukami".

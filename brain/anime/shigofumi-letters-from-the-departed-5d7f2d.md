@@ -1,0 +1,10 @@
+Shigofumi: Letters from the Departed. Source: https://en.wikipedia.org/wiki/Shigofumi%3A_Letters_from_the_Departed
+Shigofumi: Letters from the Departed, titled Shigofumi: Stories of Last Letter in Japan, or simply Shigofumi, is a Japanese anime television series created by Tomorō Yuzawa and produced by Bandai Visual and Genco, which aired in Japan on Chiba TV and other networks between January 6 and March 22, 2008, and contains twelve episodes. An original video animation episodes was included with the final anime DVD volume released on September 26, 2008. A light novel series was originally adapted from the anime's premise set by Tomorō Yuzawa, featuring story composition and illustrations by Ryō Amamiya and Poko, respectively.
+
+Topics of Shigofumi: Letters from the Departed: shigofumi, anime, letter, series, yuzawa, bandai, visual, 2008.
+
+Shigofumi: Letters from the Departed, titled Shigofumi: Stories of Last Letter in Japan, or simply Shigofumi, is a Japanese anime television series created by Tomorō Yuzawa and produced by Bandai Visual and Genco, which aired in Japan on Chiba TV and other networks between January 6 and March 22, 2008, and contains twelve episodes. An original video animation episodes was included with the final anime DVD volume released on September 26, 2008. A light novel series was originally adapted from the anime's premise set by Tomorō Yuzawa, featuring story composition and illustrations by Ryō Amamiya and Poko, respectively.
+
+Four novels were published by MediaWorks under their Dengeki Bunko imprint between October 2006 and March 2008. Despite the novels being produced first, the anime is considered the original work, as stated by Yuzawa. The anime was acquired by Bandai Visual for English language localization.
+
+The title Shigofumi comes from the combination of the Japanese words for "after death", and "letter", which literally translates to an "after death letter". However, the release was cancelled and Bandai Visual closed its North American branch. Sentai Filmworks picked up the license and released the entire series on DVD in 2010.

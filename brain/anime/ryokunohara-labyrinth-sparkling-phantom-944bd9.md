@@ -1,0 +1,6 @@
+Ryokunohara Labyrinth: Sparkling Phantom. Source: https://en.wikipedia.org/wiki/Ryokunohara_Labyrinth%3A_Sparkling_Phantom
+Ryokunohara Labyrinth: Sparkling Phantom (緑野原迷宮 〜Sparkling Phantom〜, Ryokunohara Rabirinsu: Supākuringu Fantomu; lit. Labyrinth Green Field: Sparkling Phantom) is a Japanese OVA released on March 25, 1990, by AIC and Victor Entertainment and directed by Narumi Kakinouchi. Based on one of the episodes of Kana Hoshino's manga "Ryokunohara Gakuen Series".
+
+Topics of Ryokunohara Labyrinth: Sparkling Phantom: ryokunohara, sparkling, phantom, labyrinth, rabirinsu, sup, kuringu, fantomu.
+
+Ryokunohara Labyrinth: Sparkling Phantom (緑野原迷宮 〜Sparkling Phantom〜, Ryokunohara Rabirinsu: Supākuringu Fantomu; lit. Labyrinth Green Field: Sparkling Phantom) is a Japanese OVA released on March 25, 1990, by AIC and Victor Entertainment and directed by Narumi Kakinouchi. Based on one of the episodes of Kana Hoshino's manga "Ryokunohara Gakuen Series".

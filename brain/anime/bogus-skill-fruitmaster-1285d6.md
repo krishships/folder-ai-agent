@@ -1,0 +1,8 @@
+Bogus Skill "Fruitmaster". Source: https://en.wikipedia.org/wiki/Bogus_Skill_%22Fruitmaster%22
+Bogus Skill "Fruitmaster": About that Time I Became Able to Eat Unlimited Numbers of Skill Fruits (Japanese: 外れスキル《木の実マスター》 〜スキルの実 を無限に食べられるようになった件について〜, Hepburn: Hazure Sukiru "Kinomi Master": Sukiru no Mi o Mugen ni Taberareru Yō ni Natta Ken ni Tsuite) is a Japanese web novel series written by Hanyuu. It began serialization online in May 2020 on the user-generated novel publishing website Shōsetsuka ni Narō. A manga adaptation with art by Air Matsukoto has been serialized online via Kodansha's Niconico-based Suiyōbi no Sirius manga service since July 2021 and has been collected in seven tankōbon volumes.
+
+Topics of Bogus Skill "Fruitmaster": novel, skill, japanese, sukiru, series, began, online, manga.
+
+Bogus Skill "Fruitmaster": About that Time I Became Able to Eat Unlimited Numbers of Skill Fruits (Japanese: 外れスキル《木の実マスター》 〜スキルの実 を無限に食べられるようになった件について〜, Hepburn: Hazure Sukiru "Kinomi Master": Sukiru no Mi o Mugen ni Taberareru Yō ni Natta Ken ni Tsuite) is a Japanese web novel series written by Hanyuu. It began serialization online in May 2020 on the user-generated novel publishing website Shōsetsuka ni Narō. A manga adaptation with art by Air Matsukoto has been serialized online via Kodansha's Niconico-based Suiyōbi no Sirius manga service since July 2021 and has been collected in seven tankōbon volumes.
+
+A light novel version with illustrations by Yasutaka Isekawa began publication under Kodansha's Kodansha Ranobe Books imprint in May 2022. An anime television series adaptation produced by Asahi Production aired from January to March 2025.

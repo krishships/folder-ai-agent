@@ -1,0 +1,8 @@
+Da Capo III. Source: https://en.wikipedia.org/wiki/Da_Capo_III
+Da Capo III (〜ダ・カーポ III〜, Da Kāpo III; abbreviated as D.C. III) is a Japanese visual novel developed by Circus that was released in limited and regular editions on April 27, 2012, as a DVD for Windows and is rated for ages 15 and up. The gameplay in Da Capo III follows a branching plot line which offers pre-determined scenarios with courses of interaction, and focuses on the five female main characters.
+
+Topics of Da Capo III: capo, iii, visual, novel, main, abbreviated, japanese, developed.
+
+Da Capo III (〜ダ・カーポ III〜, Da Kāpo III; abbreviated as D.C. III) is a Japanese visual novel developed by Circus that was released in limited and regular editions on April 27, 2012, as a DVD for Windows and is rated for ages 15 and up. It is the third main installment of the Da Capo visual novel franchise, after Da Capo and Da Capo II.
+
+The story takes place 20 years after the events from Da Capo II. The gameplay in Da Capo III follows a branching plot line which offers pre-determined scenarios with courses of interaction, and focuses on the five female main characters. A 13-episode anime adaptation aired between January and March 2013.

@@ -1,0 +1,6 @@
+The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me. Source: https://en.wikipedia.org/wiki/The_Final-Boss_Prince_Is_Somehow_Obsessed_with_the_Chubby_Villainess%3A_Reincarnated_Me
+The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me is a Japanese manga series released as a webtoon written by Kotoko and illustrated by Kaname Hanamiya. It began serialization on the Mecha Comic and Comico Japan websites in April 2023, with its volume releases handled by Kadokawa Shoten. An anime television series adaptation produced by Studio Lings is set to premiere in January 2027.
+
+Topics of The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me: series, final, boss, prince, somehow, obsessed, chubby, villainess.
+
+The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me is a Japanese manga series released as a webtoon written by Kotoko and illustrated by Kaname Hanamiya. It began serialization on the Mecha Comic and Comico Japan websites in April 2023, with its volume releases handled by Kadokawa Shoten. An anime television series adaptation produced by Studio Lings is set to premiere in January 2027.
