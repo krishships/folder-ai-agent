@@ -27,6 +27,10 @@ body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit
 .content{margin-left:var(--rail);flex:1;min-width:0;display:flex;flex-direction:column;min-height:0;height:100dvh;overflow:hidden}
 .page{flex:1;min-height:0;display:flex;flex-direction:column;padding:42px clamp(20px,5vw,64px) 22px;max-width:1100px;width:100%;margin:0 auto}
 .page[hidden]{display:none}
+.page{position:relative}
+.jump{position:absolute;left:50%;bottom:78px;transform:translateX(-50%);padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--ink);font-size:13px;font-weight:550;box-shadow:0 8px 22px -12px rgba(16,18,16,.5);z-index:4;animation:msgIn .2s both}
+.jump:hover{background:var(--soft)}
+.jump[hidden]{display:none}
 .page-top{display:flex;justify-content:flex-end;margin-bottom:34px}
 .crumb{font-size:13px;color:var(--muted)}
 .page-head{margin-bottom:20px}
@@ -40,7 +44,8 @@ body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit
 @keyframes msgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .ai{background:var(--white);border:1px solid rgba(20,22,20,.06);box-shadow:0 1px 2px rgba(16,18,16,.04),0 20px 44px -30px rgba(16,18,16,.35);align-self:flex-start}
 .me{background:var(--ink);color:#fff;align-self:flex-end;border-radius:18px 18px 6px 18px}
-.src{display:block;width:fit-content;margin-top:10px;padding:4px 10px;border-radius:999px;background:#f0f1ee;color:#626560;font-size:12px;line-height:1.4}
+.src{display:block;width:fit-content;margin-top:10px;padding:4px 10px;border-radius:999px;background:#f0f1ee;color:#626560;font-size:12px;line-height:1.4;text-decoration:none}
+a.src:hover{background:#e6e7e4;color:var(--ink)}
 .m a{color:var(--green);text-decoration:underline}
 pre{margin:8px 0;padding:12px;background:var(--soft);border-radius:12px;overflow-x:auto;font-size:13px}
 .pred{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:0 0 11px}
@@ -55,7 +60,7 @@ pre{margin:8px 0;padding:12px;background:var(--soft);border-radius:12px;overflow
 .chips button:hover{background:#e2e3e0;color:var(--ink);transform:translateY(-2px)}
 :focus-visible{outline:2px solid #171817;outline-offset:2px;border-radius:8px}
 #scroll{scrollbar-width:thin;overscroll-behavior:contain}
-form{display:flex;gap:10px;padding:12px 0 0;border-top:1px solid var(--line);background:var(--paper);flex:0 0 auto}
+form{display:flex;gap:10px;padding:12px 0 calc(2px + env(safe-area-inset-bottom,0));border-top:1px solid var(--line);background:var(--paper);flex:0 0 auto}
 input{flex:1;min-width:0;font:inherit;padding:13px 16px;border-radius:12px;border:1px solid var(--line);background:var(--white);color:var(--ink)}
 input:focus{outline:2px solid #17181733;outline-offset:1px}
 button{font:inherit;cursor:pointer}
@@ -115,6 +120,7 @@ form button:hover{transform:translateY(-2px);background:#343634}
 <button type="button">What is Godot?</button>
 </div>
 </div>
+<button id="jump" class="jump" type="button" hidden>&#8595; Latest</button>
 <div id="pred" class="pred" aria-label="Next word suggestions" hidden></div>
 <form id="f"><input id="q" placeholder="Ask something… or /help" autocomplete="off" aria-label="Ask a question"><button type="submit">Send</button></form>
 </section>
@@ -152,6 +158,7 @@ function build(raw){
   const n=chunks.length;
   idf={};for(const t in df)idf[t]=Math.log(1+(n-df[t]+0.5)/(df[t]+0.5));
   for(const c of chunks)c.k=1.5*(0.25+0.75*c.len/avg);   // computed once, not per search
+  srcUrl=new Map();for(const c of chunks){const u=(c.t.match(/Source: (https?:\/\/\S+)/)||[])[1];if(u&&!srcUrl.has(c.s))srcUrl.set(c.s,u);}
 }
 /* ---------- next-word predictor (bigram/trigram counts over the text I know) ---------- */
 let bi=new Map(),tri=new Map(),wf=new Map(),nextDirty=true;
@@ -219,7 +226,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;buildQuestions();scheduleNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v18 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v19 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],res=[];
@@ -399,12 +406,18 @@ function renderText(el,text){
 }
 function srcLabel(x){
   if(/^wikipedia:\s*/i.test(x))return "Wikipedia · "+x.replace(/^wikipedia:\s*/i,"");
-  if(/^web\//.test(x))return x.replace(/^web\//,"").replace(/\.\w+$/,"").replace(/-[0-9a-f]{6,}$/,"").replace(/[-_]+/g," ").replace(/^./,c=>c.toUpperCase());
+  if(/^[a-z0-9_]+\//i.test(x))return x.replace(/^[a-z0-9_]+\//i,"").replace(/\.\w+$/,"").replace(/-[0-9a-f]{6,}$/,"").replace(/[-_]+/g," ").replace(/^./,c=>c.toUpperCase());
   if(x==="memory")return "your notes";
   if(/^taught/i.test(x))return "you taught me";
   return x;
 }
-function srcSpan(src){const s=document.createElement("span");s.className="src";s.textContent="from: "+src.map(srcLabel).join(" · ");return s;}
+let srcUrl=new Map();
+function srcSpan(src){
+  const label="from: "+src.map(srcLabel).join(" · ");
+  const url=src.length===1?srcUrl.get(src[0]):null;
+  if(url){const a=document.createElement("a");a.className="src";a.href=url;a.target="_blank";a.rel="noopener";a.textContent=label+" ↗";return a;}
+  const s=document.createElement("span");s.className="src";s.textContent=label;return s;
+}
 let follow=true;
 function atBottom(){const L=$("scroll");return L.scrollHeight-L.scrollTop-L.clientHeight<90;}
 function stickBottom(){if(follow)$("scroll").scrollTop=$("scroll").scrollHeight;}
@@ -575,7 +588,8 @@ $("q").addEventListener("input",()=>{if(predRaf)return;predRaf=requestAnimationF
 $("q").addEventListener("keydown",e=>{
   if(e.key==="Tab"&&!$("pred").hidden){const b=$("pred").querySelector("button");if(b){e.preventDefault();predFull?acceptFull(b.textContent):acceptPred(b.textContent);}}
 });
-$("scroll").addEventListener("scroll",()=>{follow=atBottom();},{passive:true});
+$("scroll").addEventListener("scroll",()=>{follow=atBottom();const j=$("jump");if(j)j.hidden=follow;},{passive:true});
+$("jump").onclick=()=>{follow=true;$("jump").hidden=true;stickBottom();};
 document.querySelectorAll("nav button[data-t]").forEach(b=>b.onclick=()=>showTab(b.dataset.t));
 document.querySelectorAll("nav button[data-a]").forEach(b=>b.onclick=async()=>{
   if(busy)return;showTab("chat");
