@@ -149,7 +149,7 @@ function build(raw){
     ord[c.s]=(ord[c.s]||0)+1;
     const title=String(c.s||"").split("/").pop().replace(/\.\w+$/,"").replace(/-[0-9a-f]{6,}$/,"").replace(/[._\-]+/g," ");
     const st=new Set(tokens(title));
-    return{s:c.s,t:c.t,tf,o:ord[c.s],st,tt:Math.max(1,st.size),len:tk.length};}).filter(c=>c.len);
+    return{s:c.s,t:c.t,tf,o:ord[c.s],st,tt:Math.max(1,st.size),first:[...st][0]||"",len:tk.length};}).filter(c=>c.len);
   df={};chunks.forEach(c=>Object.keys(c.tf).forEach(t=>df[t]=(df[t]||0)+1));
   avg=chunks.reduce((a,c)=>a+c.len,0)/(chunks.length||1);
   const n=chunks.length;
@@ -204,7 +204,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;scheduleNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v10 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v11 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],res=[];
@@ -218,11 +218,23 @@ function search(q,k=5){
       if(c.st.has(t))score+=idf[t]*2.5;       // the page is about this word
     }
     if(qt.every(t=>c.st.has(t)))score*=1+qt.length/c.tt;                 // the page is named after the question
+    if(c.first&&qt.includes(c.first))score*=1.6;                         // the page title starts with the question word
     if(score>0)res.push([score*(c.o===1?1.25:1),c,matched/qt.length]);   // the first paragraph of a page is its definition
   }
   return res.sort((a,b)=>b[0]-a[0]).slice(0,k);
 }
 const UNKNOWN="I don't know that yet.";
+function cleanSentence(s){
+  return s.replace(/\([^()]*\)/g," ").replace(/\[[^\]]*\]/g," ")
+    .replace(/\s+/g," ").replace(/\s+([,.;:])/g,"$1").replace(/^[\s,;:\u2014\u2013-]+/,"").trim();
+}
+function isDefinition(s,qs){
+  const tw=tokens(s);
+  if(tw.length<5)return false;
+  if(!(qs.has(tw[0])||(tw.length>1&&qs.has(tw[1]))))return false;      // the sentence starts with the thing asked about
+  const w=s.toLowerCase().split(/\s+/).slice(0,50).join(" ");
+  return /\s(is|are|was|were|refers to|means|describes|consists of)\s/.test(w);
+}
 function answer(q,loose){
   const qs=new Set(tokens(q)),hits=search(q);
   if(!hits.length||hits[0][0]<MIN_SCORE)return{text:UNKNOWN,src:[]};
@@ -230,14 +242,17 @@ function answer(q,loose){
   const seen=new Set(),picked=[],used=[];
   for(const [,c] of hits){
     const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,"")).filter(s=>!/^Topics of /.test(s)&&s.split(/\s+/).length>=4);
+    if(!ss.length)continue;
+    const defIdx=ss.findIndex(s=>isDefinition(s,qs));
     const scored=ss.map((s,i)=>{const tk=[...new Set(tokens(s))],ov=tk.filter(t=>qs.has(t)).length;
       return{i,s,ov,rel:ov/(1+Math.log(1+tk.length))};}).filter(x=>x.ov>0);
-    if(!scored.length)continue;
-    const idx=scored.sort((a,b)=>b.rel-a.rel||a.i-b.i).slice(0,3).map(x=>x.i);
-    if(scored.some(x=>x.i===0)&&!idx.includes(0))idx.push(0);   // lead with the page's opening line
-    idx.sort((a,b)=>a-b);
+    if(!scored.length&&defIdx<0)continue;
+    let idx=scored.sort((a,b)=>b.rel-a.rel||a.i-b.i).slice(0,3).map(x=>x.i);
+    if(defIdx>=0)idx=[defIdx].concat(idx.filter(i=>i!==defIdx));          // the definition sentence leads
+    else if(scored.some(x=>x.i===0)&&!idx.includes(0))idx.push(0);        // otherwise the page's opening line
+    idx=idx.slice(0,3);
     let took=0;
-    for(const i of idx){const s=ss[i],key=s.toLowerCase();if(seen.has(key))continue;seen.add(key);picked.push(s);took=1;if(picked.length>=3)break;}
+    for(const i of idx){const s=cleanSentence(ss[i]),key=s.toLowerCase();if(!s||seen.has(key))continue;seen.add(key);picked.push(s);took=1;if(picked.length>=3)break;}
     if(took)used.push(c.s);
     if(picked.length>=3)break;
   }
