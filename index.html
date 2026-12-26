@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Folder AI — Wikipedia answers</title>
+<meta name="theme-color" content="#f7f7f5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f7f5;--white:#fff;--ink:#171817;--muted:#747773;--line:#e7e8e5;--soft:#eeeeeb;--green:#39b56b;--rail:278px;--display:'Space Grotesk',system-ui,sans-serif;--body:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased;display:flex}
+.side{position:fixed;inset:0 auto 0 0;width:var(--rail);padding:30px 23px 22px;background:#fbfbfa;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}
+.brand-mark{width:54px;height:54px;margin:0 4px 22px;border-radius:16px;background:var(--ink);color:#fff;display:grid;place-items:center;font:700 23px/1 var(--display);letter-spacing:-.06em;text-decoration:none}
+.identity{padding:0 4px 30px}
+.identity-name{font:600 16px/1.2 var(--display);letter-spacing:-.3px}
+.identity-role{font-size:13px;color:var(--muted);margin-top:5px}
+.nav-label{font-size:12px;color:#8a8c88;padding:0 12px 11px}
+.nav{display:grid;gap:7px}
+.nav button{text-align:left;font:550 17px/1.2 var(--body);padding:14px;border-radius:12px;border:0;background:transparent;color:#696c68;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.nav button:hover{background:#f0f0ed;color:var(--ink);transform:translateX(2px)}
+.nav button.on{background:var(--white);color:var(--ink);box-shadow:0 1px 5px #1618160b,0 0 0 1px #e8e9e6}
+.nav .sep{height:1px;background:var(--line);margin:9px 4px}
+.side-bottom{margin-top:auto;color:#92948f;font-size:13px;padding:20px 5px 0}
+.side-bottom a{color:var(--ink);border-bottom:1px solid #c9cac6;text-decoration:none}
+.content{margin-left:var(--rail);flex:1;min-width:0;display:flex;flex-direction:column;min-height:100vh}
+.page{flex:1;min-height:0;display:flex;flex-direction:column;padding:42px clamp(20px,5vw,64px) 22px;max-width:1100px;width:100%;margin:0 auto}
+.page[hidden]{display:none}
+.page-head{margin-bottom:20px}
+.page-head h1{font:700 clamp(38px,5vw,60px)/1 var(--display);letter-spacing:-.06em;margin:0}
+.page-lead{font-size:14px;color:var(--muted);margin:12px 0 0}
+#act,#srv{font-size:13px;color:var(--muted);margin:6px 0 0}
+#act:empty,#srv:empty,.page-lead:empty{display:none}
+#log,#tout{flex:1;overflow-y:auto;padding:4px 0 18px;min-height:0}
+#log{display:flex;flex-direction:column;gap:12px}
+#tout{font:13px/1.5 ui-monospace,monospace;white-space:pre-wrap;word-break:break-word;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:18px}
+.m{max-width:min(88%,760px);padding:14px 17px;border-radius:18px;white-space:pre-wrap;word-wrap:break-word;font-size:15.5px;line-height:1.6}
+.ai{background:var(--white);border:1px solid rgba(20,22,20,.06);box-shadow:0 1px 2px rgba(16,18,16,.04),0 20px 44px -30px rgba(16,18,16,.35);align-self:flex-start}
+.me{background:var(--ink);color:#fff;align-self:flex-end;border-radius:18px 18px 6px 18px}
+.src{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
+.m a{color:var(--green);text-decoration:underline}
+pre{margin:8px 0;padding:12px;background:var(--soft);border-radius:12px;overflow-x:auto;font-size:13px}
+form{display:flex;gap:10px;padding:12px 0 0;border-top:1px solid var(--line);position:sticky;bottom:0;background:var(--paper)}
+input{flex:1;min-width:0;font:inherit;padding:13px 16px;border-radius:12px;border:1px solid var(--line);background:var(--white);color:var(--ink)}
+input:focus{outline:2px solid #17181733;outline-offset:1px}
+button{font:inherit;cursor:pointer}
+form button{min-height:48px;padding:11px 20px;border-radius:12px;border:0;background:var(--ink);color:#fff;font-size:14px;font-weight:600;transition:transform .2s,background .2s}
+form button:hover{transform:translateY(-2px);background:#343634}
+@media(max-width:900px){:root{--rail:230px}}
+@media(max-width:680px){
+ body{display:block}
+ .side{position:sticky;top:0;width:100%;height:auto;padding:11px 14px;border-right:0;border-bottom:1px solid var(--line);background:#fbfbf9f2;backdrop-filter:blur(14px);flex-direction:row;align-items:center;gap:12px;flex-wrap:wrap}
+ .brand-mark{width:42px;height:42px;margin:0;border-radius:13px;font-size:19px}
+ .identity{padding:0;flex:1}
+ .identity-name{font-size:15px}.identity-role{font-size:12px;margin-top:2px}
+ .nav-label,.side-bottom{display:none}
+ .nav{display:flex;gap:6px;order:3;width:100%;overflow-x:auto;padding-top:6px;scrollbar-width:none}
+ .nav::-webkit-scrollbar{display:none}
+ .nav button{flex:0 0 auto;font-size:15px;padding:10px 15px;border-radius:11px}
+ .nav .sep{display:none}
+ .content{margin:0;min-height:0}
+ .page{padding:22px 16px 12px}
+ .page-head h1{font-size:clamp(32px,10vw,42px)}
+ .m{max-width:92%;padding:12px 14px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<aside class="side">
+<a class="brand-mark" href="https://krishships.github.io/portfolio/" target="_blank" rel="noopener" aria-label="Krish — portfolio">K</a>
+<div class="identity"><div class="identity-name">Folder AI</div><div class="identity-role">Wikipedia answers</div></div>
+<div class="nav-label">Ask</div>
+<nav class="nav" aria-label="Main navigation">
+<button data-t="chat" class="on" type="button">Chat</button>
+<button data-t="term" type="button">Terminal</button>
+<div class="sep" aria-hidden="true"></div>
+<button data-a="new" type="button">+ New chat</button>
+<button data-a="sum" type="button">Summary</button>
+</nav>
+<div class="side-bottom">Built by <a href="https://krishships.github.io/portfolio/" target="_blank" rel="noopener">Krish</a><br><a href="https://github.com/krishships/folder-ai-agent" target="_blank" rel="noopener">Source on GitHub</a></div>
+</aside>
+<main class="content">
+<section id="chatv" class="page">
+<header class="page-head">
+<h1 id="title">Folder AI</h1>
+<p class="page-lead" id="stat">loading…</p>
+<p id="act"></p>
+<p id="srv"></p>
+</header>
+<div id="log"></div>
+<form id="f"><input id="q" placeholder="Ask something… or /help" autocomplete="off" aria-label="Ask a question"><button type="submit">Send</button></form>
+</section>
+<section id="termv" class="page" hidden>
+<header class="page-head"><h1>Terminal</h1><p class="page-lead">Type help to see what the terminal can do.</p></header>
+<pre id="tout"></pre>
+<form id="tf"><input id="tq" placeholder="$ help" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"><button type="submit">Run</button></form>
+</section>
+</main>
+<script>
+const STOP=new Set("a an the is are was were be to of in on at for and or it this that what why how who when where do does did i you me my can with as by from tell about explain define describe meaning mean please could would should know want need give list show say ask make use example thing work".split(" "));
+const STOP2=new Set(("a an the and or but if then than so of to in on at for from by with as is are was were be been being it its this that these those i you he she we they them his her our your their my me not no do does did done have has had will would can could should may might about into over after before also just more most other some such only very there here what which who whom when where why how all any each both few many much own same too up down out off again further once").split(" "));
+const MIN_SCORE=1.0,MAXLEARN=150;
+
+function tokens(text){
+  const out=[];
+  for(let w of (text.toLowerCase().match(/[a-z0-9_]+/g)||[])){
+    if(STOP.has(w))continue;
+    for(const suf of ["ing","ed","es","s"]){
+      if(w.endsWith(suf)&&w.length-suf.length>=3){w=w.slice(0,-suf.length);break;}
+    }
+    if(STOP.has(w))continue;
+    out.push(w);
+  }
+  return out;
+}
+function sentences(t){return t.split(/(?<=[.!?])\s+|\n+/).map(s=>s.trim()).filter(Boolean);}
+
+/* ---------- search index ---------- */
+let chunks=[],df={},avg=1,base=[];
+function build(raw){
+  const ord={};
+  chunks=raw.map(c=>{const tk=tokens(c.t),tf={};tk.forEach(t=>tf[t]=(tf[t]||0)+1);
+    ord[c.s]=(ord[c.s]||0)+1;
+    return{s:c.s,t:c.t,tf,o:ord[c.s],st:new Set(tokens(String(c.s||"").replace(/[._\-]+/g," "))),len:tk.length};}).filter(c=>c.len);
+  df={};chunks.forEach(c=>Object.keys(c.tf).forEach(t=>df[t]=(df[t]||0)+1));
+  avg=chunks.reduce((a,c)=>a+c.len,0)/(chunks.length||1);
+}
+function ls(key){try{return JSON.parse(localStorage.getItem(key)||"[]");}catch(e){return[];}}
+function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return true;}catch(e){return false;}}
+function reload(){
+  build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls("learned").flatMap(x=>x.chunks)));
+  $("stat").textContent=chunks.length+" chunks loaded · v3 (2026-12-26)";
+}
+function search(q,k=5){
+  const qt=[...new Set(tokens(q))],n=chunks.length,res=[];
+  if(!qt.length)return res;
+  for(const c of chunks){
+    if(/^Topics of /.test(c.t))continue;          // keyword lists are never an answer
+    let score=0,matched=0;
+    for(const t of qt){
+      const f=c.tf[t];if(!f)continue;matched++;
+      const idf=Math.log(1+(n-df[t]+0.5)/(df[t]+0.5));
+      score+=idf*f*2.5/(f+1.5*(0.25+0.75*c.len/avg));
+      if(c.st.has(t))score+=idf*2.5;          // the page is about this word
+    }
+    if(score>0)res.push([score*(c.o===1?1.25:1),c,matched/qt.length]);   // the first paragraph of a page is its definition
+  }
+  return res.sort((a,b)=>b[0]-a[0]).slice(0,k);
+}
+const UNKNOWN="I don't know that yet.";
+function answer(q,loose){
+  const qs=new Set(tokens(q)),hits=search(q);
+  if(!hits.length||hits[0][0]<MIN_SCORE)return{text:UNKNOWN,src:[]};
+  if(!loose&&hits[0][2]<0.6)return{text:UNKNOWN,src:[]};   // the question's words must really be in the text
+  const seen=new Set(),picked=[],used=[];
+  for(const [,c] of hits){
+    const ss=sentences(c.t).filter(s=>!/^Topics of /.test(s)&&!/Source: https?:/.test(s)&&s.split(/\s+/).length>=4);
+    const scored=ss.map((s,i)=>{const tk=[...new Set(tokens(s))],ov=tk.filter(t=>qs.has(t)).length;
+      return{i,s,ov,rel:ov/(1+Math.log(1+tk.length))};}).filter(x=>x.ov>0);
+    if(!scored.length)continue;
+    const idx=scored.sort((a,b)=>b.rel-a.rel||a.i-b.i).slice(0,3).map(x=>x.i);
+    if(scored.some(x=>x.i===0)&&!idx.includes(0))idx.push(0);   // lead with the page's opening line
+    idx.sort((a,b)=>a-b);
+    let took=0;
+    for(const i of idx){const s=ss[i],key=s.toLowerCase();if(seen.has(key))continue;seen.add(key);picked.push(s);took=1;if(picked.length>=3)break;}
+    if(took)used.push(c.s);
+    if(picked.length>=3)break;
+  }
+  if(!picked.length)return{text:UNKNOWN,src:[]};
+  return{text:picked.join(" "),src:[...new Set(used)]};
+}
+
+/* ---------- learning from Wikipedia (in the browser) ---------- */
+function condense(blocks){
+  const seen=new Set(),sents=[];
+  for(const b of blocks)for(let s of b.split(/(?<=[.!?])\s+/)){
+    s=s.trim();const n=s.split(/\s+/).length;
+    if(n>=6&&n<=60&&!seen.has(s.toLowerCase())){seen.add(s.toLowerCase());sents.push(s);}
+  }
+  if(!sents.length)return null;
+  const wordsOf=s=>(s.toLowerCase().match(/[a-z0-9']+/g)||[]).filter(w=>w.length>2&&!STOP2.has(w));
+  const freq={};sents.forEach(s=>wordsOf(s).forEach(w=>freq[w]=(freq[w]||0)+1));
+  const scored=[];
+  sents.forEach((s,i)=>{
+    const ws=wordsOf(s);if(!ws.length)return;
+    let sc=[...new Set(ws)].reduce((a,w)=>a+freq[w],0)/(Math.sqrt(ws.length)+1);
+    if(i<3)sc*=1.2;
+    scored.push([sc,i,s]);
+  });
+  scored.sort((a,b)=>b[0]-a[0]);
+  const chosen=[];let total=0;
+  for(const [sc,i,s] of scored.slice(0,12)){if(total+s.length>2500)continue;chosen.push([i,s]);total+=s.length;}
+  chosen.sort((a,b)=>a[0]-b[0]);
+  return{
+    points:chosen.map(x=>x[1]),
+    summary:scored.slice(0,3).sort((a,b)=>a[1]-b[1]).map(x=>x[2]),
+    kw:Object.entries(freq).sort((a,b)=>b[1]-a[1]).slice(0,8).map(x=>x[0])
+  };
+}
+async function wikiLearn(topic){
+  const api="https://en.wikipedia.org/w/api.php";
+  const j=async p=>(await fetch(api+"?"+new URLSearchParams(Object.assign({format:"json",origin:"*"},p)))).json();
+  const words=(topic.toLowerCase().match(/[a-z0-9]+/g)||[]).filter(w=>!STOP.has(w));
+  const res=await j({action:"query",list:"search",srsearch:words.join(" ")||topic,srlimit:"3"});
+  const store=ls("learned");let added=0;
+  for(const h of res.query.search){
+    const t=h.title,url="https://en.wikipedia.org/wiki/"+encodeURIComponent(t.replace(/ /g,"_"));
+    if(store.some(x=>x.url===url))continue;
+    const pg=await j({action:"query",prop:"extracts",explaintext:"1",titles:t,redirects:"1"});
+    const text=Object.values(pg.query.pages)[0].extract||"";
+    if(text.length<200||/(may|can) (also )?refer to/i.test(text.slice(0,300)))continue; // skip disambiguation pages
+    const c=condense(text.split("\n").map(x=>x.trim()).filter(x=>x.length>=40));
+    if(!c)continue;
+    const groups=[];for(let i=0;i<c.points.length;i+=3)groups.push(c.points.slice(i,i+3).join(" "));
+    const paras=[t+". Source: "+url+"\n"+c.summary.join(" "),"Topics of "+t+": "+c.kw.join(", ")+"."].concat(groups);
+    store.push({url,title:t,chunks:paras.map(p=>({s:"wikipedia: "+t,t:p}))});
+    if(++added>=2)break;
+  }
+  while(store.length>MAXLEARN)store.shift();
+  lsSet("learned",store);
+  return added;
+}
+
+/* ---------- state: one chat per visit, nothing is saved ---------- */
+function jget(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v;}catch(e){return d;}}
+try{localStorage.removeItem("chats_v1");}catch(e){}   // drop chats saved by older versions
+let cur=null;
+function newChat(){cur={id:Date.now(),title:"New chat",msgs:[]};renderLog();}
+function push(r,t,src){cur.msgs.push({r,t,src:src||[]});if(r==="me"&&cur.title==="New chat")cur.title=t.slice(0,40);}
+
+/* ---------- history summary (extractive, no model needed) ---------- */
+function pairs(msgs){
+  const out=[];
+  for(let i=0;i<msgs.length;i++)if(msgs[i].r==="me"){const n=msgs[i+1];out.push([msgs[i].t,n&&n.r==="ai"?n.t:""]);}
+  return out;
+}
+function summarize(msgs){
+  const p=pairs(msgs);if(!p.length)return"";
+  return p.map(([q,a])=>"• "+q.slice(0,80)+" → "+(a&&a!==UNKNOWN?(sentences(a)[0]||"").slice(0,120):"(no answer)")).join("\n");
+}
+function lastUser(){const m=cur.msgs.filter(x=>x.r==="me"&&!x.t.startsWith("/")&&!intent(x.t));return m.length>1?m[m.length-2].t:"";} // the question before this one (skips /commands and chat-meta questions)
+const FOLLOW=new Set(["more","again","else","detail","details","continue","next","same","why","how"]);
+function expand(q){ // only a bare follow-up ("tell me more", "why?") borrows the question before it
+  const prev=lastUser();if(!prev)return q;
+  return tokens(q).filter(t=>!FOLLOW.has(t)).length?q:q+" "+prev;
+}
+
+/* ---------- activity + server status ---------- */
+function setAct(t){$("act").textContent=t||"";}
+async function pollSrv(){
+  if(!remote()){$("srv").textContent="";return;}
+  try{const j=await (await rfetch("/status")).json();$("srv").textContent="Server: "+j.note+" · "+(j.steps||0)+" steps · loss "+j.val_loss;}
+  catch(e){$("srv").textContent="Server: waking up…";}
+}
+/* ---------- rendering ---------- */
+function $(id){return document.getElementById(id);}
+function renderText(el,text){
+  el.textContent="";
+  text.split(/```/).forEach((part,i)=>{
+    if(i%2){const pre=document.createElement("pre");pre.textContent=part.replace(/^\w*\n/,"");el.appendChild(pre);}
+    else if(part)el.appendChild(document.createTextNode(part));
+  });
+}
+function bubble(r,text,src){
+  const d=document.createElement("div");d.className="m "+r;renderText(d,text);
+  if(src&&src.length){const s=document.createElement("span");s.className="src";s.textContent="from: "+src.join(", ");d.appendChild(s);}
+  $("log").appendChild(d);$("log").scrollTop=1e9;return d;
+}
+function renderLog(){
+  $("log").textContent="";
+  $("title").textContent=cur.title;
+  if(!cur.msgs.length)bubble("ai","Hi! Ask me anything, or type /help. If I don't know, I look it up on Wikipedia and remember it.");
+  cur.msgs.forEach(m=>bubble(m.r,m.t,m.src));
+}
+async function say(text,src){ // typewriter effect, then save
+  push("ai",text,src);
+  const d=bubble("ai","");let i=0;
+  await new Promise(res=>{
+    const t=setInterval(()=>{
+      i+=Math.max(2,Math.ceil(text.length/120));
+      renderText(d,text.slice(0,i));$("log").scrollTop=1e9;
+      if(i>=text.length){clearInterval(t);renderText(d,text);if(src&&src.length){const s=document.createElement("span");s.className="src";s.textContent="from: "+src.join(", ");d.appendChild(s);}res();}
+    },16);
+  });
+}
+function showTab(n){
+  $("chatv").hidden=n!=="chat";$("termv").hidden=n!=="term";
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===n));
+}
+
+/* ---------- optional private server (Render): only YOU, only with your token ---------- */
+function remote(){return jget("remote",null);}
+function rfetch(path,opt){const r=remote();opt=opt||{};opt.headers=Object.assign({Authorization:"Bearer "+r.token},opt.headers||{});return fetch(r.url+path,opt);}
+function sendChat(t){if(!remote()||!t)return;rfetch("/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:t})}).catch(()=>{});}
+
+/* ---------- from-scratch model (trained by train.py, runs here) ---------- */
+let MODEL;
+async function loadModel(){
+  if(MODEL!==undefined)return MODEL;
+  try{let r=null;if(remote()){try{r=await rfetch("/model.json");if(!r.ok)r=null;}catch(e){r=null;}}
+    if(!r)r=await fetch("model.json?t="+Date.now());if(!r.ok)throw 0;const m=await r.json();
+    ["E","W1","b1","W2","b2"].forEach(k=>m[k]=Float32Array.from(m[k]));MODEL=m;}
+  catch(e){MODEL=null;}
+  return MODEL;
+}
+function generate(M,prompt,n=300,temp=0.8){
+  const {vocab,ctx,dim,hid}=M,V=vocab.length;
+  let ids=Array.from(prompt).map(c=>vocab.indexOf(c)).filter(i=>i>=0);
+  while(ids.length<ctx)ids.unshift(0);
+  let out="";
+  for(let s=0;s<n;s++){
+    const x=new Float32Array(ctx*dim),c=ids.slice(-ctx);
+    for(let i=0;i<ctx;i++)for(let j=0;j<dim;j++)x[i*dim+j]=M.E[c[i]*dim+j];
+    const h=Float32Array.from(M.b1);
+    for(let k=0;k<x.length;k++){const xv=x[k],o=k*hid;for(let j=0;j<hid;j++)h[j]+=xv*M.W1[o+j];}
+    for(let j=0;j<hid;j++)h[j]=Math.tanh(h[j]);
+    const z=Float32Array.from(M.b2);
+    for(let j=0;j<hid;j++){const hv=h[j],o=j*V;for(let v=0;v<V;v++)z[v]+=hv*M.W2[o+v];}
+    let mx=-1e9;for(let v=0;v<V;v++){z[v]/=temp;if(z[v]>mx)mx=z[v];}
+    let sum=0;for(let v=0;v<V;v++){z[v]=Math.exp(z[v]-mx);sum+=z[v];}
+    let r=Math.random()*sum,nx=V-1;for(let v=0;v<V;v++){r-=z[v];if(r<=0){nx=v;break;}}
+    ids.push(nx);out+=vocab[nx];
+  }
+  return out;
+}
+
+/* ---------- terminal (runs in your browser, read-only on the brain) ---------- */
+function files(){const m={};chunks.forEach(c=>(m[c.s]=m[c.s]||[]).push(c.t));return m;}
+function calc(e){
+  if(!/^[\d+\-*/().%\s^]+$/.test(e))throw new Error("only numbers and + - * / ( ) % ^");
+  return String(Function('"use strict";return ('+e.replace(/\^/g,"**")+')')());
+}
+let PY;
+async function loadPy(print){
+  if(PY)return PY;
+  print("loading Python (about 10 MB, first time only)…");
+  await new Promise((ok,bad)=>{const s=document.createElement("script");
+    s.src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js";s.onload=ok;s.onerror=()=>bad(new Error("could not load Pyodide"));document.head.appendChild(s);});
+  PY=await loadPyodide();return PY;
+}
+const HELP_T="ls [filter]   list files in the brain\ncat FILE      show a file\nhead FILE [n] first n lines\ngrep WORD     search all files\nwc FILE       count lines/words\nask QUESTION  ask the AI\ngen TEXT      generate text with the from-scratch model\ncalc 2+2*3    calculator\npy CODE       run Python (real Python in your browser)\ndate  echo  history  clear";
+async function runCmd(line,print){
+  const [cmd,...rest]=line.trim().split(/\s+/),arg=rest.join(" "),F=files();
+  switch(cmd){
+    case"":return;
+    case"help":return print(HELP_T);
+    case"clear":$("tout").textContent="";return;
+    case"date":return print(new Date().toString());
+    case"echo":return print(arg);
+    case"ls":{const k=Object.keys(F).filter(n=>n.includes(arg)).sort();return print(k.length?k.join("\n"):"(no files)");}
+    case"cat":{const k=Object.keys(F).find(n=>n===arg)||Object.keys(F).find(n=>n.includes(arg));return print(k&&arg?F[k].join("\n\n"):"cat: no such file");}
+    case"head":{const n=+rest[rest.length-1]||10,name=isNaN(+rest[rest.length-1])?arg:rest.slice(0,-1).join(" ");
+      const k=Object.keys(F).find(x=>x.includes(name));return print(k?F[k].join("\n").split("\n").slice(0,n).join("\n"):"head: no such file");}
+    case"wc":{const k=Object.keys(F).find(x=>x.includes(arg));if(!k||!arg)return print("wc: no such file");
+      const t=F[k].join("\n");return print(t.split("\n").length+" lines "+t.split(/\s+/).length+" words "+t.length+" chars  "+k);}
+    case"grep":{if(!arg)return print("usage: grep WORD");const out=[];
+      for(const [n,a] of Object.entries(F))for(const t of a)for(const l of t.split("\n"))if(l.toLowerCase().includes(arg.toLowerCase()))out.push(n+": "+l.slice(0,160));
+      return print(out.slice(0,40).join("\n")||"(no matches)");}
+    case"history":return print(cur.msgs.filter(m=>m.r==="me").map((m,i)=>(i+1)+"  "+m.t).join("\n")||"(empty)");
+    case"calc":try{return print(calc(arg));}catch(e){return print("calc: "+e.message);}
+    case"ask":{const r=answer(arg);return print(r.text+(r.src.length?"\n[from: "+r.src.join(", ")+"]":""));}
+    case"gen":{const M=await loadModel();return print(M?generate(M,arg||"\n",300):"No model yet. Run the workflow after the brain has 3000+ characters.");}
+    case"py":{try{const py=await loadPy(print);
+      py.setStdout({batched:s=>print(s)});py.setStderr({batched:s=>print(s)});
+      const r=await py.runPythonAsync(arg);if(r!==undefined)print(String(r));}catch(e){print(String(e.message||e).split("\n").slice(-3).join("\n"));}return;}
+    default:print(cmd+": command not found (type help)");
+  }
+}
+
+/* ---------- slash commands ---------- */
+const HELP_C="/new  new chat\n/summary  summary of this chat\n/remember FACT  I keep it forever on this device\n/memory  show what I remember\n/forget  clear memory + learned pages\n/teach question = answer\n/learn TOPIC  read Wikipedia now\n/gen TEXT  generate text with my own trained model\n/connect URL TOKEN  link your private training server\n/server  server status\n/disconnect  unlink the server\n/terminal  open the terminal\n/export  download this chat\n/clear  start a new chat\n\nChats are not saved: each visit starts a new chat.";
+async function slash(v){
+  const [c,...r]=v.split(/\s+/),arg=r.join(" ");
+  switch(c){
+    case"/help":return say(HELP_C);
+    case"/new":newChat();showTab("chat");return;
+    case"/chats":return say("Chat history is off. Nothing is saved: each visit starts a new chat.");
+    case"/terminal":return showTab("term");
+    case"/summary":{const s=summarize(cur.msgs);return say(s?"Summary of this chat:\n"+s:"Nothing to summarize yet.");}
+    case"/remember":{if(!arg)return say("Use: /remember something");const m=ls("memory");m.push(arg);lsSet("memory",m);reload();return say("Remembered: "+arg);}
+    case"/memory":{const m=ls("memory");return say(m.length?"I remember:\n"+m.map((x,i)=>(i+1)+". "+x).join("\n"):"Nothing remembered yet. Use /remember.");}
+    case"/forget":lsSet("taught",[]);lsSet("learned",[]);lsSet("memory",[]);reload();return say("Cleared memory, taught answers and learned pages on this device.");
+    case"/teach":{const i=arg.indexOf("=");if(i<0)return say("Use: /teach question = answer");
+      const t=ls("taught");t.push({s:"taught (this device)",t:arg.slice(0,i).trim()+"\n"+arg.slice(i+1).trim()});lsSet("taught",t);reload();return say("Got it. Saved in this browser only.");}
+    case"/learn":return lookup(arg,arg);
+    case"/gen":{setAct("Generating with my own model…");const M=await loadModel();
+      if(!M)return say("My own model isn't trained yet. It trains in GitHub Actions once the brain has 3000+ characters of text.");
+      const out=generate(M,arg||"\n",300);
+      return say("Generated by my own from-scratch model (trained on "+M.chars+" characters, loss "+M.val_loss+"). Expect rough text:\n```\n"+arg+out+"\n```");}
+    case"/connect":{const [u,tok]=r;if(!u||!tok||!/^https:\/\//.test(u))return say("Use: /connect https://your-app.onrender.com YOUR_TOKEN");
+      lsSet("remote",{url:u.replace(/\/+$/,""),token:tok});
+      try{const x=await rfetch("/status");if(!x.ok)throw 0;MODEL=undefined;pollSrv();return say("Connected. From now on I send ONLY your messages from this device to your server to train on. Nobody else's.");}
+      catch(e){localStorage.removeItem("remote");return say("Could not connect. Check the URL and token (the server may be waking up, try again in a minute).");}}
+    case"/disconnect":localStorage.removeItem("remote");MODEL=undefined;pollSrv();return say("Disconnected. Nothing is sent anywhere now.");
+    case"/server":{if(!remote())return say("Not connected. Use /connect URL TOKEN.");
+      try{const j=await (await rfetch("/status")).json();return say("Server: "+j.note+"\nTraining steps: "+j.steps+"\nLoss: "+j.val_loss+"\nRounds this session: "+j.rounds);}
+      catch(e){return say("Server not answering (it may be waking up).");}}
+    case"/export":{const b=new Blob([JSON.stringify(cur,null,2)],{type:"application/json"}),a=document.createElement("a");
+      a.href=URL.createObjectURL(b);a.download="chat-"+cur.id+".json";a.click();return say("Exported this chat.");}
+    case"/clear":newChat();return;
+    default:return say("Unknown command. Type /help.");
+  }
+}
+
+/* ---------- small talk and questions about the chat itself ---------- */
+function intent(v){
+  const t=v.toLowerCase().trim();
+  if(/^(hi+|hello+|hey+|yo|sup|hola|good (morning|afternoon|evening))\b[\s!.,a-z]{0,12}$/.test(t))return"Hi! Ask me a question, or try /help. I answer from the text I have read, and if I don't know something I look it up on Wikipedia.";
+  if(/^(thanks|thank you|thx|ty)\b/.test(t))return"You're welcome!";
+  if(/\b(who|what) are you\b|what can you do|what do you do/.test(t))return"I'm a small AI that runs from your GitHub folder. I answer from text I have read (brain folder, Wikipedia, things you teach me). I don't save chat history (each visit starts fresh), but I keep what you teach me and what I learn from Wikipedia, and I have my own small model you can try with /gen. I'm much simpler than Claude and I can't really reason.";
+  if(/^(what (did|have) (we|i) (say|said|ask|asked|talk|talked|discuss|discussed)|recap|summar)/.test(t)||/\b(recap|summary) of (this|our|the) (chat|conversation)\b/.test(t)){
+    const s=summarize(cur.msgs.slice(0,-1));
+    return s?"So far in this chat:\n"+s:"This chat is empty so far.";
+  }
+  return null;
+}
+
+/* ---------- Wikipedia lookup + chat flow ---------- */
+function permanentLink(topic){
+  const host=location.hostname,repo=location.pathname.split("/")[1];
+  if(!host.endsWith(".github.io")||!repo)return;
+  const href="https://github.com/"+host.split(".")[0]+"/"+repo+"/issues/new?title="+encodeURIComponent("learn: "+topic);
+  const d=bubble("ai","Saved on this device. To keep it for good on every device: ");
+  const a=document.createElement("a");a.href=href;a.target="_blank";a.rel="noopener";a.textContent="tap here, then Submit new issue";d.appendChild(a);
+}
+async function lookup(v,topic){
+  setAct("Looking it up on Wikipedia…");bubble("ai","Looking that up on Wikipedia…");
+  try{
+    const n=await wikiLearn(topic);
+    renderLog();
+    if(!n)return say("I couldn't find a good article for that. Try a shorter topic name.");
+    reload();
+    const r=answer(expand(v),true);   // we just read about this topic, so accept a weaker match
+    if(r.src.length){await say(r.text,r.src);permanentLink(topic);}
+    else await say("I read about it but still can't answer that. Try rephrasing.");
+  }catch(err){renderLog();await say("I couldn't reach Wikipedia right now.");}
+}
+let busy=false;
+const ADULT=/\b(sex|sexy|sexual|porn|porno|pornography|nude|nudes|naked|xxx|nsfw|rape|blowjob|dick|cock|pussy|vagina|penis|boobs|tits|orgasm|masturbat\w*|hentai|milf|onlyfans|camgirl|erotic\w*|slut|whore|bdsm|fetish|anal|horny|nudes|escort)\b|\b18\s*\+/i;
+$("f").addEventListener("submit",async e=>{
+  e.preventDefault();if(busy)return;
+  const v=$("q").value.trim();if(!v)return;
+  if(ADULT.test(v)){ $("q").value=""; await say("That message was deleted: adult (18+) content is not allowed here. Ask me something else."); return; }
+  $("q").value="";push("me",v);bubble("me",v);busy=true;
+  if(!v.startsWith("/"))sendChat(v);else if(/^\/(teach|remember)\s/.test(v))sendChat(v.replace(/^\/\w+\s+/,""));
+  setAct("Searching what I know…");
+  try{
+    if(v.startsWith("/"))await slash(v);
+    else{
+      const it=intent(v);
+      if(it){await say(it);return;}
+      const r=answer(expand(v));
+      if(r.src.length)await say(r.text,r.src);
+      else await lookup(v,v.replace(/[?!.]+$/,""));
+    }
+  }finally{busy=false;setAct("");}
+});
+$("tf").addEventListener("submit",async e=>{
+  e.preventDefault();const v=$("tq").value;$("tq").value="";
+  const out=$("tout"),print=s=>{out.textContent+=s+"\n";out.scrollTop=1e9;};
+  print("$ "+v);
+  try{await runCmd(v,print);}catch(err){print("error: "+err.message);}
+});
+document.querySelectorAll("nav button[data-t]").forEach(b=>b.onclick=()=>showTab(b.dataset.t));
+document.querySelectorAll("nav button[data-a]").forEach(b=>b.onclick=async()=>{
+  if(busy)return;showTab("chat");
+  if(b.dataset.a==="new"){newChat();return;}
+  busy=true;try{await slash("/summary");}finally{busy=false;}
+});
+setInterval(pollSrv,30000);
+
+fetch("index.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  base=d.chunks;reload();newChat();
+  $("tout").textContent="Terminal. Type help.\n";pollSrv();
+}).catch(()=>{$("stat").textContent="could not load index.json";if(!cur)newChat();});
+
+</script>
+</body>
+</html>

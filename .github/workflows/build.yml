@@ -30,11 +30,6 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-        with:
-          repository: ${{ format('{0}/folder-ai-source', github.repository_owner) }}   # the private source repo (it was renamed from malwarenever-gif/Private_files)
-          token: ${{ secrets.PRIVATE_TOKEN }}
-          ref: main
-          path: private
 
       - uses: actions/setup-python@v5
         with:
@@ -42,7 +37,30 @@ jobs:
 
       - run: pip install numpy
 
+      - name: Fetch the private source repo
+        id: priv
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ format('{0}/folder-ai-source', github.repository_owner) }}
+          token: ${{ secrets.PRIVATE_TOKEN }}
+          ref: main
+          path: private
+
+      - name: Pick the source
+        id: src
+        run: |
+          if [ -f private/app.py ]; then
+            echo "dir=private" >> "$GITHUB_OUTPUT"
+            echo "Private source repo: yes (learn + train + build)" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "dir=." >> "$GITHUB_OUTPUT"
+            echo "::warning::PRIVATE_TOKEN could not read the private repo. Building from the public copy; the weekly search/learn/train steps are skipped."
+            echo "Private source repo: no (PRIVATE_TOKEN). Built from the public copy; weekly learn/train skipped." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Unpack bundle
+        if: steps.src.outputs.dir == 'private'
         working-directory: private
         run: |
           unzip -q -o ai_bundle.zip -d _bundle
@@ -55,7 +73,7 @@ jobs:
           [ -f topics.txt ] || cp _bundle/topics.txt topics.txt
 
       - name: Add requested topic
-        if: github.event_name == 'issues'
+        if: github.event_name == 'issues' && steps.src.outputs.dir == 'private'
         working-directory: private
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
@@ -73,6 +91,7 @@ jobs:
           gh issue close "$ISSUE_NUMBER" -R "${{ github.repository }}" --comment "Added to topics. Site updates in about a minute." || true
 
       - name: Search web
+        if: steps.src.outputs.dir == 'private'
         working-directory: private
         env:
           PER_TOPIC: "3"
@@ -84,6 +103,7 @@ jobs:
         run: python3 _bundle/search.py topics.txt brain
 
       - name: Learn from sources
+        if: steps.src.outputs.dir == 'private'
         working-directory: private
         env:
           MAX_CHARS: "2500"
@@ -91,12 +111,14 @@ jobs:
         run: python3 _bundle/learn.py sources.txt brain
 
       - name: Train model
+        if: steps.src.outputs.dir == 'private'
         working-directory: private
         env:
           TRAIN_SECONDS: ${{ github.event.inputs.train_seconds || '5' }}
         run: python3 _bundle/train.py brain model
 
       - name: Save back to PRIVATE repo
+        if: steps.src.outputs.dir == 'private'
         working-directory: private
         run: |
           git config user.name "github-actions[bot]"
@@ -115,13 +137,19 @@ jobs:
           fi
 
       - name: Build site
-        working-directory: private
         run: |
-          mkdir -p ../site
-          python3 _bundle/build_index.py brain ../site _bundle/index.html
-          [ -f model/model.json ] && cp model/model.json ../site/model.json || true
-          cp agent.html ../site/agent.html
-          [ -f kb_extra.js ] && cp kb_extra.js ../site/kb_extra.js || true
+          mkdir -p site
+          if [ "${{ steps.src.outputs.dir }}" = "private" ]; then
+            python3 private/_bundle/build_index.py private/brain site private/_bundle/index.html
+            [ -f private/model/model.json ] && cp private/model/model.json site/model.json || true
+            cp private/agent.html site/agent.html
+            [ -f private/kb_extra.js ] && cp private/kb_extra.js site/kb_extra.js || true
+          else
+            python3 build_index.py brain site index.html
+            [ -f model/model.json ] && cp model/model.json site/model.json || true
+            cp agent.html site/agent.html
+            [ -f kb_extra.js ] && cp kb_extra.js site/kb_extra.js || true
+          fi
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

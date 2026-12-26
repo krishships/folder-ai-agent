@@ -1,0 +1,9 @@
+This AI reads every text file in the brain folder of your GitHub repo.
+Edit or add files in brain/ and the site rebuilds itself in about a minute.
+
+Python is a programming language that is great for scripting, games and AI glue code.
+
+To teach it on one device, type: /teach question = answer. That is saved in your browser only.
+Type /remember something to make it remember a fact. Type /summary for a summary of the chat.
+Type /gen to generate text with the model that was trained from scratch on this folder.
+Open the Terminal tab to run commands like ls, grep, calc and py (real Python in the browser).
