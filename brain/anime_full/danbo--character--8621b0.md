@@ -15,4 +15,4 @@ Flickr returns over 36,000 photos tagged "Danboard". On images found on the Inte
 
 As of 2012 Danbo is being used as a Mascot for the Thai PBS show "Little Citizen".
 
-Danbo has also inspired a line of consumer electronics: The Japanese company Planex Communications has introduced a wireless LAN router and a USB hub. Danbo (character) designed like Danbo's head, and Cheero has a line of Danbo batteries and USB cables. Most surprisingly, the Yotsuba Danbo head is also used as packaging for condoms made by the Japanese brand Okamoto.
+Danbo has also inspired a line of consumer electronics: The Japanese company Planex Communications has introduced a wireless LAN router and a USB hub. Danbo designed like Danbo's head, and Cheero has a line of Danbo batteries and USB cables. Most surprisingly, the Yotsuba Danbo head is also used as packaging for condoms made by the Japanese brand Okamoto.

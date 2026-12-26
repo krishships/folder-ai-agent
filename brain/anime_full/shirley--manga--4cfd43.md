@@ -7,4 +7,4 @@ At San Diego Comic-Con 2007, CMX announced that they had licensed the series for
 
 A columnist for Manga News felt the artwork was not as good as that in Mori's next work Emma but was still satisfactory. They also praised the characters, while also describing the story as "uneven". Katherine Dacey of Manga Critic praised the artwork and overall story, though she felt some of the chapters were unfinished.
 
-In the 2015 edition of the Kono Manga ga Sugoi! Shirley (manga) guidebook's list of the top 20 manga for male readers, the series ranked eighth.
+In the 2015 edition of the Kono Manga ga Sugoi! Shirley guidebook's list of the top 20 manga for male readers, the series ranked eighth.

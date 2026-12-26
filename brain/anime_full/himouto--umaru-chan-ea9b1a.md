@@ -49,7 +49,7 @@ Written and illustrated by Sankakuhead, two-one-shot chapters of Himouto! Umaru-
 
 In North America, the manga was licensed for an English release by Seven Seas Entertainment. The 12 volumes of Himouto! Umaru-chan and the volume of Himouto! Umaru-chan G were released from May 22, 2018, to March 30, 2021.
 
-A spin-off manga series, Himouto! Umaru-chan S, was published on Niconico Seiga and Tonari no Young Jump, from March 20, 2014, to July 27, 2015. Shueisha released a single tankōbon volume on August 19, 2015. Another spin-off manga series, Akita Imokko! Ebina-chan, focuses on Nana Ebina, after the character ranked first on a Niconico Seiga's popularity poll, was published on Tonari no Young Jump and Niconico Seiga's Tonari no Yanjan! Himouto! Umaru-chan from December 7, 2015, to September 19, 2017. Two tankōbon volumes were released on November 18, 2016, and December 19, 2017.
+A spin-off manga series, Himouto! Umaru-chan S, was published on Niconico Seiga and Tonari no Young Jump, from March 20, 2014, to July 27, 2015. Shueisha released a single tankōbon volume on August 19, 2015. Another spin-off manga series, Akita Imokko! Ebina-chan, focuses on Nana Ebina, after the character ranked first on a Niconico Seiga's popularity poll, was published on Tonari no Young Jump and Niconico Seiga's Tonari no Yanjan! Umaru-chan from December 7, 2015, to September 19, 2017. Two tankōbon volumes were released on November 18, 2016, and December 19, 2017.
 
 A one-shot by Sankakuhead, titled Himouto! Umaru-chan 100, was released on Shueisha's Young Jump+ digital manga platform on October 1, 2026.
 

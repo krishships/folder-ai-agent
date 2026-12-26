@@ -1,9 +1,9 @@
 Urd (Oh My Goddess!). Source: https://en.wikipedia.org/wiki/Urd_(Oh_My_Goddess!)
-Urd is a fictional character in the popular Oh My Goddess! Urd (Oh My Goddess!) manga and anime, voiced by Toma Yumi. In the series, her character is only loosely based on the deity Urðr from Norse mythology. Visually, her character design shows influences from shoujo and Art Nouveau.
+Urd is a fictional character in the popular Oh My Goddess! Urd manga and anime, voiced by Toma Yumi. In the series, her character is only loosely based on the deity Urðr from Norse mythology. Visually, her character design shows influences from shoujo and Art Nouveau.
 
 Urd was one of a series of characters created by Kōsuke Fujishima, and is depicted as the older sister of Belldandy. Belldandy, Keiichi Morisato, Skuld and Urd make up the four major characters in Oh My Goddess!. Urd first appeared in the manga in chapter 14, Sexy sister, but she has also been depicted in a novel Ah! My Goddess: First End, three anime series Oh My Goddess! My Goddess and The Adventures of Mini-Goddess and in Ah! My Goddess: The Movie.
 
-Like her sisters, Belldandy and Skuld; Urd has her origins in Norse mythology. Urd is one of the three Norns and represents the past,. Nevertheless, other than her name, Urd like her Oh My Goddess! Urd (Oh My Goddess!) sisters has little in common with her Norse namesake.
+Like her sisters, Belldandy and Skuld; Urd has her origins in Norse mythology. Urd is one of the three Norns and represents the past,. Nevertheless, other than her name, Urd like her Oh My Goddess! Urd sisters has little in common with her Norse namesake.
 
 Unlike the problems with transliteration that were encountered with Belldandy, "Urd" presented no significant difficulties for translators. While Toren Smith determined that "Urthr" would be the more accurate translation of the Old Norse, when translating the manga series into English he acknowledged that "Urd" was an accepted alternate translation, and thus was comfortable using the spelling.
 

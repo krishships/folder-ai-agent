@@ -21,7 +21,7 @@ The film soundtrack was composed by Yellow Magic Orchestra member Haruomi Hosono
 
 The second movement of Dvořák's ninth symphony scores a scene toward the end of the film that is titled after the piece's popular name, New World Symphony.
 
-Justin Sevakis of Anime News Network commented that the film was "a beautiful journey, albeit an ominous one. Slowly, the mood of the trek shifts from excited and childlike to desperate and profound". Carlos Ross of T.H.E.M. Night on the Galactic Railroad (film) gave it three out of five stars, praising its handling of death and stating that it "does have a good tale to tell" while comparing watching the film to a taking a long train ride. He called the film more of "an artsy curiosity" and that "children would probably nod off or walk away after the first hour or so". The film received the Ōfuji Noburō Award in 1985.
+Justin Sevakis of Anime News Network commented that the film was "a beautiful journey, albeit an ominous one. Slowly, the mood of the trek shifts from excited and childlike to desperate and profound". Carlos Ross of T.H.E.M. Night on the Galactic Railroad gave it three out of five stars, praising its handling of death and stating that it "does have a good tale to tell" while comparing watching the film to a taking a long train ride. He called the film more of "an artsy curiosity" and that "children would probably nod off or walk away after the first hour or so". The film received the Ōfuji Noburō Award in 1985.
 
 The 2012 film The Life of Budori Gusuko, another adaptation of Kenji Miyazawa's works directed by Gisaburō Sugii, would also depict the characters as anthropomorphic cats, reusing Giovanni's character design for its main character Budori Gusuko.
 

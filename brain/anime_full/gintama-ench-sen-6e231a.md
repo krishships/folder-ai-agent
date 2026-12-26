@@ -1,0 +1,6 @@
+Gintama': Enchōsen. Source: https://en.wikipedia.org/wiki/Gintama':_Enchōsen
+The episodes of the anime television series Gintama': Enchōsen are adapted from Hideaki Sorachi's manga "Gintama. The series debuted on TV Tokyo on October 4, 2012, serving as a direct continuation of the second "Gintama'" anime that concluded in March 2012. The core creative team from the second TV series remains intact for "Gintama': Enchōsen", with Yoichi Fujita continuing as the director.
+
+The show follows the unconventional samurai, Gintoki Sakata, his apprentice, Shinpachi Shimura, and the alien girl Kagura as they work as freelancers, taking on odd jobs to make ends meet—though often failing to pay their rent. The episodes were released across four DVDs from December 19, 2012, to May 22, 2013.
+
+"Gintama': Enchōsen" features two opening themes and two ending themes. The initial opening theme, "LET'S GO OUT" by AMOYAMO, is used from episodes 1 to 4 and during the "Gintama Classic" rerun episodes. The second opening theme, "Sakura Honeymoon" by SPYAIR, takes over from episode 5 onwards. The first ending theme, "Moonwalk" by MONOBRIGHT, is employed for episodes 1 to 4 and the "Gintama Classic" rerun episodes. The sixth ending theme, "Expect" by PAGE, is used from episode 5 onwards.

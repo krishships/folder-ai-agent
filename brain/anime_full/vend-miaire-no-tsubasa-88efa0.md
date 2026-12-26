@@ -1,0 +1,6 @@
+Vendémiaire no Tsubasa. Source: https://en.wikipedia.org/wiki/Vendémiaire_no_Tsubasa
+Vendémiaire no Tsubasa is a Japanese manga series written and illustrated by Mohiro Kitoh. It was serialized in Kodansha's manga magazine Monthly Afternoon from November 1995 to November 1997, with its chapters collected in two volumes.
+
+The story is broken up into eight differing sub-stories all involving a series of sentient mechanical puppets known as Vendémiaire. These stories all have a similar formula involving a Vendémiaire puppet encountering a boy or man that tries to help them with varying levels of success, usually trying to attain freedom for them. Overall these stories are somber and explore different contrasting opinions of human nature and how the Vendémiaire are treated by humans, often like slaves or worse. The Vendémiaire puppets have wings, and there is a strong flight motif throughout the various stories.
+
+Written and illustrated by Mohiro Kitoh, Vendémiaire no Tsubasa was irregularly serialized in Kodansha's manga magazine Monthly Afternoon from November 25, 1995, to November 25, 1997. Kodansha collected its eight chapters in two volumes, released on April 23 and December 18, 1997. Kodansha republished the series in a single volume on May 23, 2018.

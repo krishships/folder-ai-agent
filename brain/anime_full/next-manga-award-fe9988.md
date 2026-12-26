@@ -1,0 +1,4 @@
+Next Manga Award. Source: https://en.wikipedia.org/wiki/Next_Manga_Award
+The Next Manga Award is an annual award for manga series presented by Kadokawa Corporation's Da Vinci magazine and Niconico streaming website.
+
+The award was originally established on October 6, 2014, as a collaboration between Kadokawa Corporation's Da Vinci magazine and its Niconico streaming website. The award is divided into two categories, the first is for manga that have been published in print publications, and the second for series published online. In order for a series to be eligible, it must be currently serializing and have no more than five volumes published or have started serialization after January 1. The final decision is made by having fans vote. Voting was initially restricted to Japan until 2021, after which an English website was launched to allow voting from international fans.

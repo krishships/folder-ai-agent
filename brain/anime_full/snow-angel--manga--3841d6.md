@@ -1,11 +1,11 @@
 Snow Angel (manga). Source: https://en.wikipedia.org/wiki/Snow_Angel_(manga)
-Snow Angel is a Japanese manga series written and illustrated by Haruka Chizu. It was serialized in Shogakukan's Cheese! Snow Angel (manga) magazine from May 2023 to September 2024.
+Snow Angel is a Japanese manga series written and illustrated by Haruka Chizu. It was serialized in Shogakukan's Cheese! Snow Angel magazine from May 2023 to September 2024.
 
 Muku Shiraka is laid off after her company disbands, and after her father is killed in an accident, she and her sister Inori Shiraka move to a rural area of Japan to work as young carers for their grandfather, who is diagnosed with dementia. While dealing with a family that controls her obsessively, she reunites with her childhood friends Yuto and Saku Amasawa.
 
 Haruka Chizu had initially planned to write a romance manga, and even devised personalities for the Shiraka sisters and the Amasawa brothers, but changed the focus to young carers to add more interest to the story. She did research on the young carer community to portray them sensitively, including book readings and visits to NPOs. Chizu recalled in an interview that "more people than expected said that they were young carers or that their friends were young carers", which influenced her decision to refocus the manga.
 
-Snow Angel began serializing in Shogakukan's Cheese! Snow Angel (manga) magazine in its July 2023 issue, released on 24 May 2023. Shogakukan released the manga's first volume on 24 November 2023 under its Flower Comics Special imprint. Viz Media licensed Snow Angel for English-language distribution, and released the first volume on 13 May 2025. It is part of Viz's Shojo Beat imprint.
+Snow Angel began serializing in Shogakukan's Cheese! Snow Angel magazine in its July 2023 issue, released on 24 May 2023. Shogakukan released the manga's first volume on 24 November 2023 under its Flower Comics Special imprint. Viz Media licensed Snow Angel for English-language distribution, and released the first volume on 13 May 2025. It is part of Viz's Shojo Beat imprint.
 
 Snow Angel features several locations within Fukui Prefecture, with Chizu herself visiting the area to get references. In July 2024, in tandem with the third volume's publication, the manga announced a collaboration with its setting Minamiechizen, Fukui. It promoted the young carer issue the work is centered on with freely-distributed pamphlets.
 

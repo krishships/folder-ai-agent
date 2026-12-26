@@ -7,4 +7,4 @@ Kirara Imai is a young woman who, running late for her wedding, speeds in her ca
 
 In the French Dico Manga, Nicolas Finet described Kirara as a comedy of manners, full of light and uplifting situations, and of misunderstanding and entanglements. He added that its distinct undressed dimension was certainly a part of this works' commercial success in Japan. Natali commented in Bd Gest' that the art as well as the layout is in the usual vein of this kind of shōnen with the readers' attention obviously and mostly focused on fanservice in the form of close shots on underwear and buxom busts that populate the pages but regretted the lack of sensuality. The review concluded as a title far from unforgettable but pleasant with a zesty naughtiness.
 
-Mario Vuk found the first volume of the manga reminiscent of Tenchi Muyo! Kirara (manga) with a "simpler and more fluid" storytelling style.
+Mario Vuk found the first volume of the manga reminiscent of Tenchi Muyo! Kirara with a "simpler and more fluid" storytelling style.

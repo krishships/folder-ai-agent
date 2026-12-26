@@ -1,0 +1,2 @@
+Kazunori Itō. Source: https://en.wikipedia.org/wiki/Kazunori_Itō
+Kazunori Itō is a Japanese anime screenwriter and artist who is well known for his work in the.hack franchise and his writing for the 1995 Ghost in the Shell movie. Itō supervised the writing for the novel,.hack//Another Birth which was written by his student, Miu Kawasaki. He is a member of the artist group known as Headgear. Helen McCarthy in 500 Essential Anime Movies calls him "one of the best screenwriters in anime".

@@ -23,6 +23,6 @@ The first opening theme for episodes 1 to 29 is "Houki Gumo" by Rythem. The seco
 
 The first ending theme for episodes 1 to 12 is "Sunday" by The Babystars. The second ending theme for episodes 13 to 29 is "To All Tha Dreamers" by Soul'd Out. The third ending theme for episodes 30 to 42 is "Hummingbird" by Little by Little. The fourth ending theme for episodes 43 to 53 is "Re: START" by Surface. The fifth ending theme for episodes 54 to 62 is "Merry Go Round" by Mai Hoshimura. The sixth ending theme for episodes 63 to 68 is "Kokoro Bīdama". The first opening theme "Houki Gumo" is used as the final ending theme for episode 69.
 
-A video game, titled Yakitate!! Japan Gēmu 1-gō Chōjō Kessen!! Yakitate!! Japan published by Bandai, was released for the Nintendo DS on January 12, 2006. Characters also appeared in the crossover Shonen Sunday & Shonen Magazine White Comic, also for Nintendo DS in 2009.
+A video game, titled Yakitate!! Japan Gēmu 1-gō Chōjō Kessen!! Japan published by Bandai, was released for the Nintendo DS on January 12, 2006. Characters also appeared in the crossover Shonen Sunday & Shonen Magazine White Comic, also for Nintendo DS in 2009.
 
 Along with Fullmetal Alchemist, Yakitate!! Japan won the 49th Shogakukan Manga Award for the shōnen manga category in 2004.

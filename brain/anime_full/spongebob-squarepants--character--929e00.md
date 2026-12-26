@@ -71,8 +71,8 @@ During a panel at a fan convention in 2024, Kenny recounted a moment from a prev
 
 SpongeBob's translated well into related merchandise sales. In 2002, SpongeBob SquarePants dolls sold at a rate of 75,000 per week, which was faster than Tickle Me Elmo dolls were selling at the time. SpongeBob was popular in Japan, specifically with Japanese women. Nickelodeon's parent company Viacom purposefully targeted its marketing at women there as a way to build the SpongeBob SquarePants brand. Skeptics initially doubted that SpongeBob could be popular in Japan as the character's design is very different from the already popular designs for Hello Kitty and Pikachu. The character inspired a soap-filled sponge product manufactured by SpongeTech.
 
-In early 2009, the Simmons Jewelry Co. SpongeBob SquarePants (character) released a $75,000 diamond pendant as part of a SpongeBob collection.
+In early 2009, the Simmons Jewelry Co. SpongeBob SquarePants released a $75,000 diamond pendant as part of a SpongeBob collection.
 
 On May 17, 2013, Build-A-Bear Workshop introduced a new SpongeBob SquarePants collection in stores and online in North America.
 
-SpongeBob also inspired an automobile design. On July 13, 2013, Toyota, with Nickelodeon, unveiled plans for a SpongeBob-inspired Toyota Highlander. The 2014 Toyota Highlander concept vehicle was launched as part of a SpongeBob Day promotion at that day's game between the Giants and Padres in San Diego, and subsequently visited seven U.S. SpongeBob SquarePants (character) locations including the Nickelodeon Suites Resort Orlando in Florida.
+SpongeBob also inspired an automobile design. On July 13, 2013, Toyota, with Nickelodeon, unveiled plans for a SpongeBob-inspired Toyota Highlander. The 2014 Toyota Highlander concept vehicle was launched as part of a SpongeBob Day promotion at that day's game between the Giants and Padres in San Diego, and subsequently visited seven U.S. SpongeBob SquarePants locations including the Nickelodeon Suites Resort Orlando in Florida.

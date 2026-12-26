@@ -1,5 +1,5 @@
 Tenchi Muyo! Ryo-Ohki. Source: https://en.wikipedia.org/wiki/Tenchi_Muyo!_Ryo-Ohki
-Ryo-Ohki, known as simply Tenchi Muyo! Tenchi Muyo! Ryo-Ohki in North America, is a collection of Japanese OVAs created by Masaki Kajishima and animated by AIC. Initially released in 1992, it marked the beginning of the Tenchi Muyo! Tenchi Muyo! Ryo-Ohki franchise, composed of several manga, OVAs, TV series, and other related media. The first two OVA series were later licensed and distributed in North America by Pioneer Entertainment, with Funimation taking over the rights for the third series, and later taking over the rights for the first two OVAs. In 2020, Crunchyroll acquired worldwide streaming rights for the fourth and fifth seasons of the OVA.
+Ryo-Ohki, known as simply Tenchi Muyo! Ryo-Ohki in North America, is a collection of Japanese OVAs created by Masaki Kajishima and animated by AIC. Initially released in 1992, it marked the beginning of the Tenchi Muyo! Ryo-Ohki franchise, composed of several manga, OVAs, TV series, and other related media. The first two OVA series were later licensed and distributed in North America by Pioneer Entertainment, with Funimation taking over the rights for the third series, and later taking over the rights for the first two OVAs. In 2020, Crunchyroll acquired worldwide streaming rights for the fourth and fifth seasons of the OVA.
 
 Distribution of the first OVA series began in September 1992, releasing six episodes until 1993. The first series was so successful that a seventh special episode was released in September 1993, followed by a second OVA series with six additional episodes that began distribution from September 1994 until September 1995. The second OVA series ended on a cliffhanger, and a third OVA series was distributed in Japan in 2003. The third OVA series continued the Tenchi Muyo OVA storyline with six episodes, followed by a special episode released in September 2005 that concludes the third OVA storyline.
 
@@ -21,7 +21,7 @@ Muse Communication licensed the 4th and 5th series in Asia-Pacific and streamed 
 
 Bangai-hen: Galaxy Police Mihoshi's Space Adventure or Mihoshi Special is a special episode of the series.
 
-The special features the anime debut of Kiyone Makibi and Sasami's alter-ego, Pretty Sammy the latter made her debut in the Tenchi Muyo! Tenchi Muyo! Ryo-Ohki drama CD, Tenchi Muyo! Special: Creation of the Universe Journey across Space-Time.
+The special features the anime debut of Kiyone Makibi and Sasami's alter-ego, Pretty Sammy the latter made her debut in the Tenchi Muyo! Ryo-Ohki drama CD, Tenchi Muyo! Special: Creation of the Universe Journey across Space-Time.
 
 As usual, Mihoshi Kuramitsu was asleep on the deck of the house while everyone else was doing chores. After Ayeka questions Mihoshi's qualifications of being a Galaxy Policewoman, Mihoshi then tells the story of her and her partner Kiyone's greatest adventure: the "Ultra-Energy Matter" caper.
 

@@ -23,7 +23,7 @@ The second season, subtitled Kyoto Disturbance, aired for two consecutive cours,
 
 Following the second season's finale, it was announced that the series had been renewed for a third season.
 
-Aniplex of America screened the U.S. Rurouni Kenshin (2023 TV series) premiere for the series at the 2023 Anime Expo on July 3 in the Main Events stage of the Los Angeles Convention Center. A conversation between Aniplex producer Masami Niwa and voice actors Soma Saito and Rie Takahashi followed the screening. Crunchyroll is streaming the series outside of Asia. An English dub premiered on October 15, 2023, although neither Aniplex of America nor Crunchyroll revealed the cast. The English dub for the second season premiered on October 24, 2024.
+Aniplex of America screened the U.S. Rurouni Kenshin premiere for the series at the 2023 Anime Expo on July 3 in the Main Events stage of the Los Angeles Convention Center. A conversation between Aniplex producer Masami Niwa and voice actors Soma Saito and Rie Takahashi followed the screening. Crunchyroll is streaming the series outside of Asia. An English dub premiered on October 15, 2023, although neither Aniplex of America nor Crunchyroll revealed the cast. The English dub for the second season premiered on October 24, 2024.
 
 The storyboarding for the entire first season was handled by Hideyo Yamamoto.
 

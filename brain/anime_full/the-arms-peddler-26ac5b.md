@@ -1,0 +1,6 @@
+The Arms Peddler. Source: https://en.wikipedia.org/wiki/The_Arms_Peddler
+The Arms Peddler is a Japanese manga series written by Kyoichi Nanatsuki and illustrated by Night Owl. It has been serialized in Square Enix's manga magazine Young Gangan since May 2010.
+
+Sona Yuki, a young settler traveling with his family to a new land, witnesses their brutal massacre at the hands of the Hydra bandits. Branded with a searing iron and left to perish in the desert, he is rescued by Garami, a ruthless weapons merchant. She saves his life under the harsh law of the wasteland—claiming ownership of him until he repays his debt of 100 gold coins. Determined to avenge his family, Sona trades his mother's last memento for a sword from Garami and joins her travels. As he hones his skills and gathers the means for his vengeance, their uneasy partnership becomes a journey of survival, bloodshed, and shifting loyalties in a merciless world.
+
+Written by Kyoichi Nanatsuki and illustrated by Night Owl, The Arms Peddler started in Square Enix's manga magazine Young Gangan on May 7, 2010. The series went on hiatus in 2012 and resumed publication in 2014. Its most recent chapter was published in February 2017. Square Enix has collected its chapters into individual volumes. The first volume was released on November 25, 2010. As of July 25, 2015, seven volumes have been released.

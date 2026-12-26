@@ -1,0 +1,2 @@
+List of Heat Guy J episodes. Source: https://en.wikipedia.org/wiki/List_of_Heat_Guy_J_episodes
+This is a list of episodes from the anime series Heat Guy J. The series originally aired on TBS in Japan from October 1, 2002, to March 25, 2003, and the first 13 episodes were later aired on MTV 2 in the United States. Each episode has two titles: one in English and one written in kanji. The opening theme is "Face" by Try Force. The ending theme for episodes 1-13 is "Kokoro no Sukima" by WYSE, while the ending theme for episodes 14-25 is "Hikari" by Saeko Chiba.

@@ -7,9 +7,9 @@ After Maya quit Miyavi's band and Aiji's band Pierrot disbanded, LM.C made their
 
 They released their fourth single, "Boys and Girls", in June 2007, featured as the second opening theme for the Katekyō Hitman Reborn! Their fifth single, "Liar Liar/Sentimental Piggy Romance", was released in October 2007, and their sixth single, "Bell the Cat", was released in December of the same year.
 
-In 2008, LM.C released "John" in the winter and "88", another opening theme for the Katekyō Hitman Reborn! LM.C (Japanese band) anime, in the summer. LM.C then debuted in North America, performing at Anime Expo's "Battle of the Bands" on 3 July 2008, followed by a concert at the Crash Mansion in Los Angeles, California on 5 July.
+In 2008, LM.C released "John" in the winter and "88", another opening theme for the Katekyō Hitman Reborn! LM.C anime, in the summer. LM.C then debuted in North America, performing at Anime Expo's "Battle of the Bands" on 3 July 2008, followed by a concert at the Crash Mansion in Los Angeles, California on 5 July.
 
-Also in July, they performed their first hall concert at C.C. Lemon Hall in Shibuya, Japan. Tickets to the show were sold out within two minutes. Also in July, they were invited to perform at the "Formoz Festival" in Taiwan as a main act for the second consecutive year. In November, LM.C's first album Super Glitter Loud Box and the second album Gimmical Impact!! LM.C (Japanese band) were simultaneously released worldwide. These two albums were also available worldwide on main music download stores on the same day.
+Also in July, they performed their first hall concert at C.C. Lemon Hall in Shibuya, Japan. Tickets to the show were sold out within two minutes. Also in July, they were invited to perform at the "Formoz Festival" in Taiwan as a main act for the second consecutive year. In November, LM.C's first album Super Glitter Loud Box and the second album Gimmical Impact!! LM.C were simultaneously released worldwide. These two albums were also available worldwide on main music download stores on the same day.
 
 In March 2010, the band released the album Wonderful Wonderholic. In October 2010, the band released a new single called "Let Me' Crazy!!" which featured their two new songs: "Let Me' Crazy!!" and "No Fun, No Future". Both songs had a PV released for them.
 
@@ -17,7 +17,7 @@ In July 2011, the band's single "Hoshi no Arika" was featured as the first openi
 
 In February 2012, their latest single "Ah Hah" was released, followed by their 4th original full album STRONG POP in April. The band also starts their live 2012 tour "-Strong Pop-", which has many concerts worldwide.
 
-In 2013, the group released the single "My Favorite Monster", and in 2014, their 2nd and 3rd mini-albums Perfect Fantasy and Perfect Rainbow. They also released the DVD LM.C Yaon de Fever Max!!! LM.C (Japanese band) exclusively for fanclub members.
+In 2013, the group released the single "My Favorite Monster", and in 2014, their 2nd and 3rd mini-albums Perfect Fantasy and Perfect Rainbow. They also released the DVD LM.C Yaon de Fever Max!!! LM.C exclusively for fanclub members.
 
 On November 16, 2008, the band embarked on their first world tour, the LM.C Tour '08-'09. The tour included stops in South America, Europe, and Asia for a total of 34 shows in twelve countries.
 

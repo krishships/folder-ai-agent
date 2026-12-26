@@ -1,7 +1,7 @@
 Little Lord Fauntleroy (TV series). Source: https://en.wikipedia.org/wiki/Little_Lord_Fauntleroy_(TV_series)
 Little Lord Fauntleroy, also known as Little Prince Cedie, is a Japanese anime series produced by Nippon Animation in 1988 and was broadcast on the World Masterpiece Theater. The series is based on Frances Hodgson Burnett's 1886 book Little Lord Fauntleroy.
 
-In the Philippines, the series aired on ABS-CBN in the early 1990s under the title of Cedie, Ang Munting Prinsipe, with the spin-off live-action film of the same title released in 1996 by Star Cinema. The film adaptation of Little Lord Fauntleroy starred former child actor Tom Taus Jr. Little Lord Fauntleroy (TV series) as the eponymous character.
+In the Philippines, the series aired on ABS-CBN in the early 1990s under the title of Cedie, Ang Munting Prinsipe, with the spin-off live-action film of the same title released in 1996 by Star Cinema. The film adaptation of Little Lord Fauntleroy starred former child actor Tom Taus Jr. Little Lord Fauntleroy as the eponymous character.
 
 In the United Kingdom, the series premiered in the form of an English-dubbed version that aired on ITV between 1995 and 1998.
 

@@ -5,7 +5,7 @@ He has done work for various studios such as DuArt Film and Video, Ocon Animatio
 
 Rogers began his voice over career in 2001, with the anime series Assemble Insert.
 
-He has worked on various dubs, and in stage productions, including Boogiepop Phantom as Anno, Cells at Work! Bill Rogers (voice actor) as Pseudomonas Aeruginosa, Comic Party as Otaku, Genshiken as Tanaka Soichiro, Gokudo as Soldier, His and Her Circumstances as Pero Pero and Mr. Arima, Hunter x Hunter as Meleoron and Majitani, Ikki Tousen: Dragon Destiny as Gakushuu, Narrator and Toutasu, To Heart as Imai, Ikki Tousen: Xtreme Xecutor as Red Dragon Sousou and Shuhou, K.O. Beast as Shaba and Kuroko's Basketball as Shinsuke Kimura.
+He has worked on various dubs, and in stage productions, including Boogiepop Phantom as Anno, Cells at Work! Bill Rogers as Pseudomonas Aeruginosa, Comic Party as Otaku, Genshiken as Tanaka Soichiro, Gokudo as Soldier, His and Her Circumstances as Pero Pero and Mr. Arima, Hunter x Hunter as Meleoron and Majitani, Ikki Tousen: Dragon Destiny as Gakushuu, Narrator and Toutasu, To Heart as Imai, Ikki Tousen: Xtreme Xecutor as Red Dragon Sousou and Shuhou, K.O. Beast as Shaba and Kuroko's Basketball as Shinsuke Kimura.
 
 Rogers is best known for voicing Tohma Seguchi in Gravitation and for voicing Brock, Drew and various other characters in the English dub of the long running anime series Pokémon, since Season 9.
 

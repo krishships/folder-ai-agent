@@ -7,7 +7,7 @@ This is the second collaboration between Procidis and the Japanese studio Eiken 
 
 Life brought back the edutainment formula established in Man but had been left out on Space. The series combined entertaining story lines with factual information, presented metaphorically.
 
-The series used the same recurring lead characters as the other series in the Once Upon a Time... Once Upon a Time... Life franchise: certain represent the cells that make up the body's systems and defense mechanisms, such as red blood cells, white blood cells and platelets, while antagonists represent viruses and bacteria that threaten to attack the human body. Every episode of the series featured a different organ or system within the human body.
+The series used the same recurring lead characters as the other series in the Once Upon a Time... Life franchise: certain represent the cells that make up the body's systems and defense mechanisms, such as red blood cells, white blood cells and platelets, while antagonists represent viruses and bacteria that threaten to attack the human body. Every episode of the series featured a different organ or system within the human body.
 
 In addition to its countries of origin, the series was also aired in the Arab states of the Persian Gulf, Armenia, Australia, Austria, Brazil, Bulgaria, Croatia, Czechoslovakia, Denmark, Finland, Germany, Greece, Haiti, Hungary, Iceland, Ireland, Israel, Italy, Jordan, Kenya, Lebanon, Liechtenstein, Mauritius, Mexico, Morocco, Netherlands, New Zealand, Norway, Poland, Portugal, Romania, the Soviet Union, Seychelles, Singapore, Slovakia, Slovenia, South Africa, South Korea, Sweden, Syria, Taiwan, Tunisia, Thailand, Turkey, the United Kingdom, Venezuela, Yugoslavia, and Zimbabwe.
 

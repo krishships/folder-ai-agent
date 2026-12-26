@@ -65,7 +65,7 @@ With the time limitation of the film, it was difficult to portray various dreams
 
 According to Kon, the parade scene was something that he and Susumu Hirasawa, who produced the music, created together.
 
-Paprika premiered on 2 September 2006, at the 63rd Venice Film Festival. It screened at the 44th New York Film Festival, playing on 7 October 2006. It competed at the 19th Tokyo International Film Festival 21–29 October 2006, as the opening screening for the 2006 TIFF Animation CG Festival. It also competed in 27th Fantasporto from 23 February to 3 March 2007. Paprika was shown at the 2007 National Cherry Blossom Festival in Washington, D.C. Paprika (2006 film) as the closing film of the Anime Marathon at the Freer Gallery of the Smithsonian, and at the 2007 Greater Philadelphia Cherry Blossom Festival. It played at the Sarasota Film Festival on 21 April 2007, in Sarasota, Florida. Additionally, it was shown at the 39th International Film Festival in Auckland, New Zealand, on 22 July 2007, and was shown as the festival travelled around New Zealand.
+Paprika premiered on 2 September 2006, at the 63rd Venice Film Festival. It screened at the 44th New York Film Festival, playing on 7 October 2006. It competed at the 19th Tokyo International Film Festival 21–29 October 2006, as the opening screening for the 2006 TIFF Animation CG Festival. It also competed in 27th Fantasporto from 23 February to 3 March 2007. Paprika was shown at the 2007 National Cherry Blossom Festival in Washington, D.C. Paprika as the closing film of the Anime Marathon at the Freer Gallery of the Smithsonian, and at the 2007 Greater Philadelphia Cherry Blossom Festival. It played at the Sarasota Film Festival on 21 April 2007, in Sarasota, Florida. Additionally, it was shown at the 39th International Film Festival in Auckland, New Zealand, on 22 July 2007, and was shown as the festival travelled around New Zealand.
 
 Paprika was distributed in Japan by Sony Pictures Entertainment Japan, the same company that distributed the previous film Tokyo Godfathers, and ran from November 25, 2006, until March 2007.
 
@@ -77,7 +77,7 @@ It was initially released in only two theaters, in New York City and Los Angeles
 
 However, the total number of theaters far exceeded that, eventually reaching over 80.
 
-It was rare for Japanese anime to be released theatrically in the U.S. Paprika (2006 film) and, up until the 2010s when wider anime releases slowly started to become more common, were largely confined to a very small handful of arthouse theaters, so for the standards at the time, the scale of over 80 theaters was quite large for an anime release in America.
+It was rare for Japanese anime to be released theatrically in the U.S. Paprika and, up until the 2010s when wider anime releases slowly started to become more common, were largely confined to a very small handful of arthouse theaters, so for the standards at the time, the scale of over 80 theaters was quite large for an anime release in America.
 
 The film grossed $882,267 in the United States.
 

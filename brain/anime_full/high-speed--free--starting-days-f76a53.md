@@ -1,5 +1,5 @@
 High Speed! Free! Starting Days. Source: https://en.wikipedia.org/wiki/High_Speed!_Free!_Starting_Days
-Starting Days is a 2015 Japanese animated film produced by Kyoto Animation and Animation Do. The plot is loosely based on the second volume of the High Speed! High Speed! Free! Starting Days light novels by Koji Oji, the series that inspired the Free! The film centers on Haruka Nanase as a junior high student, where he and his friends learn the meaning of teamwork as they join the swim team.
+Starting Days is a 2015 Japanese animated film produced by Kyoto Animation and Animation Do. The plot is loosely based on the second volume of the High Speed! Starting Days light novels by Koji Oji, the series that inspired the Free! The film centers on Haruka Nanase as a junior high student, where he and his friends learn the meaning of teamwork as they join the swim team.
 
 Starting Days was released nationwide in Japanese theaters on December 5, 2015, to moderate success, ranking #5 on its opening weekend and being nominated for Best Picture in the Newtype Anime Awards. Funimation has licensed the film for North American release in 2018 along with Free! Timeless Medley and Free!
 
@@ -11,9 +11,9 @@ During a joint practice with Sano Middle School, Sosuke Yamazaki challenges Haru
 
 At the prefectural tournament, Haruka, Makoto, Asahi, and Ikuya place first in the team medley. Afterwards, Sosuke tells Haruka that while Rin's letter was addressed to him, it was probably meant for Haruka instead. The letter details the setbacks Rin has faced in Australia and his desire to swim like Haruka. With this in mind, Haruka becomes determined to become a better swimmer with his team.
 
-On March 22, 2015, Kyoto Animation announced that a film for High Speed! High Speed! Free! Starting Days the original light novel by Koji Oji that had inspired the Free! High Speed! Free! Starting Days animated series, had been green-lit during the Free! Eternal Summer Special Event. The film is a loose adaptation of the second volume, which was also penned by Oji.
+On March 22, 2015, Kyoto Animation announced that a film for High Speed! Starting Days the original light novel by Koji Oji that had inspired the Free! Starting Days animated series, had been green-lit during the Free! Eternal Summer Special Event. The film is a loose adaptation of the second volume, which was also penned by Oji.
 
-Several cast members from the television series returned to reprise their roles, including Nobunaga Shimazaki, Tatsuhisa Suzuki, Mamoru Miyano, and Yoshimasa Hosoya. Yasuhiro Takemoto was announced as the director of the film, while several staff members who had worked on the television series returned, including head writer Masahiro Yokotani, art director Joji Unogochi, and soundtrack composer Tatsuya Kato, among others. In September 2015, the film's official website had announced new additions to the cast, including Toshiyuki Toyonaga as Asahi, Kouki Uchiyama as Ikuya, Kenji Nojima as Natsuya, and Satoshi Hino as Nao. Nagisa Hazuki and Rei Ryugazaki, two characters from the main cast of the original Free! High Speed! Free! Starting Days series, appear in the film with minor roles.
+Several cast members from the television series returned to reprise their roles, including Nobunaga Shimazaki, Tatsuhisa Suzuki, Mamoru Miyano, and Yoshimasa Hosoya. Yasuhiro Takemoto was announced as the director of the film, while several staff members who had worked on the television series returned, including head writer Masahiro Yokotani, art director Joji Unogochi, and soundtrack composer Tatsuya Kato, among others. In September 2015, the film's official website had announced new additions to the cast, including Toshiyuki Toyonaga as Asahi, Kouki Uchiyama as Ikuya, Kenji Nojima as Natsuya, and Satoshi Hino as Nao. Nagisa Hazuki and Rei Ryugazaki, two characters from the main cast of the original Free! Starting Days series, appear in the film with minor roles.
 
 Starting Days was released in theaters on December 5, 2015. The film's theme song, "Aching Horns", was performed by Oldcodex. The song was released as a single on December 18, 2015. It debuted at #10 on Oricon and charted for eight weeks. Funimation acquired the rights for High Speed! Starting Days for distribution in North America, along with the Free! Timeless Medley movie trilogy, including Free! All films were released as a set in October 2018.
 
@@ -25,6 +25,6 @@ Starting Days ranked #5 in Best Picture in the 2015–2016 Newtype Anime Awards.
 
 The original soundtrack was produced by Tatsuya Kato, and it was released on December 16, 2015, under the name High Speed! Starting Days Original Soundtrack: Pure Blue Scenes. The soundtrack debuted at #42 on Oricon and charted for three weeks.
 
-To promote the film, a manga adaptation of High Speed! High Speed! Free! Starting Days was released, with artwork provided by Shiori Teshirogi.
+To promote the film, a manga adaptation of High Speed! Starting Days was released, with artwork provided by Shiori Teshirogi.
 
 A drama CD titled High Speed! Starting Days: Drama CD: Iwatobi Middle School Swim Team Activities Diary was released on February 17, 2016, with cast members reprising their roles. The CD debuted at #13 on the Oricon Weekly Albums Chart.

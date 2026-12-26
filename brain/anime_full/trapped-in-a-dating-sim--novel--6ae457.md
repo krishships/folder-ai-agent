@@ -61,7 +61,7 @@ The older sister of Hertrauda.
 
 Written by Yomu Mishima and illustrated by Monda, Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs was originally self-published as a web novel on the Shōsetsuka ni Narō web service. Micro Magazine has published thirteen volumes under their GC Novels imprint from May 30, 2018, to March 29, 2024. Seven Seas Entertainment licensed the series in English in April 2020 and the first volume was released digitally on November 19, 2020.
 
-A spin-off light novel series with illustrations by Moge Toi, titled Trapped in a Dating Sim: Otome Games Are Tough For Us, Too! Trapped in a Dating Sim (novel) began publication on December 28, 2022. Six volumes have been released as of July 30, 2026. The spin-off series is also licensed by Seven Seas Entertainment.
+A spin-off light novel series with illustrations by Moge Toi, titled Trapped in a Dating Sim: Otome Games Are Tough For Us, Too! Trapped in a Dating Sim began publication on December 28, 2022. Six volumes have been released as of July 30, 2026. The spin-off series is also licensed by Seven Seas Entertainment.
 
 The light novel series is also published in:
 
@@ -75,7 +75,7 @@ A manga adaptation by Jun Shiosato began serialization on October 5, 2018, and i
 
 A spin-off manga illustrated by Noko Ōmi, titled Otome Game Yōchien wa Mob ni Kibishii Yōchien Desu, began serialization in Monthly Dragon Age on June 6, 2022. The second and final volume was published in April 2024.
 
-A manga adaptation of the Trapped in a Dating Sim: Otome Games Are Tough For Us, Too! Trapped in a Dating Sim (novel) spin-off novels illustrated by Renji Fukuhara began serialization on the KadoComi and Nico Nico Seiga websites under Fujimi Shobo's DraDra Flat brand on June 15, 2023. Its chapters have been collected into three tankōbon volumes released from April 9, 2024, to September 9, 2025.
+A manga adaptation of the Trapped in a Dating Sim: Otome Games Are Tough For Us, Too! Trapped in a Dating Sim spin-off novels illustrated by Renji Fukuhara began serialization on the KadoComi and Nico Nico Seiga websites under Fujimi Shobo's DraDra Flat brand on June 15, 2023. Its chapters have been collected into three tankōbon volumes released from April 9, 2024, to September 9, 2025.
 
 The manga is also published in:
 

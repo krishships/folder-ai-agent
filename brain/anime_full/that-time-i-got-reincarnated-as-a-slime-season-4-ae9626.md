@@ -1,0 +1,4 @@
+That Time I Got Reincarnated as a Slime season 4. Source: https://en.wikipedia.org/wiki/That_Time_I_Got_Reincarnated_as_a_Slime_season_4
+That Time I Got Reincarnated as a Slime is an anime television series based on the light novel series That Time I Got Reincarnated as a Slime written by Fuse and illustrated by Mitz Vah. Eight Bit produces the anime. The series follows a man who is killed and reincarnated in another world as a slime named Rimuru.
+
+Following the airing of the third season's final episode, a fourth season has been announced, along with a second film. The fourth season is set to premiere in 5 cours, with the first 2 cours premiering from April 3 to September 25, 2026. The third and fourth cours are set to premiere in July 2027, with the fifth cour is also set to premiere in April 2028.

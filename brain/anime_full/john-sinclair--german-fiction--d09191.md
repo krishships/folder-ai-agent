@@ -39,7 +39,7 @@ Another spin-off is the audiobook series Die Suko-Akten, in which Martin May rep
 
 Lübbe also started releasing Promis lesen Sinclair in 2023, an audiobook series that features German celebrities such as Oliver Kalkofe and Urban Priol reading their favourite John Sinclair stories.
 
-In April 1997, the live-action television film based on the novels premiered on the channel RTL. The film was co-produced by John de Mol Jr. John Sinclair (German fiction) written by and directed by. It starred as John Sinclair.
+In April 1997, the live-action television film based on the novels premiered on the channel RTL. The film was co-produced by John de Mol Jr. John Sinclair written by and directed by. It starred as John Sinclair.
 
 The novels were later also adapted into the television series Geisterjäger John Sinclair that premiered on RTL in January 2000. The role of John Sinclair was recast with for the series. It consists of nine episodes that were directed by Robert Sigl, John van de Rest, Daniel Anderson and Bernd Fiedler. The series received generally negative reviews from critics, fans of the novel series and author Helmut Rellergerd himself.
 

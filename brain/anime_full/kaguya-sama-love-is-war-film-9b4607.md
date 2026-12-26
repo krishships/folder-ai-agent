@@ -1,0 +1,6 @@
+Kaguya-sama: Love Is War (film). Source: https://en.wikipedia.org/wiki/Kaguya-sama:_Love_Is_War_(film)
+Kaguya-sama: Love Is War is a 2019 Japanese film adaptation of a manga series of the same name by Aka Akasaka. It is directed by Hayato Kawai, distributed by Toho. On February 21, 2019, Shueisha announced that a live-action film adaptation for the series is in production. The film was premiered in Japan on September 6, 2019. Sho Hirano was announced for the role of Miyuki Shirogane, and Kanna Hashimoto was announced for the role of Kaguya Shinomiya. Hayato Kawai directed the film, Yūichi Tokunaga wrote the screenplay, and principal photography was conducted for March to April 2019. The teaser visual poster was unveiled on May 3, 2019.
+
+In the senior high school division of Shuchiin Academy, student council president Miyuki Shirogane and vice president Kaguya Shinomiya appear to be a perfect match. Kaguya is the daughter of a wealthy conglomerate family, and Miyuki is the top student at the school and well known across the prefecture. Although they like each other, they are too proud to confess their love, as they believe whoever does so first would lose. The story follows their many schemes to make the other one confess or at least show signs of affection.
+
+A sequel titled Kaguya-sama Final: Love Is War was released in theaters on August 20, 2021.

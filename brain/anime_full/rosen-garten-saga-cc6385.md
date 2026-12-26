@@ -1,0 +1,8 @@
+Rosen Garten Saga. Source: https://en.wikipedia.org/wiki/Rosen_Garten_Saga
+Rosen Garten Saga is a Japanese manga series written by Sakimori Fuji and illustrated by Bakotsu Tonooka. It was serialized on Hero's Inc.'s Comiplex website from August 2020 to July 2026.
+
+After defeating the dragon Fafnir and other adventures, Siegfried married Kriemhild and became king, while remaining a sexual deviant who regularly has sex with village women. When Siegfried is assassinated, raiders attack a village. Lynn, the only virgin left, finds the sword of Siegfried and is possessed by his ghost, allowing her to defeat her attackers, though in perverted ways like turning them into girls, making them horny, and temporarily giving Lynn a penis so that she can have sex with them. Queen Brunhild and her forces rout the rest of raiders and Lynn quickly becomes smitten with her. The queen invites her to the Rosengarten Schlacht, a tournament where the winner will be rewarded with the treasure Siegfried left behind after his death. Lynn seeks to be worthy of Brunhild while Siegfried seeks an item in the treasure that can resurrect him. The tournament features several figures from history, mythology, and folklore.
+
+Written by Sakimori Fuji and illustrated by Bakotsu Tonooka, Rosen Garten Saga was serialized on Hero's Inc.'s Comiplex website from August 21, 2020, to July 17, 2026. Its chapters were collected into fifteen volumes released from January 31, 2021, to August 27, 2026.
+
+Joshua Fox of Screen Rant ranked the series as the third best ongoing manga of 2023, praising the series as an incredible battle manga despite its erotic tone. Fox would later put the series eleventh in his "Best Seinen Manga" list praising the series for its artwork and fight choreography.

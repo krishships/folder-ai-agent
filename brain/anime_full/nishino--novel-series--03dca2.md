@@ -13,6 +13,6 @@ A manga adaptation illustrated by Shinome Shinohara was serialized in Media Fact
 
 An audio drama produced by Cucuri was released in April 2019, coinciding with the release of the fifth light novel volume.
 
-The series was cited in the 2019 edition of Kono Light Novel ga Sugoi! Nishino (novel series) placing 6th in the Paperback category. The series ranked 2nd in the Paperback category in a 2019 public vote by Kadokawa's BookWalker service on promising new light novels.
+The series was cited in the 2019 edition of Kono Light Novel ga Sugoi! Nishino placing 6th in the Paperback category. The series ranked 2nd in the Paperback category in a 2019 public vote by Kadokawa's BookWalker service on promising new light novels.
 
 Takumi Higashimono, writing for Da Vinci News, described the series as The Irregular at Magic High School where the protagonist is not handsome. He noted how, in contrast to other works featuring loner protagonists, in Nishino, the protagonist is not only disliked and unhappy but is also the target of disdain by others. Higashimono contrasted Nishino with Hachiman Hikigaya from My Youth Romantic Comedy Is Wrong, As I Expected, noting how Hachiman is depicted as a bad-tempered protagonist who nevertheless is easy to empathize with, while it was more difficult to sympathize with Nishino due to how he is treated by the other characters.

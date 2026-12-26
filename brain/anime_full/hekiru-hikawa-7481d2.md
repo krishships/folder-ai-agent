@@ -1,0 +1,2 @@
+Hekiru Hikawa. Source: https://en.wikipedia.org/wiki/Hekiru_Hikawa
+Hekiru Hikawa is a Japanese manga artist, best known for creating Pani Poni. Pani Poni was adapted into an anime television series and spun off into two manga series, Maro-Mayu and The Alternative Cure Magical Girl Behoimi-chan. However Hikawa ended the series in 2011 to work on other projects. Hikawa is currently working on his new manga series, Candy Pop Nightmare and Hanaori-san Still Wants to Fight in the Next Life.

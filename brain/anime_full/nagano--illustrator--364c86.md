@@ -3,7 +3,7 @@ Nagano is a Japanese illustrator most known for her creation of the Chiikawa ser
 
 In 2013, Nagano designed Shibushi Shishimaru, a lion-like character wearing a samurai helmet for the tourism association of Shibushi, Kagoshima.
 
-Nagano began releasing stickers on the LINE Creators Market after its launch in 2014, beginning with Jibun Tsukkomi Kuma, now more commonly known as "Nagano's Bear" or “Joke Bear. She released other original characters including Pagu-san and Burikko Usagi and reached the top of the Japanese creator rankings multiple times. She was named LINE creator of the month in December 2017. In 2018, she collaborated with Pokémon on the Mō ii! Nagano (illustrator) sticker set, followed by a range of Pokémon Center merchandise in 2019.
+Nagano began releasing stickers on the LINE Creators Market after its launch in 2014, beginning with Jibun Tsukkomi Kuma, now more commonly known as "Nagano's Bear" or “Joke Bear. She released other original characters including Pagu-san and Burikko Usagi and reached the top of the Japanese creator rankings multiple times. She was named LINE creator of the month in December 2017. In 2018, she collaborated with Pokémon on the Mō ii! Nagano sticker set, followed by a range of Pokémon Center merchandise in 2019.
 
 From 2019 to 2021, she serialized MOGUMOGU Tabearuki Kuma, a food-travelogue comic staring Jibun Tsukkomi Kuma in Kodansha's digital magazine Weekly D Morning.
 

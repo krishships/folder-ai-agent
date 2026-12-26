@@ -67,7 +67,7 @@ In the musical The Wiz, the titular "Wiz" was originally portrayed on Broadway b
 
 In the 1978 film adaptation, the Wiz was portrayed by Richard Pryor. This adaption of Herman Smith is a failed politician from Atlantic City, New Jersey who was transported to Oz when a balloon he was flying to promote his campaign to become the city dogcatcher was lost in a storm.
 
-In the 2015 television special The Wiz Live! Wizard of Oz (character) a female version of the Wiz is portrayed by Queen Latifah.
+In the 2015 television special The Wiz Live! Wizard of Oz a female version of the Wiz is portrayed by Queen Latifah.
 
 In the 1980 television special Thanksgiving in the Land of Oz, the Wizard is voiced by Sid Caesar.
 

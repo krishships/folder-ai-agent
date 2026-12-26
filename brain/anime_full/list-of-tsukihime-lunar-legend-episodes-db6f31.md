@@ -1,0 +1,8 @@
+List of Tsukihime, Lunar Legend episodes. Source: https://en.wikipedia.org/wiki/List_of_Tsukihime,_Lunar_Legend_episodes
+Tsukihime, Lunar Legend is an anime television series. The episodes are directed by Katsushi Sakurabi, animated by J.C.Staff, and produced by the Tsukihime Production Committee, which included Geneon Entertainment, Movic, Tokyo Broadcasting System, and J.C.Staff. The English adaptation of the episodes has been licensed by Geneon Entertainment. The episodes are based on the visual novel Tsukihime by Type-Moon and adapt the source material with twelve episodes. The series follows a high school boy and a female vampire on a quest to kill a male vampire.
+
+The episodes aired in Japan from October 10 to December 26, 2003, on BS-i. The episodes received their international premiere on the anime television network Animax, who have also later aired the series across its respective networks worldwide in Southeast Asia and South Asia, and its other networks in East Asia, South America and other regions under the title Lunar Legend Tsukihime.
+
+Two pieces of theme music are used for the episodes; one opening theme and one ending theme. The opening theme is "The Sacred Moon" by Toshiyuki Omori, and the ending theme is "Rinne no Hate ni" by Fumiko Orikasa.
+
+Six DVD compilations, each containing two episodes, have been released by Geneon Entertainment in Japan. The first was released on December 10, 2003, and the sixth on May 13, 2004. Geneon Entertainment has released three DVD compilations, each containing four episodes, in North America, with the third released on February 22, 2005.

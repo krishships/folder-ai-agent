@@ -1,5 +1,5 @@
 (K)now Name. Source: https://en.wikipedia.org/wiki/(K)now_Name
-(K)now Name now_Name is a Japanese music group affiliated with Toho Animation Records. Formed in 2016, the group primarily provides music for anime series.
+(K)now Name now Name now Name now_Name is a Japanese music group affiliated with Toho Animation Records. Formed in 2016, the group primarily provides music for anime series.
 
 The project was conceived by anime producer Masaya Saitou, who wanted a music group that could create music in various genres for any anime. Collaborating with Mikami Masataka, who was a music producer at Toho Animation Records at the time, musicians, Makoto Miyazaki, R.O.N, Shuhei Mutsuki, Kohei by Simonsayz, Genki Mizuno, and eNu, all of whom are affiliated with music production company Verygoo, joined the project. They later held an audition to find vocalists for the project. Three vocalists, Ayaka Tachibana, Nikiie, and Aij, were chosen, forming the group NoW_NAME in January 2016. The group first work was the soundtrack for the 2016 anime television series Grimgar of Fantasy and Ash, including the opening and ending themes.
 

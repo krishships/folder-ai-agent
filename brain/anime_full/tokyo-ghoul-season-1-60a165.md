@@ -1,0 +1,10 @@
+Tokyo Ghoul season 1. Source: https://en.wikipedia.org/wiki/Tokyo_Ghoul_season_1
+The first season of the Tokyo Ghoul anime television series is adapted from Sui Ishida's manga series of the same name. The anime is produced by Pierrot and directed by Shuhei Morita. The season aired from July to September 2014 on Tokyo MX, TVO, TVA, TVQ, BS Dlife and AT-X. The season adapts the first 66 chapters of the manga.
+
+The series follows Ken Kaneki, a seventeen-year-old college student who survives an encounter with the binge-eating ghoul Rize Kamishiro, after having her organs transplanted into him. As a result, Ken became a half-ghoul, half-human hybrid, who learns the ghoul lifestyle after working at the ghoul-run cafe "Anteiku. Later he is captured by a dangerous ghoul, named Jason, due to the similarities he shares with Rize.
+
+The score is composed by Yutaka Yamada. The opening theme for the series is "Unravel" by TK from Ling Tosite Sigure, and the ending theme is "The Saints" by People In The Box.
+
+The anime series was released in Japan by TC Entertainment, with Marvelous handling the promotion of the series. TC Entertainment released the series onto four volumes, with the first volume being released on September 26, 2014, and the fourth volume being released on December 26, 2014. A complete set containing all twelve episodes was released on June 29, 2016.
+
+In English speaking regions, the anime series is licensed by Crunchyroll in North America, Madman Entertainment in Australia and New Zealand, and Anime Limited in the United Kingdom and Ireland. Funimation simulcasted the series on their website, produced an English dub, and released the series on home media on September 22, 2015. Madman Entertainment simulcasted the series on AnimeLab, and released the series on November 18, 2015. Anime Limited simulcasted the series on Wakamin, and released the series on September 28, 2015. The season ran on Adult Swim's Toonami programming block in the United States from March to June 2017.

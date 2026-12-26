@@ -9,6 +9,6 @@ Schodt is notable in manga and anime fandom for his translations of works such a
 
 His best known book is Manga! The World of Japanese Comics, published in 1983 and reprinted several times, with an introduction by Tezuka.
 
-Frederik L. Schodt won a prize at the Manga Oscar Awards in 1983. Furthermore, in 2000 Schodt was awarded the Asahi Shimbun's Tezuka Osamu Cultural Prize "Special Prize" for his outstanding contribution to the appreciation of manga worldwide.
+Schodt won a prize at the Manga Oscar Awards in 1983. Furthermore, in 2000 Schodt was awarded the Asahi Shimbun's Tezuka Osamu Cultural Prize "Special Prize" for his outstanding contribution to the appreciation of manga worldwide.
 
 Schodt has written eight books, translated several novels and manga, and published articles and columns in such newspapers and periodicals as Mainichi Daily News, The Japan Times, Anzen, Mangajin, Japan Related, Animag, Animerica and others.

@@ -1,5 +1,5 @@
 Dan Green (voice actor). Source: https://en.wikipedia.org/wiki/Dan_Green_(voice_actor)
-James Hadley Snyder, known professionally as Dan Green, is an American voice actor, voice director and screenwriter. He is best known for being the voice of Yugi Muto/Yami Yugi/Pharaoh Atem for the English dub of Yu-Gi-Oh! Duel Monsters, the anime series version of Yu-Gi-Oh! Dan Green (voice actor) as well as all of the character's U.S.
+James Hadley Snyder, known professionally as Dan Green, is an American voice actor, voice director and screenwriter. He is best known for being the voice of Yugi Muto/Yami Yugi/Pharaoh Atem for the English dub of Yu-Gi-Oh! Duel Monsters, the anime series version of Yu-Gi-Oh! Dan Green as well as all of the character's U.S.
 
 Green attended Rutgers University in New Brunswick, New Jersey.
 

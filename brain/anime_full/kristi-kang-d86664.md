@@ -1,0 +1,2 @@
+Kristi Kang. Source: https://en.wikipedia.org/wiki/Kristi_Kang
+Kristi Lynn Kang is a former American voice actress. She has provided voices for a number of English-language versions of Japanese anime films and television series. She voiced Kyoka Kanejo in B Gata H Kei Yamada's First Time, Levy McGarden in Fairy Tail, Shoko Uemura in Rideback, and Miharu Shimizu in Baka and Test. Besides having been a voice actor, she is a yoga instructor in the Arlington and Mansfield, Texas area.

@@ -1,0 +1,4 @@
+Bungo Stray Dogs season 5. Source: https://en.wikipedia.org/wiki/Bungo_Stray_Dogs_season_5
+The fifth season of the Bungo Stray Dogs anime television series is produced by Bones, directed by Takuya Igarashi and written by Yōji Enokido. Based on the manga series of the same name written by Kafka Asagiri and illustrated by Sango Harukawa, the story focuses on individuals who are gifted with supernatural powers and use them for different purposes including holding a business, solving mysteries, and carrying out missions assigned by the mafia. It mainly follows the members of the "Armed Detective Agency" and their everyday lives.
+
+After the broadcast of the fourth season's finale, a fifth season was announced. The season premiered on July 12, 2023. The opening theme is "Tetsu no Ori" by Granrodeo, while the ending theme is "Kiseki" by Luck Life.

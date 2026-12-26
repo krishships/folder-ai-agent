@@ -13,4 +13,4 @@ This volume was published 11 May 2009 in Japan.
 
 The Wilamette Week's Jamie Rich called the first volume of Short Program "solid, escapist entertainment" and "as irresistibly infatuating as comic books can get. He described the worlds created by Adachi as "ageless", describing his style as having "crisp, delicate " and having a "genuine sweetness".
 
-A live-action series with the same name based on the manga was announced on December 13, 2021. The adaptation is produced by Atmovie Inc. Short Program (manga) and Lapone Entertainment as an 11-episodes anthology television drama, with the members of boy group JO1 alternately playing the male protagonist in each episode. It was premiered on Amazon Prime Video starting March 1, 2022.
+A live-action series with the same name based on the manga was announced on December 13, 2021. The adaptation is produced by Atmovie Inc. Short Program and Lapone Entertainment as an 11-episodes anthology television drama, with the members of boy group JO1 alternately playing the male protagonist in each episode. It was premiered on Amazon Prime Video starting March 1, 2022.

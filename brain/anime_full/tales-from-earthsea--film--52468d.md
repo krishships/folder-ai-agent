@@ -45,7 +45,7 @@ In the United States, Walt Disney Studios Home Entertainment released the film o
 
 A single DVD and a special 2-disc DVD were released by Aurum on 12 March 2008, this time with a Spanish soundtrack included.
 
-The film reached No. 1 at the Japanese box office on its opening week, with a gross of over 900 million yen, or 7.7 million USD, pushing Pirates of the Caribbean: Dead Man's Chest to second place and becoming the number one movie in the country for five weeks. It became the year's #4 top-grossing movie in Japan, and the year's highest-grossing domestic Japanese film, with. Tales from Earthsea (film) it has grossed in Japan and worldwide.
+The film reached No. 1 at the Japanese box office on its opening week, with a gross of over 900 million yen, or 7.7 million USD, pushing Pirates of the Caribbean: Dead Man's Chest to second place and becoming the number one movie in the country for five weeks. It became the year's #4 top-grossing movie in Japan, and the year's highest-grossing domestic Japanese film, with. Tales from Earthsea it has grossed in Japan and worldwide.
 
 The critical reception in Japan was favorable but mixed when compared to that of other Ghibli movies. Gorō was presented at the Bunshun Kiichigo Awards ceremony for the worst films in Japan, earning a Raspberry Award for "Worst Director", with Tales from Earthsea receiving the award for "Worst Movie" at the end of 2006. It was nominated in 2007 for the Japan Academy Prize for Animation of the Year and was selected in the Out of Competition section at the 63rd Venice Film Festival.
 

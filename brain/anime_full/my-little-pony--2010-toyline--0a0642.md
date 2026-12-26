@@ -37,7 +37,7 @@ Seven Seas Entertainment is releasing a series of comics with manga aesthetics t
 
 Various "stock comics" also appeared in multiple languages for certain mainstream children's magazines, such as UK-based Redan Publishing's Sparkle World.
 
-Hasbro has partnered with Little, Brown and Company to publish several children's books aimed at different reading levels involving the Friendship Is Magic franchise, including an official series guidebook, starting in April 2013. My Little Pony (2010 toyline) more than 3 million My Little Pony books published by the company have been sold, and they have extended their Hasbro deal through to 2018, as well as adding other Hasbro properties such as Transformers.
+Hasbro has partnered with Little, Brown and Company to publish several children's books aimed at different reading levels involving the Friendship Is Magic franchise, including an official series guidebook, starting in April 2013. My Little Pony more than 3 million My Little Pony books published by the company have been sold, and they have extended their Hasbro deal through to 2018, as well as adding other Hasbro properties such as Transformers.
 
 A twelve-track soundtrack, Friendship Is Magic: Songs of Friendship and Magic, was released on iTunes on December 6, 2013, featuring select songs from the first and second seasons of the show.
 

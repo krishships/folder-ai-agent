@@ -1,0 +1,4 @@
+Period (manga). Source: https://en.wikipedia.org/wiki/Period_(manga)
+Period is a Japanese manga series written and illustrated by Sakumi Yoshino. It was serialized in Shogakukan's manga magazine Monthly Ikki from June 2003 to September 2014, with its chapters collected in five volumes. Period is Yoshino's last manga series, who died in April 2016.
+
+Written and illustrated by Sakumi Yoshino, Period debuted in Shogakukan's manga magazine Monthly Ikki on June 25, 2003. After a four-year hiatus from June 25, 2010, the series resumed publication on April 25, 2014, and finished on September 25 of the same year, when the magazine ceased its publication. Shogakukan collected its chapters in five volumes, released from May 28, 2004, to November 28, 2014. Period is Yoshino's last manga series, who died on April 20, 2016, at 57. Its five volumes were digitally available on MangaONE from July 21–24, 2016.

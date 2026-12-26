@@ -1,0 +1,10 @@
+GTO: 14 Days in Shonan. Source: https://en.wikipedia.org/wiki/GTO:_14_Days_in_Shonan
+GTO: 14 Days in Shonan, known as GTO Shonan 14Days in Japan, is a Japanese manga series written and illustrated by Tōru Fujisawa. It is a side story to the main Great Teacher Onizuka manga series. It was published in Kodansha's Weekly Shōnen Magazine from June 2009 to September 2011, with its chapters collected into nine volumes.
+
+GTO: 14 Days in Shonan is set immediately after Great Teacher Onizukas Teshigawara story arc. Following getting shot by former teacher Teshigawara, Eikichi Onizuka is hospitalized but soon escapes, disappearing for fourteen days. During this period, a wanted poster surfaces showing a man resembling Onizuka, which raises questions about his actions while he was missing. The story is framed around uncovering what occurred during those two weeks away from Holy Forest Academy.
+
+Seeking to lie low after damaging his school's reputation, Onizuka returns to his hometown of Shonan, a coastal area known for its surf culture. There, he becomes involved with a group of troubled foster children facing neglect and abuse. Onizuka applies his unconventional methods to address their personal struggles. Over the course of fourteen days, he confronts local conflicts and systemic problems affecting the children, ultimately revealing how his actions during this period led to both the wanted notice and his return to Tokyo.
+
+Written and illustrated by Tōru Fujisawa, GTO: 14 Days in Shonan is a side story to the main manga series Great Teacher Onizuka. It was serialized in Kodansha's Weekly Shōnen Magazine from June 10, 2009, to September 14, 2011. Kodansha compiled its chapters into nine volumes, released from October 16, 2009, to November 17, 2011. A three-chapter spin-off, titled Black Diamond, was later published in Weekly Shōnen Magazine in November 2011.
+
+In North America, Vertical announced the English language release of the manga in May 2011. The nine volumes were published from January 31, 2012, to May 28, 2013. Kodansha USA published the volumes digitally on February 1, 2022.

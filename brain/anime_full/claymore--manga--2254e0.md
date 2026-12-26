@@ -23,7 +23,7 @@ A 26-episode anime television series adaptation, produced by Nippon Television, 
 
 Two pieces of theme music are used for the episodes: one opening theme and one ending theme. The opening theme is "Raison d'être", performed by Nightmare, and the ending theme is "Danzai no Hana: Guilty Sky", performed by Riyu Kosaka. These two themes are used in all twenty-six episodes.
 
-Two CDs have been released for the Claymore. The first soundtrack, entitled Claymore TV Animation O.S.T. Claymore (manga) contained tracks from the anime series and was released on July 25, 2007, with instrumental compositions by Masanori Takumi. Spanning 32 tracks, the soundtrack includes the television-sized versions of the opening and ending themes.
+Two CDs have been released for the Claymore. The first soundtrack, entitled Claymore TV Animation O.S.T. Claymore contained tracks from the anime series and was released on July 25, 2007, with instrumental compositions by Masanori Takumi. Spanning 32 tracks, the soundtrack includes the television-sized versions of the opening and ending themes.
 
 A second soundtrack, entitled Claymore Intimate Persona: Character Song Shuu, was released on 27 September 2007. It contains ten tracks, one each for ten characters from the series, featuring songs performed by the character voice actresses from the anime adaptation.
 

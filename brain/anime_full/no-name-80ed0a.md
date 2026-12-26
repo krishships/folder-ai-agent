@@ -1,0 +1,6 @@
+No\Name. Source: https://en.wikipedia.org/wiki/No\Name
+No\Name is a Japanese manga series written by Rafał Jaki, the creator of Cyberpunk: Edgerunners, and illustrated by Machine Gamu, known for their work as an assistant illustrator on Gachiakuta. The series began as a one-shot posted on the Manga Plus Creators platform before being serialized on Shueisha's Shōnen Jump+ website between July 2024 and February 2025.
+
+Set in a world where people's names bestow them with superhuman abilities, No\Name follows two agents from the Nordic Naming Bureau, an organization dedicated to investigating crimes committed by "Namers". The story begins as the agents tackle a case involving a man searching for his missing wife and son. However, the situation escalates when they encounter the man, who harbors a dangerous intent to grant his son the same powerful name as his own.
+
+Written by Rafał Jaki and illustrated by Machine Gamu, No\Name began as a one-shot posted on the Manga Plus Creators platform in September 2023. It won the Gold Award and was published on Shōnen Jump+ on January 26, 2024. It later began serialization on the same website on July 31 that same year. The series' chapters are simultaneously published in English on Shueisha's Manga Plus platform. The series ended serialization on February 5, 2025. The series' chapters were collected into two volumes.

@@ -1,5 +1,5 @@
 Fireball (manga). Source: https://en.wikipedia.org/wiki/Fireball_(manga)
-Fireball is an unfinished Japanese science fiction manga written and illustrated by Katsuhiro Otomo. The 50-page story was published in Futabasha's Action Deluxe magazine on January 27, 1979. Fireball is notable for establishing ground Otomo would later explore more successfully in Domu and his best-known work Akira. It was later collected in Otomo's 1990 short story collection Kanojo no Omoide... Fireball (manga) which was published in English as Memories: The Collection.
+Fireball is an unfinished Japanese science fiction manga written and illustrated by Katsuhiro Otomo. The 50-page story was published in Futabasha's Action Deluxe magazine on January 27, 1979. Fireball is notable for establishing ground Otomo would later explore more successfully in Domu and his best-known work Akira. It was later collected in Otomo's 1990 short story collection Kanojo no Omoide... Fireball which was published in English as Memories: The Collection.
 
 The governance of a futuristic city is secretly handled by a supercomputer called ATOM, and publicly by a ruthless female director whom ATOM refers to as "Mama". A group of freedom fighters attempt to expose and sabotage the system.
 

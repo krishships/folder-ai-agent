@@ -1,5 +1,5 @@
 Grizzly (studio). Source: https://en.wikipedia.org/wiki/Grizzly_(studio)
-Grizzly (studio) was a Japanese animation studio. It was the first studio to produce boys' love or BL anime exclusively.
+Grizzly was a Japanese animation studio. It was the first studio to produce boys' love or BL anime exclusively.
 
 Grizzly was established on December 25, 2017, and formally unveiled at Anime Japan on March 23, 2018, with the announcement that the studio would adapt Yarichin Bitch Club into a series of original video animations.
 

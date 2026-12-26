@@ -1,0 +1,4 @@
+Pro-Wres no Hoshi Aztecaser. Source: https://en.wikipedia.org/wiki/Pro-Wres_no_Hoshi_Aztecaser
+Pro-Wres no Hoshi Aztecaser is a Japanese pro-wrestling-themed tokusatsu/anime superhero television series produced by Tsuburaya Productions, and created by Go Nagai and Ken Ishikawa. Nagai and Ishikawa created three manga series, simply named Aztecaser, published in different magazines by Shogakukan. None of them are related between them or the TV show. They were compiled in a single in 1978, 1986 and 2001.
+
+This primarily live-action series is unique, in that, during each climactic battle with the weekly demonic menace, the titular wrestling superhero is able to transform his entire live-action surroundings into anime footage, enabling him to perform superhuman wrestling techniques that are otherwise impossible to perform in live-action.

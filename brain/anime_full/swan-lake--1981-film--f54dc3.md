@@ -25,6 +25,6 @@ Odette and Siegfried, who survive the castle's collapse, reunite and run into ea
 
 The songs were composed by Masashi Wakamatsu and performed by Columbia Orchestra, while lyrics were written by Etsuko Bushika.
 
-Two separate English dubs were made including the first English version by Frontier Enterprises featuring regular voice actors, and the second English version by Sync, Ltd. Swan Lake (1981 film) featuring the celebrity Hollywood famous actors as the principal characters. The second dub was recorded at Golden Sync Studios and aired on American Movie Classics in December 24, 1990, and The Disney Channel in January 11, 1994. It was distributed in North America by The Samuel Goldwyn Company. It was also distributed in France and the United Kingdom by Rouge Citron Production.
+Two separate English dubs were made including the first English version by Frontier Enterprises featuring regular voice actors, and the second English version by Sync, Ltd. Swan Lake featuring the celebrity Hollywood famous actors as the principal characters. The second dub was recorded at Golden Sync Studios and aired on American Movie Classics in December 24, 1990, and The Disney Channel in January 11, 1994. It was distributed in North America by The Samuel Goldwyn Company. It was also distributed in France and the United Kingdom by Rouge Citron Production.
 
 The film was released on DVD by Discotek Media on November 28, 2017. It has the original Japanese version and the two English dubs.

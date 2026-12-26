@@ -1,0 +1,4 @@
+List of Durarara!! chapters. Source: https://en.wikipedia.org/wiki/List_of_Durarara!!_chapters
+List of Durarara!! chapters chapters is a Japanese manga series written by Ryohgo Narita and illustrated by Akiyo Satorigi. Based on the light novel series of the same name, the series follows an eccentric group of citizens residing in Ikebukuro who form various connections through dealings with the local gangs – one of which is the "Dollars, " a so-called invisible gang which no one seems to know much about. On top of all of this, the city is enraptured by the urban legend of the "Black Rider, " the supposedly headless pilot of a black motorcycle.
+
+The manga is serialized monthly in Square Enix's shōnen manga magazine Monthly GFantasy since May 2009. Yen Press licensed the manga series at San Diego Comic-Con 2011, and began releasing the series in English in North America in January 2012.

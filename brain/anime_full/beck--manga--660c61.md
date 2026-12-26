@@ -37,7 +37,7 @@ A live-action film adaptation of the Beck manga was announced in 2009, with film
 
 Beck was released nationwide in movie theaters on September 4, 2010. Red Hot Chili Peppers and Oasis provide the opening and ending theme songs, "Around the World" and "Don't Look Back in Anger" respectively.
 
-Beck (manga) was given the Japan Academy Prize for Outstanding Achievement in Music for its music work in the film. The movie was released on DVD and Blu-ray on February 2, 2011. The DVD came in "standard" and "luxury" editions, with the luxury edition including a bonus DVD.
+Beck was given the Japan Academy Prize for Outstanding Achievement in Music for its music work in the film. The movie was released on DVD and Blu-ray on February 2, 2011. The DVD came in "standard" and "luxury" editions, with the luxury edition including a bonus DVD.
 
 In 2002, the manga received a tribute album featuring several different artists. The songs used in the anime that were performed by the character's voice actors with Beat Crusaders were released on a soundtrack in 2002. That same day an album featuring those same songs, but in their original versions, was released. A soundtrack to the live-action movie was released in 2010.
 

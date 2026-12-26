@@ -3,7 +3,7 @@ Lastman is a French comics series written by Bastien Vivès and Balak and drawn 
 
 In 2016, an adult animation series telling the origin of Richard, debuted on the public French TV channel France 4.
 
-In the "Valley of Kings", a world where magic is acknowledged as reality, an annual grand tournament sponsored by the King and Queen is being prepared. Young Adrian Velba works all year in the combat school of Master Jansen to participate. Sadly, Adrian's partner suddenly falls ill and deserts. Since it is a duo tournament, the young boy is forced to give up his dream... Lastman (comic book) until Richard Aldana, a hunk boxer from the real modern world with bearish manners comes out of nowhere to unexpectedly ally himself with Adrian.
+In the "Valley of Kings", a world where magic is acknowledged as reality, an annual grand tournament sponsored by the King and Queen is being prepared. Young Adrian Velba works all year in the combat school of Master Jansen to participate. Sadly, Adrian's partner suddenly falls ill and deserts. Since it is a duo tournament, the young boy is forced to give up his dream... Lastman until Richard Aldana, a hunk boxer from the real modern world with bearish manners comes out of nowhere to unexpectedly ally himself with Adrian.
 
 Brash, headstrong, and hot-tempered man but with a good heart, extremely resourceful, and never yielding attitude with great boxing skills.
 

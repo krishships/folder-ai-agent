@@ -13,6 +13,6 @@ In the bonus comic "The Pastel Meeting", Kobayashi sketched a meeting with his e
 
 Written and illustrated by Toshihiko Kobayashi, Pastel was serialized in Kodansha's manga magazine Weekly Shōnen Magazine from July 24, 2002, to July 16, 2003. The series was then transferred to Magazine Special, where it ran from September 20, 2003, to January 20, 2017. Kodansha collected its chapters in 44 volumes, released from November 13, 2002, to February 17, 2017.
 
-In North America, the manga was licensed by Del Rey Manga. 14 volumes were released from December 27, 2005, to September 29, 2009. Pastel (manga) before the company ceased its manga publishing business in 2010.
+In North America, the manga was licensed by Del Rey Manga. 14 volumes were released from December 27, 2005, to September 29, 2009. Pastel before the company ceased its manga publishing business in 2010.
 
 In Manga: The Complete Guide, Jason Thompson gave the series out of 4 stars. He wrote: "Pastel is less a story than a supplement to the swimsuit photos that often run in shonen manga magazines. The hero is passive and wimpy, and the girl is an inscrutable abstraction, occasionally sad or peeved, but mostly fawning over Mugi despite the fact that he's accidentally seen her naked umpteen times. He also writes that the "art is slick, with curvy bodies and detailed, photorealistic backgrounds."

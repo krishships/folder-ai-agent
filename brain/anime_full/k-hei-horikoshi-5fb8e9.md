@@ -1,0 +1,4 @@
+Kōhei Horikoshi. Source: https://en.wikipedia.org/wiki/Kōhei_Horikoshi
+Kōhei Horikoshi is a Japanese manga artist known for creating the manga series Oumagadoki Zoo, Barrage, and My Hero Academia, all of which have been serialized in Shueisha's shōnen manga magazine Weekly Shōnen Jump. His latter work had over 100 million copies in circulation by April 2024, making it one of the best-selling manga series of all time. Horikoshi is a graduate of Toho High School and Nagoya University of Arts and is a native of Aichi Prefecture. He was a former assistant for Yasuki Tanaka, creator of the manga series Summer Time Rendering, Hitomi no Catoblepas, and Kagijin.
+
+Horikoshi stated that his favorite manga series as a child were Dragon Ball, One Piece, and Naruto. He was also influenced by manga artist Yuko Osada. Horikoshi is also a fan of American superhero comic books, particularly Marvel Comics.

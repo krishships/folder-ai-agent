@@ -1,0 +1,18 @@
+Shōta no Sushi. Source: https://en.wikipedia.org/wiki/Shōta_no_Sushi
+Shōta no Sushi is a Japanese manga series written and illustrated by Daisuke Terasawa. It was serialized in Kodansha's manga magazine Weekly Shōnen Magazine from 1992 to 1997, with its chapters collected in 27 volumes. It follows Shota Sekiguchi, a teenage boy, and his journey from apprentice to sushi chef. It was adapted into TV series, produced by Fuji TV. It was followed by a second series, Shōta no Sushi: Zenkokutaikai-hen, published in Weekly Shōnen Magazine from 1997 to 2000, and a third series, Shōta no Sushi 2: World Stage, published in Evening from 2013 to 2015.
+
+The family of Shota Sekiguchi owns a small sushi shop called Tomoe Sushi in Otaru, Hokkaido. Their business struggles against Sasa Sushi, a large sushi chain that dominates the market through aggressive pricing and mass production. Compounding their difficulties, Shota's mother suffers from a chronic illness, draining the family's savings and disrupting his father Genji's ability to work. When Genji is injured and unable to compete in a local sushi contest, Shota takes his place. Though he does not win, his skill impresses Seigoro Otori, owner of the renowned O Sushi in Tokyo, who offers him an apprenticeship. Recognizing that Shota needs broader experience to save their family business, Genji agrees.
+
+In Tokyo, Shota faces numerous challenges, realizing that mastering sushi requires more than just technical skill. While senior apprentices Seiji Fujita and Hidemasa Okamura are supportive, Anto Saji bullies both Shota and fellow apprentice Shingo Obata. Seigoro observes their rivalry and organizes a three-round competition between Shota and Anto to determine who will represent O Sushi in an upcoming Tokyo contest. The first round tests their ability to prepare out-of-season sea bream. Anto steals the fish Shota's friends procure for him, forcing Shota to use an inferior substitute. Despite this, Shota wins by employing superior technique, humbling Anto. In the second round, focusing on unagi, Anto holds an advantage with a three-year-old eel sauce, while Shota improvises a sauce-free preparation. Though his dish is praised, he loses for failing to answer a critical question about serving etiquette.
+
+For the final round, Shota chooses anchovies—a fish Anto had mockingly compared to Shingo—to encourage his demoralized friend. He defeats Anto, who, despite his loss, matures from the experience. Seigoro offers Anto a promotion, but Anto declines, choosing to train elsewhere to avoid stagnation. He vows to challenge Shota again in the future. Shota proceeds to compete in the Tokyo sushi tournament, honing his craft with each round. Meanwhile, in Otaru, Sasa Sushi intensifies its efforts to force Tomoe Sushi out of business, adding urgency to Shota's growth as a chef.
+
+Written and illustrated by Daisuke Terasawa, Shōta no Sushi was serialized in Kodansha's manga magazine Weekly Shōnen Magazine from September 2, 1992, to April 2, 1997. Kodansha collected its chapters in 27 volumes, released from July 13, 1992, to July 15, 1997.
+
+A second series, titled, was serialized in Weekly Shōnen Magazine from April 23, 1997, to August 2, 2000. Kodansha collected its chapters in 17 volumes, released from July 13, 1992, to July 15, 1997.
+
+A third series, titled Shōta no Sushi 2: World Stage, was serialized in Kodansha's manga magazine Evening from September 24, 2013, to April 28, 2015. Kodansha collected its chapters in four volumes, released from March 20, 2014, to June 23, 2015.
+
+A 17-episode television drama adaptation was broadcast on Fuji TV from April 19 to September 20, 1996.
+
+A anime television special animated by Studio Comet aired on TV Tokyo on October 11, 1999.

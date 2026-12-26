@@ -3,7 +3,7 @@ Vampire Hunter D is a novel written by Japanese author Hideyuki Kikuchi. It was 
 
 It is the year 12,090 A.D. The world is ravaged in a firestorm of man's wars and madness. But from the wreckage, a few humans manage to survive, alongside something else.
 
-Doris Lang knew what her fate would be when the vampire lord Count Magnus Lee bit her: an agonizing transformation into one of the undead, doomed to be stalked by her fellow villagers or cursed to become the bride of the unholy creature and face an eternity of torment, driven by the thirst for human blood. There was but one option left, and as she watched him ride in from the distance she knew there was hope. Vampire Hunter D (novel) from a vampire hunter named D.
+Doris Lang knew what her fate would be when the vampire lord Count Magnus Lee bit her: an agonizing transformation into one of the undead, doomed to be stalked by her fellow villagers or cursed to become the bride of the unholy creature and face an eternity of torment, driven by the thirst for human blood. There was but one option left, and as she watched him ride in from the distance she knew there was hope. Vampire Hunter D from a vampire hunter named D.
 
 Magnus has his own problems. His beautiful daughter Larmica refuses to let a human into her family. Enlisting the help of Garo, a werewolf retainer, she attempts to kill Doris before the wedding, only to find D standing against her.
 

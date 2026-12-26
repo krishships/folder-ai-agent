@@ -7,4 +7,4 @@ Thumbelina, a girl no bigger than a thumb, is born from a tulip and raised by a 
 
 The songs were composed by Shunsuke Kikuchi and performed by Columbia Orchestra, while lyrics were written by Etsuko Bushika.
 
-Like The Wild Swans, the film was dubbed in English in 1983 by Sound Shop Inc. Thumbelina (1978 film) in New York under the direction of Peter Fernandez, and released by Turner Program Services. It was later released on VHS in 1984 by RCA Columbia Pictures Home Video. The film was also released in Spanish, French, Italian, German, Hungarian, Polish, Russian and Arabic.
+Like The Wild Swans, the film was dubbed in English in 1983 by Sound Shop Inc. Thumbelina in New York under the direction of Peter Fernandez, and released by Turner Program Services. It was later released on VHS in 1984 by RCA Columbia Pictures Home Video. The film was also released in Spanish, French, Italian, German, Hungarian, Polish, Russian and Arabic.

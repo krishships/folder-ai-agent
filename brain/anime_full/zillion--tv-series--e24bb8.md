@@ -17,7 +17,7 @@ Zillion: Burning Night, known in Japan as Red Photon Zillion: Songstress's Noctu
 
 According to Toshinori Otsuri, it is inspired by Streets of Fire.
 
-In the peaceful aftermath of the Nozsa wars, the charismatic heroes known as "White Nuts" have changed career paths to becoming music making rock stars. Their music career is soon interrupted by a new threat of colonial settlers. Apple is kidnapped by ODAMA Clan, a family of ruthless killers. Located in a heavily fortified mountain retreat, J.J. Zillion (TV series) and company attempt a rescue mission with their laser weapon Zillion, but the former Knights only have a limited supply of Zillium for the Zillion guns. A mysterious stranger named Rick, a wondering bodyguard for the ODAMA Clan, turns out to be an old lover of Apple.
+In the peaceful aftermath of the Nozsa wars, the charismatic heroes known as "White Nuts" have changed career paths to becoming music making rock stars. Their music career is soon interrupted by a new threat of colonial settlers. Apple is kidnapped by ODAMA Clan, a family of ruthless killers. Located in a heavily fortified mountain retreat, J.J. Zillion and company attempt a rescue mission with their laser weapon Zillion, but the former Knights only have a limited supply of Zillium for the Zillion guns. A mysterious stranger named Rick, a wondering bodyguard for the ODAMA Clan, turns out to be an old lover of Apple.
 
 Two games were made based on the series, both by Sega for the Master System: Zillion, an action game similar in play style to Metroid and Impossible Mission, and a sequel, Zillion II: The Tri Formation, which was a faster-paced game involving a powered armor mecha which transformed into a motorcycle.
 

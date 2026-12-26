@@ -3,4 +3,4 @@ Feel My Soul (song). Source: https://en.wikipedia.org/wiki/Feel_My_Soul_(song)
 
 "Feel My Soul" was also included in the album called, "Hit Style" which was distributed by Sony Music Entertainment. The album was released on 1 January 2006. It has 2 discs which have the hit songs from various artists. "Feel My Soul" is included in the second disc.
 
-In 2024, a cover of the song was used in the ending of the anime Too Many Losing Heroines! Feel My Soul (song) sung by Momoka Terasawa, the voice actress of Chika Komari, one of the main characters of the anime.
+In 2024, a cover of the song was used in the ending of the anime Too Many Losing Heroines! Feel My Soul sung by Momoka Terasawa, the voice actress of Chika Komari, one of the main characters of the anime.

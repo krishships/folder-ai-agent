@@ -1,0 +1,6 @@
+All Grown Up With You, Still Just Friends. Source: https://en.wikipedia.org/wiki/All_Grown_Up_With_You,_Still_Just_Friends
+All Grown Up With You, Still Just Friends is a Japanese manga series written and illustrated by Aya Nakahara. It was serialized in Shueisha's manga magazine Cocohana from March 2019 to October 2021, with its chapters collected into eight volumes. A live-action film adaptation premiered in Japan in May 2023.
+
+Written and illustrated by Aya Nakahara, All Grown Up With You, Still Just Friends was serialized in Shueisha's Cocohana magazine from March 28, 2019, to October 28, 2021. Eight volumes have been released from July 2019 to December 2021. Shueisha began publishing the manga in English on its Manga Million digital platform in 2026.
+
+In October 2022, it was announced that the manga will receive a live-action film adaptation, starring HiHi Jets member Mizuki Inoue as Haru Aoyama and Rinka Kumada as Kaede Kagaya. The film is produced by Office Crescendo and directed by Hiroto Takahashi, based on a screenplay written by Erika Yoshida, with music composed by Ryō Noguchi. It was released in Japan by Toei Company on May 12, 2023. Kis-My-Ft2 performed the film's theme song "Sweet Melody".

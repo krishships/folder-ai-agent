@@ -15,4 +15,4 @@ With the series covering the plot of Splatoon 3, the manga was renamed as Splato
 
 The manga series was released digitally on the Nintendo Switch on March 13, 2025, by Shogakukan, with indieszero developing the application.
 
-Dale Bashir of IGN Southeast Asia called the manga "a true shōnen interpretation of Splatoon... Splatoon (manga) that is quite faithful to the regular player's experience with the game".
+Dale Bashir of IGN Southeast Asia called the manga "a true shōnen interpretation of Splatoon... Splatoon that is quite faithful to the regular player's experience with the game".

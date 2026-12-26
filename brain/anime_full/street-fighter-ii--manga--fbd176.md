@@ -17,6 +17,6 @@ Ryu agrees, and after an emotional battle witnessed by many, including notable S
 
 The Street Fighter II manga was originally collected in three editions in Japan published by Tokuman Shoten, following its serialization in Family Computer Magazine. It was later published in one complete edition in 2004, bundled with the 23-minute animated film Street Fighter II: Return To The Fujiwara Capital.
 
-Tokuma Comics a now-defunct U.S. Street Fighter II (manga) imprint of Tokuma Shoten published the chapters from the first two as an eight-issue monthly comic in 1994, featuring amplified paper size to reflect the style of a comic book, colorized artwork, and re-arranged panels so that the comic could be read in the western left-to-right format. In some cases, the dialogue was changed to be read from left to right, while other times it was kept in its original right-to-left order.
+Tokuma Comics a now-defunct U.S. Street Fighter II imprint of Tokuma Shoten published the chapters from the first two as an eight-issue monthly comic in 1994, featuring amplified paper size to reflect the style of a comic book, colorized artwork, and re-arranged panels so that the comic could be read in the western left-to-right format. In some cases, the dialogue was changed to be read from left to right, while other times it was kept in its original right-to-left order.
 
 Udon has published a revised adaptation of the complete manga, featuring the original uncensored black and white artwork and right-to-left orientation, as a three-volume set.

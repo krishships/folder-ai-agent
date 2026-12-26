@@ -1,5 +1,5 @@
 Crayon Shin-chan: Blitzkrieg! Pig's Hoof's Secret Mission. Source: https://en.wikipedia.org/wiki/Crayon_Shin-chan:_Blitzkrieg!_Pig's_Hoof's_Secret_Mission
-Pig's Hoof's Secret Mission, also known as Tip and Run! Crayon Shin-chan: Blitzkrieg! Pig's Hoof's Secret Mission is a 1998 anime film. It is the sixth film based on the popular comedy manga and anime series Crayon Shin-chan. The film was released to theatres on April 18, 1998, in Japan.
+Pig's Hoof's Secret Mission, also known as Tip and Run! Pig's Hoof's Secret Mission is a 1998 anime film. It is the sixth film based on the popular comedy manga and anime series Crayon Shin-chan. The film was released to theatres on April 18, 1998, in Japan.
 
 The story begins when a secret agent Orioke hides on a houseboat stealing a disk necessary to launch a secret weapon from the airship of the secret society Pig's Hoof where the students of Futaba Kindergarten were dining. An airship of Pig's Hoof took the boat with Orioke, Shinnosuke, Kazama, Masao, Nene and Bo.
 

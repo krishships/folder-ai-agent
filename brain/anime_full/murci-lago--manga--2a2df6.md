@@ -7,7 +7,7 @@ Written and illustrated by Yoshimurakana, Murciélago began serialization in Squ
 
 During their Anime Expo 2016 panel, Yen Press announced that they licensed the series for English publication.
 
-A spin-off manga focusing on the character Reiko Kuchiba, titled Murciélago Byproduct Araña and illustrated by Shin Arakawa, was serialized on Square Enix's Manga Up! Murciélago (manga) app from January 12, 2018, to June 26, 2020. The spin-off's chapters were compiled into five volumes from June 25, 2018, to July 22, 2020.
+A spin-off manga focusing on the character Reiko Kuchiba, titled Murciélago Byproduct Araña and illustrated by Shin Arakawa, was serialized on Square Enix's Manga Up! Murciélago app from January 12, 2018, to June 26, 2020. The spin-off's chapters were compiled into five volumes from June 25, 2018, to July 22, 2020.
 
 An anime television series adaptation was announced during NBCUniversal Entertainment Japan's panel at Anime Expo in July 2026. The series will be produced by Satelight and Staple Entertainment and directed by Matsuo Asami, with Takashi Naoya serving as chief director and handling series composition, Kiyoshi Tateishi designing the characters, and Masanori Akita and Yuichi Tsuchiya composing the music. It is set to premiere on January 9, 2027 on Tokyo MX and other networks. The opening theme song is "Lily ", performed by ALI, and the ending theme song is "Crush'em All", performed by. Sentai Filmworks has licensed the series in North America for streaming on Hidive. Hidive also announced at their panel at Anime Frontier 2026 that the series will be receiving an English dub.
 

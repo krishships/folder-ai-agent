@@ -15,6 +15,6 @@ Concerns with the hereditary origins of 'feeble-mindedness' and alcoholism are e
 
 This book heavily promotes the eugenics movement. The main character refuses to allow disabled people in her orphanage stating that they don’t have the resources to deal with ‘defectives’ as she calls disabled people. Also the main character and Dr. MacRae seem to bond over their shared support of the eugenics movement.
 
-Dear Enemy was made into a seven-part ITV serial in 1981. Dear Enemy (novel) with Vanessa Knox-Mower as Sallie McBride and Patrick Malahide as Dr. MacRae.
+Dear Enemy was made into a seven-part ITV serial in 1981. Dear Enemy with Vanessa Knox-Mower as Sallie McBride and Patrick Malahide as Dr. MacRae.
 
 Unlike Daddy-Long-Legs which received two anime adaptations in the 70s and 90s there has not been an animated adaptations in cartoons of this sequel.

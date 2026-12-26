@@ -1,9 +1,9 @@
 Twin Engine (company). Source: https://en.wikipedia.org/wiki/Twin_Engine_(company)
-Twin Engine (company) is a Japanese anime production company established in October 2014 by former Fuji TV's Noitamina Executive Editor Kōji Yamamoto.
+Twin Engine is a Japanese anime production company established in October 2014 by former Fuji TV's Noitamina Executive Editor Kōji Yamamoto.
 
 In September 2014, Kōji Yamamoto left Fuji TV after 14 years of working in the company and 10 years as Executive Editor in the late-night anime programming block Noitamina. Two months later, he established Twin Engine to work in the planning and production of anime and to also act as a network of animation studios, both in partnership and ownership.
 
-In November 2015, Yamamoto established Geno Studio with the former Manglobe staff in order to complete the Genocidal Organ film, which was left incomplete due to Manglobe's bankruptcy. In 2016, Twin Engine established Twin Engine Digital Animation Studio, which mostly acts as a sub-contracting studio. Months later, Twin Engine established Relation Inc. Twin Engine (company) a company that mainly deals with advertisement; around the same time, Twin Engine also formed animation studio Revoroot.
+In November 2015, Yamamoto established Geno Studio with the former Manglobe staff in order to complete the Genocidal Organ film, which was left incomplete due to Manglobe's bankruptcy. In 2016, Twin Engine established Twin Engine Digital Animation Studio, which mostly acts as a sub-contracting studio. Months later, Twin Engine established Relation Inc. Twin Engine a company that mainly deals with advertisement; around the same time, Twin Engine also formed animation studio Revoroot.
 
 Aside from Geno Studio, Revoroot and Studio Colorido, which are subsidiaries of Twin Engine, other studios have also partnered with the company, such as Science Saru, Wit Studio, MAPPA, and Lay-duce, with the latter's CEO also belonging to Twin Engine's board of directors.
 

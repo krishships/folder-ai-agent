@@ -1,0 +1,6 @@
+Bungo Stray Dogs season 2. Source: https://en.wikipedia.org/wiki/Bungo_Stray_Dogs_season_2
+The second season of the Bungo Stray Dogs anime television series is produced by Bones, directed by Takuya Igarashi and written by Yōji Enokido. It is based on the manga series of the same name written by Kafka Asagiri and illustrated by Sango Harukawa. The first four episodes of the season are based on a light novel detailing Osamu Dazai's past in the mafia, while the remaining episodes follow the manga's storyline with the Armed Detective Agency in their fights against the Port Mafia and The Guild, who wish to take their member Atsushi Nakajima.
+
+The second season aired from October 6 to December 16, 2016. It was collected in a total of six Blu-ray and DVD volumes in Japan from December 23, 2016, to May 26, 2017. An original video animation was bundled with the 13th limited edition manga volume, which was released on August 4, 2017. Funimation released the series in North America on September 4, 2018 A collection of the first and second seasons was released in North America on September 17, 2019. Madman Entertainment released the series in Australia on February 20, 2019.
+
+Screen Mode sung the opening theme titled "Reason Living" while Luck Life once again sung the ending theme titled "Kaze ga Fuku Machi".

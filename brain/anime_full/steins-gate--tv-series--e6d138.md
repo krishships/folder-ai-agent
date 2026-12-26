@@ -1,5 +1,5 @@
 Steins;Gate (TV series). Source: https://en.wikipedia.org/wiki/Steins;Gate_(TV_series)
-Steins; Gate is a Japanese anime television series produced by White Fox, based on 5pb. Steins;Gate (TV series) and Nitroplus's 2009 visual novel of the same name. The series aired for 24 episodes, from April to September 2011. It is set in 2010 and follows 18-year-old Rintaro Okabe, who, together with his friends, accidentally discovers a method of time travel through which they can send text messages to the past, thereby changing the present.
+Steins; Gate is a Japanese anime television series produced by White Fox, based on 5pb. Steins;Gate and Nitroplus's 2009 visual novel of the same name. The series aired for 24 episodes, from April to September 2011. It is set in 2010 and follows 18-year-old Rintaro Okabe, who, together with his friends, accidentally discovers a method of time travel through which they can send text messages to the past, thereby changing the present.
 
 It is part of the Science Adventure franchise along with Chaos; Head and Robotics; Notes. The series was directed by Hiroshi Hamasaki and Takuya Satō, and written by Jukki Hanada, with character design and animation direction by Kyuuta Sakai, and music by Takeshi Abo.
 

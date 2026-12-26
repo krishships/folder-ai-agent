@@ -1,0 +1,8 @@
+It's Just Not My Night. Source: https://en.wikipedia.org/wiki/It's_Just_Not_My_Night
+It's Just Not My Night: Tale of a Fallen Vampire Queen is a Japanese manga series written and illustrated by Muchimaro. It was serialized in Kodansha's manga app and website Magazine Pocket from June 2020 to October 2021, with its chapters collected in three volumes.
+
+Manamir Bluegarall, a powerful vampire on the verge of conquering the demon realm, is accidentally transported to modern Japan after her subordinates fail a teleportation spell. Stripped of her vampiric powers, she is reduced to near-human weakness and forced to work a low-wage convenience store job to survive. Unaccustomed to human society, she repeatedly becomes entangled in absurd and socially inappropriate situations, including financial mishaps, encounters with criminals, and compromising misunderstandings. Eventually, she reunites with her demon subordinates, whose presence further amplifies the chaos of her life in Tokyo. Despite her arrogance, Manamir remains fiercely protective of her followers as they struggle to adapt to the unfamiliar human world.
+
+Written and illustrated by Muchimaro, It's Just Not My Night started in Kodansha's manga app and website Magazine Pocket on June 24, 2020, while its first chapter was also published in Weekly Shōnen Magazine. The series finished on October 27, 2021. Kodansha collected its chapters in three volumes, released from December 9, 2020, to January 7, 2022.
+
+In North America, the manga has been licensed for English released by Seven Seas Entertainment, who will publish it under their Ghost Ship mature imprint starting on April 5, 2022.

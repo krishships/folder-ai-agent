@@ -1,0 +1,8 @@
+List of Parasyte volumes. Source: https://en.wikipedia.org/wiki/List_of_Parasyte_volumes
+The chapters of the Parasyte manga series were written and illustrated by Hitoshi Iwaaki. The manga was first published for three chapters in the special issue of Kodansha's Morning, Morning Open Zōkan, from the F to H issues. The series was later transferred to the publisher's Monthly Afternoon on November 25, 1989, and finished on December 24, 1994. Its chapters were collected into ten volumes by Kodansha, and was later republished in eight volumes.
+
+It was originally licensed for English translation and North American distribution by Tokyopop, which published the series over 12 volumes. The Tokyopop version ran in MixxZine. Daily pages from the Tokyopop version ran in the Japanimation Station, a service accessible to users of America Online. The Tokyopop English-language manga went out of print on May 2, 2005. Del Rey Manga later acquired the rights to the series, and published eight volumes following the release. Kodansha USA later republished the volumes in North America between 2011 and 2012.
+
+Two tribute manga volumes collecting short stories by various authors were published in 2015 and 2016.
+
+A spin-off manga, titled Parasyte Reversi, started on Kodansha's Comic Days app on March 2, 2018. It was written and illustrated by Moare Ohta. The series finished on May 7, 2021, and was collected into eight volumes. Kodansha publishes the series in English on its K Manga digital service. Kodansha USA has licensed the manga for digital release and the first volume was released on October 8, 2024.

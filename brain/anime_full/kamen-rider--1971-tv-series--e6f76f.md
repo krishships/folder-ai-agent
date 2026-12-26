@@ -29,7 +29,7 @@ Gel-Shocker was formed after the disbandment of Shocker, with the remnants of th
 
 The Gel-Shocker monsters are hybrids of two different animals or an animal and a plant.
 
-Published in Monthly Hobby Japan, the S.I.C. Hero Saga stories illustrated by S.I.C. Kamen Rider (1971 TV series) figure dioramas portray stories featuring the characters from the Shotaro Ishinomori series. Kamen Rider has had three different stories: Missing Link, Special Episode: Escape, and From Here to Eternity. Missing Link ran in the July to October 2002 issues, From Here to Eternity was featured in the special issue HOBBY JAPAN MOOK S.I.C. OFFICIAL DIORAMA STORY S.I.C. HERO SAGA vol.1 Kakioroshi, and Special Episode: Escape was featured in the October 2006 issue of Hobby Japan.
+Published in Monthly Hobby Japan, the S.I.C. Hero Saga stories illustrated by S.I.C. Kamen Rider figure dioramas portray stories featuring the characters from the Shotaro Ishinomori series. Kamen Rider has had three different stories: Missing Link, Special Episode: Escape, and From Here to Eternity. Missing Link ran in the July to October 2002 issues, From Here to Eternity was featured in the special issue HOBBY JAPAN MOOK S.I.C. OFFICIAL DIORAMA STORY S.I.C. HERO SAGA vol.1 Kakioroshi, and Special Episode: Escape was featured in the October 2006 issue of Hobby Japan.
 
 New characters introduced during the Missing Link story are the twelve Shocker Riders and the Shocker Tank.
 

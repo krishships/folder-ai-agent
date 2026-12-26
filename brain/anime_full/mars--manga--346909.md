@@ -9,7 +9,7 @@ Kira Aso and Rei Kashino meet when Rei asks Kira for directions to a local hospi
 
 Written and illustrated by Fuyumi Soryo, the chapters of Mars were serialized in Bessatsu Friend from 1995 to 2000. They were collected and published in 15 volumes by Kodansha. The first volume was published on May 13, 1996; the last on December 13, 2000. A short prequel series, Mars: A Horse With No Name, was serialized in the same magazine in 1999, and its chapters were published in a single volume on December 9, 1999. From October 12, 2006, through January 12, 2007, Kodansha republished the series in Japan across eight kanzenban special edition volumes, collecting more chapters in each volume.
 
-The manga series was licensed for an English language release in North America by Tokyopop. The first five chapters were serialized in Smile starting in the October 2001 issue, and running until the March 2001 issue. Mars (manga) which published all fifteen volumes from April 23, 2002, through November 2003. It released A Horse With No Name in July 2004. Both titles are now considered "out of print" by Tokyopop. In 2023, Kodansha published the series in English on their K Manga service.
+The manga series was licensed for an English language release in North America by Tokyopop. The first five chapters were serialized in Smile starting in the October 2001 issue, and running until the March 2001 issue. Mars which published all fifteen volumes from April 23, 2002, through November 2003. It released A Horse With No Name in July 2004. Both titles are now considered "out of print" by Tokyopop. In 2023, Kodansha published the series in English on their K Manga service.
 
 Live action television series
 
@@ -17,7 +17,7 @@ In 2004, a twenty-one episode Taiwanese drama based on the manga series was broa
 
 The live-action series uses two pieces of theme music, one opening and one ending theme. "Zero" by Alan Kuo is used for the opening, while "Rang Wo Ai Ni" by Vic Zhou and Barbie Hsu is used for the ending.
 
-In 2016 NTV aired a new television drama adaption named Mars: Tada, Kimi wo Aishiteru! Mars (manga) which premiered in January, starring Taisuke Fujigaya as Rei Kashino and Masataka Kubota as Makio Kirishima. Both actors are listed as "double stars" of the series. Marie Iitoyo plays Kira Aso. The series will conclude its story with a film which will open in theaters throughout Japan on June 18, 2016.
+In 2016 NTV aired a new television drama adaption named Mars: Tada, Kimi wo Aishiteru! Mars which premiered in January, starring Taisuke Fujigaya as Rei Kashino and Masataka Kubota as Makio Kirishima. Both actors are listed as "double stars" of the series. Marie Iitoyo plays Kira Aso. The series will conclude its story with a film which will open in theaters throughout Japan on June 18, 2016.
 
 A live-action film adaptation and finale for the Japanese television drama series was released on June 18, 2016.
 

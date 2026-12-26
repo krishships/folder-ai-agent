@@ -11,4 +11,4 @@ In 1999, the editors of Bouquet switched to working on the magazine Cookie inste
 
 Several award-winning works were serialized in Bouquet. Akemi Matsunae's Junjō Crazy Fruits won the Kodansha Manga Award in 1988, 's Eien no Nohara won it in 1991; won the Seiun Award twice for science-fiction manga she published in Bouquet, the first time in 1981 for Densetsu and the second time in 2000 for Itihāsa. Renowned Year 24 Group artist Yumiko Ōshima published several short stories in the magazine.
 
-The magazine marked the career start of several artists. , Sakumi Yoshino, Mieko Ōsaka and Takumi Ishida published their debut work in the magazine. Bouquet (magazine) won the magazine's newcomer award in 1988 and Mari Okazaki in 1994.
+The magazine marked the career start of several artists. , Sakumi Yoshino, Mieko Ōsaka and Takumi Ishida published their debut work in the magazine. Bouquet won the magazine's newcomer award in 1988 and Mari Okazaki in 1994.

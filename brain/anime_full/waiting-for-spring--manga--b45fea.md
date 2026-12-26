@@ -5,7 +5,7 @@ Mitsuki is a shy first-year student at Seiryo High School struggling to make fri
 
 Waiting for Spring is written and illustrated by Anashin. It was serialized in the monthly shōjo manga magazine Dessert from April 24, 2014 to September 24, 2019. The chapters were collected in bound volumes by Kodansha for a total of 14 volumes, released between July 11, 2014, and May 13, 2020. During the series' run, drama CDs were released in limited edition bundles of volumes 7 and 9.
 
-Waiting for Spring (manga) announced that Waiting for Spring had been licensed in English for Southeast Asian distribution on September 24, 2016, under the manga's original English subtitle We Hope For Blooming. Kodansha USA announced that Waiting for Spring had been licensed in English for North American distribution on October 6, 2016, with the first volume releasing in summer 2017.
+Waiting for Spring announced that Waiting for Spring had been licensed in English for Southeast Asian distribution on September 24, 2016, under the manga's original English subtitle We Hope For Blooming. Kodansha USA announced that Waiting for Spring had been licensed in English for North American distribution on October 6, 2016, with the first volume releasing in summer 2017.
 
 A live-action film adaptation was announced in March 2018 and released in theaters on December 14, 2018. The film is directed by Yuichiro Hirakawa and written by Satoko Okazaki, produced and distributed by Office Crescendo and Warner Bros. The film stars Tao Tsuchiya as Mitsuki, Yuta Koseki as Aya, Takumi Kitamura as Towa, Yu Inaba as Rui, Hayato Isomura as Kyōsuke, and Yosuke Sugino as Ryuji. Additional cast members include Rika Izumi as Nanase, Yuki Saso as Reina, and Tamaki Ogawa as Yuko.
 

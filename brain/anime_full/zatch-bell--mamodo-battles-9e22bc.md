@@ -1,5 +1,5 @@
 Zatch Bell! Mamodo Battles. Source: https://en.wikipedia.org/wiki/Zatch_Bell!_Mamodo_Battles
-Mamodo Battles, known in Japan as Konjiki no Gash Bell!! Yuujou Tag Battle 2!! Zatch Bell! Mamodo Battles is a 3D fighting game released in 2005 by Bandai. It is based on the Zatch Bell! Zatch Bell! Mamodo Battles anime and manga series by Makoto Raiku.
+Mamodo Battles, known in Japan as Konjiki no Gash Bell!! Yuujou Tag Battle 2!! Mamodo Battles is a 3D fighting game released in 2005 by Bandai. It is based on the Zatch Bell! Mamodo Battles anime and manga series by Makoto Raiku.
 
 Every one thousand years, one hundred mamodo descend upon the earth to fight the ultimate battle. The winning mamodo becomes the mighty king of the mamodo world. There is only one problem – in order for the mamodo to use their powerful spell books, they need a human partner.
 

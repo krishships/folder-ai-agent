@@ -5,4 +5,4 @@ There's nothing harder than starting fresh at a new high school...unless it's ha
 
 Asuka is getting to know her new teammates, and the jobs they've pulled together have all gone well...until they drop a priceless statue into the hands of an innocent bystander! Classmate Hirose has a major crush on Asuka, so it's probably a good thing he doesn't know she's the one who just got him kidnapped!
 
-Asuka's past catches up to her when her former mentor is framed. Asuka will do anything to prove his innocence... Bogle (manga) well, at least in this situation! Meanwhile, threats from the ruthless, unstoppable head of a powerful corporation endanger something very precious left to Asuka by her parents – which turns out to be much more important than she could ever have imagined!
+Asuka's past catches up to her when her former mentor is framed. Asuka will do anything to prove his innocence... Bogle well, at least in this situation! Meanwhile, threats from the ruthless, unstoppable head of a powerful corporation endanger something very precious left to Asuka by her parents – which turns out to be much more important than she could ever have imagined!

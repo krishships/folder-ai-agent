@@ -1,0 +1,6 @@
+List of Kirby: Right Back at Ya! episodes. Source: https://en.wikipedia.org/wiki/List_of_Kirby:_Right_Back_at_Ya!_episodes
+Kirby: Right Back at Ya!, known in Japan as Kirby of the Stars, is an anime series adapted from the video game series of the same title by Masahiro Sakurai. Produced by Studio Sign and directed by Sōji Yoshikawa with Mitsuo Kusakabe, the series was broadcast on TBS Television and Chubu-Nippon Broadcasting, from October 6, 2001, to September 27, 2003. It follows the adventures of the titular character Kirby as he fights off monsters to his village's well-being.
+
+Four pieces of theme music were used in the original Japanese version. The first opening theme, titled "Kirby★March", is performed by Xiang Qi, who also performed the first ending theme Kihon wa Maru. The second opening and ending themes, used from episode 72 onwards, are "Kirby! Performed by Hiroko Asakawa and Kirby☆Step! Performed by Konishiki Yasokichi. 4Kids Entertainment used original music in their adaptation. The English dub used "Kirby Theme", a jazz song written by Norman J. Grossfeld and performed by Ralph Schuckett.
+
+An 8-minute short episode, produced wholly in 3D computer animation, was initially released in 2008 as a 4D feature at the Tokyo Dome City Toys Kingdom. It was then released worldwide via Nintendo Video on Nintendo 3DS in 2012, split into two parts.

@@ -11,7 +11,7 @@ The single was released on November 8, 2006 in two versions: a standard edition 
 
 A cover by Haruna Kamijo and Hina Araki was added to the game The Idolmaster Cinderella Girls: Starlight Stage on October 18, 2019. It was included in the single "The Idolmaster Cinderella Girls Starlight Master 35 Palette", released on January 8, 2020.
 
-A cover by fictional rock band Afterglow Ran Mitake was added as a playable song in the smartphone rhythm game BanG Dream! Colors (Flow song) on December 11, 2021, with Flow as a guest performer.
+A cover by fictional rock band Afterglow Ran Mitake was added as a playable song in the smartphone rhythm game BanG Dream! Colors on December 11, 2021, with Flow as a guest performer.
 
 A cover by Kanaha Motosu and Mito Shiromaru was added to the game World Dai Star: Yume no Stellarium on June 10, 2024.
 

@@ -13,4 +13,4 @@ SID said they were honored to collaborate with a popular anime worldwide, and ex
 
 CD Journal website commented that the song has a "fast-paced feel" and a "hooky arrangement".
 
-"Delete" reached 25th position on weekly Oricon Singles Chart and stayed onchart for three weeks. It was the first time since "Sweet? Delete (Sid song) that a single by Sid did not surpass Oricon top 20.
+"Delete" reached 25th position on weekly Oricon Singles Chart and stayed onchart for three weeks. It was the first time since "Sweet? Delete that a single by Sid did not surpass Oricon top 20.

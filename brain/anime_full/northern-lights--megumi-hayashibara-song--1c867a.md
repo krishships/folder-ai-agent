@@ -13,7 +13,7 @@ The single was certified gold by the Recording Industry Association of Japan in 
 
 Upon its release, "Northern Lights" amassed considerable popularity and went on to be considered one of the foundational tracks of 2000s anime songs. In 2016, the song was voted by 10,000 anime fans as the seventeenth best anime song of the 2000s by a female vocalist, via the anime analytics website Charapedia. The song is also a widely popular karaoke song in Japan, being ranked 17th on the Top 100 most performed tracks by voice actors in 2023 by Japanese karaoke provider.
 
-Masami Okui recorded her own version of "Northern Lights" on her 2003 cover album Masami Kobushi. In 2020, voice actress unit Afterglow recorded a cover of the song for the game BanG Dream! Northern Lights (Megumi Hayashibara song) the track was subsequently included on the group's 2023 album Stay Glow.
+Masami Okui recorded her own version of "Northern Lights" on her 2003 cover album Masami Kobushi. In 2020, voice actress unit Afterglow recorded a cover of the song for the game BanG Dream! Northern Lights the track was subsequently included on the group's 2023 album Stay Glow.
 
 On August 29, 2010, female vocalists Ayane and Faylan performed the song live at the Animelo Summer Live 2010 concert held at the Saitama Super Arena.
 

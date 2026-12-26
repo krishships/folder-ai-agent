@@ -1,7 +1,7 @@
 Space Ghost (TV series). Source: https://en.wikipedia.org/wiki/Space_Ghost_(TV_series)
 Space Ghost is an American Saturday-morning superhero animated television series produced by Hanna-Barbera Productions, first broadcast on CBS from September 10, 1966, to September 16, 1967, and continued reruns until September 7, 1968. The series was composed of two unrelated segments, Space Ghost and Dino Boy in the Lost Valley. The series was created by Alex Toth and produced and directed by William Hanna and Joseph Barbera. Sometimes, it is alternatively called Space Ghost & Dino Boy to acknowledge the presence of both shows.
 
-The Space Ghost segments were seen again in the 1976 series Space Ghost and Frankenstein Jr. Space Ghost (TV series) which replaced the Dino Boy segments with the Frankenstein Jr. Space Ghost (TV series) ones from fellow Hanna-Barbera show Frankenstein Jr. Space Ghost (TV series) and The Impossibles, which aired on NBC from November 27, 1976, to September 4, 1977, to replace Land of the Lost.
+The Space Ghost segments were seen again in the 1976 series Space Ghost and Frankenstein Jr. Space Ghost which replaced the Dino Boy segments with the Frankenstein Jr. Space Ghost ones from fellow Hanna-Barbera show Frankenstein Jr. Space Ghost and The Impossibles, which aired on NBC from November 27, 1976, to September 4, 1977, to replace Land of the Lost.
 
 In the 1990s, the title character and others were brought back for an adult parody talk-show cartoon titled Space Ghost Coast to Coast.
 
@@ -33,7 +33,7 @@ A Blu-ray set of the series was released by Warner Bros. Home Entertainment, on 
 
 The TV series was adapted into a comic book by Dan Spiegle, distributed by Gold Key Comics. He has also appeared in comics published by Marvel Comics, Comico and Archie Comics.
 
-In 2016, Space Ghost and his allies and Dino Boy played a major role in the DC Comics series Future Quest, that also featured characters from various animated series produced by Hanna-Barbera such as Jonny Quest, The Herculoids, Birdman and the Galaxy Trio, Frankenstein Jr. Space Ghost (TV series) and The Impossibles and Moby Dick and Mighty Mightor.
+In 2016, Space Ghost and his allies and Dino Boy played a major role in the DC Comics series Future Quest, that also featured characters from various animated series produced by Hanna-Barbera such as Jonny Quest, The Herculoids, Birdman and the Galaxy Trio, Frankenstein Jr. Space Ghost and The Impossibles and Moby Dick and Mighty Mightor.
 
 In October 2023, it was announced a new Space Ghost comic was in the works from Dynamite Entertainment. The first issue was published in May 2024. According to Comicscored.com, the Space Ghost series received a "Very Good" rating, with a Comicscore Index of 85 based on 94 ratings from critics. The series ran for twelve issues and one annual and was followed by a second series in July 2025.
 

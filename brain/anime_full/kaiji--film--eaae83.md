@@ -1,5 +1,5 @@
 Kaiji (film). Source: https://en.wikipedia.org/wiki/Kaiji_(film)
-Kaiji (film) also known as Kaiji: The Ultimate Gambler, is a 2009 Japanese live-action film based on Gambling Apocalypse: Kaiji, the first part of the manga series Kaiji by Nobuyuki Fukumoto. It is the first installment of the Kaiji film series directed by Tōya Satō and premiered in Japan on October 10, 2009. It was followed by Kaiji 2, released in 2011.
+Kaiji also known as Kaiji: The Ultimate Gambler, is a 2009 Japanese live-action film based on Gambling Apocalypse: Kaiji, the first part of the manga series Kaiji by Nobuyuki Fukumoto. It is the first installment of the Kaiji film series directed by Tōya Satō and premiered in Japan on October 10, 2009. It was followed by Kaiji 2, released in 2011.
 
 Kaiji is a 30-year-old man trapped in a life of mediocrity, working at a small shop and barely making ends meet. Though he longs for change, his aspirations remain unfulfilled until a loan shark named Rinko Endō confronts him about a co-signed debt left by a vanished acquaintance. Unable to repay the debt, Kaiji accepts Endō's offer to participate in a high-stakes gambling tournament aboard the ship Espoir, where success would erase his debt.
 

@@ -37,7 +37,7 @@ In 2001, he resurrected the character 'Lance Baxter' from Falling Words and crea
 
 In 2006, inspired by turning forty, Douglas expanded the idea into Lance Baxter: Halfway Through My Life If I'm Lucky. The show featured original songs and comedic monologues. It was produced at The M Bar in Hollywood and ran for several nights as a fundraiser for More Than Shelter for Seniors.
 
-Also in 2006, his film short Duck, Duck, Goose! D. C. Douglas played at film festivals worldwide and received Best Short awards from the Seattle's True Independent Film Festival and Trenton Film Festival.
+Also in 2006, his film short Duck, Duck, Goose! Douglas played at film festivals worldwide and received Best Short awards from the Seattle's True Independent Film Festival and Trenton Film Festival.
 
 His 2009 CGI short The Crooked Eye, starring Fay Masterson and narrated by Linda Hunt, played at festivals and won awards for Best Narration, Best Screenplay, and Best Animated Short.
 

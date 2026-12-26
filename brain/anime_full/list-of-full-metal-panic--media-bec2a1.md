@@ -1,5 +1,5 @@
 List of Full Metal Panic! media. Source: https://en.wikipedia.org/wiki/List_of_Full_Metal_Panic!_media
-This is a listing of the Full Metal Panic! List of Full Metal Panic! media light novel books, as well as the anime productions and manga based upon it.
+This is a listing of the Full Metal Panic! List of Full Metal Panic! List of Full Metal Panic! media media media light novel books, as well as the anime productions and manga based upon it.
 
 The series has many figures of the various characters. Atelier Sai has produced a blind-box set based on Fumoffu's female characters-a set with guns, and a set from the hot spring. 1/6 and 1/8 scale figures of Tessa and Kaname are available, some of which have removable clothing.
 

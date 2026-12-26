@@ -9,7 +9,7 @@ After the battle on Prison Planet, Vegeta and Trunks go to Universes 6 and 11 to
 
 New Space-Time War Arc
 
-Goku awakens in the new Space-Time dimensions where he encounters Hearts, having been brought back to the living world by Demigra. Goku and Hearts team up to find the duplicate Dragon Balls in hopes of using them to escape. Super Dragon Ball Heroes (web series) they encounter and fight several enemies including Frieza, Cooler, Goku Black as well and encountering a masked Saiyan. Eventually, they find all the Dragon Balls and escape back into the real world where he encounters Fu, having absorbed Dogidogi to achieve more power and being turned into a younger version of himself. Fu then absorbs the energy of the Universe Tree to win but Goku manipulates the energy into his own and defeats Fu. Chronoa then uses the power of Toki-Toki to restore the Universe Tree.
+Goku awakens in the new Space-Time dimensions where he encounters Hearts, having been brought back to the living world by Demigra. Goku and Hearts team up to find the duplicate Dragon Balls in hopes of using them to escape. Super Dragon Ball Heroes they encounter and fight several enemies including Frieza, Cooler, Goku Black as well and encountering a masked Saiyan. Eventually, they find all the Dragon Balls and escape back into the real world where he encounters Fu, having absorbed Dogidogi to achieve more power and being turned into a younger version of himself. Fu then absorbs the energy of the Universe Tree to win but Goku manipulates the energy into his own and defeats Fu. Chronoa then uses the power of Toki-Toki to restore the Universe Tree.
 
 Supreme Kai of Time Arc
 

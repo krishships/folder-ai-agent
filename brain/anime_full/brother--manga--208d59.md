@@ -1,0 +1,10 @@
+Brother (manga). Source: https://en.wikipedia.org/wiki/Brother_(manga)
+Brother is a yaoi manga by Yuzuha Ougi. It has been published in English by DramaQueen in 2005.
+
+The story is about Asuka Momoki and Yui Momoki who are two stepbrothers who were best friends during their lifetime as kids and young adolescents. But all that changed, they were best friends until an incident they had one day between each other on a hot summer day.
+
+Ever since that day, Yui has been avoiding Asuka at all costs, because he is ashamed of what happened. Yui is so ashamed of what happened that he is trying to avoid Asuka so much even going so far as leaving his native Japan to foreign North America to study at one of the schools there, and forget what happened between him and Asuka.
+
+In America, Yui is very successful in what he does: He has become a tennis superstar, and because of his success, Yui feels that he no longer needs a big brother to look after him. In short, Brother is a bittersweet romance about the love that two brothers can have for each other, and the difficult time they can suffer with it.
+
+Although a sequel to Brother has been released in Japan, DramaQueen has chosen not to release it in the US.

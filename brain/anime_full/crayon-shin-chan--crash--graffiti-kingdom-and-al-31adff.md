@@ -5,6 +5,6 @@ The film's story features a "magical crayon" and centers around a floating kingd
 
 The film was released in theaters across Japan on September 11, 2020. It was originally slated to release on April 24 of that year, but was delayed to September due to the COVID-19 pandemic.
 
-In India, the film premiered on Sony YAY! Crayon Shin-chan: Crash! Graffiti Kingdom and Almost Four Heroes on June 15, 2024 under the title of Shin-chan In Rakuga Kingdom in Hindi, Tamil, Telugu, Kannada, Malayalam and Bengali.
+In India, the film premiered on Sony YAY! Graffiti Kingdom and Almost Four Heroes on June 15, 2024 under the title of Shin-chan In Rakuga Kingdom in Hindi, Tamil, Telugu, Kannada, Malayalam and Bengali.
 
 Debuting on 317 screens, the film opened at #1 and sold 212,000 tickets, earning around 262 million yen in its opening weekend. By the sixth weekend, the film dropped from #5 to #7 in ranking and earned an overall gross of 1,085,377,700 yen.

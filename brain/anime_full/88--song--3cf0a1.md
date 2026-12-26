@@ -1,5 +1,5 @@
 88 (song). Source: https://en.wikipedia.org/wiki/88_(song)
-"88" is the eighth single by the Japanese duo LM.C, released on June 4, 2008, by Pony Canyon. It is an opening theme of Katekyo Hitman Reborn! 88 (song) anime and has become one of the duo's most famous songs.
+"88" is the eighth single by the Japanese duo LM.C, released on June 4, 2008, by Pony Canyon. It is an opening theme of Katekyo Hitman Reborn! 88 anime and has become one of the duo's most famous songs.
 
 In an interview with Barks, Aiji said that the song had existed since 2002. The reason they hadn't released it sooner was that they were focusing on songs that would work better in live shows. Maya explained that he wrote it shortly after his previous band broke up, with the aim of starting to create his own songs. When the duo was given a second opportunity to create a song for Katekyo Hitman Reborn! , they decided this would be the best time to release it.
 

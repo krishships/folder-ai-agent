@@ -1,0 +1,4 @@
+List of Sengoku Collection episodes. Source: https://en.wikipedia.org/wiki/List_of_Sengoku_Collection_episodes
+Sengoku Collection is a 2012 Japanese anime television series by Brain's Base based on a mobile social networking game by Konami. The series follows female versions of generals from the Sengoku period as they are mysteriously sent to the modern world and try to adapt to a new lifestyle. The series aired on TV Tokyo between April 5, 2012, and September 27, 2012, and was simulcast by Crunchyroll.
+
+For the first 13 episodes, the opening theme is "Close Your Eyes and Hold Me" by Abcho whilst the ending theme is "Unlucky Girl!! For episode 14 onwards, the opening theme is "Back into my world" by Sweety, whilst the ending theme is "Darling and Madonna" by You Kikkawa. Insert songs used in episode 2 are "Love Scope" by Kana Hanazawa and "Misty Moon" by Yuka Terasaki.

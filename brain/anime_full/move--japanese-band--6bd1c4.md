@@ -1,5 +1,5 @@
 Move (Japanese band). Source: https://en.wikipedia.org/wiki/Move_(Japanese_band)
-Move was a Japanese band. The band consisted of producer t-kimura, rapper motsu and singer yuri. Move (Japanese band) t-kimura left the band in 2009.
+Move was a Japanese band. The band consisted of producer t-kimura, rapper motsu and singer yuri. Move t-kimura left the band in 2009.
 
 Move t-kimura formed the band move and by 1997 they released their first single "Rock It Down", but they achieved fame when their follow-up single, "Around the world" was used in the anime Initial D. In 2005, the band changed their name by adding abbreviation marks between letters and are currently still signed with Avex Group. The same year, the band traveled to the United States and performed at the Anime USA convention in Northern Virginia.
 

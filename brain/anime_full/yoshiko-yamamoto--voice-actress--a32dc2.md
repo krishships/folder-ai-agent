@@ -1,5 +1,5 @@
 Yoshiko Yamamoto (voice actress). Source: https://en.wikipedia.org/wiki/Yoshiko_Yamamoto_(voice_actress)
-Yoshiko Yamamoto (voice actress) known professionally as Yoshiko Yamamoto, was a Japanese actress who specialized in voice acting.
+Yoshiko Yamamoto known professionally as Yoshiko Yamamoto, was a Japanese actress who specialized in voice acting.
 
 She was last affiliated with and was married to Japanese actor.
 

@@ -1,0 +1,6 @@
+Arakure Ojōsama wa Monmon Shiteiru. Source: https://en.wikipedia.org/wiki/Arakure_Ojōsama_wa_Monmon_Shiteiru
+Arakure Ojōsama wa Monmon Shiteiru is a Japanese manga series written and illustrated by Yuichi Kinoshita. It was serialized in Kodansha's manga magazine Young Magazine the 3rd from November 2018 to January 2021; the magazine ceased its publication in April 2021 and the manga resumed publication on Yanmaga Web in May 2022. Its chapters have been collected in nine volumes as of March 2026.
+
+Written and illustrated by Yuichi Kinoshita, Arakure Ojōsama wa Monmon Shiteiru started in Kodansha's manga magazine Young Magazine the 3rd on November 6, 2018. The series' last chapter in the magazine was published on January 6, 2021, and the manga entered on hiatus. Young Magazine the 3rd last issue was released on April 6, 2021. The series resumed publication on Yanmaga Web on May 2, 2022. Kodansha has collected its chapters into individual volumes. The first volume was released on July 19, 2019. As of March 18, 2026, nine volumes have been released. The series is set to end with the release of its tenth volume.
+
+In 2020, the manga was one of the 50 nominees for the sixth Next Manga Awards in the print category; in 2023, it was nominated for the ninth edition, albeit in the web category.

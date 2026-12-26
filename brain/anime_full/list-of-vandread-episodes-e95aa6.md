@@ -1,0 +1,2 @@
+List of Vandread episodes. Source: https://en.wikipedia.org/wiki/List_of_Vandread_episodes
+This is an episode list from the Japanese anime television series Vandread. The series is composed of two seasons, each composed of thirteen episodes. The first series is summarized in the Vandread Taidouhen OVA of 2001, and the second in the Vandread Gekitouhen OVA, released in 2002. There is a novel, Vandread Extra Stage, that explains the events after the last episode, containing five short stories.

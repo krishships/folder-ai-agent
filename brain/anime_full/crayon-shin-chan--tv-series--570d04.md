@@ -19,7 +19,7 @@ On August 9, 2025, it was announced the FUNimation English dub will be released 
 
 A fourth English dub of Crayon Shin-chan has been produced in Hong Kong by Red Angel Media in 2015 and was commissioned by LUK Internacional, the company that produces the Spanish, Portuguese, the second Italian and the second French dubs of Crayon Shin-chan and commissioned the Doraemon dub that aired on Boomerang UK. The dub was translated from LUK Internacional's Spanish dub, which is close to the Japanese original and has no censorship. The first three volumes of the dub were released in the European and South African Nintendo 3DS eShop on December 22, 2016, and the fourth and fifth volumes were released on December 29, 2016. The dub is separated into five volumes, with the first volume being free while the other four cost €1.99/£1.79. The first volume contains two episodes while the other four contain 6 episodes each which makes 26 episodes in total.
 
-In India, Hindi dubs of the anime started airing on Hungama TV on June 19, 2006. Later, it also began airing in Tamil and Telugu dubs. In 2024, Sony YAY! Crayon Shin-chan (TV series) also started airing the Hindi dub, also providing dubbed versions in Bengali, Tamil & Telugu. As of 2025, all films have been dubbed in Hindi, Tamil, and Telugu, and have aired on Hungama TV and Sony YAY!.
+In India, Hindi dubs of the anime started airing on Hungama TV on June 19, 2006. Later, it also began airing in Tamil and Telugu dubs. In 2024, Sony YAY! Crayon Shin-chan also started airing the Hindi dub, also providing dubbed versions in Bengali, Tamil & Telugu. As of 2025, all films have been dubbed in Hindi, Tamil, and Telugu, and have aired on Hungama TV and Sony YAY!.
 
 The series, which is licensed in Spain by LUK Internacional, made its first airing there on April 23, 2001, coinciding with the launch of K3. Gradually, the series premiered on other autonomous stations and, in 2004, made it to national television, on Antena 3 and Cartoon Network.
 
@@ -29,7 +29,7 @@ In April 2017, the Ito-Yokado store in Kasukabe temporarily adopted the name and
 
 On 23 November 2018, Arashi member Masaki Aiba appeared at the end of episode 983, as his character Tatsuya Kōenji from the drama, in a short called Ora to Shippo to Kagurazaka dazo, where he examines Shinnosuke's dog at the veterinary clinic.
 
-A collaboration with Toei Animation's Wonderful PreCure! Crayon Shin-chan (TV series) began with episode 1233 of Shin Chan on May 18, 2024, followed by episode 16 of Wonderful PreCure the following day.
+A collaboration with Toei Animation's Wonderful PreCure! Crayon Shin-chan began with episode 1233 of Shin Chan on May 18, 2024, followed by episode 16 of Wonderful PreCure the following day.
 
 The music for the series is composed by Toshiyuki Arakawa.
 

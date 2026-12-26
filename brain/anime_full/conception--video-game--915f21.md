@@ -93,7 +93,7 @@ The response to Conception Plus: Maiden of the Twelve Stars is rather mixed. On 
 
 A second game, titled Conception II: Children of the Seven Stars, was released on August 22, 2013 for the Nintendo 3DS and PlayStation Vita, and August 15, 2016 on Steam.
 
-On September 17, 2018, Famitsu teased an article that would reveal a new Conception project. The next day on September 18, 2018, a remaster of the first Conception video game titled Conception Plus: Ore no Kodomo o Undekure! Conception (video game) was announced to be shown at Tokyo Game Show 2018 for the PlayStation 4. It was developed by Spike Chunsoft and was released on January 31, 2019.
+On September 17, 2018, Famitsu teased an article that would reveal a new Conception project. The next day on September 18, 2018, a remaster of the first Conception video game titled Conception Plus: Ore no Kodomo o Undekure! Conception was announced to be shown at Tokyo Game Show 2018 for the PlayStation 4. It was developed by Spike Chunsoft and was released on January 31, 2019.
 
 On July 4, 2019, it was announced that the game would receive an English release on November 5, 2019 for the PlayStation 4 and Steam, under the title Conception Plus: Maidens of the Twelve Stars.
 

@@ -1,5 +1,5 @@
 Gonzo (company). Source: https://en.wikipedia.org/wiki/Gonzo_(company)
-Gonzo (company) is a Japanese animation studio that was established on February 22, 2000. Gonzo is a member of The Association of Japanese Animations. The company's predecessor Gonzo Inc. Gonzo (company) was established on February 11, 1992, by former Gainax staff members, but was later absorbed into its parent company, GDH K.K. Gonzo (company) on April 1, 2009, and it would assume the Gonzo trade name for itself.
+Gonzo is a Japanese animation studio that was established on February 22, 2000. Gonzo is a member of The Association of Japanese Animations. The company's predecessor Gonzo Inc. Gonzo was established on February 11, 1992, by former Gainax staff members, but was later absorbed into its parent company, GDH K.K. Gonzo on April 1, 2009, and it would assume the Gonzo trade name for itself.
 
 Recently, on top of producing the studio's most recent works of Phantasy Star Online 2: Episode Oracle as well as a second season of Kakuriyo: Bed & Breakfast for Spirits, the company has been focusing on the NFT market with its projects Samurai Cryptos and Samurai Religion, as well as co-distributing the animated film They Shot the Piano Player in Japan.
 
@@ -13,7 +13,7 @@ In May 1999, Gonzo was reorganized as a joint-stock company and changed its name
 
 In February 2000, Shinichiro Ishikawa, a former Boston Consulting Group employee and representative director of Digimation, joined the company, and the holding company Gonzo Digimation Holdings was established. Gonzo and Digimation became wholly owned subsidiaries of the holding company, establishing the group's management structure. This formed the GDH Group, with Gonzo serving not only as the name of the studio but also as the brand name of the group as a whole.
 
-In April 2002, Gonzo and Digimation merged and changed the company name to Gonzo Digimation. In July 2004, the company was renamed GONZO K.K. Gonzo (company) while Gonzo Digimation Holdings was renamed GDH. In November of the same year, GDH was listed on the Mothers Tokyo Stock Exchange.
+In April 2002, Gonzo and Digimation merged and changed the company name to Gonzo Digimation. In July 2004, the company was renamed GONZO K.K. Gonzo while Gonzo Digimation Holdings was renamed GDH. In November of the same year, GDH was listed on the Mothers Tokyo Stock Exchange.
 
 Since 2000, Gonzo ventured into television anime production, and the 2005 television anime Black Cat was their first work based on a manga serialized on Weekly Shonen Jump, a genre that had previously been associated with works aimed at niche audiences.
 
@@ -31,7 +31,7 @@ Following Shangri-La and Saki in 2009, Gonzo primarily worked on promotional vid
 
 In July, 2016, ADK announced a tender offer for Gonzo shares with the aim of making it a consolidated subsidiary. As a result, ADK acquired 197,347 shares. On December 27 of the same year, ADK announced that it had engaged in inappropriate accounting practices in previous fiscal years. An investigation report was published on January 10, 2017. In response, on February 6, of the same year, it submitted amended securities reports for the 13th to 17th fiscal years to the Kanto Local Finance Bureau.
 
-In June, 2019, Gonzo announced that it would transfer parts of its animation production businesses, intellectual property rights to Studio KΑΙ. On October 31, of the same year, the studio dissolved its subsidiary Okinawa Gonzo. Gonzo (company) and defunct on April 8, 2020.
+In June, 2019, Gonzo announced that it would transfer parts of its animation production businesses, intellectual property rights to Studio KΑΙ. On October 31, of the same year, the studio dissolved its subsidiary Okinawa Gonzo. Gonzo and defunct on April 8, 2020.
 
 In March 2020, It was revealed that the company planned to execute a reverse stock split. If approved, it would reduce the number of issued shares from 934,972 down to 24, making the company a wholly owned subsidiary of ADK in the process. After making Gonzo into an wholly owned subsidiary of ADK, it will transfer all of its shares in the company to Shinichiro Ishikawa.
 
@@ -41,7 +41,7 @@ The studio had a financial problem in their closing account in the 2008–2009 t
 
 The studio is still able to operate, and its parent company GDH has absorbed it in an effort to consolidate management. The combined company now simply refers to itself as Gonzo. By April 2009, the merger was complete.
 
-As part of the restructuring, GDH also sold the Gonzo Rosso game development subsidiary, GDH Capital financing subsidiary, and remaining shares of Tablier Communications initially acquired in March 2006. Gonzo (company) was sold to Chushou service kikou kabushikigaisha on March 31, 2009.
+As part of the restructuring, GDH also sold the Gonzo Rosso game development subsidiary, GDH Capital financing subsidiary, and remaining shares of Tablier Communications initially acquired in March 2006. Gonzo was sold to Chushou service kikou kabushikigaisha on March 31, 2009.
 
 Since this deficit, Gonzo has started to post better earnings due to the release of titles such as Rosario + Vampire to western online streaming services such as Netflix. The marketing of these products to western audiences has returned Gonzo to financial stability, and Gonzo posted higher than expected profit margins in the April–September 2012 period.
 

@@ -1,7 +1,7 @@
 Captain Harlock (character). Source: https://en.wikipedia.org/wiki/Captain_Harlock_(character)
 Captain Harlock is a fictional character and the protagonist of the Space Pirate Captain Harlock manga series created by Leiji Matsumoto.
 
-Harlock is the archetypical Romantic hero, a space pirate with an individualist philosophy of life. He is as noble as he is taciturn, rebellious, stoically fighting against totalitarian regimes, whether they be Earth-born or alien. In his own words, he "fight for no one's sake... Captain Harlock (character) only for something deep in heart". He does not fear death, and is sometimes seen wearing clothing with the number 42 on it. In Japanese culture, the number 42 is associated with death. He is a descendant of the Harlock clan, an ancient Germanic clan of pirate-knights based in Heiligenstadt.
+Harlock is the archetypical Romantic hero, a space pirate with an individualist philosophy of life. He is as noble as he is taciturn, rebellious, stoically fighting against totalitarian regimes, whether they be Earth-born or alien. In his own words, he "fight for no one's sake... Captain Harlock only for something deep in heart". He does not fear death, and is sometimes seen wearing clothing with the number 42 on it. In Japanese culture, the number 42 is associated with death. He is a descendant of the Harlock clan, an ancient Germanic clan of pirate-knights based in Heiligenstadt.
 
 The character was created by Leiji Matsumoto in 1977 and popularized in the 1978 television series Space Pirate Captain Harlock. Since then, the character has appeared in numerous animated television series and films, the latest of which is 2013's Space Pirate Captain Harlock.
 
@@ -23,7 +23,7 @@ Arcadia of My Youth was followed by 22 episodes of the TV series Endless Orbit S
 
 In the 1990s, Matsumoto released Harlock Saga, a mini-series based on Das Rheingold. The series recasts the Captain and his crew in roles with analogues in The Ring Cycle and pits them against a race of "gods" set on redesigning the universe to their liking.
 
-Gun Frontier, a buddy comedy set in the American Old West, began broadcasting in TV Tokyo on March 28, 2002. The series follows Franklin Harlock Jr. Captain Harlock (character) and Tochiro Ōyama as they search for a lost clan of Japanese immigrants. In contrast to other works, Harlock appears here as Tochiro's sidekick.
+Gun Frontier, a buddy comedy set in the American Old West, began broadcasting in TV Tokyo on March 28, 2002. The series follows Franklin Harlock Jr. Captain Harlock and Tochiro Ōyama as they search for a lost clan of Japanese immigrants. In contrast to other works, Harlock appears here as Tochiro's sidekick.
 
 December 2002 saw the release of Space Pirate Captain Harlock: The Endless Odyssey, directed by Rintaro.
 

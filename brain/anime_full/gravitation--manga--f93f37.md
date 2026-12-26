@@ -1,7 +1,7 @@
 Gravitation (manga). Source: https://en.wikipedia.org/wiki/Gravitation_(manga)
 Gravitation is a Japanese manga series written and illustrated by Maki Murakami. The story follows the attempts of Shuichi Shindo and his band, Bad Luck, to become Japan's next musical sensation, and his struggles to capture Eiri Yuki's heart.
 
-The manga was published by Gentosha and was serialized on Kimi to Boku starting in 1996 and ending in 2002. The manga has been licensed and published in English by Tokyopop, as well as a light novel. There is also the Gravitation Collection which consists of 6 volumes, each of which has two original volumes of Gravitation in it. A sequel, Gravitation EX. Gravitation (manga) was published in the web magazine Genzo from 2004 to 2009 and returned in 2011 to Web Spica.
+The manga was published by Gentosha and was serialized on Kimi to Boku starting in 1996 and ending in 2002. The manga has been licensed and published in English by Tokyopop, as well as a light novel. There is also the Gravitation Collection which consists of 6 volumes, each of which has two original volumes of Gravitation in it. A sequel, Gravitation EX. Gravitation was published in the web magazine Genzo from 2004 to 2009 and returned in 2011 to Web Spica.
 
 Gravitation has also been adapted into a two episode OVA series in 1999 and a thirteen-episode anime television series directed by Bob Shirohata. The TV series aired in Japan from October 4, 2000, to January 10, 2001, on WOWOW Wednesdays at 18:30 and was reaired on Tokyo MX in 2007. The anime goes to roughly volume seven of the manga. Both have been licensed for North American release by Nozomi Entertainment and also Southeast Asian release by Medialink.
 
@@ -9,7 +9,7 @@ The story surrounds an aspiring singer, Shuichi Shindou, and his band, Bad Luck.
 
 The story picks up directly after volume 12; Shuichi and Eiri find and agree to momentarily take care of Yuki Kitazawa's son, Riku. Shuichi kisses and conducts a short affair with Ryuichi Sakuma, who announces that he has always been in love with Shuichi. Eiri is in a car accident that causes him to temporarily lose his eyesight, and Reiji announces that she's making a movie about everything that has happened to them. Shuichi believes that this movie is the reason Ryuichi "pretended" to go after him, although Ryuichi's true motives remain unknown.
 
-The precursor to the Gravitation manga was a series titled Help! Gravitation (manga) which followed a similar storyline but cast the characters in slightly different roles.
+The precursor to the Gravitation manga was a series titled Help! Gravitation which followed a similar storyline but cast the characters in slightly different roles.
 
 Murakami went to New York to research for a storyline later in Gravitation where the characters visit the city.
 
@@ -21,7 +21,7 @@ Written and illustrated by Maki Murakami, the manga was serialized in Gentosha's
 
 Tokyopop licensed the series for an English-language release in North America and published the twelve volumes from August 5, 2003 to July 12, 2005. Tokyopop also released the series in six compilation volumes in 2009–10. Madman Entertainment distributes the series in New Zealand and Australia. Seven Seas Entertainment licensed the series in October 2023 and released omnibus volumes of the series.
 
-A sequel to the series, Gravitation EX. Gravitation (manga) started to be serialized in Japanese and English in the online magazine Web Comic Genzo. The first volume was published simultaneously by Gentosha and Tokyopop on February 24, 2007. Madman Entertainment also distributed the series in New Zealand and Australia. In the March 2009 issue, Murakami put the series on hiatus; Murakami resumed the series on June 28, 2011, in Gentosha's online magazine Web Spica. The second volume was published on November 24, 2011.
+A sequel to the series, Gravitation EX. Gravitation started to be serialized in Japanese and English in the online magazine Web Comic Genzo. The first volume was published simultaneously by Gentosha and Tokyopop on February 24, 2007. Madman Entertainment also distributed the series in New Zealand and Australia. In the March 2009 issue, Murakami put the series on hiatus; Murakami resumed the series on June 28, 2011, in Gentosha's online magazine Web Spica. The second volume was published on November 24, 2011.
 
 On May 28, 2014, Murakami published a one-shot based on Gravitation, titled Shindo Family Circumstances, which was followed by a series of the same name on July 28 in Web Spica.
 

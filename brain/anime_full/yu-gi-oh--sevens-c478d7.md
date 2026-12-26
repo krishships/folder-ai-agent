@@ -1,7 +1,7 @@
 Yu-Gi-Oh! Sevens. Source: https://en.wikipedia.org/wiki/Yu-Gi-Oh!_Sevens
 Sevens, stylized as Yu-Gi-Oh! SEVENƧ, is a Japanese anime series animated by Bridge that aired in Japan on TV Tokyo from April 4, 2020, to March 27, 2022. It is the sixth spin-off anime series in the Yu-Gi-Oh! VRAINS, and commemorates the 20th anniversary of the Yu-Gi-Oh! Duel Monsters anime series.
 
-The series was followed by Yu-Gi-Oh! Yu-Gi-Oh! Sevens which premiered on April 3, 2022.
+The series was followed by Yu-Gi-Oh! Sevens which premiered on April 3, 2022.
 
 The series takes place in the futuristic town of Goha and stars Yuga Ohdo, a fifth-grade elementary school student who loves inventions and dueling. Feeling that the current rules of the Duel Monsters card game are too stifling, Yuga successfully manages to install a new set of rules of his own creation known as "Rush Duel", allowing for more fast-paced and frantic dueling. The series follows Yuga and his friends as they show off the delights of Rush Duels while under the watchful eye of the Goha Corporation that oversees the city.
 
@@ -15,7 +15,7 @@ After Yuga joined Goha, his friends suspected that he is one of the Goha Six, si
 
 Two years later, something powerful was entering the Earth's atmosphere. Yuga's friends and family went to the area of its expected landing, believing Yuga had found his way out of space and back to Earth.
 
-Sevens was first announced as a then-untitled new anime series in the Yu-Gi-Oh! Yu-Gi-Oh! Sevens franchise on July 21, 2019. The series marked the second studio turnover in franchise history, with Bridge taking over as head studio in animation production from Gallop, which oversaw all television series and films in the franchise since Yu-Gi-Oh! Duel Monsters in 2000. The series is being directed by Nobuhiro Kondo, with screenplay by Toshimitsu Takeuchi and character designs by Kazuko Tadano and Hiromi Matsushita. It began airing in Japan on April 4, 2020, on TV Tokyo.
+Sevens was first announced as a then-untitled new anime series in the Yu-Gi-Oh! Sevens franchise on July 21, 2019. The series marked the second studio turnover in franchise history, with Bridge taking over as head studio in animation production from Gallop, which oversaw all television series and films in the franchise since Yu-Gi-Oh! Duel Monsters in 2000. The series is being directed by Nobuhiro Kondo, with screenplay by Toshimitsu Takeuchi and character designs by Kazuko Tadano and Hiromi Matsushita. It began airing in Japan on April 4, 2020, on TV Tokyo.
 
 On April 28, 2020, it was announced that, after episode 5, the remaining episodes would be delayed for five weeks due to the effects of the COVID-19 pandemic. On July 10, 2020, it was announced that it would be delayed again due to the aforementioned pandemic and resumed on August 8, 2020.
 
@@ -23,7 +23,7 @@ An edited English dub began production in early 2021, and premiered in the Unite
 
 A comedy spin-off manga adaptation, titled Yu-Gi-Oh! Sevens: Boku no Road Gakuen, written and illustrated by Megumi Sasaki, launched in the September issue of Saikyo Jump on August 4, 2020.
 
-Another manga adaptation, written by Masahiro Hikokubo and illustrated by Tasuku Sugie, titled Yu-Gi-Oh! Yu-Gi-Oh! Sevens was serialized in V Jump from September 19, 2020, to March 19, 2022. Shueisha collected its chapters in three volumes, released from April 30, 2021, to May 2, 2022.
+Another manga adaptation, written by Masahiro Hikokubo and illustrated by Tasuku Sugie, titled Yu-Gi-Oh! Sevens was serialized in V Jump from September 19, 2020, to March 19, 2022. Shueisha collected its chapters in three volumes, released from April 30, 2021, to May 2, 2022.
 
 The year that Yu-Gi-Oh! Sevens premiered, the Yu-Gi-Oh! Trading Card Game announced an update to the Master Rules, unofficially called "Master Rule 5". Effective April 1, 2020, in Japan and November 24, 2021, in North America, it is now possible to Fusion, Synchro, or Xyz Summon directly to the Main Monster Zones without a required Link Arrow pointing to it. Pendulum and Link Monsters, however, retain their previous rules. Furthermore, several alterations to card rulings were made exclusively to the OCG.
 

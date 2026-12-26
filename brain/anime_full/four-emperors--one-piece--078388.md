@@ -11,7 +11,7 @@ The Whitebeard Pirates are a crew led by Whitebeard and sixteen division command
 
 Following Whitebeard's death at the hands of the Blackbeard Pirates, some of its remnants went into hiding after failing to avenge his death.
 
-Edward Newgate, better known as Whitebeard, is the 21 ft. Four Emperors (One Piece) captain of the Whitebeard Pirates and one of the Four Emperors who comes from the island of Sphinx. He is an unnaturally large and burly old man who fights with a naginata as his weapon and uses the ability of the Paramecia-type Tremor-Tremor Fruit to create shock waves powerful enough to cause earthquakes and tsunamis. Whitebeard was capable of utilizing all three types of Haki and was capable of using the advanced application for both and Haoshoku and Busoshoku Haki. Whitebeard is regarded as the world's strongest man and the only one to have matched the King of the Pirates Gold Roger in combat when Whitebeard was a member of the Rocks Pirates.
+Edward Newgate, better known as Whitebeard, is the 21 ft. Four Emperors captain of the Whitebeard Pirates and one of the Four Emperors who comes from the island of Sphinx. He is an unnaturally large and burly old man who fights with a naginata as his weapon and uses the ability of the Paramecia-type Tremor-Tremor Fruit to create shock waves powerful enough to cause earthquakes and tsunamis. Whitebeard was capable of utilizing all three types of Haki and was capable of using the advanced application for both and Haoshoku and Busoshoku Haki. Whitebeard is regarded as the world's strongest man and the only one to have matched the King of the Pirates Gold Roger in combat when Whitebeard was a member of the Rocks Pirates.
 
 After his crew member Portgas D. Ace is sentenced to death, Whitebeard declares war on the Marines and attacks their stronghold with his fleet. Eventually after being badly wounded in the war and revealing that he saw the One Piece while not claiming it, Whitebeard is killed by the Blackbeard Pirates just before he proclaims that the One Piece is real. After Whitebeard's death, Blackbeard uses an unknown method to steal his Devil Fruit power. At the time of his death, Whitebeard held a bounty of 5,046,000,000, the second-highest bounty ever for a pirate after Roger.
 
@@ -37,7 +37,7 @@ The Big Mom Pirates are the crew led by the member of the Four Emperors, Charlot
 
 The Sun Pirates and the Fire Tank Pirates are former subordinates of the crew.
 
-Charlotte Linlin, better known as Big Mom, is the 28&nbsp; ft. Four Emperors (One Piece) captain of the Big Mom Pirates, the matriarch of the large Charlotte Family and the queen of Totto Land, where she rules with her 46 sons and 39 daughters.
+Charlotte Linlin, better known as Big Mom, is the 28&nbsp; ft. Four Emperors captain of the Big Mom Pirates, the matriarch of the large Charlotte Family and the queen of Totto Land, where she rules with her 46 sons and 39 daughters.
 
 In her childhood, she was abandoned by her parents for being too big and was raised by Mother Carmel, a nun who inspired her to create a kingdom and a family in which all the races of the world live together. At some point, Big Mom earned the ire of the giants after her eating disorder for semla during a fast before the Winter Solstice led to her rampage throughout Elbaph, which injured many giants. She has repeatedly tried to reconcile with the giants, but to no avail.
 
@@ -111,7 +111,7 @@ In the original Japanese series, his voice actor is Shūichi Ikeda. In the 4Kids
 
 Ben Beckman is the first mate of the Red-Haired Pirates. He is often shown as a fairly calm and rational man, and carries a rifle as his weapon.
 
-Ben Beckman is voiced by Kazuyuki Sogabe in Episode 4 of the original Japanese anime, Kenichi Ono in Grand Battle! Four Emperors (One Piece) and by Aruno Tahara starting in Episode 151. In the 4Kids dub, he is voiced by Andrew Paull. In the Funimation dub, he is voiced by Shean Hennigan. In the Netflix adaptation, Ben Beckman is portrayed by Laudo Liebenberg.
+Ben Beckman is voiced by Kazuyuki Sogabe in Episode 4 of the original Japanese anime, Kenichi Ono in Grand Battle! Four Emperors and by Aruno Tahara starting in Episode 151. In the 4Kids dub, he is voiced by Andrew Paull. In the Funimation dub, he is voiced by Shean Hennigan. In the Netflix adaptation, Ben Beckman is portrayed by Laudo Liebenberg.
 
 Four Emperors is a large cook and combatant who is one of the Red-Haired Pirates' senior officers. He is often portrayed holding and eating a leg of meat.
 
@@ -125,7 +125,7 @@ There are subordinate captains with their own pirate crews who are loyal to Shan
 
 The Blackbeard Pirates are a powerful pirate crew led by Marshall D. While originally having five members, the Blackbeard Pirates' membership was later expanded with a number of prisoners from Impel Down and Kuzan himself.
 
-Teach, better known as Blackbeard, is the 11 ft. Four Emperors (One Piece) captain, later commodore, of the Blackbeard Pirates and the son of Rocks D. As a member of the Whitebeard Pirates, he killed his crewmate Thatch to get hold of the Devil Fruit he has sought for several decades, the Dark-Dark Fruit. It grants him the ability to create and control black holes, which are represented as flowing darkness, as well as the ability to disable the Devil Fruit powers of others, as long as he is touching the person.
+Teach, better known as Blackbeard, is the 11 ft. Four Emperors captain, later commodore, of the Blackbeard Pirates and the son of Rocks D. As a member of the Whitebeard Pirates, he killed his crewmate Thatch to get hold of the Devil Fruit he has sought for several decades, the Dark-Dark Fruit. It grants him the ability to create and control black holes, which are represented as flowing darkness, as well as the ability to disable the Devil Fruit powers of others, as long as he is touching the person.
 
 For betraying Whitebeard's crew and the murder of his crewmate, he is pursued by Ace who eventually confronts him. After defeating Ace and turning him in to the World Government, he is appointed Crocodile's replacement as one of the Seven Warlords of the Sea, a position he promptly abuses to expand his crew with prisoners from Impel Down and resigns once he is finished. After killing Whitebeard with the help of his new crew, Blackbeard somehow adds his former captain's Devil Fruit ability to his own and usurps Whitebeard's place as one of the Four Emperors. Two years later, he sets station at Fullalead and spends time expanding his empire by hunting down Devil Fruit users and Marines. In the Japanese anime television series, his voice actor is Akio Ōtsuka. In its Funimation English adaptation, his voice was supplied by Cole Brown until his death in November 2016, being replaced by Chris Rager.
 

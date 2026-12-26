@@ -13,6 +13,6 @@ On June 14, 2019, Kodansha announced a stage musical adaptation of the manga dir
 
 Kodansha launched a multilingual Cesare website called Cesare Academia on April 27, 2013. The website featured video interviews with Fuyumi Soryo; behind-the-scenes information about the manga's production; and a user-edited wiki called Cesarepedia, a portmanteau of "Cesare" and "Wikipedia", with entries on historical figures and events. It was discontinued on September 30, 2014.
 
-Kodansha also published a guidebook titled Cesare Borgia o Shitteimasu ka? Cesare (manga) on August 29, 2013. Supervised by Soryo and Motoaki Hara, the book introduces readers to Italian history and culture during the Renaissance. It also contains an Italy travel guide and a summary of the Cesare manga's first ten volumes.
+Kodansha also published a guidebook titled Cesare Borgia o Shitteimasu ka? Cesare on August 29, 2013. Supervised by Soryo and Motoaki Hara, the book introduces readers to Italian history and culture during the Renaissance. It also contains an Italy travel guide and a summary of the Cesare manga's first ten volumes.
 
 The manga had over 1.4 million copies in circulation by 2019. Cesare was nominated for the Best Comic award at the 41st Angoulême International Comics Festival in 2014. It has been nominated for the 27th Tezuka Osamu Cultural Prize in 2023.

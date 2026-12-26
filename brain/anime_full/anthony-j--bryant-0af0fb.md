@@ -1,7 +1,7 @@
 Anthony J. Bryant. Source: https://en.wikipedia.org/wiki/Anthony_J._Bryant
 Bryant was an American author and editor. He worked in Japan for a period of time, and became an authority on medieval Japanese armor and samurai culture.
 
-Bryant was born in Franklin, Indiana, and he was adopted at age 5 by Robert M. Following the death of his father when Bryant was 6, he and his mother moved to Miami Shores, Florida, where he spent his youth and attended Pinecrest Preparatory School. After graduating from Florida State University in 1983 with a bachelor's degree in Japanese studies, he completed his graduate studies in Japanese studies at Takushoku University in Tokyo, graduating in 1986. Bryant lived in Japan from 1986 to 1992. He also earned an M.A. Anthony J. Bryant in Japanese from Indiana University Bloomington in 2003.
+Bryant was born in Franklin, Indiana, and he was adopted at age 5 by Robert M. Following the death of his father when Bryant was 6, he and his mother moved to Miami Shores, Florida, where he spent his youth and attended Pinecrest Preparatory School. After graduating from Florida State University in 1983 with a bachelor's degree in Japanese studies, he completed his graduate studies in Japanese studies at Takushoku University in Tokyo, graduating in 1986. Bryant lived in Japan from 1986 to 1992. He also earned an M.A. Bryant in Japanese from Indiana University Bloomington in 2003.
 
 While living in Japan, Bryant worked as a features editor for the Mainichi Daily News, and as editor for the Tokyo Journal, an English language monthly magazine. He was considered a historian of Japan specializing in Kamakura, Muromachi, and Momoyama period warrior culture.
 

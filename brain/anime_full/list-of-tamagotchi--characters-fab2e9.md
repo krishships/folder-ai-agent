@@ -1,5 +1,5 @@
 List of Tamagotchi! characters. Source: https://en.wikipedia.org/wiki/List_of_Tamagotchi!_characters
-This is the list of characters appearing in the anime Tamagotchi! List of Tamagotchi! characters and its anime movies.
+This is the list of characters appearing in the anime Tamagotchi! List of Tamagotchi! characters characters characters and its anime movies.
 
 Mametchi is the central character of the Tamagotchi! He is a member of the Mame family. He was born officially on November 23 and his star sign is Sagittarius. He is intelligent, kind-hearted, and easy to get along with. Mametchi is a young inventor who creates helpful inventions for his friends, but they have a chance of exploding. Mametchi is also tone-deaf, and isn't a good painter or singer at all. Almost everyone criticizes his singing except Melodytchi, who enjoys it. His singing would improve later in the anime. Mametchi's best friends are Memetchi and Kuchipatchi. The three have shared such close bonds since childhood. He has make friendly rival with KuroMametchi. He would later develop friendships with Lovelitchi. Himespetchi also has strong feelings for Mametchi that he's unaware of, but he still treats her like a friend.
 
@@ -65,7 +65,7 @@ Melody Land is a musical town located far away from Tamagotchi Town. It is also 
 
 North North Point is a small village found at the top of Tamagotchi Planet, far from Tamagotchi Town. North North Point is similar the North Pole on Earth. It is the hometown of Nonopotchi, Sunopotchi and Yukipatchi.
 
-List of Tamagotchi! characters characters a young Tama heart collector who is actually the servant of HatoKamitchi, she appeared for the first time in Lovelitchi TamaProfy and she became extremely popular for her cute appearance, she often gets exited when Lovelitchi and Melodytchi getting a new heart, in the last episode of Tamagotchi! List of Tamagotchi! characters first series she evolved to her new from and leaving.
+List of Tamagotchi! characters characters characters characters a young Tama heart collector who is actually the servant of HatoKamitchi, she appeared for the first time in Lovelitchi TamaProfy and she became extremely popular for her cute appearance, she often gets exited when Lovelitchi and Melodytchi getting a new heart, in the last episode of Tamagotchi! List of Tamagotchi! characters characters characters first series she evolved to her new from and leaving.
 
 Kokubantchi's class, which consists of Mametchi, Memetchi, Kuchipatchi, Himespetchi, Spacytchi, Yumemitchi, Kiraritchi, Pianitchi, Coffretchi, Miraitchi, Clulutchi, Watchlin, Furifuritchi, Hoshigirltchi, Gotchimotchi, Doyatchi, Amakutchi, Karakutchi, Tacttchi, Hanafuwatchi, and Majokkotchi.
 

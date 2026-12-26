@@ -1,7 +1,7 @@
 Yu-Gi-Oh! The Movie: Pyramid of Light. Source: https://en.wikipedia.org/wiki/Yu-Gi-Oh!_The_Movie:_Pyramid_of_Light
-The Movie: Pyramid of Light, released in Japan as, or simply Yu-Gi-Oh! The Movie, is a 2004 animated adventure fantasy film based on the manga series Yu-Gi-Oh! It stars the cast of the Yu-Gi-Oh! Yu-Gi-Oh! The Movie: Pyramid of Light television series in a new adventure that takes place between the third and fourth seasons of the show.
+The Movie: Pyramid of Light, released in Japan as, or simply Yu-Gi-Oh! The Movie, is a 2004 animated adventure fantasy film based on the manga series Yu-Gi-Oh! It stars the cast of the Yu-Gi-Oh! The Movie: Pyramid of Light television series in a new adventure that takes place between the third and fourth seasons of the show.
 
-The film was first released in theaters in the United States by Warner Bros. Pictures on August 13, 2004, and was released on DVD and VHS on November 16, 2004. The film was released in theaters in Japan by Toho on November 3, 2004, and aired on TV Tokyo on January 2, 2005, in Japan and on Cartoon Network's Toonami block in the United States on July 30, 2005. A remastered version of the film was released in theaters by 4K Media Inc. Yu-Gi-Oh! The Movie: Pyramid of Light in 2018 on March 11 and 12 in the US, 25, April 28, and 29 in Canada and June 13 in the United Kingdom, and was released on Blu-ray by Konami Cross Media NY and Cinedigm on October 8, 2019.
+The film was first released in theaters in the United States by Warner Bros. Pictures on August 13, 2004, and was released on DVD and VHS on November 16, 2004. The film was released in theaters in Japan by Toho on November 3, 2004, and aired on TV Tokyo on January 2, 2005, in Japan and on Cartoon Network's Toonami block in the United States on July 30, 2005. A remastered version of the film was released in theaters by 4K Media Inc. The Movie: Pyramid of Light in 2018 on March 11 and 12 in the US, 25, April 28, and 29 in Canada and June 13 in the United Kingdom, and was released on Blu-ray by Konami Cross Media NY and Cinedigm on October 8, 2019.
 
 5,000 years ago, the heroic Pharaoh Atem imprisoned Anubis, the Egyptian lord of the dead, after he tried to destroy the world by persuading the kings to play the mysterious Shadow Games.
 
@@ -23,7 +23,7 @@ The Movie Soundtrack feature various vocal artists from the English version. It 
 
 The Japanese version features "Fire" by the rock band BLAZE as its theme song. The song was subsequently included on the 2005 compilation album Yu-Gi-Oh! Duel Monsters Duel Vocal Best. Five newly recorded musical pieces used in the Japanese version of the film were included on Yu-Gi-Oh! Duel Monsters Sound Duel 4, released on 25 March 2005.
 
-In July 2003, it was announced Warner Bros. Yu-Gi-Oh! The Movie: Pyramid of Light had acquired non Asian territory distribution rights to the then-untitled feature-length Yu-Gi-Oh! Yu-Gi-Oh! The Movie: Pyramid of Light film, hoping to match prior success with the first three Pokémon films.
+In July 2003, it was announced Warner Bros. The Movie: Pyramid of Light had acquired non Asian territory distribution rights to the then-untitled feature-length Yu-Gi-Oh! The Movie: Pyramid of Light film, hoping to match prior success with the first three Pokémon films.
 
 The English-language release retains most of the regional changes made to the TV series, like the use of different character names. Unlike the regular series, the trading cards seen in the film look like their real-life counterparts; the English-language series would normally edit them to alter their appearance.
 
@@ -37,7 +37,7 @@ The film was released on DVD and VHS on November 16, 2004.
 
 The film debuted on the Blu-ray format in the United States for the first time on October 8, 2019.
 
-– The Movie: Pyramid of Light opened at 2,411 screens across the U.S. Yu-Gi-Oh! The Movie: Pyramid of Light and made a theater screen average of $3,934. By the end of the weekend, it made $9,485,494 and place #4 on the Box Office Top 10 behind Collateral, The Princess Diaries 2: Royal Engagement, and Alien vs. Predator, which opened up on the same day and took the #1 position. It is currently the #3 Japanese animated film in the US Box Office, after Pokémon: The First Movie and Pokémon: The Movie 2000. The film grossed $19,765,868 in the United States and Canada, with only $29,170,410 worldwide, making it a box-office bomb compared to the success of the first three Pokémon films dubbed by the same company.
+– The Movie: Pyramid of Light opened at 2,411 screens across the U.S. The Movie: Pyramid of Light and made a theater screen average of $3,934. By the end of the weekend, it made $9,485,494 and place #4 on the Box Office Top 10 behind Collateral, The Princess Diaries 2: Royal Engagement, and Alien vs. Predator, which opened up on the same day and took the #1 position. It is currently the #3 Japanese animated film in the US Box Office, after Pokémon: The First Movie and Pokémon: The Movie 2000. The film grossed $19,765,868 in the United States and Canada, with only $29,170,410 worldwide, making it a box-office bomb compared to the success of the first three Pokémon films dubbed by the same company.
 
 The film was panned by critics in America.
 
@@ -47,6 +47,6 @@ On Rotten Tomatoes, it is the second lowest-rated animated film of the 2000s beh
 
 In a retrospective review for the Radio Times Guide to Films, film critic Lucy Barrick awarded the film two stars out of five, describing the narrative as "largely incomprehensible" and the animation as "bog-standard".
 
-On February 1, 2018, it was announced by Fathom Events and 4K Media Inc. Yu-Gi-Oh! The Movie: Pyramid of Light that the film would be getting a remastered re-release in 800 American theaters through March 11 to 12.
+On February 1, 2018, it was announced by Fathom Events and 4K Media Inc. The Movie: Pyramid of Light that the film would be getting a remastered re-release in 800 American theaters through March 11 to 12.
 
 In October 2018, a trailer for the Remasters preview for the current Yu-Gi-Oh anime, Yu-Gi-Oh! VRAINS, was shown alongside the film, in which the Yu-Gi-Oh film is on Blu-ray, which came out on October 8, 2018.

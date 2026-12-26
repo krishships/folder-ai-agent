@@ -5,7 +5,7 @@ A film, Kaguya-sama: Love Is War – The First Kiss That Never Ends, set after t
 
 The anime television series adaptation was announced by Shueisha on 1 June 2018. Produced by A-1 Pictures, the first season of Kaguya-sama: Love Is War was broadcast from 12 January 2019 to 30 March 2019 on MBS, Tokyo MX, BS11, GTV, GYT, CTV, and TeNY in Japan. The series was directed by Shinichi Omata under the pseudonym Mamoru Hatakeyama and written by Yasuhiro Nakanishi, with animation by A-1 Pictures. Yuuko Yahiro provided the character designs, while Jin Aketagawa served the sound director and Kei Haneoka composed the series' music.
 
-A second season, titled Kaguya-sama: Love Is War? Kaguya-sama: Love Is War (TV series) was announced on 19 October 2019. The staff and cast returned to reprise their roles, and it aired from 11 April to 27 June 2020. The season received its world premiere prior to Japanese broadcast at Anime Festival Sydney on 8 March 2020.
+A second season, titled Kaguya-sama: Love Is War? Kaguya-sama: Love Is War was announced on 19 October 2019. The staff and cast returned to reprise their roles, and it aired from 11 April to 27 June 2020. The season received its world premiere prior to Japanese broadcast at Anime Festival Sydney on 8 March 2020.
 
 On 25 October 2020, an original video animation and a third season were announced for production during the "Kaguya-sama Wants To Tell You On Stage" special event. The OVA was bundled with the manga's twenty-second volume, which was released on 19 May 2021. The third season titled Kaguya-sama: Love Is War – Ultra Romantic aired from 9 April to 25 June 2022, with returning staff and cast members.
 

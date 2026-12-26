@@ -17,7 +17,7 @@ As Kuro stays with Keita and gets acquainted with him while meeting with other T
 
 The manga adaptation of Black God has been serialized with 19 bound volumes already released to the public by Square Enix in Japan and in magazine form by Young Gangan. In North America and in the United Kingdom, Yen Press has already released Black God in English with 19 volumes translated and released. Its first volume was released on October 17, 2007.
 
-Black God has also been released in France and also distributed in French-speaking countries and territories by Editions Ki-oon, but it was marketed under the title Kurokami: Black God from its original name. It was also released in Taiwan and distributed in Chinese-speaking countries and territories by Ching Win Publishing Co. Black God (manga) translated in the Traditional Chinese language.
+Black God has also been released in France and also distributed in French-speaking countries and territories by Editions Ki-oon, but it was marketed under the title Kurokami: Black God from its original name. It was also released in Taiwan and distributed in Chinese-speaking countries and territories by Ching Win Publishing Co. Black God translated in the Traditional Chinese language.
 
 The anime adaptation of Black God was produced by Sunrise, directed by Tsuneo Kobayashi with Reiko Yoshida as the series' supervisor and Hiroyuki Nishimura as the series' animation director and chief character designer.
 

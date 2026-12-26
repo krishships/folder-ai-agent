@@ -1,0 +1,4 @@
+List of Hanasaku Iroha episodes. Source: https://en.wikipedia.org/wiki/List_of_Hanasaku_Iroha_episodes
+Hanasaku Iroha is a 2011 26-episode anime series produced by P.A. Works, which aired in Japan on Tokyo MX between April 3 and September 25, 2011, and was also simulcast on Crunchyroll. The story follows Ohana Matsumae who ends up moving away from the city to work at the Kissuiso hot spring inn in the country. The episodes were released on six DVD and Blu-ray volumes by Pony Canyon between July 20 and November 16, 2011.
+
+For the first 13 episodes, the opening theme song is "Hana no Iro" by Nano Ripe, and the main ending theme is "Hazy" by Sphere. For episodes 14 onwards, the opening theme is "Omokage Warp" by Nano Ripe, while the ending theme is "Hanasaku Iroha" by Clammbon. Nano Ripe provided several more ending theme songs: "Tsukikage to Buranko" for episode 6, "Yumeji" for episodes 8 and 26, "Saibō Kioku" for episode 11, and "High Leap" for episode 22.

@@ -1,0 +1,4 @@
+Babel (2012 manga). Source: https://en.wikipedia.org/wiki/Babel_(2012_manga)
+Babel is a Japanese manga series written and illustrated by Narumi Shigematsu. Babel was first published as a volume by Shogakukan in April 2012 and was later serialized in the publisher's manga magazine Monthly Ikki from May 2012 to September 2014, when the magazine ceased its publication, and the series continued and finished with its fifth volume.
+
+Written and illustrated by Narumi Shigematsu, Babel was first released as a volume by Shogakukan on April 27, 2012. Due to its popularity, Babel started its serialization in Shogakukan manga magazine Monthly Ikki on May 25, 2012. The magazine ceased its publication on September 25, 2014, and the series would be finished with its fifth volume, released on August 28, 2015.

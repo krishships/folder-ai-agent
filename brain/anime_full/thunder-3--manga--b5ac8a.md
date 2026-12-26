@@ -13,6 +13,6 @@ A second season was announced after the first season's finale. It is set to prem
 
 Netflix is streaming the series worldwide.
 
-The series was nominated for the 2022 Next Manga Award in the print manga category. It was nominated for the Manga Award 2023. It ranked fourth on Takarajimasha's Kono Manga ga Sugoi! Thunder 3 (manga) list of best manga of 2024 for male readers.
+The series was nominated for the 2022 Next Manga Award in the print manga category. It was nominated for the Manga Award 2023. It ranked fourth on Takarajimasha's Kono Manga ga Sugoi! Thunder 3 list of best manga of 2024 for male readers.
 
 Writing for the Real Sound, Reiichi Narima praised the series for its premise and realistic and detailed artwork, comparing it to Oku's Gantz and Inio Asano's Dead Dead Demon's Dededede Destruction. Mei Chan from the same website included the series on her top 10 manga series of 2022, calling it "definitely the most shocking and surprising work of the year."

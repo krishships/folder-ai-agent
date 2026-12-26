@@ -1,0 +1,10 @@
+List of Stitch! episodes. Source: https://en.wikipedia.org/wiki/List_of_Stitch!_episodes
+Episodes is a Japanese anime spin-off series of Disney's Lilo & Stitch franchise. It is the second television series in the franchise, following Lilo & Stitch: The Series and preceding Stitch & Ai. It was produced by Madhouse for its first two seasons, and by Shin-Ei Animation for its third season and two post-series TV specials. Walt Disney Television International Japan co-produced all episodes and specials. The series was also edited for international audiences; the series's English dub aired from 2009 to 2013, and the dubbed versions of the post-series specials aired in 2014 and 2016.
+
+Note that Stitch/Experiment 626 appears in every episode, so he is not included in the "Experiment appearances" list. The international version of the anime, which includes the English dub, is edited from the Japanese original, with some episodes trimmed to eleven-minute segments and combined with other trimmed episodes, and some episodes have aired earlier or later in order as a result of these and other changes. The international episode numbers in the below tables are based on the episode order used by Disney+ Hotstar, although this does not correspond to the English dub's original air dates. Furthermore, the three post-season specials in Japan are considered regular episodes internationally, airing before the final regular episodes of their respective seasons outside of Japan.
+
+~The Mischievous Alien's Great Adventure~
+
+Beginning after "BooGoo", this season introduces an ending segment called "Kung Fu Dragon Pleak Lee", where Pleakley faces off against another alien character, usually one of Jumba's experiments, in a martial arts-style match with Jumba officiating, but usually is defeated by the abilities of his opponent. This segment, which is absent from the English dub, was dropped beginning from Tigerlily's debut episode. Although all the segments were also released on the Japanese DVD box sets, they are not available on Disney+.
+
+On Disney+, both specials have been split into two episodes each and are listed as part of season three Stitch!

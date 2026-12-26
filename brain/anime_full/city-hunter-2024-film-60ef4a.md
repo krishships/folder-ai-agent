@@ -1,0 +1,4 @@
+City Hunter (2024 film). Source: https://en.wikipedia.org/wiki/City_Hunter_(2024_film)
+City Hunter is a Japanese live-action film based on the manga of the same name by Tsukasa Hojo and part of its media franchise. The film was directed by Yūichi Satō from a screenplay by Tatsuro Mashima and produced by Horipro, the film was released on Netflix on April 25, 2024.
+
+The film was announced on December 14, 2022, becoming the first City Hunter live-action adaptation to be produced in Japan and Ryohei Suzuki was cast in the lead role. On January 20, 2023, Misato Morita was cast in the role of Kaori Makimura. On February 23, 2024, Masanobu Ando and Asuka Hanamura joined the cast as Hideyuki Makimura and Saeko Nogami respectively. The ending theme is titled "Get Wild Continual", performed by TM Network.

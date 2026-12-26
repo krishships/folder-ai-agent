@@ -1,5 +1,5 @@
 Animate (retailer). Source: https://en.wikipedia.org/wiki/Animate_(retailer)
-Animate (retailer) is the retailing arm of Movic and is the largest retailer of anime, video games and manga in Japan. The first flagship store of Animate was opened in 1983 in Ikebukuro, a district in Tokyo, Japan.
+Animate is the retailing arm of Movic and is the largest retailer of anime, video games and manga in Japan. The first flagship store of Animate was opened in 1983 in Ikebukuro, a district in Tokyo, Japan.
 
 Currently there are 118 Animate stores in Japan, four in mainland China, three in Taiwan, two in Thailand, one in Kuala Lumpur, Malaysia, and two in South Korea. Animate opened a store in the Del Amo Fashion Center in Torrance, California, in summer 2023. Animate is opening a store in Hong Kong in 2025, after a previous store closed in 2020. Animate opened a store in United Kingdom, London in 2026 at The Sidings Waterloo near London Waterloo station. In October 2026, Animate opened a store in One Ayala, Makati, Philippines, making it the fourth Animate store in Southeast Asia.
 

@@ -19,6 +19,6 @@ The manga adaptation was done by Japanese manga artist, Aiji Yamakawa. It was se
 
 It has only one volume and was released in October 2008.
 
-The anime adaptation of the manga is written by Kiyoko Yoshimura and animated by Production I.G with original character designs provided by Aiji Yamakawa. Bootleg (TV series) voice actor Fumie Mizusawa and Toshiyuki Toyonaga voices the main characters, Smudger Moore and Huntley Hunter respectively and Japanese singer, Maaya Sakamoto voicing Carol Hunter.
+The anime adaptation of the manga is written by Kiyoko Yoshimura and animated by Production I.G with original character designs provided by Aiji Yamakawa. Bootleg voice actor Fumie Mizusawa and Toshiyuki Toyonaga voices the main characters, Smudger Moore and Huntley Hunter respectively and Japanese singer, Maaya Sakamoto voicing Carol Hunter.
 
 The adaptation's theme song and insert song are sung by Kana Nishino. The theme song's title is Make Up and the insert song is titled as Kirari and is released under SME Records.

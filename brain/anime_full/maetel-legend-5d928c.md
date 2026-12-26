@@ -1,0 +1,2 @@
+Maetel Legend. Source: https://en.wikipedia.org/wiki/Maetel_Legend
+Maetel Legend is a 2000 anime OVA based on characters created by Leiji Matsumoto about how the planet La Maetelle becomes the planet Andromeda, also known as Planet Maetel. It serves a link between Matsumoto's previous series Queen Millennia and Galaxy Express 999. The OVA and series are supposed to follow 1981 TV series Queen Millennia chronologically, and are prequels to 1979 film Galaxy Express 999.

@@ -1,0 +1,2 @@
+List of Witch Hunter Robin episodes. Source: https://en.wikipedia.org/wiki/List_of_Witch_Hunter_Robin_episodes
+This is a list of episodes from the anime series Witch Hunter Robin. They are arranged in accordance to episode number. The series uses two theme songs. The opening theme "Shell" was written by Hitomi Mieno, composed and arranged by Hideyuki Daichi Suzuki, and performed by Bana. The ending theme "half pain" was also written by Hitomi Mieno and performed by Bana and was composed by Takao Asami and Taku Iwasaki.

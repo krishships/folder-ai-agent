@@ -1,0 +1,8 @@
+Misaki, Number 1!!. Source: https://en.wikipedia.org/wiki/Misaki,_Number_1!!
+Misaki, Number 1!! is a Japanese manga series written and illustrated by Masato Fujisaki. It was first serialized in Shogakukan's manga magazine Weekly Big Comic Spirits in 2008, and later in Monthly Big Comic Spirits from 2010 to 2011. Its chapters were collected in two volumes. A ten-episode television drama was broadcast on Nippon TV in 2011.
+
+Misaki Tennoji, the number one cabaret girl at Roppongi's "Club Southern Sea", becomes a teacher at Midō Gakuen High School, at the strong recommendation of Principal Tamatsukuri. On her first day, the principal assigns her to be in charge of Class 2Z, a special class for students who are not attending school due to various problems. The students were gathered as a compromise between the principal's faction, which wanted to graduate any student without abandoning them, and the vice principal's faction, which believed that expulsion was unavoidable for students with problems. When Misaki learns of this situation at the welcoming party for the new class, she is inspired to help the students recover from their problems by drawing on her own childhood memories and her experience as a cabaret club hostess.
+
+Written and illustrated by Masato Fujisaki, Misaki, Number 1!! Misaki, Number 1!! started in Shogakukan's manga magazine Weekly Big Comic Spirits on June 2, 2008. Following a two-year hiatus, the manga was later serialized in Monthly Big Comic Spirits from October 27, 2010, to January 27, 2011. Shogakukan collected its chapters in two volumes, released on September 30, 2008, and February 26, 2011.
+
+A ten-episode television drama adaptation was broadcast on Nippon TV from January 12 to March 16, 2011.

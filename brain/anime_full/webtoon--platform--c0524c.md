@@ -1,7 +1,7 @@
 Webtoon (platform). Source: https://en.wikipedia.org/wiki/Webtoon_(platform)
 Webtoon is a digital comics platform developed by Naver Corporation in South Korea. The service began as Naver Webtoon; NAVER's corporate history dates its official launch to December 2005, although a 2014 company announcement described it as having launched in 2004. An English-language international version launched under the name LINE Webtoon in July 2014 and was rebranded as WEBTOON in 2019.
 
-The platform is operated by WEBTOON Entertainment Inc. Webtoon (platform) a Delaware-incorporated company headquartered in Los Angeles, California. The company is a majority-owned subsidiary of NAVER Corporation.
+The platform is operated by WEBTOON Entertainment Inc. Webtoon a Delaware-incorporated company headquartered in Los Angeles, California. The company is a majority-owned subsidiary of NAVER Corporation.
 
 The platform publishes professionally produced series under its WEBTOON Originals banner and hosts independently published comics through CANVAS. It offers both free and paid episodes. Readers can use Coins, an in-app currency, to unlock selected episodes through Fast Pass and Daily Pass. Super Likes, which readers purchase separately to support creators of participating series, are a separate feature. The service is accessible through its website and mobile applications.
 
@@ -29,7 +29,7 @@ On July 2, 2014, the Line Webtoon website and mobile app were launched worldwide
 
 The company's business model has expanded to include paid content sales, advertising revenue, and IP business revenue. When launched in 2013, Webtoon's programs generated 23.2 billion won. By 2022, these programs will have grown to 2.25 trillion won, an increase of more than 87 times.
 
-In 2016, Webtoon Entertainment Inc. Webtoon (platform) was incorporated under the Delaware General Corporation Law. In May 2020, it was announced that Webtoon was being transferred to Naver Webtoon Corp. After the purchase of Wattpad in early 2021 by Naver Corporation, both companies started to work together under Naver's content division. In June 2024, following reorganizations, Webtoon Entertainment Inc.
+In 2016, Webtoon Entertainment Inc. Webtoon was incorporated under the Delaware General Corporation Law. In May 2020, it was announced that Webtoon was being transferred to Naver Webtoon Corp. After the purchase of Wattpad in early 2021 by Naver Corporation, both companies started to work together under Naver's content division. In June 2024, following reorganizations, Webtoon Entertainment Inc.
 
 In 2019, the international service began adopting the WEBTOON name, replacing the LINE WEBTOON branding in its Western markets. However, the change was not applied uniformly across NAVER's regional comics services. The company continued to operate NAVER WEBTOON in South Korea, LINE MANGA in Japan, and LINE WEBTOON in Southeast Asia, while using WEBTOON in the Americas and Europe. This distinction was reflected in NAVER's 2022 description of its regional services.
 
@@ -71,7 +71,7 @@ In June 2025, MyFutprint Entertainment's Saturday AM partnered with Webtoon to r
 
 On September 15, 2025, The Walt Disney Company and WEBTOON Entertainment announced a proposed strategic agreement to develop a digital comics platform and a planned 2% equity investment in WEBTOON Entertainment. The agreements, including the equity investment, were completed on January 8, 2026.
 
-In February 2026, Disney and WEBTOON announced an original vertical-scroll comic series, Mickey x F1: Racing to the Top! Webtoon (platform) as part of Disney and Formula One's wider Fuel the Magic campaign. The series premiered on WEBTOON on March 6, during the 2026 Australian Grand Prix, and features Mickey Mouse, Minnie Mouse, Donald Duck, and Goofy helping a racing team in difficulty. New episodes were scheduled to be released throughout the Formula One season in connection with race weekends.
+In February 2026, Disney and WEBTOON announced an original vertical-scroll comic series, Mickey x F1: Racing to the Top! Webtoon as part of Disney and Formula One's wider Fuel the Magic campaign. The series premiered on WEBTOON on March 6, during the 2026 Australian Grand Prix, and features Mickey Mouse, Minnie Mouse, Donald Duck, and Goofy helping a racing team in difficulty. New episodes were scheduled to be released throughout the Formula One season in connection with race weekends.
 
 The wider Disney–Formula One campaign also included merchandise and retail collaborations. Products announced for 2026 included racing-themed apparel, accessories, collectibles, and a Mickey Mouse plush dressed in a Formula One uniform. Collaborations with eyewear company Gentle Monster and clothing retailer Uniqlo were also announced, alongside merchandise releases and retail pop-ups at selected Grand Prix events.
 
@@ -79,13 +79,13 @@ In August 2026, Disney and Formula One extended the Fuel the Magic collaboration
 
 In August 2026, Disney Publishing announced Disney Cursed Love, an original romantasy comic initiative developed for WEBTOON. The first instalment, The Curse of a Forsaken Heart, is written by Emily McIntire and illustrated by Samairu. The story features Belle and the Beast from Beauty and the Beast, who are transported to a magical kingdom where they encounter Princess Emberlynne and Lucan. The webcomic is scheduled to debut on WEBTOON before receiving print editions in multiple formats in 2027.
 
-On October 8, 2026, Crunchyroll, and its subsidiary Hayate Inc. Webtoon (platform) and LINE Digital Frontier, a subsidiary of WEBTOON Entertainment, announced a co-production partnership to develop potential anime adaptations of around 15 webtoon titles, beginning with The Boxer, The Remarried Empress, and Teenage Mercenary, as announced in New York Comic Con. Hayate will lead development and production in collaboration with the other partners, while its parent, Crunchyroll, will stream the resulting series in certain territories.
+On October 8, 2026, Crunchyroll, and its subsidiary Hayate Inc. Webtoon and LINE Digital Frontier, a subsidiary of WEBTOON Entertainment, announced a co-production partnership to develop potential anime adaptations of around 15 webtoon titles, beginning with The Boxer, The Remarried Empress, and Teenage Mercenary, as announced in New York Comic Con. Hayate will lead development and production in collaboration with the other partners, while its parent, Crunchyroll, will stream the resulting series in certain territories.
 
 The userbase of Webtoon grew rapidly after the service was released globally, with 10 million people reading on the platform daily and 35 million people monthly. In Asia, several webtoons receive 5 million views per week. In 2016, 42% of the webtoon creators on Line Webtoon were female, as were 50% of its 6 million active daily readers. 75% of the users in North America are 24 or younger, and 64% are female.
 
 Between 2020 and 2021, Webtoon paid out more than $27 million to its base of more than 120,000 creators who publish in English. In Korea, top creators earn an average of $250,000 per year. The top creator earned around $9 million in 2021.
 
-As of March 2023, Webtoon had grown to receive more than 125 billion views annually. It has 85.6 million monthly active users worldwide and has become the top webcomic platform in the U.S. Webtoon (platform) with 12.5 million monthly active users.
+As of March 2023, Webtoon had grown to receive more than 125 billion views annually. It has 85.6 million monthly active users worldwide and has become the top webcomic platform in the U.S. Webtoon with 12.5 million monthly active users.
 
 WEBTOON uses coins as a virtual currency that readers can purchase through the Android and iOS versions of its mobile application. Readers can utilize coins to support their favorite creators and access paid episodes through features such as Fast Pass and Daily Pass. The number of coins required to unlock an episode varies depending on the series being read. Coins can also be used through the Title Purchase feature to unlock all purchasable episodes of selected completed series at a discounted price.
 
@@ -143,7 +143,7 @@ Webtoon has begun serializing other titles. In 2021, they announced that the pop
 
 In October 2022, Webtoon launched Yonder, a serialized fiction app where readers can purchase and read one chapter at a time. At the time of launch, Yonder offered more than 700 titles as a part of a carefully curated collection.
 
-Various movies, Korean dramas, animated series, and video games have been produced based on webtoons released on Naver Corporation's service. According to JunKoo Kim in 2014, "a total of 189 books, videos, and games based on Naver webtoons have either been produced or are in the process of being made. However, Line Webtoon's first entry of video content in the U.S. Webtoon (platform) came in 2016, in the form of an animated film based on Noblesse.
+Various movies, Korean dramas, animated series, and video games have been produced based on webtoons released on Naver Corporation's service. According to JunKoo Kim in 2014, "a total of 189 books, videos, and games based on Naver webtoons have either been produced or are in the process of being made. However, Line Webtoon's first entry of video content in the U.S. Webtoon came in 2016, in the form of an animated film based on Noblesse.
 
 On November 7, 2016, Air Seoul announced that it had collaborated with Line Webtoon to produce pre-flight safety demonstration videos. Some of the works featured in these include Denma, The Sound of Heart, and Noblesse.
 

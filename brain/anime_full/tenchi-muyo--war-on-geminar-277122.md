@@ -1,5 +1,5 @@
 Tenchi Muyo! War on Geminar. Source: https://en.wikipedia.org/wiki/Tenchi_Muyo!_War_on_Geminar
-Isekai no Seikishi Monogatari, which was released in North America as Tenchi Muyo! War on Geminar is a Japanese OVA series. It is a spin-off of the Tenchi Muyo! Tenchi Muyo! War on Geminar series, which was created by Masaki Kajishima. Produced by AIC Spirits and BeSTACK, the series aired thirteen episodes on pay-per-view network Animax between March 20, 2009, and March 19, 2010.
+Isekai no Seikishi Monogatari, which was released in North America as Tenchi Muyo! War on Geminar is a Japanese OVA series. It is a spin-off of the Tenchi Muyo! War on Geminar series, which was created by Masaki Kajishima. Produced by AIC Spirits and BeSTACK, the series aired thirteen episodes on pay-per-view network Animax between March 20, 2009, and March 19, 2010.
 
 It chronicles the story of a young boy named Kenshi Masaki, the younger half-brother of Tenchi Muyo!s protagonist Tenchi, who is transported to the world of Geminar. The story shares some character names and general terms from the anime Photon, another series created by Masaki Kajishima.
 

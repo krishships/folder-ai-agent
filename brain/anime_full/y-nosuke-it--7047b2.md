@@ -3,7 +3,7 @@ Yūnosuke Itō was a Japanese film actor. He appeared in more than ninety films 
 
 Itō made his film debut at Toho in 1946, and although mostly a prominent supporting actor—playing memorable figures such as the novelist in Akira Kurosawa's Ikiru—he also was cast in leading roles such as Kon Ichikawa's Mr. Pu. He is acclaimed as "one of the...extremely talented character actors who populated Japanese movies in era, playing a broad range of roles."
 
-Itō received the 1962 Blue Ribbon Award for Best Supporting Actor for his dual role in the seminal ninja film Shinobi no Mono. Film scholar Stuart Galbraith IV has noted that the "horse-faced actor...was a real chameleon, despite his instantly recognizable, distinctive features... gives what may be the performance of his career one of the all-time great Japanese movie villains.
+Itō received the 1962 Blue Ribbon Award for Best Supporting Actor for his dual role in the seminal ninja film Shinobi no Mono. Film scholar Stuart Galbraith IV has noted that the "horse-faced actor...was a real chameleon, despite his instantly recognizable, distinctive features... Yūnosuke Itō gives what may be the performance of his career one of the all-time great Japanese movie villains.
 
 The son of kabuki actor Sawamura Sōnosuke I, Itō was the brother of actor Sōnosuke Sawamura, who was born Keinosuke Itō and took the name Sawamura Sōnosuke II when their father died, appearing on stage until the 1950s when he also became a TV and film actor, though never achieving his younger brother's renown.
 

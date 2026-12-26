@@ -19,7 +19,7 @@ The characters of Justy, Jelna, and Bolba previously appeared in Okazaki's debut
 
 CP Σ04-1, the first chapter in the story, was published in the August 1981 issue of Shōnen Sunday Zōkan as a standalone story. Okazaki then continued the story with manga published monthly from November 1981 through September 1984. There were editorial disputes over the storyline with some of the Shogakukan editors, however, so when the story went out of print through Shogakukan, the manga was published through the gravure idol magazine Scola.
 
-The series was collected into five tankōbon volumes under the title Justy in Japan, and the equivalent of about two of them were released in English by Viz in nine badly-translated, out-of-order comic book releases. Justy (manga) as one of their early translations. The last issue, The Blue Witch, was released on April 4, 1989. The manga didn't fare well due to being too similar to English-language space comics. Viz also changed the names of some of the characters.
+The series was collected into five tankōbon volumes under the title Justy in Japan, and the equivalent of about two of them were released in English by Viz in nine badly-translated, out-of-order comic book releases. Justy as one of their early translations. The last issue, The Blue Witch, was released on April 4, 1989. The manga didn't fare well due to being too similar to English-language space comics. Viz also changed the names of some of the characters.
 
 In the July 15, 2009 issue of Shōnen Sunday, a column titled "Shōnen Sunday 1983" had an interview with Okazaki as well as an updated version illustration of Justy.
 

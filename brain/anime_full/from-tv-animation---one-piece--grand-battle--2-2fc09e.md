@@ -1,5 +1,5 @@
 From TV Animation - One Piece: Grand Battle! 2. Source: https://en.wikipedia.org/wiki/From_TV_Animation_-_One_Piece:_Grand_Battle!_2
-From TV Animation - One Piece: Grand Battle! 2 is a Japan-exclusive fighting game for the PlayStation developed by Ganbarion and published by Bandai in 2002. It is the second game in the One Piece: Grand Battle! From TV Animation - One Piece: Grand Battle! 2 series and the seventh game to be based on the One Piece manga and anime. Similar to the first game, this game uses the song "We Are!" from the One Piece anime, but with different lyrics, which is known as "We Are!
+From TV Animation - One Piece: Grand Battle! 2 is a Japan-exclusive fighting game for the PlayStation developed by Ganbarion and published by Bandai in 2002. It is the second game in the One Piece: Grand Battle! 2 series and the seventh game to be based on the One Piece manga and anime. Similar to the first game, this game uses the song "We Are!" from the One Piece anime, but with different lyrics, which is known as "We Are!
 
 After Luffy and his crew make it to the grand line, they are faced by an organization of bounty hunters called Baroque Works. This game covers the Alabasta Saga.
 

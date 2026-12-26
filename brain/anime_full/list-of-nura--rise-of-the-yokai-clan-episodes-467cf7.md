@@ -7,4 +7,4 @@ Nura: Rise of the Yokai Clan
 
 Nura: Rise of the Yokai Clan – Demon Capital
 
-On October 23, 2010, a 13-minute-long special episode entitled ぬらりひょんの孫 ～激闘 大フットサル大会！奴良組Wカップ!!～ Nurarihyon no Mago: Gekitou Dai Futtosaru Taikai! Nuragumi W Cup!! was shown at Jump Super Anime Tour 2010. It was later included in the Blu-ray release of season 1.
+On October 23, 2010, a 13-minute-long special episode entitled ぬらりひょんの孫 ～激闘 大フットサル大会！奴良組Wカップ!!～ Nurarihyon no Mago: Gekitou Dai Futtosaru Taikai! List of Nura: Rise of the Yokai Clan episodes was shown at Jump Super Anime Tour 2010. It was later included in the Blu-ray release of season 1.

@@ -1,7 +1,7 @@
 Lia (Japanese singer). Source: https://en.wikipedia.org/wiki/Lia_(Japanese_singer)
 Lia is a Japanese singer and songwriter. Lia recorded "Tori no Uta" for Key's 2000 visual novel Air, which was reused in its 2005 anime adaptation and became influential in popular culture. She additionally recorded two other tracks for the visual novel, which were commercially successful.
 
-Lia has continued to work with Key by performing songs for their 2004 visual novel Clannad and its 2008 anime adaptation, Clannad After Story, the 2005 adult visual novel Tomoyo After: It's a Wonderful Life, as well as the opening themes for Key's original anime series Angel Beats! Lia (Japanese singer) in 2010 and Charlotte in 2015. Her other songs used in anime include RF Online and Initial D Fourth Stage.
+Lia has continued to work with Key by performing songs for their 2004 visual novel Clannad and its 2008 anime adaptation, Clannad After Story, the 2005 adult visual novel Tomoyo After: It's a Wonderful Life, as well as the opening themes for Key's original anime series Angel Beats! Lia in 2010 and Charlotte in 2015. Her other songs used in anime include RF Online and Initial D Fourth Stage.
 
 In 2012, the Vocaloid software IA was released, which sampled Lia's voice and earned a large fanbase.
 

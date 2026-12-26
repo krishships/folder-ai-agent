@@ -87,7 +87,7 @@ This version attempted to completely occlude the show's Japanese origins, going 
 
 To give it a secondary market, episodes of the show were later re-edited into four films and released on VHS and Laserdisc, in which major plots and storylines are removed in favour of cutting each story-arc down into their respective book-canon story.
 
-The series aired in the U.S. The Wonderful Wizard of Oz (TV series) both in its original weekly episodic form and in its later four-part condensed miniseries.
+The series aired in the U.S. The Wonderful Wizard of Oz both in its original weekly episodic form and in its later four-part condensed miniseries.
 
 In 2004, the Latin American publisher Distrimax bought the rights to the four heavily edited resume movies and re-dubbed them, being titled "El magnífico mago de Oz", "El maravilloso mundo de Oz", "Ozma de Oz", and "La ciudad Esmeralda de Oz".
 

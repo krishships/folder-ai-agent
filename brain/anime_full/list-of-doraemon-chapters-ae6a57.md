@@ -15,7 +15,7 @@ The same translation of the Doraemon manga used on Amazon Kindle has also been p
 
 There have been two series of bilingual, Japanese and English, volumes of Doraemon by SHOGAKUKAN ENGLISH COMICS called "Doraemon: Gadget Cat from the Future", and two audio versions.
 
-Translations of these volumes were published as 英文版哆啦A夢 by 青文出版社 CHING WIN PUBLISHING Co. Ltd. in Taiwan, in Chinese by Chuang Yi, in Thailand by NED-Comics, in mainland China by 二十一世紀出版社, in Hong Kong by 香港青文出版社 and in Vietnam by Kim Dong Publisher as Đôrêmon học tiếng Anh.
+Translations of these volumes were published as 英文版哆啦A夢 by 青文出版社 CHING WIN PUBLISHING Co. List of Doraemon chapters in Taiwan, in Chinese by Chuang Yi, in Thailand by NED-Comics, in mainland China by 二十一世紀出版社, in Hong Kong by 香港青文出版社 and in Vietnam by Kim Dong Publisher as Đôrêmon học tiếng Anh.
 
 A list of all episodes of Doraemon short stories based on the Kindle Edition.
 

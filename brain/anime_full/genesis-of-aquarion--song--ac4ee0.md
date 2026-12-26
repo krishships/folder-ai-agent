@@ -11,4 +11,4 @@ For the first Genesis of Aquarion soundtrack, AKINO performed the song with her 
 
 Yoko Ishida performed a cover version to include on her Hyper Yocomix 2 album. Masaaki Endoh also performed a cover version which was included on his first Enson cover album. The group m.o.v.e also covered the song for their anim.o.v.e. The song was also covered for Konami's Guitar Freaks and Drummania series of games.
 
-The song was covered in the mobile rhythm game BanG Dream! Genesis of Aquarion (song) by the group Poppin'Party featuring voice actress Aina Aiba of Roselia.
+The song was covered in the mobile rhythm game BanG Dream! Genesis of Aquarion by the group Poppin'Party featuring voice actress Aina Aiba of Roselia.

@@ -21,7 +21,7 @@ In the novel's epilogue, it is revealed that some samples of the Eve cells in To
 
 Sena had a background in pharmacology and his day job consisted of testing mitochondria with various drugs for their ability to convert fatty acids into energy. A television documentary he viewed got him thinking about the idea that mitochondria had a will of their own and did not feel like keeping up their end of the symbiotic relationship.
 
-The original book, Parasite Eve by Hideaki Sena, became the first winner of the Japan Horror Novel Award. It was later translated into English by Tyran Grillo for Vertical Inc. Parasite Eve (novel) and released in December 2005.
+The original book, Parasite Eve by Hideaki Sena, became the first winner of the Japan Horror Novel Award. It was later translated into English by Tyran Grillo for Vertical Inc. Parasite Eve and released in December 2005.
 
 Library Journal noted that "Sena's work in pharmacology and microbiology lends this Japanese import a sense of discovery and fear that resonates when new science is not fully understood", and recommended the book to science fiction and horror fans who had enjoyed Suzuki Koji's The Ring and films like White Noise.
 

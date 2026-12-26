@@ -1,0 +1,8 @@
+After Hours (manga). Source: https://en.wikipedia.org/wiki/After_Hours_(manga)
+After Hours is a Japanese manga series written and illustrated by Yuhta Nishio. It was serialized in Shogakukan's Hibana manga magazine from March 2015 to August 2017, when the magazine ceased its publication, and the series finished in its third and last compiled volume released in January 2018. The manga has been licensed in North America by Viz Media.
+
+After being invited to a club by a friend, Emi Asahina finds herself unable to fit in. Her friend is nowhere to be found, and she is soon troubled by unwanted attention. She is rescued by a woman named Keiko Yoinoma, known as Kei. The two connect instantly, and their night of conversation culminates in Emi visiting Kei's apartment, where their relationship becomes physical. Emi is initially confused by the sudden intimacy with Kei. However, through this new connection, she is inadvertently drawn into Kei's world of music and invited to participate as a Video Jockey for a club event Kei is involved with. This encounter serves as Emi's introduction to a new life and a romantic relationship.
+
+Written and illustrated by Yuhta Nishio, After Hours was serialized Shogakukan's manga magazine Hibana from March 6, 2015, to August 7, 2017, when the magazine ceased its publication. The series finished with its third and last compiled volume. The three volumes were released from October 7, 2015, to January 12, 2018.
+
+In North America, Viz Media announced the English language release of the manga in October 2016. The three volumes were released from June 13, 2017, to December 11, 2018.

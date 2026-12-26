@@ -1,0 +1,14 @@
+Jess Winfield. Source: https://en.wikipedia.org/wiki/Jess_Winfield
+Jesse Morris Winfield is an American novelist, self-help author, television writer, voice actor, and magazine editor who is a founding member of The Reduced Shakespeare Company. His books include: What Would Shakespeare Do and My Name Is Will. He wrote for and served as an executive producer of a number of animated television series, including Teacher's Pet and Lilo & Stitch: The Series. He also served as the voice actor for Jumba Jookiba in the latter series' franchise in the English versions of the anime Stitch! And the Chinese animated series Stitch & Ai, the latter being his last animated television work to date.
+
+According to his personal LinkedIn profile, he currently works as a freelance editor for American Road magazine.
+
+Jess Winfield was born Jess Borgeson, and changed his surname to Winfield in 1993 after marrying his wife, Sandra Thomson; his works prior to 1993 refer to him under his original surname.
+
+In 1981, Winfield joined writer-performer Adam Long and actor Daniel Singer to found the Reduced Shakespeare Company, a collective dedicated to the writing and performing of Shakespearean parodies. In 1987, the Company presented The Complete Works of William Shakespeare, which became an international hit and, eventually, the longest-running comedy production in London's West End, where it was nominated for a Laurence Olivier Award for Best New Comedy in 1997. He contributed to the editing and adapting of The Complete Works for publication and television performance.
+
+After departing from The Reduced Shakespeare Company, Winfield served as a writer for the Daytime Emmy Award-winning series Teacher's Pet. He worked extensively for Disney's Lilo & Stitch franchise, writing the animated features Stitch! The Movie and Leroy & Stitch, executive producing Lilo & Stitch: The Series, and voicing Jumba Jookiba in the English versions of Stitch! And Stitch & Ai, taking over the role from David Ogden Stiers. He has also written scripts for several other television series such as Mickey Mouse Works, All-New Dennis the Menace, House of Mouse, The Penguins of Madagascar, The Legend of Tarzan, Buzz Lightyear of Star Command, 101 Dalmatians: The Series, The Savage Dragon, The Incredible Hulk and Hercules.
+
+Winfield is the author of What Would Shakespeare Do, a self-help book that employs Shakespearean drama as a basis for advice. In 2008, he published the novel My Name Is Will. The work uses a historically plausible story of William Shakespeare's young adulthood in conjunction with a comic modern plot to explore themes of religious persecution, authorial intent, and human sexuality. It has been stated that the modern portion of the novel's plot has been based, in part, on Winfield's years studying Shakespeare in Santa Cruz and Berkeley.
+
+The Complete Works of William Shakespeare

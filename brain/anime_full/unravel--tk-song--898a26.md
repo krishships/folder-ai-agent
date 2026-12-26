@@ -27,7 +27,7 @@ On May 20, 2015, an acoustic version of the track was released, incorporating pi
 
 On April 10, 2020, a one-take performance of "Unravel" premiered on The First Take's YouTube channel, featuring TK accompanied by a piano, violin, and cello. It was then later released digitally on July 24, alongside a performance of his song "Copy Light". As of September 2026, the video has garnered over 33 million views.
 
-According to TK, the arrangements of both songs were composed specifically for The First Take. He stated that it was rare for him to record vocals alongside the songs at the same time, thinking "the records were incredibly raw and authentic... Unravel (TK song) so it felt like we were stepping into uncharted territory".
+According to TK, the arrangements of both songs were composed specifically for The First Take. He stated that it was rare for him to record vocals alongside the songs at the same time, thinking "the records were incredibly raw and authentic... Unravel so it felt like we were stepping into uncharted territory".
 
 In 2021, a remix titled "Unravel " was released. TK commissioned producer N-buna of Japanese rock duo Yorushika to create the track after it was requested to serve as the theme song for the art exhibition Sui Ishida Exhibition. It was released on February 10 as an exhibition edit, before a full version was released on TK's EP Yesworld on April 14. It was also included on his greatest hits album Egomaniac Feedback.
 

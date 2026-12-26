@@ -63,7 +63,7 @@ Funimation announced during their Katsucon 2018 panel that they would release th
 
 The series was the 21st best selling anime on home video during 2016, selling approximately 68,791 Blu-ray and DVD sets. The OVA, "Memory Snow", released in 2018, sold a total of 10,429 Blu-ray and DVD copies.
 
-The first season ranked first in a poll of 820 people conducted by the Japanese website Anime! Re:Zero (TV series) to determine the best anime series of spring 2016. Andy Hanley from UK Anime Network considered the anime adaptation as one of 2016's best series.
+The first season ranked first in a poll of 820 people conducted by the Japanese website Anime! Re:Zero to determine the best anime series of spring 2016. Andy Hanley from UK Anime Network considered the anime adaptation as one of 2016's best series.
 
 The Managing Editor from Anime Now! Richard Eisenbeis lists the anime as one of his top picks from 2016 for its "culturally complex" world and characters that have "their own plans, faults, and motivations". He praised Subaru as the "most complex character of the year" due to provoking the audience to "cheer him and despise him" in a world that portrayed him as the "least special person in it". The series' fourth season broke record in IMDb's site, making it the first isekai anime to achieve such a great appeal in Western regions, competing with mainstream series like Jujutsu Kaisen, Chainsaw Man and Demon Slayer: Kimetsu no Yaiba.
 

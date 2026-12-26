@@ -1,0 +1,2 @@
+List of Devilman episodes. Source: https://en.wikipedia.org/wiki/List_of_Devilman_episodes
+Devilman is a Japanese anime series based on the manga of the same name written and illustrated by Go Nagai. It is directed by Masayuki Akehi and Tomoharu Katsumata with series composition by Masaki Tsuji, and music composed by Goh Misawa. It aired from July 8, 1972, to April 8, 1973, on NET. The opening theme is "Devilman no Uta" and the ending theme is "Kyou mo Dokoka de Devilman" both performed by Keizo Toda.

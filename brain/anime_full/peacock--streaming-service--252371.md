@@ -13,7 +13,7 @@ Peacock soft launched for Comcast Xfinity cable subscribers on April 15, 2020, b
 
 As of August 2021, the service had reached at least 54 million signups. In April 2022, the service reached 28 million monthly active accounts and 13 million paid subscribers, an increase of 40% from the previous quarter. It also reported a 25% increase in engagement year-over-year. In September 2022, the service had 30 million monthly active accounts and 15 million paid subscribers, a 70% increase in paid subscribers since the start of 2022. As of December 2022, the service had reached 20 million paid subscribers, with its coverage of the 2022 FIFA World Cup in Spanish having been credited for an increase in the fourth quarter of 2022.
 
-In January 2024, Peacock added 3 million new subscribers due to its exclusive National Football League Wild Card broadcast, and achieved the most-streamed event in U.S. Peacock (streaming service) history, with an average of 23 million viewers. In April 2024, WrestleMania XL became Peacock's most-streamed entertainment event, with the service reporting its second-highest usage behind the exclusive NFL broadcast. In August 2024, Peacock similarly added 2.8 million subscribers during the first week of the 2024 Summer Olympics. A Comcast filing stated that Peacock had 33 million paid subscribers prior to the Olympics.
+In January 2024, Peacock added 3 million new subscribers due to its exclusive National Football League Wild Card broadcast, and achieved the most-streamed event in U.S. Peacock history, with an average of 23 million viewers. In April 2024, WrestleMania XL became Peacock's most-streamed entertainment event, with the service reporting its second-highest usage behind the exclusive NFL broadcast. In August 2024, Peacock similarly added 2.8 million subscribers during the first week of the 2024 Summer Olympics. A Comcast filing stated that Peacock had 33 million paid subscribers prior to the Olympics.
 
 In January 2026, the streamer posted losses of $552 million in the fourth quarter of 2025, increased from $372 million during the final quarter of 2024. By the first quarter of 2026, Peacock reported that losses had narrowed to $432 million, with more than 46 million paid subscribers.
 
@@ -59,7 +59,7 @@ On July 17, 2020, Cinedigm licensed over a dozen films and three streaming chann
 
 In January 2021, Peacock added Claudia Rosencrantz and Adrian Woolfe's streaming entertainment news channel LIT, with the platform serving as its American launch partner for an exclusivity period.
 
-On May 18, 2021, NBCUniversal announced that it had acquired the U.S. Peacock (streaming service) streaming rights to the Eurovision Song Contest for Peacock under a two-year deal, beginning with the 2021 edition. The agreement came shortly after NBC reached an agreement with the European Broadcasting Union, which organizes the event, to produce a U.S. Peacock (streaming service) music competition series based on the Eurovision format. For 2022, NBC's lead figure skating analyst, Johnny Weir, was added as a commentator for its Eurovision broadcasts. The streaming rights for the contest were renewed for 2023.
+On May 18, 2021, NBCUniversal announced that it had acquired the U.S. Peacock streaming rights to the Eurovision Song Contest for Peacock under a two-year deal, beginning with the 2021 edition. The agreement came shortly after NBC reached an agreement with the European Broadcasting Union, which organizes the event, to produce a U.S. Peacock music competition series based on the Eurovision format. For 2022, NBC's lead figure skating analyst, Johnny Weir, was added as a commentator for its Eurovision broadcasts. The streaming rights for the contest were renewed for 2023.
 
 On June 10, 2021, Peacock added content from anime streaming service RetroCrush.
 
@@ -77,7 +77,7 @@ Peacock carries NBC Sports and Telemundo Deportes programming, including live ev
 
 In August 2020, Peacock launched NBC Sports on Peacock, a content hub featuring sports talk shows and radio simulcasts such as PFT Live with Mike Florio, The Dan Patrick Show and The Rich Eisen Show. In September 2020, NBC Sports on Peacock added Brother From Another, a sports and pop culture-themed show co-hosted by former ESPN reporter Michael Smith and sports writer Michael Holley. In the 2021 NFL season, the channel added an NFL studio show, Sunday Night Football Final, hosted by Kathryn Tappen and Chris Simms. Fantasy Football Happy Hour and Fantasy Football Pregame with Matthew Berry premiered for the 2022 season.
 
-In August 2023, EverPass Media signed a multi-year deal to distribute selected Peacock-exclusive sports programming to commercial establishments in the U.S. Peacock (streaming service) under the branding Peacock Sports Pass.
+In August 2023, EverPass Media signed a multi-year deal to distribute selected Peacock-exclusive sports programming to commercial establishments in the U.S. Peacock under the branding Peacock Sports Pass.
 
 In the days before the 2025 Major League Baseball season, the NBC Sports Regional Networks began to be offered through Peacock as an add-on, allowing non-cable customers to watch in-market games for the Philadelphia Phillies, San Francisco Giants and the Athletics, in addition to NBA coverage of the Philadelphia 76ers, Boston Celtics, Golden State Warriors and Sacramento Kings.
 

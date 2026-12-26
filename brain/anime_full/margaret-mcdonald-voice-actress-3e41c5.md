@@ -1,0 +1,2 @@
+Margaret McDonald (voice actress). Source: https://en.wikipedia.org/wiki/Margaret_McDonald_(voice_actress)
+Margaret Allison McDonald is an American voice actress. Some of her major roles in anime are Rikka Takanashi from the Love, Chunibyo & Other Delusions series, Miho Nishizumi in Girls und Panzer, Saika Totsuka in the My Teen Romantic Comedy SNAFU series, Mei Sagara in Nakaimo - My Sister Is Among Them!, Haruka Saigusa in Little Busters!, Harumi Taniguchi in Citrus, Tamako Kitashirakawa in Tamako Market and Yachiho Azuma in Chained Soldier.

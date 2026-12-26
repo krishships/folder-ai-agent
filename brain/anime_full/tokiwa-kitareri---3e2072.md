@@ -1,0 +1,4 @@
+Tokiwa Kitareri!!. Source: https://en.wikipedia.org/wiki/Tokiwa_Kitareri!!
+Tokiwa Kitareri!! is a Japanese manga series written and illustrated by Syun Matsuena. It was serialized in Shogakukan's Weekly Shōnen Sunday from December 2014 to June 2017, with its chapters collected in 13 volumes.
+
+Written and illustrated by Syun Matsuena, Tokiwa Kitareri!! Tokiwa Kitareri!! was serialized in Shogakukan's Weekly Shōnen Sunday from December 3, 2014, to June 7, 2017. Shogakukan collected its chapters into individual volumes. The first volume was released on February 18, 2015. An animated promotional video for the fifth volume release, produced by J.C.Staff and directed by Kiyotaka Ohata, was released on January 16, 2018; it features Kensho Ono as Tokiwa Yasaka, Takahiro Sakurai as Kanata Kusanagi, Eri Kitamura as Rein, Yasuaki Takumi as Deusu Makina, Daiki Yamashita as Haruka Yata, and Yuna Yoshino as Aria. The 13th and final volume was released on July 18, 2017.

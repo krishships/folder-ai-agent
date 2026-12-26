@@ -1,0 +1,4 @@
+List of Pumpkin Scissors episodes. Source: https://en.wikipedia.org/wiki/List_of_Pumpkin_Scissors_episodes
+Pumpkin Scissors is a 2006 Japanese anime television series based on a manga series by Ryoutarou Iwanaga of the same name. The series follows Second Lieutenant Alice L. Malvin, the leader of the Pumpkin Scissors, as she and her platoon go on missions to provide war relief to the public after the Royal Empire signed an armistice against the Republic of Frost. It was produced by Gonzo and AIC, directed by Katsuhito Akiyama. The opening theme is "Aoki Flamme" by Yōko Takahashi, and the ending themes is "Mercury GO" by Kana Ueda and Yukai na Nakama-tachi except for episode 18, where it is "Pumpkin Ondo" by Kana Ueda. It was broadcast in 24 episodes on Tokyo MX between October 2, 2006, and March 17, 2007. It is licensed by Funimation.
+
+The show began airing in English on Animax Asia from May 21, 2010, to June 23, 2010.

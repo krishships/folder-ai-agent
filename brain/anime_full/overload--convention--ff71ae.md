@@ -13,7 +13,7 @@ Overload has become more diverse in recent years following the dropping of "Douj
 
 The event is notable for early support of cos-players from 2008 on. In 2011, former World Cosplay Champion Yuri Inaba was an invited participant of Overload.
 
-In 2022, Overload held an exhibition featuring production art from the Evangelion series, supported by Groundworks Co. Overload (convention) and Bandai Namco Asia. In 2023, the convention hosted an art exhibition showcasing the anime works of Studio Trigger, such as key background and concept art from Kill la Kill, Little Witch Academia and Cyberpunk: Edgerunners, supported and approved by Studio Trigger.
+In 2022, Overload held an exhibition featuring production art from the Evangelion series, supported by Groundworks Co. Overload and Bandai Namco Asia. In 2023, the convention hosted an art exhibition showcasing the anime works of Studio Trigger, such as key background and concept art from Kill la Kill, Little Witch Academia and Cyberpunk: Edgerunners, supported and approved by Studio Trigger.
 
 Notable international guests have included Junji Ito, creator of Tomie and Uzumaki; Paru Itagaki, creator of Beastars; Masahiko Ōtsuka and Hiroyuki Imaishi, directors from Gainax and founders of Studio Trigger. Autographed shikishi from guests and original drawings from mangaka who have attended previous Overload events are framed and displayed at the Graphic Novel Cafe in Auckland.
 

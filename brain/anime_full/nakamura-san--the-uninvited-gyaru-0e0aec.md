@@ -1,0 +1,6 @@
+Nakamura-san, the Uninvited Gyaru. Source: https://en.wikipedia.org/wiki/Nakamura-san,_the_Uninvited_Gyaru
+Nakamura-san, the Uninvited Gyaru is a Japanese manga series written and illustrated by Sachiko Orihara. It began serialization in Futabasha's Manga Town magazine in July 2021. After the magazine published its last issue in December 2023, the series was transferred to the Web Comic Action manga website in January 2024.
+
+Teppei Akiyama is a 20-year-old working at a bar who easily get flustered. Following a frustrating day, he almost gets hit by a car until he is saved by Karin Nakamura, his coworker. She then asks if she can live with him at his apartment as a favor. While displaying an outgoing personality, Nakamura becomes flustered when she is by herself. Akiyama and Nakamura find themselves dealing with this sudden and unexpected cohabitation.
+
+Written and illustrated by Sachiko Orihara, Nakamura-san, the Uninvited Gyaru began serialization in Futabasha's Manga Town magazine on July 5, 2021. After the magazine published its final issue on December 5, 2023, the series was transferred to the Web Comic Action website on January 12, 2024. Its chapters have been compiled into nine volumes as of October 2026. The series is licensed in English by Seven Seas Entertainment.

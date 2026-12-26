@@ -1,7 +1,7 @@
 Desire (manga). Source: https://en.wikipedia.org/wiki/Desire_(manga)
 Desire is a yaoi manga written by Maki Kazumi and illustrated by Yukine Honami. It was published in October 2004 by Digital Manga Publishing, Inc. A novelisation, called Desire: Dangerous Feelings was also produced.
 
-The original Japanese edition was published by Tokuma Shoten Publishing Co. Digital Manga Publishing, Inc published an English version in the U.S. Desire (manga) and Canada, translated by Kumiko Yuasa under license granted by Tokuma Shoten Publishing Co. Desire (manga) owns the English translation copyright for "Desire".
+The original Japanese edition was published by Tokuma Shoten Publishing Co. Digital Manga Publishing, Inc published an English version in the U.S. Desire and Canada, translated by Kumiko Yuasa under license granted by Tokuma Shoten Publishing Co. Desire owns the English translation copyright for "Desire".
 
 The English First Edition was printed in October, 2004 in Canada and was rated 'M' for mature audiences 18 years and over. The book story consists of four chapters titled "Desire", including a special additional episode titled "Not That Deviant" and two small chapters titled "Free Talk" were the writer talks about the story and some of the characters in the manga.
 

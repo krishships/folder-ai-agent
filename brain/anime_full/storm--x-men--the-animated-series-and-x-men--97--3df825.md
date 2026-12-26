@@ -35,10 +35,10 @@ Storm appears as one of the X-Men in the Apocalypse-ruled future in the second s
 
 Storm appeared in the "Secret Wars" arc of Spider-Man: The Animated Series, voiced by Iona Morris. She appears alongside other members of the X-Men in the Fantastic Four episode "Nightmare in Green".
 
-An alternate universe variant of Storm who wields Mjolnir appears in the third season of What If...? Storm (X-Men: The Animated Series and X-Men '97 character) voiced again by Alison Sealy-Smith.
+An alternate universe variant of Storm who wields Mjolnir appears in the third season of What If...? Storm voiced again by Alison Sealy-Smith.
 
 X-Men: The Animated Series was adapted into the comics X-Men Adventures and X-Men: The Manga, and loosely into X-Men '92, all featuring Storm as a main member of the X-Men team. The animated version of Storm was adapted into X-Men Cartoon Maker, and inspired her appearance in X-Men: Children of the Atom, which in turn would be the basis for the Marvel vs. Capcom series.
 
-The animated version of Storm has received a share of merchandise, including Marvel Legends figures, Funko Pop! Storm (X-Men: The Animated Series and X-Men '97 character) figures, and Mondo merchandise.
+The animated version of Storm has received a share of merchandise, including Marvel Legends figures, Funko Pop! Storm figures, and Mondo merchandise.
 
 Storm was ranked 4th in Collider's ranking of X-Men '97 characters, 6th on Dual Shocker's list and "X-Tier" on The Mary Sue's list.

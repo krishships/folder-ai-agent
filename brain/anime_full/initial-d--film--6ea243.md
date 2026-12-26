@@ -15,7 +15,7 @@ At the showdown, Ryosuke offers to team with Takumi on defeating Kyoichi, but Ta
 
 Ryosuke offers Takumi to join his new racing team, but Takumi goes to see Natsuki. However, he sees the Mercedes driver drop off Natsuki with a hug. Takumi and Natsuki see each other but Takumi runs away, while Natsuki falls to the ground crying. Takumi tearfully drives away. Takumi calls Itsuki to apologize and then calls Ryosuke to accept his offer to join Ryosuke’s new expedition team.
 
-The Hong Kong, Taiwan, Japanese, American and British versions each have different soundtracks. The AAA song "Blood on Fire", the film's main theme song, sold 58,052 single units, grossing approximately. The Mink insert song "Beautiful" sold 2,786 units, grossing. Initial D (film) release of the film features an entirely different soundtrack composed and compiled by Richie Warren of Fuel.
+The Hong Kong, Taiwan, Japanese, American and British versions each have different soundtracks. The AAA song "Blood on Fire", the film's main theme song, sold 58,052 single units, grossing approximately. The Mink insert song "Beautiful" sold 2,786 units, grossing. Initial D release of the film features an entirely different soundtrack composed and compiled by Richie Warren of Fuel.
 
 Initial D was released on 23 June 2005 in several Asian markets including Hong Kong, Japan, Thailand, Singapore, South Korea, Taiwan and mainland China. In the Philippines, the film was released on 12 July 2006. In North America, the film screened at the Chicago International Film Festival on 15 October 2005 and had a limited run at the Imaginasian Theater in New York City on 30 December 2005.
 

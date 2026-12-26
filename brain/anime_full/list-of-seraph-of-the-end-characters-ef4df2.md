@@ -69,7 +69,7 @@ Years ago, Shusaku and Narumi rescued her during the apocalypse. She had a free 
 
 Voiced by: Emiri Katō; Tabitha Ray
 
-A member of the Moon Demon Company and Narumi's squad. Like Rika, Shusaku and Narumi saved her during sometime in the apocalypse. Yayoi was kind-hearted and the peace maker of the group, but was firm and brave when confronting vampires. She got killed by vampires along with Taro during the Battle in Nagoya.[ep. 21] In the present, her body is kept in Ferid's house.
+Like Rika, Shusaku and Narumi saved her during sometime in the apocalypse. Yayoi was kind-hearted and the peace maker of the group, but was firm and brave when confronting vampires. She got killed by vampires along with Taro during the Battle in Nagoya.[ep. 21] In the present, her body is kept in Ferid's house.
 
 Voiced by: Takanori Hoshino; Chris Guerrero
 
@@ -97,7 +97,7 @@ A Major General of the Japanese Imperial Demon Army. When he was a child, his pa
 
 Voiced by: Hiroyuki Yoshino; Justin Cook
 
-A Major General of the Japanese Imperial Demon Army. He is crude and often offensive. Kureto regards him as a coward, as he never takes place on the front lines. He has an inferiority complex because of his brother, Kureto and is planning to defeat him one day. He wields the weapon Kushitamahime, which takes form of a sword. In the present, he becomes a prisoner of Hiiragi, since Shikama can take his body as well.
+He is crude and often offensive. Kureto regards him as a coward, as he never takes place on the front lines. He has an inferiority complex because of his brother, Kureto and is planning to defeat him one day. He wields the weapon Kushitamahime, which takes form of a sword. In the present, he becomes a prisoner of Hiiragi, since Shikama can take his body as well.
 
 Voiced by: Keiji Fujiwara; Christopher Sabat
 
@@ -191,7 +191,7 @@ A member of the Hyakuya Sect that worked alongside Mahiru. He is the former Seco
 
 Voiced by: Hibiku Yamamura; Colleen Clinkenbeard
 
-A demon residing inside the Cursed Gear of Black Demon Series formerly owned by Mahiru Hiragi, and for Yū. Just like the other demons, Asuramaru disfavors love and likes desire even though he wants to be loved by Yū, despite he have an dislike and adversion toward humans like all demons, considering humans more terryfing than vampires and demons. He is often surprised by the gentle side of Yuichiro and gives power whenever he asks for it. He becomes friends with Yuichiro later on the series. Asuramaru's true identity is Ashera Tepes, Krul's older brother who turned into a demon after departing from her with the First Progenitor of vampires. [ch. 49, 69] He is unable to remember his identity, only recalling fragments and that he has a little sister, but remembers her during the Shibuya Arc. Asuramaru memories return completely after Mikaela transforms into a demon. Asuramaru and the other black demons are all working with Shikama Doji to enact a plan that will save the world from a incoming catastrophe according the Shikama Doji. He is one of the apostles of Shikama Doji. He was overwhelmed by Yu, but Yu later asks for his help in fighting Guren's team.[ch. 115] He was one of Shikama's predecessors to become the new Mikaela, but failed. He, along with Noya, is one of the youngest demons of the Black Demon Series.
+A demon residing inside the Cursed Gear of Black Demon Series formerly owned by Mahiru Hiragi, and for Yū. Just like the other demons, Asuramaru disfavors love and likes desire even though he wants to be loved by Yū, despite he have an dislike and adversion toward humans like all demons, considering humans more terryfing than vampires and demons. He is often surprised by the gentle side of Yuichiro and gives power whenever he asks for it. He becomes friends with Yuichiro later on the series. Asuramaru's true identity is Ashera Tepes, Krul's older brother who turned into a demon after departing from her with the First Progenitor of vampires. 49, 69] He is unable to remember his identity, only recalling fragments and that he has a little sister, but remembers her during the Shibuya Arc. Asuramaru memories return completely after Mikaela transforms into a demon. Asuramaru and the other black demons are all working with Shikama Doji to enact a plan that will save the world from a incoming catastrophe according the Shikama Doji. He is one of the apostles of Shikama Doji. He was overwhelmed by Yu, but Yu later asks for his help in fighting Guren's team.[ch. 115] He was one of Shikama's predecessors to become the new Mikaela, but failed. He, along with Noya, is one of the youngest demons of the Black Demon Series.
 
 A demon residing in the Cursed Gear of Black Demon Series, owned by Shiho. Kiseki-O hates giving in to the ones weaker than him. Works with Shikama Doji. His memories are fully restored after Mika becomes a demon. He is one of the apostles of Shikama Doji and, along with Asuramaru and Gekkoin, tried to take Mika's soul. Was defeated by Yuichiro. One of the oldest demons.
 

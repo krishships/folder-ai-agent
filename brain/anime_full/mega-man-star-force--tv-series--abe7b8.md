@@ -31,7 +31,7 @@ Geo Stelar, known as Subaru Hoshikawa in Japan, is the main protagonist of the S
 
 Omega-Xis, known as Warrock in the Japanese version, is an AM-ian and survivor of the Planet AM's annihilation; unlike FM-ians, AM-ians are able to turn humans into EM waves without fusing with them. At first, Omega has no feelings towards the Earth or its people, including Geo, with his only concern being the safety of the Andromeda Key; however, he slowly begins to change and care for Geo and the others.
 
-Geo and Omega-Xis, in their Mega Man form, appear in Super Smash Bros. Mega Man Star Force (TV series) for Nintendo 3DS, Super Smash Bros. Mega Man Star Force (TV series) for Wii U, and Super Smash Bros. Ultimate as part of Mega Man's Final Smash called Mega Legends alongside MegaMan. EXE from MegaMan NT Warrior, Mega Man X, Mega Man Volnutt from Mega Man Legends, Proto Man, and Bass.
+Geo and Omega-Xis, in their Mega Man form, appear in Super Smash Bros. Mega Man Star Force for Nintendo 3DS, Super Smash Bros. Mega Man Star Force for Wii U, and Super Smash Bros. Ultimate as part of Mega Man's Final Smash called Mega Legends alongside MegaMan. EXE from MegaMan NT Warrior, Mega Man X, Mega Man Volnutt from Mega Man Legends, Proto Man, and Bass.
 
 Sonia Strumm and Lyra
 

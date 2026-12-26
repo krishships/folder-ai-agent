@@ -7,7 +7,7 @@ Later that night, Ichigo receives a message from Mizuki to meet her at a stadium
 
 During the performance, Ichigo's crystal mic gets stolen by Stylish Thief Swallowtail, which Shion helps it get it back in time. While Kaede, Sakura and Yurika manage to get the premium cards back in time, Akari also brings Mizuki in time, after searching for her in 14 places. During Ichigo's performance, Akari tells Mizuki to join the performance, but she asks Akari to join with her. After the event, Mizuki tells Ichigo that she'll continue being an idol, and as a thank you gift, Ichigo gives Akari her crystal mic.
 
-In February 2014, it was announced that a first film for the Aikatsu! Aikatsu! The Movie series was in development, with an original story focusing on the main three characters: Ichigo, Aoi and Ran.
+In February 2014, it was announced that a first film for the Aikatsu! The Movie series was in development, with an original story focusing on the main three characters: Ichigo, Aoi and Ran.
 
 The film was released in theaters in Japan on December 13, 2014.
 

@@ -31,7 +31,7 @@ The series was released on Region 2 DVD in Japan with four or five episodes per 
 
 The first North American DVD of the series was released on September 29, 2009. Only the first 53 episodes were made available in this format before it ended with the 12th volume on August 10, 2010. Subsequent episodes were released as part of DVD boxed sets, beginning with the first season on January 26, 2010. In the United Kingdom, the series was licensed by Manga Entertainment who released the first DVD collection on June 14, 2010.
 
-A series of four "brand-new" episodes, to commemorate the original anime's 20th anniversary, were originally scheduled to premiere on September 3, 2023. In August of that year, it was announced the premiere had been postponed. In September 2026, Viz Media announced that the Naruto franchise would receive a new "limited" anime television series. On October 10, 2026, the Naruto: What's Next? Naruto (TV series) panel at New York Comic Con announced that the series will consist of a crossover with Ninku, titled Naruto × Ninku. It will be animated by Pierrot Films and directed by Noriyuki Abe, with series composition by Masaya Honda, and Tetsuya Nishio, who worked on both the Ninku and Naruto anime series, will serve as character designer and chief animation director.
+A series of four "brand-new" episodes, to commemorate the original anime's 20th anniversary, were originally scheduled to premiere on September 3, 2023. In August of that year, it was announced the premiere had been postponed. In September 2026, Viz Media announced that the Naruto franchise would receive a new "limited" anime television series. On October 10, 2026, the Naruto: What's Next? Naruto panel at New York Comic Con announced that the series will consist of a crossover with Ninku, titled Naruto × Ninku. It will be animated by Pierrot Films and directed by Noriyuki Abe, with series composition by Masaya Honda, and Tetsuya Nishio, who worked on both the Ninku and Naruto anime series, will serve as character designer and chief animation director.
 
 Naruto was adapted into 11 theatrical films. The first three films correspond to the first anime series, and the remaining eight correspond to the second.
 
@@ -61,7 +61,7 @@ There are 12 original video animations in Naruto.
 
 Find the Crimson Four-Leaf Clover! Naruto, Konohamaru, and his friends, go on a mission to retrieve a four leaf clover that makes a wish come true.
 
-Mission: Protect the Waterfall Village! Naruto, Sasuke, Sakura, and Kakashi, are on a mission to escort a ninja to his hometown. This and the previous OVA were later released on DVD in Australia under the title Naruto Jump Festa Collection. The English localization of Mission: Protect the Waterfall Village! Naruto (TV series) was released on DVD by Viz on May 22, 2007, in the United States under the title Naruto – The Lost Story.
+Mission: Protect the Waterfall Village! Naruto, Sasuke, Sakura, and Kakashi, are on a mission to escort a ninja to his hometown. This and the previous OVA were later released on DVD in Australia under the title Naruto Jump Festa Collection. The English localization of Mission: Protect the Waterfall Village! Naruto was released on DVD by Viz on May 22, 2007, in the United States under the title Naruto – The Lost Story.
 
 Hidden Leaf Village Grand Sports Festival. Multiple groups of ninjas, including Team 7, participate in a sports competition where the award is a week break from missions.
 

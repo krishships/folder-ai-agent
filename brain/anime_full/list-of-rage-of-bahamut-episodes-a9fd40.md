@@ -1,0 +1,4 @@
+List of Rage of Bahamut episodes. Source: https://en.wikipedia.org/wiki/List_of_Rage_of_Bahamut_episodes
+Rage of Bahamut is a Japanese anime television series produced by MAPPA that is based on the Rage of Bahamut game. The anime aired between October 6, 2014, and December 29, 2014, for 12 episodes. The opening theme song "EXiSTENCE" is performed by SiM, while the ending theme song "Promised Land" is performed by Risa Shimizu. On May 6, 2015, a second season was announced at the series' orchestra concert event. Titled Rage of Bahamut: Virgin Soul, it aired between April 7, 2017, and September 29, 2017. For season 2, the first opening theme song is "LET iT END" by SiM while the first ending theme song is "Haikei Goodbye Sayonara" by DAOKO. The second opening theme is "Walk This Way" by THE BEAT GARDEN, while the second ending theme is "Cinderella Step" by DAOKO.
+
+Season 2: Virgin Soul

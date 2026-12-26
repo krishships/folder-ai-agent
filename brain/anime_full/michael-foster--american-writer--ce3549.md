@@ -29,4 +29,4 @@ Two books followed — To Remember at Midnight and House Above the River.
 
 About his final book, The Dusty Godmother, reviewer A.C. Spectorsky wrote in the New York Times that Foster had expanded a slick-magazine short story into a light novel which disappoints largely because it has frequent and unfulfilled intimations and overtones of being far more than just that.
 
-Garrigues wrote in 1957 after Foster's death that when Foster "had done penance to his father by The American Dream, he had done all he had to do.... Michael Foster (American writer) he had written himself out when he made peace with his father, who was dead; after that, he drank himself to death trying to find something that was not in him."
+Garrigues wrote in 1957 after Foster's death that when Foster "had done penance to his father by The American Dream, he had done all he had to do.... Michael Foster he had written himself out when he made peace with his father, who was dead; after that, he drank himself to death trying to find something that was not in him."

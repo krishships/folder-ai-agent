@@ -29,7 +29,7 @@ Yuuki and the group revive Sheffy while encountering the remaining Royal Equipme
 
 Some time after the fall of Vision Empress, Yuuki and the others are summoned back after a cry for help by Aglaia, one of the Five Great Spirits, to rescue fellow Spirit Aeolus. They discover that Astrum is being remodeled into a battle royale first-person shooter. After Aeolus is rescued, Yuuki begins a quest to find the remaining spirits and defeat the Star Beast Princess.
 
-As Cygames was in charge of Princess Connect! Character productions and the project started with the desire to make a sequel using these characters after obtaining permission. Since there was time during the update for the final story of Princess Connect! Princess Connect! Re:Dive it was decided to make Pecorine the lead role in the sequel Princess Connect! Re: Dive and to make an appearance in the ending of Princess Connect!.
+As Cygames was in charge of Princess Connect! Character productions and the project started with the desire to make a sequel using these characters after obtaining permission. Since there was time during the update for the final story of Princess Connect! Re:Dive it was decided to make Pecorine the lead role in the sequel Princess Connect! Re: Dive and to make an appearance in the ending of Princess Connect!.
 
 It was developed as an anime RPG that consists of two parts animation and game. Care was taken not to separate these two elements during the UI design and visuals adjustments. The main story animations are produced by WIT STUDIO. While the ending of the limited-time event and others are produced by CygamesPictures.
 
@@ -47,4 +47,4 @@ Re: Dive characters featured in a collaboration event for the role-playing game 
 
 On November 5, 2020, it was announced that Pecorine would be featured in a collaboration event for Dragalia Lost.
 
-– Princess Knight Sodatsusen was a web novel of the prequel game Princess Connect! Princess Connect! Re:Dive was released on Dengeki Online. Author by Ōta Riyō with the supervision of and co-produced by CyberAgent / Cygames.
+– Princess Knight Sodatsusen was a web novel of the prequel game Princess Connect! Re:Dive was released on Dengeki Online. Author by Ōta Riyō with the supervision of and co-produced by CyberAgent / Cygames.

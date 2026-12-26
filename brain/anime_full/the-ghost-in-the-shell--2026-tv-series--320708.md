@@ -17,6 +17,6 @@ The anime premiered at the 2026 Annecy International Animation Film Festival on 
 
 The UK and Ireland had screenings for the first two episodes in English on June 26, 2026. On July 5 of the same year, the episodes were screened at Anime Expo in Los Angeles.
 
-The series aired from July 7 to September 8, 2026, on the Ka-Anival!! The Ghost in the Shell (2026 TV series) programming block on all FNS affiliates, including Kansai TV and Fuji TV. Amazon Prime Video is streaming the series worldwide and held an exclusive early release window in Japan, with the exception of China, Russia and Vietnam.
+The series aired from July 7 to September 8, 2026, on the Ka-Anival!! The Ghost in the Shell programming block on all FNS affiliates, including Kansai TV and Fuji TV. Amazon Prime Video is streaming the series worldwide and held an exclusive early release window in Japan, with the exception of China, Russia and Vietnam.
 
 In November 2026, Kentex announced a The Ghost in the Shell watch collaboration with 300 pieces being sold worldwide.

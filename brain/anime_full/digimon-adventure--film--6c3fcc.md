@@ -9,13 +9,13 @@ Digimon Adventure was directed by Mamoru Hosoda, written by Reiko Yoshida, and p
 
 Because Hosoda could not place the events of the film in the same time period as the Digimon Adventure television series without creating plot inconsistencies, his original concept for the film was a story in which Taichi/Tai's father and his Digimon partner travel around Tokyo against the backdrop of the 1964 Summer Olympics; the proposal was rejected, and Hosoda was instead instructed to create a kaiju film. Faced with the difficulty of creating a kaiju film in the film's 20 minute length, Hosoda and Yoshida elected to focus principally on the film's climactic fight scene. Concerns around plot inconsistencies between film and television series were resolved by placing the events of the film several years before the events of the series.
 
-Digimon Adventure was released in theaters in Japan on March 6, 1999, one day before the release of the Digimon Adventure television series. Digimon Adventure (film) and Doctor Slump: Arale's Surprise Burn, it was released as part of the Spring 1999 Toei Animation Fair. A DVD collecting Digimon Adventure and Digimon Adventure: Our War Game! Digimon Adventure (film) was released on October 13, 2000, for rental, and on January 21, 2001, for purchase. The film's theme song is "Butter-Fly" by Koji Wada.
+Digimon Adventure was released in theaters in Japan on March 6, 1999, one day before the release of the Digimon Adventure television series. Digimon Adventure and Doctor Slump: Arale's Surprise Burn, it was released as part of the Spring 1999 Toei Animation Fair. A DVD collecting Digimon Adventure and Digimon Adventure: Our War Game! Digimon Adventure was released on October 13, 2000, for rental, and on January 21, 2001, for purchase. The film's theme song is "Butter-Fly" by Koji Wada.
 
-In North America, footage from Digimon Adventure was edited with footage from the films Digimon Adventure: Our War Game! Digimon Adventure (film) and Digimon Adventure 02: Digimon Hurricane Touchdown!!/Transcendent Evolution! The Golden Digimentals to create Digimon: The Movie, which was released in theaters on October 6, 2000.
+In North America, footage from Digimon Adventure was edited with footage from the films Digimon Adventure: Our War Game! Digimon Adventure and Digimon Adventure 02: Digimon Hurricane Touchdown!!/Transcendent Evolution! The Golden Digimentals to create Digimon: The Movie, which was released in theaters on October 6, 2000.
 
 In July 2023, Discotek Media announced plans to release both Digimon: The Movie and the individual films. The films were given new dubs featuring surviving members of the original cast, including Joshua Seth, Michael Reisz, and Lara Jill Miller, as well as new cast members, such as Bob Papenbrook's son, Bryce Papenbrook, as Red Greymon. It was released on December 17, 2024.
 
-Digimon Adventure (film) and Doctor Slump: Arale's Surprise Burn collectively grossed.
+Digimon Adventure and Doctor Slump: Arale's Surprise Burn collectively grossed.
 
 Producers of Gamera 3: Revenge of Iris which was released on the same day as Digimon Adventure, largely praised the Digimon film, and later noted in an interview that the film is inspiring and made them to realize that they should seek to create entertainments like Digimon Adventure.
 

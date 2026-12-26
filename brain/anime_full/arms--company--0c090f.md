@@ -1,5 +1,5 @@
 Arms (company). Source: https://en.wikipedia.org/wiki/Arms_(company)
-Arms (company) was a Japanese animation studio based in Suginami, Tokyo and active from 1996 to 2020. It is mostly known for being the studio that created the popular anime adaptation, Elfen Lied
+Arms was a Japanese animation studio based in Suginami, Tokyo and active from 1996 to 2020. It is mostly known for being the studio that created the popular anime adaptation, Elfen Lied
 
 The studio was formed on November 18, 1996, as a split from Studio Kikan to operate the company's hentai brands. Studio Kikan was already producing hentai under its own name and the pseudonyms Triple X and Dandelion. When Arms was founded, the company took over all hentai-oriented works but continued using the Triple X and Dandelion brand names. Hentai production ceased in the mid-2000s, and the company switched fully to television works thereafter.
 

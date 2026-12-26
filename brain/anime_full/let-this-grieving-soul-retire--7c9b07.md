@@ -13,6 +13,6 @@ An anime television series adaptation was announced on February 20, 2024. It is 
 
 Following the airing of the final episode of the first part, a second part was announced, which aired from October 6 to December 15, 2025. The opening theme song is "Algorithm", performed by Kiyono Yasuno, while the ending theme song is "Yume no Hitokakera", performed by Iris.
 
-The series was ranked tenth in the 2024 edition of Takarajimasha's Kono Light Novel ga Sugoi! Let This Grieving Soul Retire! guidebook in the category.
+The series was ranked tenth in the 2024 edition of Takarajimasha's Kono Light Novel ga Sugoi! Let This Grieving Soul Retire! Let This Grieving Soul Retire! guidebook in the category.
 
 The series had over 1 million copies in circulation by June 2023.

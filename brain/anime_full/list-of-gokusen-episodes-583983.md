@@ -1,0 +1,2 @@
+List of Gokusen episodes. Source: https://en.wikipedia.org/wiki/List_of_Gokusen_episodes
+Gokusen is a three-season television drama, with Yukie Nakama in the title role, which was broadcast on Nippon TV from 2002 to 2008. It is based on the Japanese manga series of the same name, written and illustrated by Kozueko Morimoto. The story follows Kumiko Yamaguchi, the granddaughter of a yakuza boss and teacher at an all-male private high school.

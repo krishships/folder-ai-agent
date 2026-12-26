@@ -1,7 +1,7 @@
 Fake (manga). Source: https://en.wikipedia.org/wiki/Fake_(manga)
 Fake is a seven-volume BL manga by Sanami Matoh. The story focuses on a romance between Randy "Ryo" Maclean and Dee Laytner, two New York City detectives from the fictitious 27th precinct. An anime version of the fifth act from the second manga is also available, in the form of an OVA. Fake was serialized in the monthly manga magazine Magazine Be × Boy from June 1993 until June 2000, and later compiled into seven volumes by Biblos. After the company went bankrupt in 2006, Fake was republished by Mediation as five volumes, with one newly drawn extra story featured at the back of each. Fakes English translation was published by Tokyopop in the United States of America, and by Madman Entertainment in Australia and New Zealand. Fake was later released digitally by COMPASS, Inc. All seven volumes are available in English. The one-off sequel "Like, like love" is only available in Japan as a part of an art book by Matoh.
 
-On May 12, 2007, the manga Fake "Second Season", a sequel, premiered in a new Japanese magazine called Hug, also published by Mediation. Fake (manga) published Fake "Second Season" digitally as Fake second in 2019.
+On May 12, 2007, the manga Fake "Second Season", a sequel, premiered in a new Japanese magazine called Hug, also published by Mediation. Fake published Fake "Second Season" digitally as Fake second in 2019.
 
 Randy "Ryo" Maclean, a half-Japanese cop, is new to the 27th Precinct in New York, where he is partnered with Dee Laytner, an American with an overconfident attitude. Dee develops a significant romantic interest in Ryo, but Ryo is unsure of his own feelings for his partner or what to think about other men or women hitting on him. The two experience various misadventures and awkward moments as they try to sort out their relationship and feelings, while still keeping up with their jobs and normal lives.
 
@@ -11,7 +11,7 @@ Fake was adapted into a one-hour OVA based on volume two of the manga.
 
 The Japanese voice actor cast is notable, with such famous names as Tomokazu Seki playing Dee, Nobuo Tobita playing Ryo, and Rica Matsumoto both playing Bikky and singing the closing theme, "Starlight Heaven".
 
-It has aired in the U.S. Fake (manga) on Logo as part of an anthology series dedicated to LGBT-themed animation and geek culture called Alien Boot Camp. It premiere in two parts, the first half on November 9, 2007, and the second a week later on November 16, 2007.
+It has aired in the U.S. Fake on Logo as part of an anthology series dedicated to LGBT-themed animation and geek culture called Alien Boot Camp. It premiere in two parts, the first half on November 9, 2007, and the second a week later on November 16, 2007.
 
 Dee and Ryo are on vacation at an English hotel by a lake. Ryo is hoping to get some peace and relaxation; Dee is hoping to get some quality time with Ryo. However, things take a bad turn when a dead body is found floating in the lake. Dee and Ryo don't want to do police work when they're on vacation, but it's hard to avoid it when a case falls in your lap.
 

@@ -1,5 +1,5 @@
 Free! Take Your Marks. Source: https://en.wikipedia.org/wiki/Free!_Take_Your_Marks
-Take Your Marks is a 2017 Japanese animated film produced by Kyoto Animation and Animation Do based on the animated television series Free! Free! Take Your Marks which aired from 2013 to 2014. It is a sequel of Free! Eternal Summer and is the final part of Free! Timeless Medleys film trilogy project, consisting of an all-new original story that serves as a direct continuation to the compilation films. It is told in four episodic parts.
+Take Your Marks is a 2017 Japanese animated film produced by Kyoto Animation and Animation Do based on the animated television series Free! Take Your Marks which aired from 2013 to 2014. It is a sequel of Free! Eternal Summer and is the final part of Free! Timeless Medleys film trilogy project, consisting of an all-new original story that serves as a direct continuation to the compilation films. It is told in four episodic parts.
 
 Haruka Nanase, joined by Makoto Tachibana, looks for an apartment in Tokyo as he prepares to enter college. Kisumi Shigino, whose uncle owns a rental agency, helps him lease an apartment close to a pool. While visiting the apartment, Haruka and Makoto find a boy named Misaki, a young swimmer who was coached by the previous tenant, Nao Serizawa.
 

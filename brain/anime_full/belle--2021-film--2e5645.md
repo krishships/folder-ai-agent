@@ -25,7 +25,7 @@ The music for the series was composed by Taisei Iwasaki, Ludvig Forssell, and Yu
 
 Belle is the third-highest-grossing Japanese film of 2021, accounting for in box-office rakings as of December 12, 2021.
 
-In the film's U.S. Belle (2021 film) opening weekend it made $1.6 million from 1,326 theaters, and a total of $1.8 million over the four-day Martin Luther King Day holiday frame. The film dropped out of the box office top ten in its second weekend with $570,213. The film was released on May 17, 2022, on DVD & Blu-ray by GKids through its distribution partner Shout!
+In the film's U.S. Belle opening weekend it made $1.6 million from 1,326 theaters, and a total of $1.8 million over the four-day Martin Luther King Day holiday frame. The film dropped out of the box office top ten in its second weekend with $570,213. The film was released on May 17, 2022, on DVD & Blu-ray by GKids through its distribution partner Shout!
 
 Metacritic, which uses a weighted average, assigned the film a score of 83 out of 100, based on 31 critics, indicating "universal acclaim". American audiences polled by PostTrak gave the film an 86% positive score, with 63% saying they would definitely recommend it.
 

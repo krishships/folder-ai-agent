@@ -13,7 +13,7 @@ In June 2020, a manga adaptation of I'm in Love with the Villainess with illustr
 
 In May 2021, Inori began serializing a spin-off series titled I'm in Love with the Villainess: She's So Cheeky for a Commoner on Shōsetsuka ni Narō, which retells I'm in Love with the Villainess from a different character's perspective. She concluded the work in October 2021. The series was digitally released in three volumes by GL Bunko between February 2022 and September 2023.
 
-I'm in Love with the Villainess won "Best Light Novel" at the 2022 Manga Barcelona Awards. In the 2023 awards, it won the same category again, along with the "Best Yuri" category. The series ranked 20th in the section of the 2023 edition of Kono Light Novel ga Sugoi! Inori (writer) a light novel guidebook.
+I'm in Love with the Villainess won "Best Light Novel" at the 2022 Manga Barcelona Awards. In the 2023 awards, it won the same category again, along with the "Best Yuri" category. The series ranked 20th in the section of the 2023 edition of Kono Light Novel ga Sugoi! Inori a light novel guidebook.
 
 An anime adaptation of I'm in Love with the Villainess aired from October to December 2023. Inori praised the anime, stating that it was a faithful adaptation and that the two lead voice actors "brought to life". The anime series went on to place fifth at the 2024 Tokyo Anime Awards.
 

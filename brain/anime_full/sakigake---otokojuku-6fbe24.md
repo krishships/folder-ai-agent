@@ -1,5 +1,5 @@
 Sakigake!! Otokojuku. Source: https://en.wikipedia.org/wiki/Sakigake!!_Otokojuku
-Sakigake!! Otokojuku also known as simply Otokojuku, is a Japanese manga series written and illustrated by Akira Miyashita. It was originally serialized in Shueisha's Weekly Shōnen Jump from 1985 to 1991. It is staged in an all-boys school that teaches how to be true men. The students are trained to "revive the Spirit of Japan" and mainly engage in events where they will polish their manhood and push through with their guts.
+Otokojuku also known as simply Otokojuku, is a Japanese manga series written and illustrated by Akira Miyashita. It was originally serialized in Shueisha's Weekly Shōnen Jump from 1985 to 1991. It is staged in an all-boys school that teaches how to be true men. The students are trained to "revive the Spirit of Japan" and mainly engage in events where they will polish their manhood and push through with their guts.
 
 The principal of the private school, Heihachi Edajima, was a war hero during World War II. He trained his students to play an active role in politics, economics and industries in Japan and all over the world, though the way of training is highly anachronistic.
 
@@ -29,7 +29,7 @@ Edajima's lifelong rival Kinzo Kumada creates another Otokojuku called Fu'un Rak
 
 Otokojuku was serialized in Shueisha's manga magazine, Weekly Shōnen Jump from Issue 22 of 1985 to Issue 35 of 1991. The series was collected in 34 collected volumes published under the Jump Comics imprint.
 
-Sakigake!! Otokojuku holds the digital rights for the manga. As of August 2018, they had released the first 3 volumes. The digital rights are also held by Manga Planet.
+Otokojuku holds the digital rights for the manga. As of August 2018, they had released the first 3 volumes. The digital rights are also held by Manga Planet.
 
 Otokojuku was adapted into an anime television series produced by Toei Animation. Directed by Nobutaka Nishizawa, the series aired on Fuji TV from February 25 to November 14, 1988, lasting 34 episodes. The opening theme is Yogorecchimatta kanashimi ni, while the ending theme is Ikujidai Arimashite, both performed by Issei Fuubi Sepia.
 

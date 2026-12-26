@@ -17,7 +17,7 @@ The series also makes use of Shift JIS art, or Japanese ASCII art during screen 
 
 Special 1: Another Ending
 
-The first special contains a few story arcs which chronicles the lives of the other 2channel users. Many scenes from the original series were parodied. Train Man (TV series) e.g. Kazuya confessing to Jinkama like how Yamada confessed to Saori.
+The first special contains a few story arcs which chronicles the lives of the other 2channel users. Many scenes from the original series were parodied. Train Man e.g. Kazuya confessing to Jinkama like how Yamada confessed to Saori.
 
 Ushijima believes the love of his life has run off with his money. He finds her but discovers that she did not steal his money but got scammed herself.
 

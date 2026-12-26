@@ -1,5 +1,5 @@
 Pierre Bernard (comedian). Source: https://en.wikipedia.org/wiki/Pierre_Bernard_(comedian)
-Pierre Bernard (comedian) is an American graphic designer and comedian, most notable for his work on Late Night with Conan O'Brien, The Tonight Show with Conan O'Brien, and Conan. He had a recurring sketch called "Pierre Bernard's Recliner of Rage", where he would complain about issues that personally concern him while sitting in a recliner. The issues he complains about are typically esoteric in nature and mainly deal with comic books, anime, drawing or science fiction.
+Pierre Bernard is an American graphic designer and comedian, most notable for his work on Late Night with Conan O'Brien, The Tonight Show with Conan O'Brien, and Conan. He had a recurring sketch called "Pierre Bernard's Recliner of Rage", where he would complain about issues that personally concern him while sitting in a recliner. The issues he complains about are typically esoteric in nature and mainly deal with comic books, anime, drawing or science fiction.
 
 Early in his career, Bernard did comic book lettering for major publishers, including Marvel Comics, DC Comics, Heavy Metal, Gold Key Comics, Playboy, Warren Publishing, and Blackthorne Publishing.
 

@@ -1,0 +1,2 @@
+Sayumi Suzushiro. Source: https://en.wikipedia.org/wiki/Sayumi_Suzushiro
+Sayumi Suzushiro is a Japanese voice actress from Kanagawa Prefecture who is affiliated with Arts Vision. She played her first main role in 2018 as Akira Ono in the anime television series Hi Score Girl. She is also known for her roles as Kylie in The Magnificent Kotobuki, Uruka Takemoto in We Never Learn, and Wise in Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?. In 2020, she received the Best Rookie Award at the 14th Seiyu Awards.

@@ -1,0 +1,2 @@
+Corey Hartzog. Source: https://en.wikipedia.org/wiki/Corey_Hartzog
+Corey Daniel Hartzog is an American voice actor. In anime, he is known as the voice of Tatsumi from the popular Akame ga Kill series, Masamune Matsuoka from Aoharu x Machinegun, Ichiro Sato from the Aura: Koga Maryuin's Last War, Quon Mitsuchi from the Towa no Quon movies, Kanato Sakamaki from the Diabolik Lovers series, Noiz from Dramatical Murder, Sugane Tachibana from the Gatchaman Crowds series, Toshikazu Asagi from Majestic Prince, and Yuya Bridges in Muv-Luv Alternative: Total Eclipse.

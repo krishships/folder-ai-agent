@@ -1,5 +1,5 @@
 Moonlight Lady (OVA). Source: https://en.wikipedia.org/wiki/Moonlight_Lady_(OVA)
-Moonlight Lady is the American release title for No Surface Moon The Animation; a 2001 Japanese OVA anime series adapted from the 2000 Japanese visual novel eroge of the same name. It was created by Orbit Co. Moonlight Lady (OVA) animated by IMAGIN, and produced by Pink Pineapple, and later licensed by Media Blasters, English dubbed by Wave Form Solutions ep. 1–4, Sunlight Audio ep. 5, and distributed by Kitty Media.
+Moonlight Lady is the American release title for No Surface Moon The Animation; a 2001 Japanese OVA anime series adapted from the 2000 Japanese visual novel eroge of the same name. It was created by Orbit Co. Moonlight Lady animated by IMAGIN, and produced by Pink Pineapple, and later licensed by Media Blasters, English dubbed by Wave Form Solutions ep. 1–4, Sunlight Audio ep. 5, and distributed by Kitty Media.
 
 The original Japanese adult game placed fourth overall in the 2001 BugBug readers' choice awards.
 

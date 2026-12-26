@@ -5,7 +5,7 @@ After an evil force known as the Jikochu attacks Trump Kingdom its ruler, Prince
 
 Sharuru, one of the fairies, finds enthusiastic middle-school student Mana during a visit to the Clover Tower. When a monster called a Jikochu, which is formed from a person's selfish desires, attacks, Mana gains the ability to transform into Cure Heart using Sharuru's power and items called Cure Loveads and a smartphone-like device called a Lovely Commune. Along with her friends Rikka and Alice, as well as Makoto and the mysterious girl Aguri Madoka, who later joins them, they become Pretty Cure to save Trump Kingdom while protecting people's hearts from selfishness and the Jikochu.
 
-The Cures transform using the power of the Cure Loveads, which they place in a smartphone-like device called the Lovely Commune. To transform, they say the phrase Pretty Cure, Love Link! DokiDoki! PreCure and trace out the letters L-O-V-E on their devices. The Loveads can enhance their powers and allow them to use new attacks, with them later gaining the Love Heart Arrow and the Magical Lovely Pad, which allow them to use more powerful purification attacks. They introduce themselves with the phrase: "Listen to the heartbeat of love!
+The Cures transform using the power of the Cure Loveads, which they place in a smartphone-like device called the Lovely Commune. To transform, they say the phrase Pretty Cure, Love Link! PreCure and trace out the letters L-O-V-E on their devices. The Loveads can enhance their powers and allow them to use new attacks, with them later gaining the Love Heart Arrow and the Magical Lovely Pad, which allow them to use more powerful purification attacks. They introduce themselves with the phrase: "Listen to the heartbeat of love!
 
 Voiced by: Hitomi Nabatame; Debi Derryberry
 
@@ -179,7 +179,7 @@ DokiDoki Pretty Cures made their theatrical debut in the Pretty Cure All Stars f
 
 The series uses three pieces of theme music, one opening and two ending themes. The opening theme is "Happy Go Lucky! Precure" by Tomoyo Kurosawa. The ending theme for the first 26 episodes is "Kono Sora no Mukō" whilst the ending theme for the remaining 23 episodes is "Love Link", both performed by Hitomi Yoshida. The opening theme is composed by Chiho Kiyooka, ending themes by Dr. Usui, and background music by Hiroshi Takaki. An image song album featuring songs performed by Kanako Miyamoto as Cure Sword, titled "Songbird", was released by Marvelous AQL on May 29, 2013, alongside the original soundtrack's first volume, Pretty Cure Sound Love Link.
 
-The first vocal soundtrack, titled DokiDoki! PreCure Vocal Album 1: Jump Up, Girls! DokiDoki! PreCure was released on July 17, 2013. The second vocal album for the series entitled ~100% PRECURE DAYS☆~ was released on November 6, 2013. Then on November 20, the second original soundtrack for the series was released under the title Pretty Cure Sound Arrow. On January 15, 2014, the vocal best album for the series was released.
+The first vocal soundtrack, titled DokiDoki! PreCure Vocal Album 1: Jump Up, Girls! PreCure was released on July 17, 2013. The second vocal album for the series entitled ~100% PRECURE DAYS☆~ was released on November 6, 2013. Then on November 20, the second original soundtrack for the series was released under the title Pretty Cure Sound Arrow. On January 15, 2014, the vocal best album for the series was released.
 
 For Glitter Force: Doki Doki, Noam Kaniel – who worked on X-Men, Code Lyoko, W.I.T.C.H. Power Rangers, Digimon Fusion, Miraculous Ladybug, and Glitter Force – composed the "Glitter Force: Doki Doki Theme Song" and it was performed by the Asian girl group Blush, who previously performed the Glitter Force theme song, which is a remix of the original, and some lyrics were replaced.
 
@@ -187,4 +187,4 @@ A manga adaptation by Futago Kamikita began serialization in Kodansha's Nakayosh
 
 Merchandise of the anime were also issued during the series's initial run, including bags, watches, raincoats, etc. Several toys featuring the Cure's transformation devices and weapons were also released by Bandai during the series' airing.
 
-The characters in the series appear in the dancing video game, PreCure All Stars: Everyone Gather, Let's Dance! DokiDoki! PreCure which was released for the Wii in Japan on March 28, 2013. A game based on the series, DokiDoki! DokiDoki! PreCure was released by Bandai for Nintendo 3DS on August 1, 2013.
+The characters in the series appear in the dancing video game, PreCure All Stars: Everyone Gather, Let's Dance! PreCure which was released for the Wii in Japan on March 28, 2013. A game based on the series, DokiDoki! PreCure was released by Bandai for Nintendo 3DS on August 1, 2013.

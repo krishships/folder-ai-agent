@@ -7,7 +7,7 @@ Yōichi Tsuitenai is the unluckiest boy in his hometown. One day, his luck truly
 
 Best 16 Super Heroes
 
-The Best 16 Super Heroes, is an elite team of 16 special heroes assembled by the chairman of the Hero Committee, an organization for super heroes, located on a hero-populated planet called the Hero Star. The team is formed up of the main team of six heroes selected by the Chairman as elites to fight aliens on Earth, and 10 contestants from the 1053rd Hero Tournament that all won. Lucky Man (manga) is an onomatopoeia for the sound created when the 16 heroes all fire their beams at something.
+The Best 16 Super Heroes, is an elite team of 16 special heroes assembled by the chairman of the Hero Committee, an organization for super heroes, located on a hero-populated planet called the Hero Star. The team is formed up of the main team of six heroes selected by the Chairman as elites to fight aliens on Earth, and 10 contestants from the 1053rd Hero Tournament that all won. Lucky Man is an onomatopoeia for the sound created when the 16 heroes all fire their beams at something.
 
 Hand Squadron Finger Rangers
 
@@ -19,6 +19,6 @@ Shueisha began publishing the manga in English, under the title Super! Luckyman,
 
 A 50-episode anime television series, produced by Studio Pierrot and directed by, was broadcast on TV Tokyo from April 6, 1994, to March 23, 1995.
 
-A video game, titled Tottemo! Luckyman: Everyone Loves Lucky Cookie!! Lucky Man (manga) was developed by Bandai and released for the Game Boy on September 22, 1994. Another video game, titled Tottemo! Luckyman: Lucky Cookie Roulette Assault!! Lucky Man (manga) also developed by Bandai, was released for the Super Famicom on June 30, 1995.
+A video game, titled Tottemo! Luckyman: Everyone Loves Lucky Cookie!! Lucky Man was developed by Bandai and released for the Game Boy on September 22, 1994. Another video game, titled Tottemo! Luckyman: Lucky Cookie Roulette Assault!! Lucky Man also developed by Bandai, was released for the Super Famicom on June 30, 1995.
 
 Luckyman was featured as a playable character in two Jump crossover fighting games, Jump Ultimate Stars for the Nintendo DS, released on November 23, 2006; and J-Stars Victory VS for the PlayStation 3, PlayStation 4 and PlayStation Vita, released on March 19, 2014, in Japan, and in June 2015 in Europe and North America.

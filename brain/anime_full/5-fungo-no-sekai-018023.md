@@ -1,0 +1,8 @@
+5-fungo no Sekai. Source: https://en.wikipedia.org/wiki/5-fungo_no_Sekai
+5-fungo no Sekai is a Japanese manga series written and illustrated by Hiroshi Fukuda. It was serialized in Shogakukan's manga magazine Weekly Shōnen Sunday from April 2018 to September 2019, with its chapters collected in seven volumes.
+
+The story follows twin brothers Yamato and Yūto Shiroaya and their childhood friend Michiru Iguro. Yamato obtains a mysterious bracelet from a fortune teller that enables one-way time travel to the future with a single return option to the present. When Yamato tests the device, he arrives in a future only five minutes ahead of his original timeline, where mobile Buddhist statues are destroying the city and slaughtering civilians. During the chaos, Michiru dies while protecting Yamato, but not before urging him to investigate the statues' origins and weaknesses to prevent the catastrophe.
+
+Yamato and Yūto join survivors in researching the statues, but conventional military forces prove ineffective against them. The situation escalates until the appearance of Jirō Fuyukawa, a man wielding unexplained powers capable of destroying the statues. Jirō reveals he possesses an ability called "Odo Genius" from having previously time traveled himself to fight the statues. He transfers this power to Yamato, who prepares to confront the lead statue, Aizen Myōō, in an attempt to alter the timeline within the critical five-minute window.
+
+Written and illustrated by Hiroshi Fukuda, 5-fungo no Sekai was serialized in Shogakukan's manga magazine Weekly Shōnen Sunday from April 25, 2018, to September 11, 2019. Shogakukan collected its 66 chapters in seven volumes, released from September 18, 2018, to November 11, 2019.

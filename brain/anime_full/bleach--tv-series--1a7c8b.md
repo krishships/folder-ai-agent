@@ -51,7 +51,7 @@ All four films based on the manga series were directed by Noriyuki Abe. They fea
 
 In March 2010, Warner Bros. Pictures confirmed that it was in talks to create a live action film adaptation of the series. Peter Segal and Michael Ewing had been lined up to produce the film. In 2012, Dan Mazeau was added as a screenwriter for the project, and Masi Oka joined as producer.
 
-A live action film adaptation of the same name produced by Warner Bros. Bleach (TV series) directed by Shinsuke Sato and starring Sota Fukushi was released in Japan on July 20, 2018.
+A live action film adaptation of the same name produced by Warner Bros. Bleach directed by Shinsuke Sato and starring Sota Fukushi was released in Japan on July 20, 2018.
 
 Aniplex released thirteen drama CDs featuring the original voice actors from the series; these drama CDs have only been included as part of the DVD releases.
 

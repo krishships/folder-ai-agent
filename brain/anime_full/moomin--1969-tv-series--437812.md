@@ -13,7 +13,7 @@ After Tokyo Movie's contract was cancelled, with Mushi Production taking over, t
 
 Since 1990, Moomin Characters, Ltd, which manages the Moomin copyrights, has not released this series to the public in principle.
 
-In the 1960s, sports dramas and slapstick comedies were the mainstream of Japanese TV animation at that time. Moomin (1969 TV series) the sponsor of the animated program in Fuji TV, wanted to offer a family-oriented animation that was distinctly different from those fields. At that time, "Moomin", which had just been imported from abroad as children's literature, caught their attention. And so the project was launched.
+In the 1960s, sports dramas and slapstick comedies were the mainstream of Japanese TV animation at that time. Moomin the sponsor of the animated program in Fuji TV, wanted to offer a family-oriented animation that was distinctly different from those fields. At that time, "Moomin", which had just been imported from abroad as children's literature, caught their attention. And so the project was launched.
 
 A short time later, the proposal was sent to Tove Jansson. Jansson's response was positive, so Shigeto Takahashi, a producer at Zuiyo Enterprise who was in charge of the project, decided to meet directly with Jansson to proceed with negotiations. Jansson suggested the following conditions for the production of the animation: no money, no machines, and no television to be featured in the series.
 
@@ -49,7 +49,7 @@ Tove Jansson had difficulty viewing all of the episodes due to historical issues
 
 Jansson also included the following other requests in her letter.
 
-However, Jansson did not dismiss all of the work, praising the colors used in the background as "The effects of colors such as water and sky are well done. Also, she stated in 1971, "At first, they told that I was angry that the Japanese Moomins were different, and in a way this is true. I have not yet had a good look at them in Japan, As far as the films sent to me, the Japanese Moomins are aggressive. Moomin (1969 TV series) besides, the Japanese Moomins have problems with cars and money, but my Moomin Valley has no such problems. Moomin (1969 TV series) but, I began to think it would be nice to have a Moomin with a Japanese flavor.".
+However, Jansson did not dismiss all of the work, praising the colors used in the background as "The effects of colors such as water and sky are well done. Also, she stated in 1971, "At first, they told that I was angry that the Japanese Moomins were different, and in a way this is true. I have not yet had a good look at them in Japan, As far as the films sent to me, the Japanese Moomins are aggressive. Moomin besides, the Japanese Moomins have problems with cars and money, but my Moomin Valley has no such problems. Moomin but, I began to think it would be nice to have a Moomin with a Japanese flavor.".
 
 In 2008, Masaaki Osumi said to one of Jansson's reviews by stating.
 

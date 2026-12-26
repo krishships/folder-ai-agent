@@ -1,0 +1,4 @@
+Hitomi no Kakera. Source: https://en.wikipedia.org/wiki/Hitomi_no_Kakera
+"Hitomi no Kakera" is the debut single of J-pop duo FictionJunction Yuuka, from their debut album Destination. It was composed by Yuki Kajiura and released on May 8, 2004. The single debuted at #22 on the Oricon Weekly Charts and had 20 weeks on chart. Both Hitomi no Kakera and its B-side, nowhere, featured in the Bee Train anime series Madlax.
+
+Hitomi no Kakera was originally composed by FictionJunction Yuuka as a theme song for the anime Madlax. The song originally featured on the OST for the series before it was released as a single, which gained the band significant fame on the J-pop scene. Both Hitomi no Kakera and its B-side track nowhere were used throughout the anime, Hitomi no Kakera being opening theme for the series, and nowhere being used mainly during the fights and action scenes. Both songs feature on the series' OST as well as on FictionJunction Yuuka's album.

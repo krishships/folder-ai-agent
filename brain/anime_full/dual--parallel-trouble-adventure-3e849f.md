@@ -11,14 +11,14 @@ After being thrown into the other possible world by Dr. Sanada's device, Kazuki 
 
 Over the course of the series, Kazuki manages to attract several very different women without even trying, and he becomes a hero. He is later taken prisoner by Dr. Rara, the father of this world's Mitsuki. Mitsuki Rara eventually defects and comes to live with Kazuki and her counterpart. Later on, a new type of robot made from the artifact is deployed that can cause objects and people to be shifted between the alternate worlds. During the battle against it, Kazuki and Mitsuki Sanada are sent back to their original world, and they discover their world's Dr. Sanada covered up their disappearance by claiming that they had eloped. As it turns out, the frequent travel between worlds is taking a toll on the universe itself as the barriers separating them begin to break down; this will eventually lead to both worlds vanishing. A decision must be made; since Kazuki and the alien technology are exclusive to each world, one must be eliminated to halt the destruction. The robots are destroyed, and the worlds combine into one, an expression of Kazuki's wish for all his friends to continue to stay together with him.
 
-Masaki Kajishima, confirmed that DUAL! Dual! Parallel Trouble Adventure is in fact set in the distant past of the Tenchi Muyo!
+Masaki Kajishima, confirmed that DUAL! Parallel Trouble Adventure is in fact set in the distant past of the Tenchi Muyo!
 
 Connections to Tenchi Muyo!
 
-It has been confirmed by the creator of Tenchi Muyo! Dual! Parallel Trouble Adventure that the two series are related, and in fact occur in the same universe. A mecha, confirmed in the Tenchi Muyo! GXP novels to be Zinv, is found during an episode of Tenchi Muyo! GXP which runs parallel with the Tenchi OVA Series. The hero of the GXP series, Seina Yamada has been confirmed to be a direct reincarnation of Kazuki Yotsuga and, in a complicated way, several others are basically partial reincarnations of the rest of the cast. Dual! Parallel Trouble Adventure is so consistently relevant to the GXP novels they can be viewed as a distant sequel.
+It has been confirmed by the creator of Tenchi Muyo! Parallel Trouble Adventure that the two series are related, and in fact occur in the same universe. A mecha, confirmed in the Tenchi Muyo! GXP novels to be Zinv, is found during an episode of Tenchi Muyo! GXP which runs parallel with the Tenchi OVA Series. The hero of the GXP series, Seina Yamada has been confirmed to be a direct reincarnation of Kazuki Yotsuga and, in a complicated way, several others are basically partial reincarnations of the rest of the cast. Parallel Trouble Adventure is so consistently relevant to the GXP novels they can be viewed as a distant sequel.
 
-Dual! Parallel Trouble Adventure was inspired by the popularity of Neon Genesis Evangelion when it aired in Japan in the 1990s with the main characters inspired by the dynamics of Shinji, Asuka, Rei and Misato.
+Parallel Trouble Adventure was inspired by the popularity of Neon Genesis Evangelion when it aired in Japan in the 1990s with the main characters inspired by the dynamics of Shinji, Asuka, Rei and Misato.
 
-Dual! Parallel Trouble Adventure was released in Japan via VHS, Laserdisc and DVD from June 25 to December 22, 1999. A Blu-Ray version was released in Japan on October 11, 2018.
+Parallel Trouble Adventure was released in Japan via VHS, Laserdisc and DVD from June 25 to December 22, 1999. A Blu-Ray version was released in Japan on October 11, 2018.
 
 The US/Canada version was formerly licensed by Pioneer. On October 17, 2023, Discotek announced a Blu-Ray release of the anime in 2024.

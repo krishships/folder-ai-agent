@@ -7,7 +7,7 @@ In 2013, Kyoto Municipal Transportation Bureau held a competition to promote Kyo
 
 Characters' detailed information was published for the alternative fiction event.
 
-First 15-second-long anime commercials were produced in 2014 by Gyorai Eizō Inc. Get on! Kyoto City Subway with the background theme "sakura" performed by Harumi Ōki. In 2015, another 15-second-long commercials were released.
+First 15-second-long anime commercials were produced in 2014 by Gyorai Eizō Inc. Kyoto City Subway with the background theme "sakura" performed by Harumi Ōki. In 2015, another 15-second-long commercials were released.
 
 A short animation was announced in 2016 as a crowdfunding campaign. At first, the goal of the campaign was 1 million yen, but it finally surpassed 10 million Yen, and released in May 2017. Its ending theme is "Kōsen" performed by Harumi Ōki.
 

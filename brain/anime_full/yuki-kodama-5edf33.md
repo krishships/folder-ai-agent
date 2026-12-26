@@ -1,0 +1,8 @@
+Yuki Kodama. Source: https://en.wikipedia.org/wiki/Yuki_Kodama
+Yuki Kodama is a Japanese manga artist. She is best known as the creator of the manga series Kids on the Slope, for which she won a Shogakukan Manga Award in 2011.
+
+Kodama was born on September 26 in Sasebo, Nagasaki Prefecture, Japan. She made her debut as a manga artist in 2000, with her series Zakuro published in Cutie Comic, a manga magazine published by Takarajimasha. Kodama would go on to publish several short-form works in Cutie Comic and Vanilla, a manga magazine published by Kodansha, in the early- to mid-2000s.
+
+Kodama is best known for her manga series Kids on the Slope, which was serialized in the manga magazine Monthly Flowers from 2007 to 2012. The series, which Kodama based on her own experience growing up in Sasebo, was the top-ranked manga for women in the 2009 edition of Takarajimasha's annual Kono Manga ga Sugoi! Yuki Kodama rankings and won the 57th Shogakukan Manga Award in 2012 for general manga. In 2012, Kids on the Slope was adapted into a television anime series by director Shinichirō Watanabe.
+
+Following Kids on the Slope, Kodama's wrote the manga series Tsukikage Baby, a drama focused on events in a traditional Japanese town from the perspectives of several different families. The series, which was published from 2013 to 2017 in Monthly Flowers; was one of the top ranked manga for women in the 2014 Kono Manga ga Sugoi! Her next series Chiisako no Niwa, also published in Monthly Flowers, ran from 2017 to 2018, and placed eighth in the 2019 Kono Manga ga Sugoi! Her most recent work, Ao no Hana, Utsuwa no Mori, has been published in Monthly Flowers since 2018.

@@ -3,7 +3,7 @@ One Piece, also referred to as Shonen Jump's One Piece, is a side-scrolling beat
 
 "Follow the adventures of Monkey D. Luffy and the Straw Hat Pirates and explore the Grand Line in search of the famed treasure, the "One Piece! Use your stretchy Gum-Gum abilities to defeat marines and other pirates of the sea that you encounter on your journey!"
 
-Similar to the first One Piece video game, One Piece: Become the Pirate King! One Piece (video game) the main game covers the East Blue Saga.
+Similar to the first One Piece video game, One Piece: Become the Pirate King! One Piece the main game covers the East Blue Saga.
 
 Luffy through platformer styled levels, with a one button masher combo system. Roronoa Zolo and other crew members can be used as summons and a total of 15 characters appear in the story mode. There are 12 different bosses, including Buggy the Clown and Chaser. Items that appear in the manga and anime are used as collectable treasure, which the player can revisit after initially clearing a stage. The stages also have interactive environment objects.
 

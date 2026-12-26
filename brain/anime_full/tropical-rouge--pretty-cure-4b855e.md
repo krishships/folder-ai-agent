@@ -21,9 +21,9 @@ Producer Aki Murase spoke on the series' main theme: "What is the most important
 
 Pretty Cure began airing on all ANN stations in Japan on February 28, 2021, succeeding Healin' Good Pretty Cure in its initial time slot. Crunchyroll streamed the series with original Japanese audio and English subtitles. A week before the series premiere, Cure Summer appeared in the last episode of Healin' Good Pretty Cure as a cameo and did a baton pass with Cure Grace at the end of the episode.
 
-A short film, titled Tropical-Rouge! Pretty Cure the Movie: Petite Dive! Tropical-Rouge! Pretty Cure was released on March 20, 2021 alongside Healin' Good Pretty Cure the Movie: GoGo! The Town of Dreams. On October 23, 2021, the film Tropical-Rouge! Pretty Cure the Movie: The Snow Princess and the Miraculous Ring! Tropical-Rouge! Pretty Cure was released, with the cast of HeartCatch PreCure!
+A short film, titled Tropical-Rouge! Pretty Cure the Movie: Petite Dive! Pretty Cure was released on March 20, 2021 alongside Healin' Good Pretty Cure the Movie: GoGo! The Town of Dreams. On October 23, 2021, the film Tropical-Rouge! Pretty Cure the Movie: The Snow Princess and the Miraculous Ring! Pretty Cure was released, with the cast of HeartCatch PreCure!
 
-Delicious Party♡Pretty Cure the Movie: Dreaming♡Children's Lunch! Tropical-Rouge! Pretty Cure including animated short titled My Precious Lunch, was released in Japanese movie theaters on September 23, 2022.
+Delicious Party♡Pretty Cure the Movie: Dreaming♡Children's Lunch! Pretty Cure including animated short titled My Precious Lunch, was released in Japanese movie theaters on September 23, 2022.
 
 The manga spinoff of the series is written and illustrated by author duo Futago Kamikita and began serialization in Kodansha's shōjo manga magazine Nakayoshi from March 2021 to February 2022.
 

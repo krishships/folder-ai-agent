@@ -9,4 +9,4 @@ Thirteen years later, Tuan is working as a senior investigator for the World Hea
 
 The film was released on November 13, 2015, taking the release date of Genocidal Organ due to the latter's delay, moving from the previous release date of December 4.
 
-Funimation has picked up the license for Harmony. It was released in the U.S. Harmony (2015 film) on May 17–18, 2016 in a two-day engagement.
+Funimation has picked up the license for Harmony. It was released in the U.S. Harmony on May 17–18, 2016 in a two-day engagement.

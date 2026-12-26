@@ -15,7 +15,7 @@ The anime began airing on October 5, 2012. It was also being streamed on VizAnim
 
 In May 2013, a sequel to the anime series in the form of a film was announced. The movie was released on July 12, 2014. Its title is "K: Missing Kings" and includes a new character Mishakuji Yukari. The movie takes place one year after anime in the summer. Viz Media has licensed the movie.
 
-In April 2017, a six-part film series, titled "K: Seven Stories", was announced. K (TV series) and was released between July 7, 2018, and December 1, 2018. Viz Media has licensed the film series.
+In April 2017, a six-part film series, titled "K: Seven Stories", was announced. K and was released between July 7, 2018, and December 1, 2018. Viz Media has licensed the film series.
 
 Illustrated by Yui Kuroe, written by Rei Rairaku. Spin-off that focuses on Homra. The story follows events that took place before the TV series.
 

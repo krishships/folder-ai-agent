@@ -1,5 +1,5 @@
 Bones (studio). Source: https://en.wikipedia.org/wiki/Bones_(studio)
-Bones (studio) is a Japanese animation studio, with headquarters located in Igusa, Suginami, Tokyo. It has produced numerous series, including RahXephon, No. 6, Wolf's Rain, Scrapped Princess, Eureka Seven, Angelic Layer, Darker than Black, Soul Eater, Ouran High School Host Club, both the 2003 and 2009 adaptations of Fullmetal Alchemist, Star Driver, Gosick, Mob Psycho 100, Space Dandy, Noragami, Bungo Stray Dogs, Gachiakuta, and My Hero Academia.
+Bones is a Japanese animation studio, with headquarters located in Igusa, Suginami, Tokyo. It has produced numerous series, including RahXephon, No. 6, Wolf's Rain, Scrapped Princess, Eureka Seven, Angelic Layer, Darker than Black, Soul Eater, Ouran High School Host Club, both the 2003 and 2009 adaptations of Fullmetal Alchemist, Star Driver, Gosick, Mob Psycho 100, Space Dandy, Noragami, Bungo Stray Dogs, Gachiakuta, and My Hero Academia.
 
 Bones was founded by Sunrise staff members Masahiko Minami, Hiroshi Ōsaka and Toshihiro Kawamoto in October 1998. One of their first projects was collaborating with Sunrise on Cowboy Bebop: Knockin' on Heaven's Door, a feature film based on the Cowboy Bebop anime series.
 

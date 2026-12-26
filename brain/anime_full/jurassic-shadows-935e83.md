@@ -1,0 +1,2 @@
+Jurassic Shadows. Source: https://en.wikipedia.org/wiki/Jurassic_Shadows
+Jurassic Shadows is an upcoming original Japanese anime series created by SANB, produced by Slow Curve and Avex Pictures and animated by Cannon Code. It is directed by Norihiro Naganuma and written by Kenta Ihara, with Shūhei Mutsuki composing the music. Original character designs are provided by Yōichi Amano, while Yukiko Nakatani adapt the designs for animation. A manga adaptation published by Kodansha has also been announced.

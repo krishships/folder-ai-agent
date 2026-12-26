@@ -11,4 +11,4 @@ In 2010, NTT Solmare distributed the original series in English on Nokia's Ovi s
 
 Harumoto died on July 27, 2025. Young King announced his death the following month.
 
-Kirin: Point of No-Return! Kirin (manga) a live-action adaptation of the manga's first story arc, was released in Japan on March 3, 2012, by Interfilm. Actor Gitan Ōtsuru, himself a well-known motorcyclist, directed the film, with Claude Maki starring as Kirin, a middle-aged rider of a Suzuki Katana who takes on a Porsche 911 in an illegal race on public roads. Ayano co-stars as Tomomi, a young woman Kirin meets in a bar.
+Kirin: Point of No-Return! Kirin a live-action adaptation of the manga's first story arc, was released in Japan on March 3, 2012, by Interfilm. Actor Gitan Ōtsuru, himself a well-known motorcyclist, directed the film, with Claude Maki starring as Kirin, a middle-aged rider of a Suzuki Katana who takes on a Porsche 911 in an illegal race on public roads. Ayano co-stars as Tomomi, a young woman Kirin meets in a bar.

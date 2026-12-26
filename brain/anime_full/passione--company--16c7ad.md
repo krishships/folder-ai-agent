@@ -1,5 +1,5 @@
 Passione (company). Source: https://en.wikipedia.org/wiki/Passione_(company)
-Passione (company) is a Japanese animation studio founded in 2011.
+Passione is a Japanese animation studio founded in 2011.
 
 Passione was founded on January 26, 2011, by Kazuhiro Saitō, former production manager of Studio Fantasia.
 

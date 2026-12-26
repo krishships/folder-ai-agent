@@ -7,7 +7,7 @@ Within the campus, Masao is unable to cope with the stress and bullying in the c
 
 The film was initially scheduled to be released on April 23, 2021 in Japan, but was postponed to July 30 of that year due to the COVID-19 pandemic. It was later released by Muse Communication in Singapore on September 9, 2021, and in Malaysia on November 18 as Crayon Shin-chan: School Mystery! The Splendid Tenkasu Academy.
 
-In India, the film was telecasted on Sony YAY! Crayon Shin-chan: Shrouded in Mystery! The Flowers of Tenkasu Academy on August 11, 2024, as Shin-chan and The Mystery of Tenkasu Academy.
+In India, the film was telecasted on Sony YAY! The Flowers of Tenkasu Academy on August 11, 2024, as Shin-chan and The Mystery of Tenkasu Academy.
 
 Here is a table which shows the box office of this movie of all the weekends in Japan:
 

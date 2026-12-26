@@ -1,5 +1,5 @@
 Mono (manga). Source: https://en.wikipedia.org/wiki/Mono_(manga)
-Mono is a Japanese four-panel manga series written and illustrated by Afro. It began serialization in Houbunsha's Manga Time Kirara Miracle! Mono (manga) magazine in May 2017, and was later transferred to the Manga Time Kirara Carat magazine in December 2017. An anime television series adaptation produced by Soigne aired from April to June 2025.
+Mono is a Japanese four-panel manga series written and illustrated by Afro. It began serialization in Houbunsha's Manga Time Kirara Miracle! Mono magazine in May 2017, and was later transferred to the Manga Time Kirara Carat magazine in December 2017. An anime television series adaptation produced by Soigne aired from April to June 2025.
 
 Set in and around Yamanashi Prefecture, Satsuki Amamiya joins her school's Photography Club after being inspired by Club President and senior student Makinohara, who she adored. However, when Makinohara graduates and hands the role of Club President over to her, Satsuki is left aimless, along with her best friend, An Kiriyama, as the club is now at the risk of being disbanded with only two members to its name. As Satsuki and An buy new cameras to help their photography endeavours, Satsuki's 360 camera never arrives, leading to an encounter with its seller, Haruno Akiyama — a slice-of-life manga artist — who decides to use the girls as models for her manga. In a turn of events, the Photography Club's fate changes when Sakurako Shikishima, a member of the Cinema Club, agrees to merge her club with Satsuki's, forming the Cinephoto Club together. To fulfill their club activities, the club and Haruno explore new places, capture a variety of photos with different kinds of cameras, experience the local cuisine and embark on other endeavours, not strictly related to photography.
 
@@ -27,7 +27,7 @@ Voiced by: Hina Yōmiya; Shannon Purser
 
 A friend of Haruno who works as a horror manga artist. She also specializes in communicating with the supernatural.
 
-Written and illustrated by Afro, Mono began serialization in Houbunsha's Manga Time Kirara Miracle! Mono (manga) magazine on May 16, 2017. After the final issue of Manga Time Kirara Miracle! Mono (manga) was published on October 16, 2017, the series was transferred to the Manga Time Kirara Carat magazine on December 28 that same year. The series' chapters have been collected into five tankōbon volumes as of June 2025.
+Written and illustrated by Afro, Mono began serialization in Houbunsha's Manga Time Kirara Miracle! Mono magazine on May 16, 2017. After the final issue of Manga Time Kirara Miracle! Mono was published on October 16, 2017, the series was transferred to the Manga Time Kirara Carat magazine on December 28 that same year. The series' chapters have been collected into five tankōbon volumes as of June 2025.
 
 In June 2024, Yen Press announced that they licensed the series for English publication beginning in November 2024.
 

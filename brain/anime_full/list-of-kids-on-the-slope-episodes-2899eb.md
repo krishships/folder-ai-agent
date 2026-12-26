@@ -1,0 +1,4 @@
+List of Kids on the Slope episodes. Source: https://en.wikipedia.org/wiki/List_of_Kids_on_the_Slope_episodes
+Kids on the Slope is a 2012 anime series adapted from the manga of the same name by Yuki Kodama. It is directed by Shinichirō Watanabe, with music by Yoko Kanno; it is the third collaboration between Watanabe and Kanno, following Macross Plus and Cowboy Bebop. The series follows Kaoru Nishimi, an intelligent, introverted first-year high school student from a wealthy family who moves cities frequently as a result of his father's career. He has consequently never made lasting friendships, but discovers jazz music after meeting classmates Sentarō Kawabuchi and Ritsuko Mukae.
+
+The series was produced by MAPPA and Tezuka Productions, and aired on Fuji TV's Noitamina programming block. In North America, Kids on the Slope was licensed by Sentai Filmworks and aired on the streaming service Crunchyroll, which simulcast the series during its original broadcast run.

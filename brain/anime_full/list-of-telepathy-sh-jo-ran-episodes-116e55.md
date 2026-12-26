@@ -1,0 +1,2 @@
+List of Telepathy Shōjo Ran episodes. Source: https://en.wikipedia.org/wiki/List_of_Telepathy_Shōjo_Ran_episodes
+The following is the list of episodes of the Japanese anime Telepathy Shōjo Ran produced by TMS Entertainment. The anime is the 2008 adaptation of the novel Telepathy Shōjo Ran Jiken Note. The anime aired from June 21 to December 20, 2008, except for a break on August 9. It ran for a total of 26 episodes. The anime features an opening theme song "Aoi Kakera" by Chara, and an ending theme song "Polaris no Namida" by Onso9line.

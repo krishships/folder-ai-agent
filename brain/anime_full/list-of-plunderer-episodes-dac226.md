@@ -1,0 +1,4 @@
+List of Plunderer episodes. Source: https://en.wikipedia.org/wiki/List_of_Plunderer_episodes
+Plunderer is a Japanese anime television series produced by Geek Toys based on the manga series of the same name written by written and illustrated by Suu Minazuki. The anime series premiered from January 8 to June 24, 2020. From episodes 1–11, the opening theme is "Plunderer" by Miku Itō while the ending theme is "Countless Days" by Rina Honnizumi. From episodes 12–24, the second opening theme is "Kokou no Hikari Lonely dark" by Itō Miku while the second ending theme is "Reason of Life" by Honnizumi Rina, Ozawa Ari, and Itō Shizuka.
+
+Funimation acquired the anime for distribution, and streamed it on FunimationNow in English speaking regions, and on AnimeLab in Australia and New Zealand. Funimation premiered the first two episodes of the series on YouTube in the United Kingdom, Ireland, Australia and New Zealand on December 8, 2019.

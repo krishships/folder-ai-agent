@@ -19,7 +19,7 @@ MyFutprint published the magazine Saturday AM with series like Apple Black from 
 
 Eisner Award winner Sanford Greene said that "Saturday AM's Commitment to serving as a gateway for talented black and brown creators in the visual style of manga is inspiring, with artists like WhytManga and JeyOdin and series like Apple Black and Clock Striker, I'm eager to see them embark on this new journey of bringing their vision to graphic novels and to readers around the world". French manga artist and creator of the Radiant series, Tony Valente also said that "Saturday AM Creators are diverse, and so are the stories they tell! When you look at titles like Apple Black and Clock Striker--dayum! They're like comfort food, giving you the shonen-type energy you crave when you're a shonen fan!"
 
-Saturday AM collaborated with the US-based subsidiary of one of Japan's largest eBook distribution company's, Media Do Co. Saturday AM (magazine) called Media Do International Inc. This was the first time Media Do introduced Japanese manga to U.S.
+Saturday AM collaborated with the US-based subsidiary of one of Japan's largest eBook distribution company's, Media Do Co. Saturday AM called Media Do International Inc. This was the first time Media Do introduced Japanese manga to U.S.
 
 On February 3, 2023, Saturday AM announced a new imprint called "Wel/Red" for its light novel licenses, headed by co-founder Odunze Oguguo. On October 9, 2023, the imprint was launched by Oguguo in partnership with graphic novel author Stephanie Williams.
 

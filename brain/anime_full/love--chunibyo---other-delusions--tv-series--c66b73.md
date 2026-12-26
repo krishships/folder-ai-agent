@@ -1,5 +1,5 @@
 Love, Chunibyo & Other Delusions (TV series). Source: https://en.wikipedia.org/wiki/Love,_Chunibyo_&_Other_Delusions_(TV_series)
-Love, Chunibyo & Other Delusions! Love, Chunibyo & Other Delusions (TV series) also known as Chū-2 for short, is a Japanese anime television series based on Torako's light novel series of the same name and produced by Kyoto Animation.
+Love, Chunibyo & Other Delusions! Love, Chunibyo & Other Delusions also known as Chū-2 for short, is a Japanese anime television series based on Torako's light novel series of the same name and produced by Kyoto Animation.
 
 The first season aired in Japan from October 4 to December 19, 2012, and the second one from January 8 to March 26, 2014. The series was simulcast by Crunchyroll. The first episode for a second set of Lite episodes aired on December 26, 2013, and the second series of shorts, Heated Table Series: Kotatsu, accompanied on Blu-ray and DVD, were released on March 19, 2014. Sentai Filmworks licensed the series and streamed on Hidive. The series was licensed by Madman Anime.
 

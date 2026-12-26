@@ -1,0 +1,2 @@
+Famous Dog Lassie. Source: https://en.wikipedia.org/wiki/Famous_Dog_Lassie
+Famous Dog Lassie is a 1996 Japanese anime television series animated by Nippon Animation as the 22nd entry of the World Masterpiece Theater staple. The anime is based on the 1940 novel Lassie Come-Home by Eric Knight, the second animated Lassie series ever produced, since Lassie's Rescue Rangers and part of its media franchise, owned by Broadway Video and later, Golden Books Family Entertainment.

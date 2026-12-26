@@ -3,7 +3,7 @@ All Eyes on Nekoyashiki-kun! Notice Me, Not My Characters abbreviated as KabeKoj
 
 Mamoru Nekoyashiki is creator who authors boys' love under the pen name "Kōniku-sensei". Nekoyashiki is a highly popular creator at conventions, and uses this popularity to fulfill his desire for external validation. At a convention he has a chance reunion with Kazama Issei, a childhood friend he once had a crush on, and who now performs as an idol under the stage name "Issay".
 
-All Eyes on Nekoyashiki-kun! Notice Me, Not My Characters began serialization on Comic Ryū Web in February 2020. The series has been released as eleven collected volumes published by Tokuma Shoten.
+Notice Me, Not My Characters began serialization on Comic Ryū Web in February 2020. The series has been released as eleven collected volumes published by Tokuma Shoten.
 
 In February 2026, J-Novel Club announced that they had licensed the series for digital English publication. During their panel at Anime Expo 2026, J-Novel Club announced that a print version would be released in February 2027.
 

@@ -1,0 +1,4 @@
+Love, Chunibyo & Other Delusions: Heart Throb. Source: https://en.wikipedia.org/wiki/Love,_Chunibyo_&_Other_Delusions:_Heart_Throb
+Love, Chunibyo & Other Delusions is an anime television series based on Torako's light novel series of the same name and produced by Kyoto Animation. The second season of the series, Love, Chunibyo & Other Delusions: Heart Throb, aired in Japan from January 8 to March 26, 2014. It was simulcast by Crunchyroll. The first episode for a second set of Lite episodes aired on December 26, 2013, and the second series of shorts, Heated Table Series: Kotatsu, were released on March 19, 2014. The opening theme is "Voice" by Zaq and the ending theme is "Van!shment Th!s World" by Black Raison d'être. The ending theme for the Lite episodes is "Shin'en ni Mau Senritsu Shanikusai" by Zaq. Sentai Filmworks licensed the series in August 2015.
+
+Heated Table Series: Kotatsu episodes

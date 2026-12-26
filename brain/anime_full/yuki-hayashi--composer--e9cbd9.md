@@ -1,5 +1,5 @@
 Yuki Hayashi (composer). Source: https://en.wikipedia.org/wiki/Yuki_Hayashi_(composer)
-Yuki Hayashi is a Japanese composer and arranger best known for his work on the soundtracks for anime, television series, and films. His notable works include Triangle, Zettai Reido, Diabolik Lovers, Asa ga Kita, Haikyū!! Yuki Hayashi (composer) and My Hero Academia.
+Yuki Hayashi is a Japanese composer and arranger best known for his work on the soundtracks for anime, television series, and films. His notable works include Triangle, Zettai Reido, Diabolik Lovers, Asa ga Kita, Haikyū!! Yuki Hayashi and My Hero Academia.
 
 Hayashi was born in Kyoto, Japan. He used to be an athlete for Men's Rhythmic Gymnastics and then he became fascinated by background score when selecting gymnastics floor music. Although he had no experience in producing music before, he started learning to compose himself during college years. He sold one of his pieces for 5000 yen to junior players as their gymnastics background music, and progressively more orders came after other teams heard his works. After graduation, he became an apprentice of Hideo Kobayashi to learn beatmaking and meanwhile, he also began making background music for dancesport.
 

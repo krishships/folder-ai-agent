@@ -21,7 +21,7 @@ Clover is the production name given to the giant monster that attacks New York t
 
 While rescuing Beth, Hud gives various theories on where the monster may have come from — which included being from the ocean, from outer space, or created by the government. The monster kills Jason when it smashes the Brooklyn Bridge with its tail and later kills Hud by biting him in half. The parasites that drop off its body during its rampage also bite Marlena, who later dies gruesomely as a result.
 
-According to the tie-in manga Cloverfield/Kishin, and hinted at slightly by the viral marketing websites, a Japanese oil-drilling company known as Tagruato of which Slusho! Cloverfield (franchise) where Rob was supposed to work, is a subsidiary company captured the monster for unknown reasons. In the manga, the monster has some kind of biological connection to Kishin Aiba, the main character, due to a result of tampering or experimentation. Kishin Aiba is able to control the monster without it harming him.
+According to the tie-in manga Cloverfield/Kishin, and hinted at slightly by the viral marketing websites, a Japanese oil-drilling company known as Tagruato of which Slusho! Cloverfield where Rob was supposed to work, is a subsidiary company captured the monster for unknown reasons. In the manga, the monster has some kind of biological connection to Kishin Aiba, the main character, due to a result of tampering or experimentation. Kishin Aiba is able to control the monster without it harming him.
 
 Marlena Diamond, 26, is good friends with Lily. During Rob's going-away party, she is seen mostly avoiding Hud during the party while he tries unsuccessfully to flirt with her. She is bitten and killed by one of the monster's parasites.
 
@@ -61,4 +61,4 @@ Writers Scott Beck and Bryan Woods revealed that they considered pitching A Quie
 
 Although the 2018 film Overlord was initially reported to be the fourth film in the series during its production, Abrams eventually announced the film to be a standalone release.
 
-In October 2019, T.J. Miller stated on Instagram that the then-upcoming film Underwater, also featuring 10 Cloverfield Lane star John Gallagher Jr. Cloverfield (franchise) had connections to the Cloververse, though both actors would be portraying different characters than they previously portrayed in the franchise. However, the released version of the film contained no overt references to the Cloverfield franchise.
+In October 2019, T.J. Miller stated on Instagram that the then-upcoming film Underwater, also featuring 10 Cloverfield Lane star John Gallagher Jr. Cloverfield had connections to the Cloververse, though both actors would be portraying different characters than they previously portrayed in the franchise. However, the released version of the film contained no overt references to the Cloverfield franchise.

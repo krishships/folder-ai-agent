@@ -1,0 +1,2 @@
+List of Ys media. Source: https://en.wikipedia.org/wiki/List_of_Ys_media
+Ys is a Japanese role-playing video game series and one of Nihon Falcom's flagship franchises. The series started on the PC-8801 in 1987. The games take place in a fictional world with substantial geographical resemblance to Earth, and chronicle the adventures of Adol Christin, a red-haired swordsman, and his companions. Two separate OVA anime series of Ys have also been released, as well as many soundtracks featuring the game's music.

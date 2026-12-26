@@ -63,7 +63,7 @@ Other references are scattered throughout the volumes. For example, the fence Lo
 
 Internet users on the bdtheque site give the HK series an average score of 3,42 on a scale of 5, and Bédéthèque users an average score of 4.2 on a scale of 5. Generally speaking, critics consider the series to be good, even wonderful. The redesign, for its part, was considered positive. According to the author, the initial reception from the public and comics professionals was mainly negative, particularly because of the manga's association with Franco-Belgian comics.
 
-The script is recognized as well conceived but lacking in originality. HK (comic book) is seen as cold, long and “a bit talkative. Volume 2.1 is calmer, with a detective story theme. On the whole, critics admit that the plot twists are abundant and surprising. The universe is deemed credible, the hero endearing, and the other characters, while not original, are seen as well-designed.
+The script is recognized as well conceived but lacking in originality. HK is seen as cold, long and “a bit talkative. Volume 2.1 is calmer, with a detective story theme. On the whole, critics admit that the plot twists are abundant and surprising. The universe is deemed credible, the hero endearing, and the other characters, while not original, are seen as well-designed.
 
 Kevin Hérault's drawing is unanimously recognized as beautiful, convincing and dynamic, even having “expressionist effects”. Movement and rhythm are perfectly mastered by the designer, and the characters' faces are “particularly expressive”. The colors of the manga versions are sometimes criticized for being too smooth. The colors of the “redux” volumes are judged to be better executed, particularly in terms of fading and volume printing.
 

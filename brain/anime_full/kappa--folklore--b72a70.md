@@ -11,7 +11,7 @@ In earlier times, there was a clearer demarcation in terminology, where the crea
 
 The kappa are also known regionally by at least eighty other names. Among older literature, the lists several local names such as ' in Etchū Province. Ono Ranzan's Honzōkōmoku keimō also listed about 20 local names.
 
-Alternate names close to the standard include: or; ' Kyūshū, Niigata incl. Sado Island; ' cf. Kappa (folklore) infra.; kawatarō; '; '; Kumamoto, Miyazaki, Kagoshima incl. Tanegashima; ';; kawakoboshi;;; '.
+Alternate names close to the standard include: or; ' Kyūshū, Niigata incl. Sado Island; ' cf. Kappa infra.; kawatarō; '; '; Kumamoto, Miyazaki, Kagoshima incl. Tanegashima; ';; kawakoboshi;;; '.
 
 The form occurs widely in the Chūgoku region and perimeter of the Seto Inland Sea, but it is often heard pronounced as '. The form kawako has also been used in Izumo Province and recorded by Lafcadio Hearn who was based in that area.
 
@@ -81,7 +81,7 @@ Tales about obtaining secret medicine from the kappa is ubiquitous throughout Ja
 
 There are old families purporting to have the secret medicine or its recipe learned from a kappa by an ancestor throughout the country, e.g. the Kashima family of town, Anan, Tokushima. Or tell of bone-setting techniques, or other treatment methods learned from the kappa.
 
-An old example is found in Haruna Tadanari's, which relates that in Sayō District in western Harima Province, the kappa, here called a, fails his attempt at horse-pulling, receives a sword-cut losing his right arm from a samurai wrong arm shown severed in illustration, cf. Kappa (folklore) right, begs forgiveness, promises to cease with his misdeeds, and relinquishes the secret craft of the special bone-setting medicine, in order to have its severed arm restored.
+An old example is found in Haruna Tadanari's, which relates that in Sayō District in western Harima Province, the kappa, here called a, fails his attempt at horse-pulling, receives a sword-cut losing his right arm from a samurai wrong arm shown severed in illustration, cf. Kappa right, begs forgiveness, promises to cease with his misdeeds, and relinquishes the secret craft of the special bone-setting medicine, in order to have its severed arm restored.
 
 Other regional examples are found from or.
 
@@ -119,7 +119,7 @@ The image of the kappa extracting the is a standard motif also. This shirikodama
 
 It is also said the kappa eats this shirikodama, being its favorite food alongside cucumbers.
 
-The depicts the scene of "Kawatarō extracts the shirikodama" Fig. Kappa (folklore) right, and according to the accompanying text, the kappa drags humans into water and devour their innards, and the victims are unable to ascend to heaven, becoming wandering ghosts that cannibalize each other. It is unusual to find such explicit depiction of the extraction scene.
+The depicts the scene of "Kawatarō extracts the shirikodama" Fig. Kappa right, and according to the accompanying text, the kappa drags humans into water and devour their innards, and the victims are unable to ascend to heaven, becoming wandering ghosts that cannibalize each other. It is unusual to find such explicit depiction of the extraction scene.
 
 In Hokusai manga, there is an image of "The method of fishing a kappa", where a man is squatting atop something like a swing, and sticking out his buttocks to lure the kappa, which is seen emerging from water.
 
@@ -145,7 +145,7 @@ Wintering in the mountains
 
 In certain parts of the Japan, the appearance of the kappa in rivers is considered seasonal, as they are partly mountain-dwelling. In late autumn or winter, they travel up the mountain and confine themselves there until later spring or early summer when they descend to the rivers. Their river-dwelling forms are referred to as or.
 
-The name is used in the Ōita, Kumamoto, Miyazaki, and Nagasaki prefectures, and seko var. Kappa (folklore) sekoko supposedly derives from the notion they shout out loud like, or men who make loud noises to scare the game during the hunt. In some parts of Kyūshū the kappa is called, and here also, the creature is said to become a yamawaro upon entering the mountain. Great hordes of these yamawaro are said to come down from the mountains, walking from rooftop to rooftop above the village homes to reach their rivers and become, according to the lore around Kumamoto Prefecture.
+The name is used in the Ōita, Kumamoto, Miyazaki, and Nagasaki prefectures, and seko var. Kappa sekoko supposedly derives from the notion they shout out loud like, or men who make loud noises to scare the game during the hunt. In some parts of Kyūshū the kappa is called, and here also, the creature is said to become a yamawaro upon entering the mountain. Great hordes of these yamawaro are said to come down from the mountains, walking from rooftop to rooftop above the village homes to reach their rivers and become, according to the lore around Kumamoto Prefecture.
 
 In Yoshino District, Nara, it is said that the ' enters the mountains to become. In Wakayama, they become.
 
@@ -169,21 +169,21 @@ In the, the kappa, which had its arm sliced off, is depicted in the so-called ap
 
 The foregoing examples were written in western regions. However, the ape was relatively unfamiliar to the people of Edo which had few forested mountains, and the image of a more turtle-like or frog-like kappa began to be favored, starting in the mid-18th century.
 
-An early example of this depiction illustrations depicting the kappa as described by informants. Kappa (folklore) and from copies made, these were all of the hairy ape-type.
+An early example of this depiction illustrations depicting the kappa as described by informants. Kappa and from copies made, these were all of the hairy ape-type.
 
-Kappa (folklore) appeared, it offered a collection of 12 kappa anecdotes, of which 6 were a rehash from the Hita Domain report, so that the 6 accompanying illustrations have been judged to be facsimile copies of the original color-painted drawings. These 6 are all kappa of the ape-type, with a dish on its head, somewhat like a tonsure, but with untidy strands of hair hanging loose on the side. One kappa figure is shown wearing a sumo wrestler's loincloth. On the page opposite to it, there is a detailed drawing of a webbed foot, so that might count as technically as the 7th drawing copied. The other half of the kappa illustrated in Suiko kōryaku are 6 illustrations of the "softshell turtle-type".
+Kappa appeared, it offered a collection of 12 kappa anecdotes, of which 6 were a rehash from the Hita Domain report, so that the 6 accompanying illustrations have been judged to be facsimile copies of the original color-painted drawings. These 6 are all kappa of the ape-type, with a dish on its head, somewhat like a tonsure, but with untidy strands of hair hanging loose on the side. One kappa figure is shown wearing a sumo wrestler's loincloth. On the page opposite to it, there is a detailed drawing of a webbed foot, so that might count as technically as the 7th drawing copied. The other half of the kappa illustrated in Suiko kōryaku are 6 illustrations of the "softshell turtle-type".
 
 Another turning point in pictorial representation occurred when naturalist Kurimoto Tanshū published his depictions of the kappa in his work, which showed the creature with a tapered mouth, probably based on a life drawing from a real softshell turtle. Tanshū also authored the.
 
-Kappa (folklore) right also contains softshell turtle-like depictions of kappa as well as some ape-types. This single-sheet work was authored by Kishū Domain physician and naturalist and illustrated by his brother Juntaku, also a physician. Being of later vintage, there are some modifications made with additional material, but this is still considered a derivative work descended from the 12-kappa Suiko kōryaku family of codices.
+Kappa right also contains softshell turtle-like depictions of kappa as well as some ape-types. This single-sheet work was authored by Kishū Domain physician and naturalist and illustrated by his brother Juntaku, also a physician. Being of later vintage, there are some modifications made with additional material, but this is still considered a derivative work descended from the 12-kappa Suiko kōryaku family of codices.
 
-A kappa by Katsushika Hokusai in Hokusai Manga, Volume 3 is posed in a squatting position cf. Kappa (folklore) above, depicted with a beak-like mouth and carapace, and may arguably be considered a turtle-type example. There is another depiction of kappa in Hokusai Manga, under Volume 12, which is clearly based on a soft-shell turtle.
+A kappa by Katsushika Hokusai in Hokusai Manga, Volume 3 is posed in a squatting position cf. Kappa above, depicted with a beak-like mouth and carapace, and may arguably be considered a turtle-type example. There is another depiction of kappa in Hokusai Manga, under Volume 12, which is clearly based on a soft-shell turtle.
 
 A disciple named also drew depicting a kappa riding a giant cucumber, and it is of the tapered-mouth type. It wears a mino cape around its waist.
 
 By the mid-19th century, frog-like features started to creep in more on the kappas image. In Utagawa Toyokuni III's, the kappa has the turtle's shell and rather turtle-like sharp claws, but has a mouth-shape and patterning rather like a frog. And in the contemporaneous series by Utagawa Kuniyoshi,, the album on Keyamura Rokusuke features a kappa without even a turtle-shell, furthering its likeness to a frog cf.
 
-Then a more "comical and affectionate" image of the kappa was formed by ukiyo-e artists. A prime example of this was a piece by Tsukioka Yoshitoshi called Tōkyō kaika kyōga meisho: Fukagawa Kiba. Kappa shūki ni hekieki 1881, cf. Kappa (folklore) right, showing two kappa being farted on by a human, and one kappa turning yellow.
+Then a more "comical and affectionate" image of the kappa was formed by ukiyo-e artists. A prime example of this was a piece by Tsukioka Yoshitoshi called Tōkyō kaika kyōga meisho: Fukagawa Kiba. Kappa shūki ni hekieki 1881, cf. Kappa right, showing two kappa being farted on by a human, and one kappa turning yellow.
 
 Later in the modern age, Nihonga artist favored the kappa theme and drew many, earning him the moniker. Late in his life he published the collection Kappa hyakuzu, developing a vivacious image of the kappa.
 

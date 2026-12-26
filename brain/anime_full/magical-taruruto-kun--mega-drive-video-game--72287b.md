@@ -7,7 +7,7 @@ Like the previous video games in the series, Magical★Taruruto-kun is a 2D side
 
 The game is divided into four stages, each with different sub-levels varying in length. Some stages have mini-bosses while a main boss character will always appear at the end of a stage.
 
-Through the course of the game, Taruruto will also be able to gain additional magic abilities that can be used through collecting pentagram seals, which will be reduced by one upon usage. The "Sukerururu~" spell will grant Taruruto invincibility for a short length of time. The "Mi~Mo~Ra~" spell will summon Taruruto's friend Mimora, who will proceed to perform her signature punch on nearby enemies. Lastly is the "Matsuputatsu!! Magical Taruruto-kun (Mega Drive video game) spell that will deal double the damage on enemies.
+Through the course of the game, Taruruto will also be able to gain additional magic abilities that can be used through collecting pentagram seals, which will be reduced by one upon usage. The "Sukerururu~" spell will grant Taruruto invincibility for a short length of time. The "Mi~Mo~Ra~" spell will summon Taruruto's friend Mimora, who will proceed to perform her signature punch on nearby enemies. Lastly is the "Matsuputatsu!! Magical Taruruto-kun spell that will deal double the damage on enemies.
 
 In several stages, many of Taruruto's friends are hidden in secret rooms throughout the game. His closest friends, Honmaru and Iyona, are always the first friends he encounters throughout his adventure. All of these characters will appear on the staff roll at the end of the game alongside four of the boss characters if they are located.
 

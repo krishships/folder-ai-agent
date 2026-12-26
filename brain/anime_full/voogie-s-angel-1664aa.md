@@ -3,6 +3,6 @@ Voogie's Angel is a three-episode Japanese original video animation series, base
 
 A hundred years after the Earth's surface is invaded by aliens and humans have been forced to live in underwater cities, the last hope of saving the Earth lies in the hands of five cybernetically enhanced women. These women are trained to carry out attacks against the SE in hopes of reclaiming Earth for mankind.
 
-An OVA directed by Hayato Date titled 電脳戦隊ヴギィ'ズ・エンジェル外伝 進め! スーパー・エンジェルス Dennou Sentai Voogie's Angel Gaiden: Susume! Super Angels! was released on August 21, 1998. Another OVA, a compilation titled 電脳戦隊ヴギィ'ズ・エンジェル -Forever and ever-, was released on January 25, 1999.
+An OVA directed by Hayato Date titled 電脳戦隊ヴギィ'ズ・エンジェル外伝 進め! スーパー・エンジェルス Dennou Sentai Voogie's Angel Gaiden: Susume! Voogie's Angel was released on August 21, 1998. Another OVA, a compilation titled 電脳戦隊ヴギィ'ズ・エンジェル -Forever and ever-, was released on January 25, 1999.
 
 Dennou Sentai Last Angels, a reboot of Voogie's Angel, had its first CD release on March 24, 2021.

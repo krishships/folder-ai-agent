@@ -1,0 +1,4 @@
+Tsuma ga Kanpeki sugiru no de, Chotto Midashite Ii desu ka?. Source: https://en.wikipedia.org/wiki/Tsuma_ga_Kanpeki_sugiru_no_de,_Chotto_Midashite_Ii_desu_ka?
+Tsuma ga Kanpeki sugiru no de, Chotto Midashite Ii desu ka? Tsuma ga Kanpeki sugiru no de, Chotto Midashite Ii desu ka? is a Japanese manga series written and illustrated by Ruiki Akiba. It began serialization in Houbunsha's Comic Fuz service in November 2021, and has been compiled into seven volumes as of October 2026.
+
+The series is written and illustrated by Ruiki Akiba. It began serialization on Houbunsha's Comic Fuz online service on November 11, 2021. The first volume was released on November 1, 2022. The series has been compiled into seven volumes as of October 2026. Voiced comic videos have been posted on the official Comic Fuz YouTube account.

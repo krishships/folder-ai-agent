@@ -1,5 +1,5 @@
 Captain Ultra (TV series). Source: https://en.wikipedia.org/wiki/Captain_Ultra_(TV_series)
-Captain Ultra is the titular intergalactic superhero of a Japanese pulp-style tokusatsu science fiction space adventure television series titled Space Tokusatsu Series: Captain Ultra. Produced by Toei Company Ltd. Captain Ultra (TV series) the series aired on Tokyo Broadcasting System from April 16 to September 24, 1967, with a total of 24 episodes.
+Captain Ultra is the titular intergalactic superhero of a Japanese pulp-style tokusatsu science fiction space adventure television series titled Space Tokusatsu Series: Captain Ultra. Produced by Toei Company Ltd. Captain Ultra the series aired on Tokyo Broadcasting System from April 16 to September 24, 1967, with a total of 24 episodes.
 
 This series is based very loosely on Captain Future, the pulp science fiction saga created by the influential Edmond Hamilton. This was not the only time his work was adapted in Japan: Captain Future was officially adapted into an anime series by Toei Doga in 1978, and that same year, Tsuburaya Productions adapted his Starwolf novels into a tokusatsu sci-fi action series of the same title.
 

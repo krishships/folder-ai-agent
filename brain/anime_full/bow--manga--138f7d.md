@@ -11,4 +11,4 @@ A 40-episode anime television series, titled, was broadcast on TV Asahi from Oct
 
 A 22-minute film, titled Heisei Inu Monogatari Bow: Genshi Inu Monogatari Bow was released by Toei Company on August 20, 1994.
 
-A video game developed by Takara, titled Heisei Inu Monogatari Bow Pop'n Smash!! Bow (manga) was released in Japan for the Super Famicom on April 28, 1994.
+A video game developed by Takara, titled Heisei Inu Monogatari Bow Pop'n Smash!! Bow was released in Japan for the Super Famicom on April 28, 1994.

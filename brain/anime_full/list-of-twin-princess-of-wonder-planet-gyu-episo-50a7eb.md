@@ -1,0 +1,4 @@
+List of Twin Princess of Wonder Planet Gyu! episodes. Source: https://en.wikipedia.org/wiki/List_of_Twin_Princess_of_Wonder_Planet_Gyu!_episodes
+Twin Princess of Wonder Planet Gyu! List of Twin Princess of Wonder Planet Gyu! Episodes is a 2006 Japanese sequel to the anime television series Twin Princess of Wonder Planet. The anime series was produced by Nihon Ad Systems under the direction of Junichi Sato and consists of fifty-two episodes. The series was first broadcast on TV Tokyo in Japan between April 1, 2006, and March 31, 2007.
+
+Three pieces of theme music are used for the first season—one opening theme and two closing themes. The opening theme is "Kimi no Ashita" performed by Flip-Flap. The first closing theme is "Gakuen Tengoku" performed by Fine☆Rein and the second closing theme is "Churuchu Rock!

@@ -11,7 +11,7 @@ Almost nothing is known about her biological parentage other than that she was o
 
 The name "Yotsuba" can be translated as "four leaved clover," and is part of the phrase. Her green hair is always styled into four pigtails, similarly to her namesake.
 
-List of Yotsuba&! characters characters is Yotsuba's adoptive father. The manga avoids the subject of her adoption or even her birth parents. When his neighbor Fuuka asks, he tells her that he found Yotsuba while visiting a foreign country and decided to adopt her and bring her back to Japan, with no further details.
+List of Yotsuba&! characters characters characters characters is Yotsuba's adoptive father. The manga avoids the subject of her adoption or even her birth parents. When his neighbor Fuuka asks, he tells her that he found Yotsuba while visiting a foreign country and decided to adopt her and bring her back to Japan, with no further details.
 
 Although he often casually tells people that Yotsuba is a weirdo, he can be very offbeat and silly himself.
 

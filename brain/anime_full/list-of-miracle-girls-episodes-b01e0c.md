@@ -1,0 +1,4 @@
+List of Miracle Girls episodes. Source: https://en.wikipedia.org/wiki/List_of_Miracle_Girls_episodes
+The episodes of the Miracle Girls anime are based on the manga series of the same name written by Nami Akimoto. They are directed by Hiroko Tokita and Takashi Anno, and produced by Japan Taps. The plot of the episodes follow Tomomi and Mikage Matsunaga, telepathic twins with the power to teleport whenever they are together, and their day-to-day lives living with psychic powers alongside typical school and teenage problems.
+
+Three pieces of theme music are used for the episodes: two opening themes and one closing theme. The opening theme for the first 29 episodes is "KISU no Tochuu de Namida ga" by GARDEN. The opening theme for the last 22 episodes is "Koi no Mirai" by GARDEN, and the ending theme for all 51 episodes is "Futari ja Nakya Dame na no" by Dio.

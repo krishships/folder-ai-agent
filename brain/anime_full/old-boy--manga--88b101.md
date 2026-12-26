@@ -23,4 +23,4 @@ In 2006, an Indian unauthorized adaptation titled Zinda directed by Sanjay Gupta
 
 A subsequent American film remake of the Korean film was directed by Spike Lee in 2013.
 
-In 2007, the Old Boy manga won an Eisner Award in the category of Best U.S. Edition of International Material – Japan. Eduardo Chavez of Mania.com noted that "titles like Old Boy... Old Boy (manga) take their time to create a wonderful of paranoia and drama". Anime News Network's Carlo Santos praised the artwork, which "fits the tone of the series well" and the pacing of the story, but mentioned poorly developed characters.
+In 2007, the Old Boy manga won an Eisner Award in the category of Best U.S. Edition of International Material – Japan. Eduardo Chavez of Mania.com noted that "titles like Old Boy... Old Boy take their time to create a wonderful of paranoia and drama". Anime News Network's Carlo Santos praised the artwork, which "fits the tone of the series well" and the pacing of the story, but mentioned poorly developed characters.

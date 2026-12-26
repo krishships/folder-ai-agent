@@ -1,0 +1,94 @@
+Titan A.E.. Source: https://en.wikipedia.org/wiki/Titan_A.E.
+Titan A.E. is a 2000 American animated post-apocalyptic science fiction action film directed by Don Bluth and Gary Goldman, and starring Matt Damon, Bill Pullman, John Leguizamo, Nathan Lane, Janeane Garofalo, and Drew Barrymore. Its title refers to the spacecraft central to the plot with A.E. The animation of the film combines traditional hand-drawn created animation with the extensive use of computer-generated imagery.
+
+The film tells the story of a young man named Cale Tucker who receives a mission to save humanity and protect the giant spaceship Titan that can create a new planet, after a hostile alien species have destroyed the planet Earth. Along the way, he joins up with a ship's crew and their captain, who help him race against time and find the ship, before the aliens can destroy it.
+
+Theatrically released on June 16, 2000, by 20th Century Fox in the United States as the third and final project produced by Fox Animation Studios, Titan A.E. Received mixed reviews from critics, with praise for its visuals and animation but criticism for its characters and plot. The film was also a box office disappointment, grossing $36.8 million against a budget of $75–90 million. It has since become a cult classic.
+
+In 3028 A.D., a groundbreaking scientific endeavor called "The Titan Project" sparks the wrath of the Drej, a powerful race of energy-based aliens who fear it could allow humans to challenge them. Determined to annihilate humanity because of the project's potential, the Drej—following the Drej Queen’s orders to exterminate all humans—launch a massive assault on Earth, forcing humanity to evacuate. Amid the chaos, Professor Sam Tucker, the Titan Project’s lead researcher, entrusts his young son Cale to his Vusstran friend Tek and escapes Earth aboard the spaceship Titan. Before departing, he gives Cale a gold ring, assuring him that as long as he wears it, hope for humanity will endure. The Drej obliterate Earth, and the surviving humans flee into the vastness of space.
+
+Fifteen years later, the remnants of humanity survive as refugees, facing extinction without a home planet. Ex-military officer Joseph Korso, once a close friend of Sam, tracks down a jaded and cynical Cale, who now works in the salvage yard of space station Tau 14. Korso reveals that Cale's ring contains a holographic map leading to the Titan and invites him to join the crew of his spaceship, the Valkyrie, on their quest to find it. Accepting the offer, Cale escapes Tau 14 with Korso as the Drej pursue them, intent on killing him. On board the Valkyrie, Cale befriends human pilot Akima Kunimoto and three alien crew members: first mate Preedex "Preed" Yoa, surly weapons officer Stith, and eccentric astronomer Gune.
+
+Cale's map guides the Valkyrie crew to the planet Sesharrim, where the alien Gaoul help them decipher it, revealing that the Titan is hidden in the Andali Nebula. Drej fighters attack the planet, abducting Cale and Akima to copy the map and imprison Cale. Akima is rescued by the crew after being jettisoned by the Drej Queen, while Cale, having learned of the Drej Queen's plan to annihilate humans, escapes the Drej mothership in a stolen fighter and returns to the Valkyrie. The map then updates, showing that the Titan lies within the Ice Rings of Tigrin, a complex labyrinth of ice in space. While resupplying at the human space station New Bangkok, Cale and Akima discover that Korso and Preed have allied with the Drej to sell them the Titan's location. They manage to escape the Valkyrie and are stranded on New Bangkok when Korso departs for the Titan. Determined to reach the Titan before Korso, they repair a dilapidated spaceship with help from the station's inhabitants.
+
+Cale and Akima navigate the Ice Rings of Tigrin in a tense race against the Valkyrie and eventually dock with the Titan. There, they uncover the DNA sequences of various animals—both existing and potential—and find a pre-recorded message from the now-deceased Sam, who was killed by the Drej for refusing to face the truth. Sam explains that the ship was designed to create planets, but its power cells were depleted during the escape from Earth, leaving it unable to initiate a planetary transformation. The Valkyrie arrives, and Preed detonates a bomb in an attempt to kill Stith and Gune. Confronting Cale and Akima, Preed betrays Korso, revealing his secret deal with the Drej and his plan to destroy the Titan. A fierce fight breaks out, ending with Korso killing Preed by snapping his neck. Cale and Korso engage in combat, resulting in Korso falling over a railing.
+
+As the Drej launch their assault on the Titan, Cale realizes he might be able to recharge the ship using the Drej themselves, since they are composed of pure energy, but a circuit breaker halts the process. While Cale works to repair it, Akima, Stith, and Gune fend off the attacking Drej. Korso, having survived his fall, has a change of heart and sacrifices himself to fix the circuit breaker. With the systems restored, Cale activates the Titan, which absorbs the Drej and their mothership, destroying them. The Titan then creates a new world. A year later, Cale and Akima embrace in the rain on the newly formed planet—tentatively named "Bob" by Cale—as ships carrying human colonists arrive to begin a new life on what is officially called New Earth.
+
+Matt Damon as Cale Tucker, a yard-salvager who carries the map to Titan on his hand.
+
+Linz as young Cale Tucker
+
+Bill Pullman as Captain Joseph Korso, former soldier and captain of the Valkyrie.
+
+Drew Barrymore as Akima Kunimoto, pilot of the Valkyrie and Cale's love interest.
+
+Nathan Lane as Preedex "Preed" Yoa, a fruit bat-like Akrennian and Korso's first mate.
+
+John Leguizamo as Gune, a frog-like Grepoan and Korso's chief scientist.
+
+Janeane Garofalo as Stith, a kangaroo-like Sogowan and munitions officer of the Valkyrie.
+
+Ron Perlman as Professor Sam Tucker, Cale's father who helped develop Project Titan.
+
+Tone Lōc as Tek, Sam Tucker's Vusstran friend who raises Cale after Sam left.
+
+Jim Breuer as the Cook, a cockroach-like alien who works in a cafeteria at Tau 14.
+
+Christopher Scarabosio as the Drej Queen, the ruler of the Drej who fears the potential threat of humans and intends to destroy them.
+
+Jim Cummings as Chowquin, Cale's alien overseer at the salvage yard of Tau 14.
+
+Firrikash, an alien salvage yard worker at Tau 14 who bullies Cale.
+
+A Slave Trader Guard who surprises Preed with his intelligence.
+
+Ken Hudson Campbell as Po, an alien salvage yard worker at Tau 14 who bullies Cale.
+
+David Lander as the Mayor of New Bangkok
+
+Jackson as the first alien who works as a salvage yard worker at Tau 14
+
+Shannon Orrock as the female announcer that states that the Drej Stingers are attacking the escape vehicles
+
+Titan A.E. was originally intended to be a live-action film tentatively titled Planet Ice, with Art Vitello hired to direct. By November 1997, the project had been revamped into an animated feature, with Matt Damon joining the voice cast, along with Bill Pullman, Drew Barrymore, Nathan Lane, Jim Breuer, Janeane Garofalo, Hank Azaria and Lena Olin. John Leguizamo joined the cast after Azaria and Olin dropped out due to scheduling conflicts. In an interview with Variety, Chris Meledandri, then-president of Fox Family Films, stated: "The imagery would be too costly to realize in live action. It will distinguish this film, which has a cast not only of humans but also aliens. And the group of actors we've put together is about the finest assembled for an animated film."
+
+By September 1997, Ben Edlund had written the first screenplay draft. John August came aboard the project in February 1998, and was hired to polish the dialogue but remained on the project for further rewrites. The film's visual effects were handled by the Blue Sky/VIFX visual effects studio, and millions had been spent on previsualization tests of the space environments and spacecraft. In February 1998, Vitello departed the project. During the summer of 1998, Bill Mechanic, then-chairman of 20th Century Fox, handed the script to Fox Animation Studios creative heads Don Bluth and Gary Goldman, who had finished directing Bartok the Magnificent. Mechanic had no in-development projects for Fox Animation Studios to work on and was faced with the choice of potentially laying off the animation staff unless they took another project.
+
+Despite their inexperience with the science fiction genre, Bluth and Goldman took the script regardless. Bluth explained, "When we came to Fox, one of the things that we all talked about was that we shouldn't try to be a 'Disney wanna-be'. We wanted to make a picture that's edgier, still reaches the family and goes a little further and even brings in the teenagers. Joss Whedon, who had signed a multi-picture film and television deal with 20th Century Fox, was hired to finalize the script.
+
+As directors, Bluth and Goldman were given a production budget of $55 million and 19 months to finish the film. Before their involvement, $30 million had been spent on pre-production. Unlike Bluth and Goldman's previous films, the animation in Titan A.E. Titan A.E. is predominantly computer-generated while the main characters and several backgrounds were traditionally animated. Many of the scenes were enacted by the animation staff using handbuilt props before being captured by a computer.
+
+Many scenes and backgrounds were painted by concept artist Paul Cheng, who had previously worked on Anastasia and its direct-to-video spin-off Bartok the Magnificent. Much like Anastasia, the storytelling and tone in Titan A.E. Titan A.E. is much darker and edgier than Bluth and Goldman's previous films with the film being regularly compared to Japanese anime. Although Bluth and Goldman denied any influence by anime, they have acknowledged the comparison.
+
+During production, Fox Animation Studios suffered a number of cutbacks which ultimately led to its closure in 2000. Over 300 animation staff were laid off from the studio in 1999 and as a result, much of the film's animation was outsourced to several independent studios. Several scenes were contracted to David Paul Dozoretz's POVDE group; the "Wake Angels" scene was animated by Reality Check Studios while the film's "Genesis" scene was animated by Blue Sky Studios, who would later go on to produce 20th Century Fox's Ice Age and Rio film franchises as well as Horton Hears a Who! Titan A.E. and The Peanuts Movie and the CGI Animals in The Greatest Showman. Under pressure from executives, Bill Mechanic was dismissed from 20th Century Fox prior to Titan A.E.'s release eventuating in the closure of Fox Animation Studios on June 26, 2000, ten days after the film's release. All these events stunted the film's promotion and distribution.
+
+The soundtrack to Titan A.E. Titan A.E. was released on audio cassette and CD by Capitol/EMI Records on June 6, 2000, and featured 11 tracks by contemporary rock bands Lit, Powerman 5000, Electrasy, Fun Lovin' Criminals, The Urge, Texas, Bliss 66, Jamiroquai, Splashdown, The Wailing Souls and Luscious Jackson.
+
+Creed's song "Higher" was played in many of the theatrical trailers for Titan A.E., but the song did not appear either on the soundtrack or in the film itself.
+
+Titan A.E.'s score was composed and conducted by Graeme Revell. Although an official album containing the film's underscore was not originally released alongside the film, it was eventually made available for the first time on October 23, 2014, by La-La Land Records as a limited edition CD of 1, 500 copies. The soundtrack contains 32 tracks and music cues, most of what Revell composed for the film, and includes two bonus tracks: an orchestra-only version of "Creation" and an alternative version of "Prologue" with a different opening.
+
+Became the first major motion picture to be screened in end-to-end digital cinema. On June 6, 2000 at the SuperComm 2000 trade show, the film was projected simultaneously at the trade show in Atlanta, Georgia as well as a screen in Los Angeles, California. It was sent to both screens from the 20th Century Fox production facilities in Los Angeles via a VPN.
+
+Titan A.E. was released on VHS and a THX certified "Special Edition" DVD on November 7, 2000 by 20th Century Fox Home Entertainment, which contains extras such as a commentary track by Don Bluth and Gary Goldman, a "Quest for Titan" featurette, deleted scenes, web links, and a music video for Lit's "Over My Head". The region 1 North American version also comes with an exclusive DTS English audio track in addition to Dolby Digital 5.1 featured in most international releases. During its first week on the US DVD sales chart, it ranked second behind Mission: Impossible 2. Chris Carle of IGN rated the DVD an 8 out of 10, calling the film "thrilling. With some obvious plot and character flaws" but called the video itself "a fully-packed disc which looks and sounds great" and "for animation and sci-fi fans, it's a must-have".
+
+Earned nearly $9.4 million during its opening weekend, ranking in fifth place behind Shaft, Gone in 60 Seconds, 20th Century Fox's own Big Momma's House and Mission: Impossible 2. The film then lost 60 percent of its audience during its second weekend, dropping to eighth place, with a gross of $3.7 million. The film grossed nearly $22.8 million in the United States and Canada, and $14 million in international markets, totaling $36.8 million worldwide. The film's budget is estimated between $75 and $90 million. According to former Fox executive and future Illumination founder Chris Meledandri, who had supervised production of the film, Titan A.E. Lost $100 million for the studio.
+
+On Rotten Tomatoes, the film has an approval rating of 51% based on 102 reviews with an average rating of 5.70/10. The site's consensus reads: "Great visuals, but the story feels like a cut-and-paste job of other sci-fi movies". On Metacritic, the film has a score of 48 out of 100 based on 30 reviews, indicating "mixed or average reviews". Audiences polled by CinemaScore gave the film an average grade of "A−" on an A+ to F scale. Roger Ebert gave the film 3+1⁄2 stars out of 4, praising it for its "rousing story", "largeness of spirit" and "lush galactic visuals are beautiful in the same way photos by the Hubble Space Telescope are beautiful". He cited the Ice Rings sequence as "a perfect example of what animation can do and live-action cannot". Bob Graham of the San Francisco Chronicle wrote: "Titan A.E. Comes through where it counts, in the big picture. It will fascinate anyone old enough to read comic books, and, with its dark undercurrents, sudden reversals and confrontation of an uncertain future, teens probably can identify with it. Robert Koehler of Variety praised the animation and felt the film was an improvement over Bluth and Goldman's previous film Anastasia, resulting in a "canny attraction for genre purists, hard-core ani-heads and the mass aud for galactic adventure."
+
+Reviewing for the Chicago Tribune, Michael Wilmington stated "Despite its highly derivative story, this animated saga from the Don Bluth-Gary Goldman team is done with such visual razzle-dazzle, there's no denying it's some kind of a technological marvel: a modern lollapalooza concocted out of old-fashioned space opera elements. Richard Corliss, in his Time magazine review, felt the film has "the retro-pioneering spirit of recent movies" and praised the animation visuals. Kenneth Turan of the Los Angeles Times wrote the film's "rudimentary narration does work up a certain amount of propulsion. But it's not the story that's the story here, it's the film's bravura visual look. Under the joint direction of animation veterans Don Bluth and Gary Goldman and influenced, connoisseurs say, by the style of Japanese anime, Titan A.E. Does an excellent job of using computer-generated effects to create a vast and wondrous outer-space world."
+
+Stephen Holden of The New York Times gave the film a mixed review, stating: "Despite some gorgeous sequences, including one set in a lake of glowing hydrogen 'trees, ' Titan A.E. Although crammed with action, little of it produces roller-coaster thrills of adventure and self-discovery. Similarly, Owen Gleiberman of Entertainment Weekly graded the film a C, writing the story and visuals were "unutterably bland. Bluth had the right idea with those epic ice crystals, but it takes more than one F/X flash to create a universe. Titan A.E. is Star Wars pulped and mashed into flavorless kiddie corn. Dennis Lim, in his review for The Village Voice, dismissed the film, writing it is "suggestive of nothing so much as Saturday-morning TV: 2-D characters frolic in 3-D CGI spacescapes, but the handiwork is uninspired, the digi-chicanery obviously expensive but bland, the New Age odor off-putting, and the reliance on inspirational Glen Ballard power ballads fatal."
+
+Won a Golden Reel Award for "Best Sound Editing for an Animated Feature", and was nominated by the same organization for "Best Sound Editing for Music in Animation", and a Satellite Award for "Best Motion Picture, Animated or Mixed Media", losing both to Chicken Run. The film was also nominated for three Annie Awards, including "Outstanding Achievement in An Animated Theatrical Feature", "Effects Animation", and "Production Design" which it lost to Toy Story 2 and Fantasia 2000, respectively, and was nominated for Best Science Fiction Film at 27th Saturn Awards, but lost to X-Men, another film from 20th Century Fox. Drew Barrymore was nominated for "Best Voice-Over Performance" by the Online Film & Television Association for her role as Akima, but was beaten by Eartha Kitt from The Emperor's New Groove.
+
+To tie-in with the film, two prequel novels written by Kevin J. Anderson and Rebecca Moesta were released on February 10, 2000, by Ace Books, the same day the official novelization of the film written by Steve and Dal Perry was released:
+
+Titan A.E.: Cale's Story – the adventures of Cale, ending with the beginning of the film. The book chronicles Cale growing up on Vusstra for ten years and having to move to a different place every time the Drej attack. It also reveals how Cale became resentful of his father's disappearance and how he came to despise "drifter colonies".
+
+Titan A.E.: Akima's Story – the adventures of Akima, ending with the beginning of the film. The book chronicles Akima's life aboard drifter colonies and also reveals where she learned her karate skills, her friendship with Stith and her reason to find the Titan.
+
+A Dark Horse Comics comic series focusing on the character Sam was also released in May 2000:
+
+Titan A.E.: Sam's Story – a three-issue comic book series telling the story of Sam Tucker, his crew and their quest to hide the Titan.

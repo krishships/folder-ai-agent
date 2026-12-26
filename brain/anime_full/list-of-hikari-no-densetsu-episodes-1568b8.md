@@ -1,0 +1,2 @@
+List of Hikari no Densetsu episodes. Source: https://en.wikipedia.org/wiki/List_of_Hikari_no_Densetsu_episodes
+Nineteen episodes were produced for the Legend of Light anime series, which was canceled before completing the standard 26-episode run. The titles for the episode differ from version to version. For example: in the French version the title of the first episode is "Cynthia" which is the name given to Hikari in the French version, but when it comes to the Italian version the name of the first episode is "La speranza della ginnastica ritmica".

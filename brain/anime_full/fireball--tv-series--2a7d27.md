@@ -13,11 +13,11 @@ The characters occasionally display knowledge of elements that would normally be
 
 The series sometimes makes serious points in otherwise complete nonsense–the city in which Tempest Tower is built appears to be stereotypically dystopian in appearance; in the episode "Butterfly", Gedächtnis discusses the nature of rules, and what it is to be 'real' in an almost philosophical fashion, and the last episode features some distinctive "last stand" elements.
 
-Series Director: Wataru Arakawa Walt Disney Animation, Inc. Fireball (TV series) and Walt Disney Television International Japan
+Series Director: Wataru Arakawa Walt Disney Animation, Inc. Fireball and Walt Disney Television International Japan
 
-Series Composition: Hidemi Akao, Hitoshi Uehara, Mayumi Kawanishi and Nobumasa Hoshino Character Design: Hitoshi Fukuchi and Takayuki Yanase CG Director/Producer: Shigeyuki Watanabe Walt Disney Animation, Inc. Fireball (TV series) and Walt Disney Television International Japan, Hiroki Kawashima Guest Design: Asato Mifune Walt Disney Animation, Inc. Fireball (TV series) and Walt Disney Television International Japan and Rie Tanaka Producers: Shogo Fukuwara, Nobumasa Hoshino, Hironori Motooka, Animation Production by Walt Disney Animation, Inc. Fireball (TV series) and Walt Disney Television International Japan and co-produced by.
+Series Composition: Hidemi Akao, Hitoshi Uehara, Mayumi Kawanishi and Nobumasa Hoshino Character Design: Hitoshi Fukuchi and Takayuki Yanase CG Director/Producer: Shigeyuki Watanabe Walt Disney Animation, Inc. Fireball and Walt Disney Television International Japan, Hiroki Kawashima Guest Design: Asato Mifune Walt Disney Animation, Inc. Fireball and Walt Disney Television International Japan and Rie Tanaka Producers: Shogo Fukuwara, Nobumasa Hoshino, Hironori Motooka, Animation Production by Walt Disney Animation, Inc. Fireball and Walt Disney Television International Japan and co-produced by.
 
-The anime series was created by Jinni's Animation Studios and animation production by Walt Disney Animation, Inc. Fireball (TV series) and Walt Disney Television International Japan and produced in association of Disney Channel.
+The anime series was created by Jinni's Animation Studios and animation production by Walt Disney Animation, Inc. Fireball and Walt Disney Television International Japan and produced in association of Disney Channel.
 
 On August 10, 2010, it was announced on the official Fireball blog that the production for a second series had been green-lit, with director and writer Wataru Arakawa on board.
 

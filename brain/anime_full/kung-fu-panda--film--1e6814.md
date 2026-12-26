@@ -49,7 +49,7 @@ Richard Corliss of Time magazine gave Kung Fu Panda a positive review, stating t
 
 Manohla Dargis of The New York Times said, "At once fuzzy-wuzzy and industrial strength, the tacky-sounding Kung Fu Panda is high concept with a heart," and called the film "consistently diverting" and "visually arresting".
 
-Chris Barsanti of Filmcritic.com commented, "Blazing across the screen with eye-popping, sublime artwork, Kung Fu Panda sets itself apart from the modern domestic animation trend with its sheer beauty... Kung Fu Panda (film) the film enters instant classic status as some of the most gorgeous animation Hollywood has produced since the golden age of Disney."
+Chris Barsanti of Filmcritic.com commented, "Blazing across the screen with eye-popping, sublime artwork, Kung Fu Panda sets itself apart from the modern domestic animation trend with its sheer beauty... Kung Fu Panda the film enters instant classic status as some of the most gorgeous animation Hollywood has produced since the golden age of Disney."
 
 Michael Phillips of the Chicago Tribune called the film "one of the few comedies of 2008 in any style or genre that knows what it's doing".
 
@@ -67,7 +67,7 @@ Composer Hans Zimmer scored Kung Fu Panda. Zimmer visited China to absorb the cu
 
 A manga based on the film was released in Japan in Kerokero Ace magazine's September 2008 issue. It was written by Hanten Okuma and illustrated by Takafumi Adachi.
 
-A television series titled Kung Fu Panda: Legends of Awesomeness aired on Nickelodeon, with its premiere September 19, 2011. From the cast of Kung Fu Panda, only Lucy Liu and James Hong reprised their roles of Master Viper and Mr. Ping, respectively. In the series, Po continues to defend the Valley of Peace from all kinds of villains while making mistakes, learning about the history of kung fu, and meeting other kung fu masters. In the United States, the series ended its run June 29, 2016, with a total of three seasons and 80 episodes. However, prior to premiering in the U.S. Kung Fu Panda (film) the final few episodes premiered in Germany from December 30, 2014, to January 7, 2015.
+A television series titled Kung Fu Panda: Legends of Awesomeness aired on Nickelodeon, with its premiere September 19, 2011. From the cast of Kung Fu Panda, only Lucy Liu and James Hong reprised their roles of Master Viper and Mr. Ping, respectively. In the series, Po continues to defend the Valley of Peace from all kinds of villains while making mistakes, learning about the history of kung fu, and meeting other kung fu masters. In the United States, the series ended its run June 29, 2016, with a total of three seasons and 80 episodes. However, prior to premiering in the U.S. Kung Fu Panda the final few episodes premiered in Germany from December 30, 2014, to January 7, 2015.
 
 Kung Fu Panda: The Paws of Destiny is an animated web-television series produced by DreamWorks Animation, released for Amazon Prime November 16, 2018. It is the second TV series in the Kung Fu Panda franchise, following Kung Fu Panda: Legends of Awesomeness. Mick Wingert reprised his role as Po from Legends of Awesomeness.
 

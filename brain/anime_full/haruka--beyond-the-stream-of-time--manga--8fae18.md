@@ -9,6 +9,6 @@ The manga was done by Mizuno. It was serialized in LaLa DX magazine from July 19
 
 An anime television series titled was developed by Yumeta Company with Aki Tsunaki directing, with 26 episodes broadcast from October 5, 2004, to March 29, 2005. The twenty-six episode anime series was licensed in English by Bandai Visual and released in a series of nine DVD volumes under the title Haruka: Beyond the Stream of Time – A Tale of the Eight Guardians. A new volume was released monthly with the first volume being released April 22, 2008, and the final volume January 13, 2009. The final volume of the DVD featured omake optional endings for each of the characters. This was so that, in keeping with the game's Neoromance theme, viewers could choose for themselves which of the Hachiyou Akane liked the best. In March 2017, Tubi added the anime to their steaming service.
 
-Two OVA episodes were released as part of the anime series. Haruka: Beyond the Stream of Time (manga) was released on December 23, 2005, and was released on January 27, 2006. The Ten and Chi OVAs feature the characters from the anime, but its storyline is not based on the manga.
+Two OVA episodes were released as part of the anime series. Haruka: Beyond the Stream of Time was released on December 23, 2005, and was released on January 27, 2006. The Ten and Chi OVAs feature the characters from the anime, but its storyline is not based on the manga.
 
 An anime feature film, titled was produced and released in Japan August 19, 2006.

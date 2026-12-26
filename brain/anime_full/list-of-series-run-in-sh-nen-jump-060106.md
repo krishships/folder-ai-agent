@@ -1,0 +1,2 @@
+List of series run in Shōnen Jump+. Source: https://en.wikipedia.org/wiki/List_of_series_run_in_Shōnen_Jump+
+Shōnen Jump+, an online manga magazine operated by Shueisha, has featured numerous series since its launch in 2014. The list, organized by decade and year of each series' first publication, will list each series run on the platform, along with the author of each series and the series' finishing date if applicable.

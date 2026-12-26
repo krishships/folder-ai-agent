@@ -1,0 +1,8 @@
+Chō!!! Tensai Hatsumei Reijō no Powerful Ryōchi Kaikaku. Source: https://en.wikipedia.org/wiki/Chō!!!_Tensai_Hatsumei_Reijō_no_Powerful_Ryōchi_Kaikaku
+Tensai Hatsumei Reijō no Powerful Ryōchi Kaikaku is a Japanese web novel series written by Syuu. It was originally serialized on the online publication platform Shōsetsuka ni Narō from September to October 2020, before starting a sequel series on the same platform in November 2020. A manga adaptation illustrated by Katoson began serialization on Hobby Japan's Comic Fire web service in August 2022, with the series being compiled into six volumes as of April 2026.
+
+Marianne, a cheerful and optimistic girl, has often been unfairly compared to her older sister. Wanting to make a name for herself, and given her kind-hearted nature, she wants to help out others, particularly those in need. Her attitude and actions catch the attention of Alexandre, a prince who eventually falls in love with her. Eventually, Marianne and Alexandre marry, with Marianne having three children with him, although she continues her outgoing and inventive nature.
+
+Syuu originally serialized the series on the online publication platform Shōsetsuka ni Narō under the title Imōto wa Taitei Nikumareyaku from September 22 to October 8, 2020; the series was later renamed after the manga adaptation began serialization. They later started a sequel series on the same platform on November 8, 2020, with 78 chapters released as of February 22, 2026.
+
+A manga adaptation illustrated by Katoson began serialization on Hobby Japan's Comic Fire web service on August 5, 2022. The first volume was released on March 1, 2023; six volumes have been released as of April 1, 2026.

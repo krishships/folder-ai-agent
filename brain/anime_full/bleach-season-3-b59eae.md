@@ -1,0 +1,8 @@
+Bleach season 3. Source: https://en.wikipedia.org/wiki/Bleach_season_3
+The Soul Society: The Rescue arc is the third season of the Bleach anime television series. In the English adaptation of the anime released by Viz Media, the title is changed to simply The Rescue. The episodes are directed by Noriyuki Abe, and produced by TV Tokyo, Dentsu, and Studio Pierrot. The season adapts Tite Kubo's Bleach manga series from the rest of the 14th volume to the 21st volume, with the exception of episode 50. The season follows Ichigo Kurosaki defending Rukia Kuchiki from Soul Reapers in the Soul Society.
+
+The season aired from July 2005 to January 2006 on TV Tokyo. The English adaptation of the season began airing in July 2007 on Cartoon Network's Adult Swim in the United States. In October 2007 the series went on a hiatus; episodes resumed airing in March 2008 and finished in May of the same year.
+
+The episodes use four pieces of theme music: two opening themes and two ending themes. The opening theme for the first ten episodes is "D-TecnoLife" by Uverworld; the other episodes of the season use "Ichirin no Hana" by High and Mighty Color. The two ending themes are "HappyPeople" by Skoop on Somebody, used from episode 42 to 51, and Yui's "Life", which was used for the remainder of the episodes.
+
+Five DVD compilations, each containing four episodes of the season, with the exception of the last two discs with contain five episodes, were released by Aniplex between December 21, 2005, to April 26, 2006. The English adaptation of the anime is distributed by Viz Media; three DVD compilations have been released on July 22, September 23, and November 18, 2008, respectively. Another DVD compilation was set for release on January 20, 2009.

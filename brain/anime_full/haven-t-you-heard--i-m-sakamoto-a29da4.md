@@ -3,7 +3,7 @@ I'm Sakamoto is a Japanese manga series written and illustrated by Nami Sano. Th
 
 The story is centered around the incredibly popular Sakamoto: a flawless boy genius who is well liked by fellow students and most of the faculty in the high school for his coolness. Despite the strange situations he often finds himself in, typically consisting of pranks set up by the envious male population of the school, Sakamoto always manages to emerge in absolute perfection and as a result makes himself seem even cooler.
 
-The series debuted in 2011, before beginning regular serialization in Enterbrain's Fellows! Haven't You Heard? I'm Sakamoto magazine on April 14, 2012. The series ended its serialization on December 14, 2015. The series was collected into four volumes.
+The series debuted in 2011, before beginning regular serialization in Enterbrain's Fellows! I'm Sakamoto magazine on April 14, 2012. The series ended its serialization on December 14, 2015. The series was collected into four volumes.
 
 The series is licensed in North America by Seven Seas Entertainment, who released the first volume in August 2015.
 

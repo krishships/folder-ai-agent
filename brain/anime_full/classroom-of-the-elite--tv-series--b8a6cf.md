@@ -1,5 +1,5 @@
 Classroom of the Elite (TV series). Source: https://en.wikipedia.org/wiki/Classroom_of_the_Elite_(TV_series)
-Classroom of the Elite (TV series) abbreviated as Yōjitsu in Japan, is a Japanese anime television series based on the light novel series Classroom of the Elite written by Shōgo Kinugasa and illustrated by Shunsaku Tomose.
+Classroom of the Elite abbreviated as Yōjitsu in Japan, is a Japanese anime television series based on the light novel series Classroom of the Elite written by Shōgo Kinugasa and illustrated by Shunsaku Tomose.
 
 The anime premiered in July 2017. Following a multi-year hiatus, the second and third season were produced to complete the adaptation of the original light novel's "First Year" arc. As of 2026, the series has completed four television seasons, and is currently adapting the "Second Year" arc. A fifth season is set to premiere in 2027.
 
@@ -23,7 +23,7 @@ After the airing of the final episode of the fourth season, a fifth season was a
 
 Overseas release and distribution
 
-Crunchyroll streamed the series and Funimation streamed the English dub. Classroom of the Elite (TV series) iQIYI added the series onto its platform, Q3, and the Thai dub in 2022.
+Crunchyroll streamed the series and Funimation streamed the English dub. Classroom of the Elite iQIYI added the series onto its platform, Q3, and the Thai dub in 2022.
 
 The music for the series was composed by Ryō Takahashi.
 

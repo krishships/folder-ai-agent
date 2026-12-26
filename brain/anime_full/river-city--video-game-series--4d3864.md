@@ -9,4 +9,4 @@ The game's title and its protagonist, Kunio, were named after Technōs Japan's f
 
 Renegade, the Western localization of Nekketsu Kōha Kunio-kun, spawned its own separate spin-off series developed by British company Imagine Software for home computers. There were two Renegade sequels: Target: Renegade and Renegade III: The Final Chapter.
 
-A gag manga based on the video games was produced titled Ore wa Otoko Da! The manga was illustrated by Kosaku Anakubo and was serialized in the monthly anthology CoroCoro Comic from 1991 to 1996, lasting 11 collected editions. Ore wa Otoko Da! River City (video game series) was awarded the Shogakukan Manga Award for children's manga in 1995.
+A gag manga based on the video games was produced titled Ore wa Otoko Da! The manga was illustrated by Kosaku Anakubo and was serialized in the monthly anthology CoroCoro Comic from 1991 to 1996, lasting 11 collected editions. Ore wa Otoko Da! River City was awarded the Shogakukan Manga Award for children's manga in 1995.

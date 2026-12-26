@@ -1,5 +1,5 @@
 Xebec (studio). Source: https://en.wikipedia.org/wiki/Xebec_(studio)
-Xebec (studio) was a Japanese animation studio based in Kokubunji, Tokyo, founded by former Tatsunoko Production animators on May 1, 1995. They worked on the anime series, such as Nadesico, Love Hina, D.N.Angel, Keijo, Shaman King, Fafner, To Love Ru, and Space Battleship Yamato remakes.
+Xebec was a Japanese animation studio based in Kokubunji, Tokyo, founded by former Tatsunoko Production animators on May 1, 1995. They worked on the anime series, such as Nadesico, Love Hina, D.N.Angel, Keijo, Shaman King, Fafner, To Love Ru, and Space Battleship Yamato remakes.
 
 The company logotype includes the International Phonetic Alphabet transcription, which represents not the Japanese pronunciation using syllabification for Hepburn romanization but rather a presumed "English" pronunciation.
 

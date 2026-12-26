@@ -1,0 +1,8 @@
+Isekai Samurai. Source: https://en.wikipedia.org/wiki/Isekai_Samurai
+Isekai Samurai is a Japanese manga series written and illustrated by Keigo Saitō. It began serialization on Kadokawa Corporation's ComicWalker website in February 2023.
+
+The manga follows Ginko, a female Samurai and a survivor of the Battle of Sekigahara. Having been taught an honorable death is the preferred fate of all Samurai, Ginko has tried and failed to find anyone to kill her but she is too skilled and powerful to be beaten. While praying to Buddha to help her find a worthy opponent that can finally kill her, Ginko finds herself transported to a magical medieval world where the humans and their allies are attacked by demons led by the mysterious Demon King. Excited to find a world with powerful enemies, she helps the humans fight against the demons and hoping to find an opponent who can give her an honorable death in battle.
+
+Written and illustrated by Keigo Saitō, Isekai Samurai began serialization on Kadokawa Corporation's ComicWalker website on February 22, 2023. The series' chapters have been collected by Media Factory in eight volumes as of August 2026. The series is licensed in English by Yen Press.
+
+The series was nominated for the ninth Next Manga Awards in the web category in 2023, and was ranked 17th. It was also nominated in the same category for the tenth edition in 2024 and was ranked 14th and won the Traditional Chinese version of the "Global Special Prize". The series was also ranked 17th in the 2024 edition of Takarajimasha's Kono Manga ga Sugoi! Isekai Samurai guidebook for the best manga for male readers. The series was also ranked eighth in the Nationwide Bookstore Employees' Recommended Comics list of 2024.

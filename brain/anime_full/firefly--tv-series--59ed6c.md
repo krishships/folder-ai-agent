@@ -121,7 +121,7 @@ A fan-made, not-for-profit, unofficial sequel to Serenity, titled Browncoats: Re
 
 In 2005, New Scientist magazine's website held an internet poll to find "The World's Best Space Sci-Fi Ever". Firefly came in first place, with its cinematic follow-up Serenity in second. In 2012, Entertainment Weekly listed the show at No. 11 in the "25 Best Cult TV Shows from the Past 25 Years", commenting, "as it often does, martyrdom has only enhanced its legend."
 
-Brad Wright, co-creator of Stargate SG-1, has said that the 200th episode of SG-1 is "a little kiss to Serenity and Firefly, which was possibly one of the best canceled series in history". In the episode, "Martin Lloyd has come to the S.G.C. Firefly (TV series) because even though 'Wormhole X-Treme!' was canceled after three episodes, it did so well on DVD they're making a feature ".
+Brad Wright, co-creator of Stargate SG-1, has said that the 200th episode of SG-1 is "a little kiss to Serenity and Firefly, which was possibly one of the best canceled series in history". In the episode, "Martin Lloyd has come to the S.G.C. Firefly because even though 'Wormhole X-Treme!' was canceled after three episodes, it did so well on DVD they're making a feature ".
 
 The follow-up film, Serenity, was voted the best science fiction movie of all time in an SFX magazine poll of 3,000 fans. Firefly was later ranked #25 on TV Guides Top Cult Shows Ever. The name for the Google beta app Google Wave was inspired by the show's mention of "the wave" when sending or reading sub-spatial communications.
 

@@ -11,7 +11,7 @@ Scriptwriter Hiroshi Seko discussed about the handling of the drama but also the
 
 The first season was rebroadcast in the time slot on all JNN stations in Japan, including MBS and TBS, from April 3 to September 11, 2022.
 
-On February 12, 2022, a second season was announced. Jujutsu Kaisen (TV series) replaced Sunghoo Park as series director, with Sayaka Koiso and Hiramatsu designing the characters. The season aired for 23 episodes from July 6 to December 28, 2023. It ran for two continuous cours and respectively adapted the manga's Hidden Inventory / Premature Death and Shibuya Incident story arcs in 5 and 18 episodes.
+On February 12, 2022, a second season was announced. Jujutsu Kaisen replaced Sunghoo Park as series director, with Sayaka Koiso and Hiramatsu designing the characters. The season aired for 23 episodes from July 6 to December 28, 2023. It ran for two continuous cours and respectively adapted the manga's Hidden Inventory / Premature Death and Shibuya Incident story arcs in 5 and 18 episodes.
 
 Immediately following the second season's finale, an anime sequel covering the Culling Game story arc was announced. In August 2025, it was revealed that the sequel would be a third season, titled The Culling Game: Part 1, which premiered with a one-hour special featuring the first two episodes on January 9, 2026. The season aired for 12 episodes, concluding with an extended 27-minute episode on March 27, 2026.
 

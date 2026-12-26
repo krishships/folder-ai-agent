@@ -1,5 +1,5 @@
 Junna (singer). Source: https://en.wikipedia.org/wiki/Junna_(singer)
-Junna Sakai, better known by her stage name Junna, is a Japanese singer managed by Cube Inc. Junna (singer) and currently signed to SME Records.
+Junna Sakai, better known by her stage name Junna, is a Japanese singer managed by Cube Inc. Junna and currently signed to SME Records.
 
 Junna made her singing career debut as the singing voice of Mikumo Guynemer, the lead vocalist of the group Walküre from the anime Macross Delta. She was only 14 years old when she performed in the unit's digital single "Ikenai Borderline" released at the end of December 2015, making her the youngest singer to debut in the anime franchise's 35-year history.
 

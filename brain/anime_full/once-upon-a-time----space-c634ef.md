@@ -5,7 +5,7 @@ The series was produced by French studio Procidis in co-production with,,,,, Cru
 
 The show was animated in Japan by the animation studio Eiken, and is thus considered an anime as it also aired in Japan on Fuji Television, albeit not until 1984, under the title Galaxy Patrol PJ. In contrast to the show's success in the West, the series' Japanese broadcast was consigned to an early-morning time slot and attracted little attention, although it did gain a cult following in Japan in the following years. The Japanese dub for the anime never received a home release and only re-aired on AT-X during the summer of 2006.
 
-Unlike the rest of the Once Upon a Time... Once Upon a Time... Space titles, Once Upon a Time... Space revolves around a fictional premise rather than an edutainment theme. The series still has a handful of educational information but nowhere as prevalent as its predecessor Once Upon a Time... Man nor its successor Once Upon a Time...
+Unlike the rest of the Once Upon a Time... Space titles, Once Upon a Time... Space revolves around a fictional premise rather than an edutainment theme. The series still has a handful of educational information but nowhere as prevalent as its predecessor Once Upon a Time... Man nor its successor Once Upon a Time...
 
 The series succeeds Once Upon a Time... It reprises almost all of the characters from the past series and adapts them into a science-fiction context.
 
@@ -29,6 +29,6 @@ Theme music and song
 
 The series' eponymous theme song was performed in the original French-language version by Jean-Pierre Savelli. An alternate version was recorded for the compilation feature film Revenge of the Humanoids, and was performed by Virginia Vee. The song was released as a single in 1982 by RCA Records, along with a condensed audio adaptation of the episode "Du Cote d’Andromède". A second single of the song was issued in 1983 with another Savelli song "Humanoïdes"; the lyrics were later translated in the English-language dub, retitled as "Fly with Me", this version was also sung by Virginia Vee.
 
-The incidental score made sure use of blending Legrand's signature jazz-funk with synthesized electronic music; most of the instrumental music from the series would later be reused for later Once Upon a Time... Once Upon a Time... Space series, starting with Life.
+The incidental score made sure use of blending Legrand's signature jazz-funk with synthesized electronic music; most of the instrumental music from the series would later be reused for later Once Upon a Time... Space series, starting with Life.
 
 A soundtrack album collecting all the incidental music of the series was first released in 1999 by Procidis, and later reissued in 2001 by Loga-Rythme as a part of the Anime Classique range.

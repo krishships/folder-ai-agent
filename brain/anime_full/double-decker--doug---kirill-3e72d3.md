@@ -11,4 +11,4 @@ A powerful Anthem-related criminal organization and the main antagonists of the 
 
 Three "Extra" episodes were released in 2019. The first was set between Episodes 4 and 5, the second was set between Episodes 8 and 9, and the third was set after Episode 13.
 
-A manga adaptation illustrated by Mizuki Sakakibara ran on Shueisha Tonari no Young Jump website and the YanJan! Double Decker! Doug & Kirill app from October 1, 2018, to March 30, 2020. Four tankōbon volumes were published from December 19, 2018, to April 17, 2020.
+A manga adaptation illustrated by Mizuki Sakakibara ran on Shueisha Tonari no Young Jump website and the YanJan! Doug & Kirill app from October 1, 2018, to March 30, 2020. Four tankōbon volumes were published from December 19, 2018, to April 17, 2020.

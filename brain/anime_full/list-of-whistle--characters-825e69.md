@@ -1,5 +1,5 @@
 List of Whistle! characters. Source: https://en.wikipedia.org/wiki/List_of_Whistle!_characters
-This is a list of characters that appeared in the Whistle! List of Whistle! characters anime and manga series.
+This is a list of characters that appeared in the Whistle! List of Whistle! characters characters characters anime and manga series.
 
 Shō Kazamatsuri Voiced by Komukai Minako, Shun Horie during Whistle!
 

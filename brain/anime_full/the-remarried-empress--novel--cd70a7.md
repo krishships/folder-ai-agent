@@ -13,7 +13,7 @@ The manhwa is published in English digitally by Line Webtoon. At Anime Expo 2022
 
 A live-action television series adaptation was announced in April 2025. It is produced by Studio N, directed by Jo Soo-won, written by Yeo Ji-na and Hyun Choong-yeol, and starring Shin Min-a, Ju Ji-hoon, Lee Jong-suk, and Lee Se-young. The series premiere on Disney+ and Hulu on November 3, 2026, a day earlier to its original date.
 
-An anime television series adaptation was announced during Crunchyroll's panel at New York Comic Con 2026. The series will be produced by Troyca with Hayate Inc. The Remarried Empress (novel) handling general production and directed by Tetsuya Yanagisawa, with Akiko Inoue handling series composition and screenplays, Jun Nakai designing the characters, and Yuki Fukazawa composing the music. It is set to premiere in 2027. Crunchyroll will stream the series.
+An anime television series adaptation was announced during Crunchyroll's panel at New York Comic Con 2026. The series will be produced by Troyca with Hayate Inc. The Remarried Empress handling general production and directed by Tetsuya Yanagisawa, with Akiko Inoue handling series composition and screenplays, Jun Nakai designing the characters, and Yuki Fukazawa composing the music. It is set to premiere in 2027. Crunchyroll will stream the series.
 
 The series is one of the most popular web novels in Asia, garnering 70 million views and 4 billion won in sales.
 

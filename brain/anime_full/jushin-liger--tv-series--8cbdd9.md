@@ -1,5 +1,5 @@
 Jushin Liger (TV series). Source: https://en.wikipedia.org/wiki/Jushin_Liger_(TV_series)
-Jushin Liger is an anime superhero TV series created by Go Nagai. Produced by Sunrise Inc. Jushin Liger (TV series) with cooperation of Dynamic Planning, the series was originally broadcast on Nagoya Broadcasting Network /TV Asahi from, to, with a total of 43 episodes.
+Jushin Liger is an anime superhero TV series created by Go Nagai. Produced by Sunrise Inc. Jushin Liger with cooperation of Dynamic Planning, the series was originally broadcast on Nagoya Broadcasting Network /TV Asahi from, to, with a total of 43 episodes.
 
 A manga series, written and drawn by Go Nagai, was also released alongside the anime, originally published by Kodansha in the magazine Comic Bom Bom from to.
 

@@ -7,7 +7,7 @@ His Touhou series has become more particularly notable as a prominent source of 
 
 Early and personal life
 
-Jun'ya Ōta was born in Hakuba on March 18, 1977, and described himself as a "normal countryside kid. His first exposure to video games was when he was around five years old, when he played the Game & Watch and arcade games from Hakuba ski resorts. Later, his parents bought him a Family Computer and the Disk System add-on. He picked the pseudonym ZUN due to its similarity to his given name. ZUN claimed that SonSon, Super Mario Bros. ZUN (video game developer) and Street Fighter II were the games that left the greatest impression on him during this period. As ZUN was born shortly after his grandfather's death and his parents spent most their time working, ZUN was mostly raised by his grandmother, who was particularly strict, and heavily regulated the time he could spend playing video games.
+Jun'ya Ōta was born in Hakuba on March 18, 1977, and described himself as a "normal countryside kid. His first exposure to video games was when he was around five years old, when he played the Game & Watch and arcade games from Hakuba ski resorts. Later, his parents bought him a Family Computer and the Disk System add-on. He picked the pseudonym ZUN due to its similarity to his given name. ZUN claimed that SonSon, Super Mario Bros. ZUN and Street Fighter II were the games that left the greatest impression on him during this period. As ZUN was born shortly after his grandfather's death and his parents spent most their time working, ZUN was mostly raised by his grandmother, who was particularly strict, and heavily regulated the time he could spend playing video games.
 
 In 2012, ZUN married a mobile game programmer.
 

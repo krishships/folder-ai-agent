@@ -1,5 +1,5 @@
 Emara (web series). Source: https://en.wikipedia.org/wiki/Emara_(web_series)
-Emara is an Arabic animated web series created by Fatima Al-Mahari and produced by Eating Star Studios, with a team from across the Arab world. Emara (web series) the series tells the origin story of Emara, a young Emirati girl who harnesses a special power to fight crime across the Emirates.
+Emara is an Arabic animated web series created by Fatima Al-Mahari and produced by Eating Star Studios, with a team from across the Arab world. Emara the series tells the origin story of Emara, a young Emirati girl who harnesses a special power to fight crime across the Emirates.
 
 The first homegrown female Emirati superhero, Emara is gaining attention around the world. By day, she's a typical teenage girl named Moza. By night, her fearless alter ego fights crime on the teeming streets of the United Arab Emirates.
 

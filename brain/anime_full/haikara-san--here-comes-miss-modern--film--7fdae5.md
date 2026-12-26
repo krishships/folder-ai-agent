@@ -5,10 +5,10 @@ Raised by a single father who is also an army general, Benio is a tomboy with qu
 
 After marrying the head of the military, Benio hears her husband died in Siberia during a war. However, after finding out he's alive and fighting against his home land, Benio starts looking for her first love. Wondering why he didn't return and wanting to welcome him back. Hardships will happen and hearts may be broken, as he might have moved on.
 
-It was first announced in November 2016 that an animated film adaptation of Haikara-San: Here Comes Miss Modern written and illustrated by Waki Yamato will be produced as a two-part film. Kazuhiro Furuhashi wrote the screenplay, was in charge of the character design, and Michiru Ōshima composed the music. Haikara-San: Here Comes Miss Modern (film) was set to direct the second film, but later was replaced by Seimei Kidokoro for unknown reasons. In July 2018, voice actress and singer Maaya Sakamoto joined the cast for Part 2 as Larissa.
+It was first announced in November 2016 that an animated film adaptation of Haikara-San: Here Comes Miss Modern written and illustrated by Waki Yamato will be produced as a two-part film. Kazuhiro Furuhashi wrote the screenplay, was in charge of the character design, and Michiru Ōshima composed the music. Haikara-San: Here Comes Miss Modern was set to direct the second film, but later was replaced by Seimei Kidokoro for unknown reasons. In July 2018, voice actress and singer Maaya Sakamoto joined the cast for Part 2 as Larissa.
 
 The theme song for both films are performed by Saori Hayami, and written and composed by Mariya Takeuchi. Part 1 is, and Part 2 is.
 
 Part 1 was released in theaters in Japan on November 11, 2017. Eleven Arts released it on home video.
 
-Part 2 was released in theaters in Japan on October 19, 2018. Eleven Arts screened the film in the U.S. Haikara-San: Here Comes Miss Modern (film) on December 17, 2018.
+Part 2 was released in theaters in Japan on October 19, 2018. Eleven Arts screened the film in the U.S. Haikara-San: Here Comes Miss Modern on December 17, 2018.

@@ -15,7 +15,7 @@ Since Gallagher attained full control over the strip, it has become more reflect
 
 Fredart is a collection of Gallagher's works dating back several years. It includes development sketches from other projects, such as Warmth. Since Megatokyo began, most of the content has been focused on characters from that project.
 
-Fredart Studios LLC is the name of the company that officially owns the trademark to Megatokyo and Fred's other works. Fred Gallagher (cartoonist) is the company owned and operated by Fred and his wife Sarah that runs the MegaGear store which sells Megatokyo related merchandise.
+Fredart Studios LLC is the name of the company that officially owns the trademark to Megatokyo and Fred's other works. Fred Gallagher is the company owned and operated by Fred and his wife Sarah that runs the MegaGear store which sells Megatokyo related merchandise.
 
 A doujinshi work of Gallagher's from 1999. As he describes it:
 

@@ -7,4 +7,4 @@ Yutaka Yamada returns as the composer for the score. For the first part, the ope
 
 TC Entertainment released the series onto six volumes in Japan, with the first volume being released on June 27, 2018, and the final volume released on March 27, 2019.
 
-The thirteenth episode, the first of the second part, received an advanced screening event on Yahoo! Tokyo Ghoul:re (TV series) service on September 29, 2018, at 12:00 pm JST. The advanced screening only showcased the main part of the anime, with the opening and ending themes omitted. Outside of Japan, Wakanim provided an advanced screening on October 5, 2018, in France, and AnimeLab provided an advanced screening on October 8, 2018, in Australia and New Zealand.
+The thirteenth episode, the first of the second part, received an advanced screening event on Yahoo! Tokyo Ghoul:re service on September 29, 2018, at 12:00 pm JST. The advanced screening only showcased the main part of the anime, with the opening and ending themes omitted. Outside of Japan, Wakanim provided an advanced screening on October 5, 2018, in France, and AnimeLab provided an advanced screening on October 8, 2018, in Australia and New Zealand.

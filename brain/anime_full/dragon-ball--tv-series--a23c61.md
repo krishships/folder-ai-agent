@@ -49,7 +49,7 @@ Funimation released their own in-house dub to ten two-disc DVD box sets between 
 
 Funimation's English dub of Dragon Ball has been distributed in other countries by third parties. Madman Entertainment released the first thirteen episodes of Dragon Ball and the first movie uncut in Australasia in a DVD set on March 10, 2004. They produced two box sets containing the entire series in 2006 and 2007. Manga Entertainment began releasing Funimation's five remastered sets in the United Kingdom in 2014.
 
-Son Goku and His Friends Return!! Dragon Ball (TV series) is the second Dragon Ball Z OVA and features the first Dragon Ball animation in nearly a decade, following a short story arc in the remade Dr. Slump anime series featuring Goku and the Red Ribbon Army in 1999. The film premiered in Japan on September 21, 2008, at the Jump Super Anime Tour in honor of Weekly Shōnen Jump's fortieth anniversary. Dragon Ball (TV series) is also in the extra DVD included in the Dragon Ball Z: Battle of Gods limited edition, which was released on September 13, 2013.
+Son Goku and His Friends Return!! Dragon Ball is the second Dragon Ball Z OVA and features the first Dragon Ball animation in nearly a decade, following a short story arc in the remade Dr. Slump anime series featuring Goku and the Red Ribbon Army in 1999. The film premiered in Japan on September 21, 2008, at the Jump Super Anime Tour in honor of Weekly Shōnen Jump's fortieth anniversary. Dragon Ball is also in the extra DVD included in the Dragon Ball Z: Battle of Gods limited edition, which was released on September 13, 2013.
 
 During the anime's broadcast, three theatrical animated Dragon Ball films were produced. The first was Curse of the Blood Rubies in 1986, followed by Sleeping Princess in Devil's Castle in 1987, and Mystical Adventure in 1988. In 1996 The Path to Power was produced in order to commemorate the anime's tenth anniversary.
 
@@ -57,7 +57,7 @@ Several video games based on Dragon Ball have been created, beginning with Drago
 
 Dragon Ball has been host to several soundtrack releases, the first being Dragon Ball: Music Collection in 1986. Dragon Ball: Saikyō e no Michi Original Soundtrack is composed entirely of music from the tenth anniversary film. In 1995 Dragon Ball: Original USA TV Soundtrack Recording was released featuring the music from the Funimation/Ocean American broadcast.
 
-The show's initial U.S. Dragon Ball (TV series) broadcast run in 1995 met with mediocre ratings.
+The show's initial U.S. Dragon Ball broadcast run in 1995 met with mediocre ratings.
 
 In 2000, satellite TV channel Animax together with Brutus, a men's lifestyle magazine, and Tsutaya, Japan's largest video rental chain, conducted a poll among 200,000 fans on the top anime series, with Dragon Ball coming in fourth. In 2001, the staff of Animage listed the series as the fifty-second most important anime of all time. TV Asahi conducted two polls in 2005 on the Top 100 Anime, Dragon Ball came in second in the nationwide survey conducted among multiple age-groups and third in the online poll. On several occasions the Dragon Ball anime has topped Japan's DVD sales.
 

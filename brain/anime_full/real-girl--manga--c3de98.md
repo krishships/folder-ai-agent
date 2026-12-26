@@ -1,5 +1,5 @@
 Real Girl (manga). Source: https://en.wikipedia.org/wiki/Real_Girl_(manga)
-Real Girl (manga) is a Japanese manga series written and illustrated by Mao Nanami. The series was serialized in Kodansha's Dessert between July 2011 and May 2016, with the series later being compiled into twelve tankōbon volumes released between December 2011 and August 2016. The series is currently published digitally in English by Kodansha Comics. An anime television series adaptation directed by Takashi Naoya and animated by Hoods Entertainment aired from April 4 to June 20, 2018, on AnichU programming block. A second season aired from January 8 to March 26, 2019.
+Real Girl is a Japanese manga series written and illustrated by Mao Nanami. The series was serialized in Kodansha's Dessert between July 2011 and May 2016, with the series later being compiled into twelve tankōbon volumes released between December 2011 and August 2016. The series is currently published digitally in English by Kodansha Comics. An anime television series adaptation directed by Takashi Naoya and animated by Hoods Entertainment aired from April 4 to June 20, 2018, on AnichU programming block. A second season aired from January 8 to March 26, 2019.
 
 High-school student Hikari Tsutsui is unpopular with classmates for his otaku behavior. One day, he is assigned to pool cleaning duty for being late and is paired with the beautiful but unreputable troublemaker Iroha Igarashi. When Iroha asks if he would like to be in a relationship with her, Hikari turns her down at first, because he doesn't like her at all, but eventually agrees to give it a try. However, there is a catch: Iroha will be moving in six months because of her father's work and she will be transferring to another school.
 
@@ -11,6 +11,6 @@ In March 2018, Sentai Filmworks licensed the anime for an English-language relea
 
 Two pieces of theme music are used. The opening theme is "Daiji na Koto" by Quruli and the ending theme is "HiDE the BLUE" by BiSH. The opening theme for the second season is "Futari nara" by BiSH and the ending theme for the second season is "Hagan" by Fujifabric.
 
-A live-action film adaptation directed by Tsutomu Hanabusa and distributed by Warner Bros. Real Girl (manga) was released in Japanese theaters on September 14, 2018.
+A live-action film adaptation directed by Tsutomu Hanabusa and distributed by Warner Bros. Real Girl was released in Japanese theaters on September 14, 2018.
 
 In reviewing the anime's first season, Paul Jensen of Anime News Network criticized the animation quality for the first three episodes as "mediocre". However, he praised the storyline and characterizations between Iroha and Hikari. For the final episode, Jensen said that Iroha and Hikari's chemistry was the episode's "saving grace". Although he felt that the season overall "wasted far too much time trying to spice up the drama", Jensen said that it "wasn't terrible, but it never made the most of its strengths".

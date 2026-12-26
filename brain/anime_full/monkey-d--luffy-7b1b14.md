@@ -111,7 +111,7 @@ In early 2025, during a collaboration between One Piece and the Los Angeles Lake
 
 In 2019, the island Sarushima was named "Monkey D. Luffy Island" from July 8 to October 20 in honor of the character and for the 20th anniversary of the One Piece anime.
 
-In 2026, the beetle genus Luffy and two species were named after him, due to their longer body features that reflect the character's rubber-like ability to stretch and expand. Monkey D. Luffy nika derives its name from the white hairs across most of the beetle's body, similar to the all-white appearance of Luffy's "Nika" form.
+In 2026, the beetle genus Luffy and two species were named after him, due to their longer body features that reflect the character's rubber-like ability to stretch and expand. Luffy nika derives its name from the white hairs across most of the beetle's body, similar to the all-white appearance of Luffy's "Nika" form.
 
 At the 2008 Society for the Promotion of Japanese Animation Awards, Monkey D. Luffy was nominated in the Best Male Character category. However, he lost to Alucard from the Hellsing manga.
 

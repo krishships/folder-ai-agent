@@ -1,0 +1,2 @@
+Takeshi Senoo. Source: https://en.wikipedia.org/wiki/Takeshi_Senoo
+Takeshi Senoo is a Japanese composer. He has worked on several different anime shows, including the Aria series, Inari, Konkon, Koi Iroha, and the Himawari! Along with Shigeharu Sasago he was music director of the Aria soundtracks, which he composed with Choro Club. He also co-composed the music for the live action series Ariadne no Dangan and produced the soundtrack for the film Sweet Little Lies.

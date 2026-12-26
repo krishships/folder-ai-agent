@@ -131,7 +131,7 @@ A manga adaptation by Motoki Yoshihara was serialized in Square Enix's seinen ma
 
 A spin-off manga series titled 86: Operation High School by Suzume Somemiya was serialized in Media Factory's seinen manga magazine Monthly Comic Alive from June 27, 2020, to August 27, 2021. Its chapters have been collected in two volumes. The spin-off is licensed by Yen Press, and was released as a single omnibus volume.
 
-A third manga titled 86: Run Through the Battlefront by Hakuya Yamasaki was serialized in Square Enix's Manga UP! 86 (novel series) app from January 24 to September 2021. On July 6, 2022, it was announced the manga was cancelled due to Yamasaki's health issues. Its chapters were collected in one volume, published on June 10, 2021.
+A third manga titled 86: Run Through the Battlefront by Hakuya Yamasaki was serialized in Square Enix's Manga UP! 86 app from January 24 to September 2021. On July 6, 2022, it was announced the manga was cancelled due to Yamasaki's health issues. Its chapters were collected in one volume, published on June 10, 2021.
 
 A prequel manga series titled 86: Fragmental Neoteny was serialized in Monthly Comic Alive from April 26, 2021, to October 27, 2022. It was collected in three volumes, with the third volume released as an ebook only.
 
@@ -139,6 +139,6 @@ A magical girl spin-off manga by Suzume Somemiya, titled 86: Mahō Shōjo Regina
 
 A 23-episode anime television series adaptation, produced by A-1 Pictures and directed by Toshimasa Ishii, was broadcast in two split cours from April 2020 to March 2021.
 
-The light novel won the Grand Prize at the 23rd Dengeki Novel Prize award in 2016. The light novel also ranked second in 2018 in Takarajimasha's annual light novel guide book Kono Light Novel ga Sugoi! 86 (novel series) in the bunkobon category. It ranked fifth in 2019.
+The light novel won the Grand Prize at the 23rd Dengeki Novel Prize award in 2016. The light novel also ranked second in 2018 in Takarajimasha's annual light novel guide book Kono Light Novel ga Sugoi! 86 in the bunkobon category. It ranked fifth in 2019.
 
 Joe Ballard of Comic Book Resources noted the light novel's critical acclaim and called it "a movingly honest portrayal of war, drama, the supernatural, and the shockingly discriminatory views of a nation's general public, 86-Eighty-Six is anything but your standard light novel series. UK Anime News praised the first volume of the light novel, calling it thought-provoking, emotional and incredibly difficult to put down. The Fandom Post found the first volume "not particularly groundbreaking", but was impressed by the subversion of the "bloodless war" theme and found the development of the plot and characters "quite solid."

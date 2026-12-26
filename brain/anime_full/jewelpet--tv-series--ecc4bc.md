@@ -59,11 +59,11 @@ On the press conference held in Sanrio Puroland on 2 April 2013, voice actors Ay
 
 The first anime series officially aired in both TV Osaka and TV Tokyo from 5 April 2009 to 26 March 2010, replacing Onegai My Melody Kirara★ in its initial timeslot. The series is also currently streaming in the Japanese Streaming service U-NEXT. As part of the franchise's 10th anniversary, the series alongside its sequels were streamed in Sanrio's official YouTube channel beginning on 13 June 2019.
 
-The success of the first series gained itself several more seasons, each revolving on different protagonist characters and different depictions of Jewel Land. The second series titled Jewelpet Twinkle☆ premiered later on TV Tokyo from 3 April 2010 to 2 April 2011 with 52 Episodes. The second series is directed by Takashi Yamamoto, produced by Hideyuki Kachi and written by Michiru Shimada. Character designs were done by Yukiko Ibe. An epilogue OVA episode under the title A Rainbow of Smiles Doki☆Doki! Jewelpet (TV series) is released on 22 July 2013 alongside the series' Blu-ray box set.
+The success of the first series gained itself several more seasons, each revolving on different protagonist characters and different depictions of Jewel Land. The second series titled Jewelpet Twinkle☆ premiered later on TV Tokyo from 3 April 2010 to 2 April 2011 with 52 Episodes. The second series is directed by Takashi Yamamoto, produced by Hideyuki Kachi and written by Michiru Shimada. Character designs were done by Yukiko Ibe. An epilogue OVA episode under the title A Rainbow of Smiles Doki☆Doki! Jewelpet is released on 22 July 2013 alongside the series' Blu-ray box set.
 
 The third series titled Jewelpet Sunshine is also produced and premiered on 9 April 2011 and ended on 31 March 2012, directed by Takayuki Inagaki and written by Yuko Kakihara. Character designs were done by Mariko Fujita.
 
-The fourth series titled Jewelpet Kira☆Deco! Jewelpet (TV series) began airing on 7 April 2012 and ended its broadcast on 30 March 2013. The 4th series is directed by Makoto Moriwaki and written by Kazuyuki Fudeyasu. Tomoko Miyakawa returns as the character designer for the fourth series.
+The fourth series titled Jewelpet Kira☆Deco! Jewelpet began airing on 7 April 2012 and ended its broadcast on 30 March 2013. The 4th series is directed by Makoto Moriwaki and written by Kazuyuki Fudeyasu. Tomoko Miyakawa returns as the character designer for the fourth series.
 
 A fifth series titled Jewelpet Happiness was first revealed on the March Issue of Pucchigumi and premiered on 6 April 2013 and ended on 29 March 2014. The series is directed by Hiroaki Sakurai Daa!
 
@@ -71,15 +71,15 @@ The sixth series titled Lady Jewelpet is announced by Sanrio via the official An
 
 The seventh and final series titled Jewelpet: Magical Change is announced by Sanrio at the 2015 Winter Wonder Festival in Japan and was confirmed in the March Issue of Pucchigumi, airing from 4 April 2015 to 26 December 2015.
 
-An episodic original net animation titled Jewelpet Attack Chance!? Jewelpet (TV series) was produced by AIC Project, directed by Fumikazu Satō and supervised by Hiroshi Negishi. It began streaming on Sega Toys's official YouTube page and in both the Jewel Pod and Jewel Pad on 18 February 2016.
+An episodic original net animation titled Jewelpet Attack Chance!? Jewelpet was produced by AIC Project, directed by Fumikazu Satō and supervised by Hiroshi Negishi. It began streaming on Sega Toys's official YouTube page and in both the Jewel Pod and Jewel Pad on 18 February 2016.
 
-An anime special titled Jewelpet! Welcome Visitors from the Magical Kingdom! Jewelpet (TV series) aired on Japan on 24 December 2016 as the 47th episode of Rilu Rilu Fairilu ~ Yousei no Door ~.
+An anime special titled Jewelpet! Welcome Visitors from the Magical Kingdom! Jewelpet aired on Japan on 24 December 2016 as the 47th episode of Rilu Rilu Fairilu ~ Yousei no Door ~.
 
-Another anime special collaborating with Rilu Rilu Fairilu titled Rilu Rilu Fairilu Jewel Flash in Jewel Land! Jewelpet (TV series) aired on 11 August 2017 as the 19th episode of its anime's second season, ~ Mahou no Kagami ~.
+Another anime special collaborating with Rilu Rilu Fairilu titled Rilu Rilu Fairilu Jewel Flash in Jewel Land! Jewelpet aired on 11 August 2017 as the 19th episode of its anime's second season, ~ Mahou no Kagami ~.
 
 A full-length feature film titled Jewelpet the Movie: Sweets Dance Princess, was directed by Hiroaki Sakurai and distributed by Toho. It was released in Japanese theaters on 11 August 2012.
 
-An original video animation named Jewelpet Attack Travel! Jewelpet (TV series) produced by Ashi Productions and directed by Hiroshi Negishi, premiered in a livestream on Niconico Live on 14 May 2022. Though originally set for a theatrical release on 7 February 2020, it was delayed indefinitely due to production issues caused in light of the COVID-19 pandemic; and would have been double billed alongside Kukuriraige: Sanxingdui Fantasy. On 29 March 2022, Sanrio announced that the short film will be released on Blu-ray, as a part of the BD-BOX of Jewelpet Sunshine, on 27 July 2022. The film serves as a crossover between Jewelpet and NG Knight Ramune & 40.
+An original video animation named Jewelpet Attack Travel! Jewelpet produced by Ashi Productions and directed by Hiroshi Negishi, premiered in a livestream on Niconico Live on 14 May 2022. Though originally set for a theatrical release on 7 February 2020, it was delayed indefinitely due to production issues caused in light of the COVID-19 pandemic; and would have been double billed alongside Kukuriraige: Sanxingdui Fantasy. On 29 March 2022, Sanrio announced that the short film will be released on Blu-ray, as a part of the BD-BOX of Jewelpet Sunshine, on 27 July 2022. The film serves as a crossover between Jewelpet and NG Knight Ramune & 40.
 
 The music of series 1 to 3 is composed by Shirō Hamaguchi Oh My Goddess! Series 4's music is composed by Cher Watanabe and Series 5's music is composed by Wataru Maeguchi. The music is directed by Takuya Hiramitsu in series 1 and Yoshikazu Iwanami in series 2 to 5.
 
@@ -91,9 +91,9 @@ Happiness is confirmed to have two official songs. For Episodes 1-39, the openin
 
 A Compilation CD Soundtrack is later announced by Frontier Works, and is released on 22 July 2016. The soundtrack contains all the official opening and ending theme songs of all 7 Jewelpet series.
 
-A spin-off light novel titled Jewelpet: The Fuss in the Jewel Festival!? Jewelpet (TV series) was released as part of Kadokawa's Tsubasa Bunko Children's Light Novels on 11 May 2012, written by Hiroko Kanasugi and illustrated by POP. It introduces an exclusive character to the story, a "Jewelpet" named Lolip and the story revolves around her experiences and bond with Ruby and her friends while setting up the Jewel Festival in Jewel Land.
+A spin-off light novel titled Jewelpet: The Fuss in the Jewel Festival!? Jewelpet was released as part of Kadokawa's Tsubasa Bunko Children's Light Novels on 11 May 2012, written by Hiroko Kanasugi and illustrated by POP. It introduces an exclusive character to the story, a "Jewelpet" named Lolip and the story revolves around her experiences and bond with Ruby and her friends while setting up the Jewel Festival in Jewel Land.
 
-Jewelpet (TV series) released several volumes of the first series on separate Region 2 DVDs in Japan. All seventeen volumes have been released, the first 16 has 3 episodes while the last volume has 4 episodes.
+Jewelpet released several volumes of the first series on separate Region 2 DVDs in Japan. All seventeen volumes have been released, the first 16 has 3 episodes while the last volume has 4 episodes.
 
 Nippon Columbia issues several DVD volumes of Jewelpet Twinkle during the series's airing. Frontier Works also released the series as a DVD Box set on 22 July 2011. "Fan Discs" were also released due to the show's popularity in Comiket, each containing some episodes and bonus extras. The first is released on 9 September 2011, Fan Disc F, which includes a special version of the Opening Video of the anime, is released on 16 January 2012 and a Blu-ray fan disc is released on 9 September 2012, with a Limited Edition be released on 10 August 2012. A Blu-ray box set is also announced and released on 21 July 2013, which includes an Original Video Animation episode and a second official soundtrack. The Boxset will also include an official Illustration booklet, containing official illustrations and promotional images from the Anime series.
 

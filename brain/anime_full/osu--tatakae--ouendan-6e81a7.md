@@ -1,7 +1,7 @@
 Osu! Tatakae! Ouendan. Source: https://en.wikipedia.org/wiki/Osu!_Tatakae!_Ouendan
 Ouendan, or Ouendan, is a rhythm video game developed by iNiS and published by Nintendo for the Nintendo DS handheld game console in 2005, for release only in Japan. Ouendan stars a cheer squad rhythmically cheering for various troubled people, presented in-game in the style of a manga comic. In each stage, players use the DS touchscreen to tap specifically marked spots that appear in rhythm to various Japanese pop songs, scoring points for accurate timing and avoiding a poor performance which can cause the stage to end prematurely. Though never released in Western markets, it was a popular import to these regions, leading to the development of the Westernized Elite Beat Agents, as well as a Japan-only sequel Moero! Nekketsu Rhythm Damashii Osu!
 
-Each level of Ouendan features a plot line accompanied by a specific song. A character facing a problem will cry Ouendan! Osu! Tatakae! Ouendan when their conflict reaches a climax. This call summons the cheer squad, and the song starts. During the game, the story is told on the Nintendo DS's top screen, and gameplay takes place on the touch screen. The player uses the Nintendo DS's stylus to perform varying actions according to the markers that appear on screen:
+Each level of Ouendan features a plot line accompanied by a specific song. A character facing a problem will cry Ouendan! Ouendan when their conflict reaches a climax. This call summons the cheer squad, and the song starts. During the game, the story is told on the Nintendo DS's top screen, and gameplay takes place on the touch screen. The player uses the Nintendo DS's stylus to perform varying actions according to the markers that appear on screen:
 
 Depending on how precise the player's actions are, they will be awarded 50, 100, or 300 points. There is a health meter that indicates the character or characters' fighting spirit, or kiai, that constantly drains over the course of the song, but can be refilled with hitting the indicated beats; the more precise the player is, the more energy is restored. If the player should tap a marker too early or miss a beat completely, the meter will deplete even further. If the life bar should empty, the level will end, resulting in failure for the character. To advance in the game, each stage must be completed successfully. The game saves progress automatically once a stage has been completed. After a successful completion of a mission, players are given a letter grade rank of S, A, B, C or D, depending on the breakdown of scores of individual markers.
 
@@ -37,8 +37,8 @@ Following high import sales for Ouendan, Nintendo and iNiS developed Elite Beat 
 
 A true sequel to the game, Moero! Ouendan 2, was released on May 17, 2007. The game features the original characters from Osu! Ouendan, as well as a new rival cheer group that the player both encounters and plays as. It has 4-player wireless play, as well as several other new features, most of which were first implemented in Elite Beat Agents.
 
-Osu! Tatakae! Ouendan an indie game inspired by Osu! Ouendan, was released for personal computers in the same year the sequel was released.
+Ouendan an indie game inspired by Osu! Ouendan, was released for personal computers in the same year the sequel was released.
 
-The main characters of Ouendan also made minor appearances in Nintendo's crossover fighting series Super Smash Bros. Osu! Tatakae! Ouendan appearing as stickers and trophies in Brawl and spirits in Ultimate.
+The main characters of Ouendan also made minor appearances in Nintendo's crossover fighting series Super Smash Bros. Ouendan appearing as stickers and trophies in Brawl and spirits in Ultimate.
 
 The following track list is organized by the original artist, name of the song, and cover artist.
