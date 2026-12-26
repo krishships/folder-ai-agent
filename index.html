@@ -196,7 +196,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;scheduleNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v13 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v14 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],res=[];
@@ -249,7 +249,18 @@ function answer(q,loose){
     if(picked.length>=3)break;
   }
   if(!picked.length)return{text:UNKNOWN,src:[]};
-  return{text:picked.join(" "),src:[...new Set(used)]};
+  const res={text:picked.join(" "),src:[...new Set(used)]};
+  if(badAnswer(q,res))return{text:UNKNOWN,src:[]};   // self-check: junk goes back to the lookup path
+  return res;
+}
+function badAnswer(q,res){   // most sentences must actually mention something the question asked about
+  const qs=[...new Set(tokens(q))];
+  if(!qs.length)return true;
+  const ss=res.text.split(/(?<=[.!?])\s+/).filter(Boolean);
+  if(!ss.length)return true;
+  let good=0;
+  for(const s of ss){const tk=new Set(tokens(s));if(qs.some(t=>tk.has(t)))good++;}
+  return good<Math.ceil(ss.length/2);
 }
 
 /* ---------- learning from Wikipedia (in the browser) ---------- */
@@ -483,7 +494,11 @@ async function lookup(v,topic){
   try{
     const n=await wikiLearn(topic);
     renderLog();
-    if(!n)return say("I couldn't find a good article for that. Try a shorter topic name.");
+    if(!n){
+      const r0=answer(expand(v),true);          // already known: try again with the weaker match
+      if(r0.src.length){await say(r0.text,r0.src);return;}
+      return say("I couldn't find a good article for that. Try a shorter topic name.");
+    }
     reload();
     const r=answer(expand(v),true);   // we just read about this topic, so accept a weaker match
     if(r.src.length){await say(r.text,r.src);permanentLink(topic);}
