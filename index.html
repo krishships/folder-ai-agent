@@ -115,7 +115,7 @@ form button:hover{transform:translateY(-2px);background:#343634}
 </section>
 </main>
 <script>
-const STOP=new Set("a an the is are was were be to of in on at for and or it this that what why how who when where do does did i you me my can with as by from tell about explain define describe meaning mean please could would should know want need give list show say ask make use example thing work".split(" "));
+const STOP=new Set("a an the is are was were be to of in on at for and or it this that what why how who when where do does did i you me my can with as by from tell about explain define describe meaning mean please could would should know want need give list show say ask make use example thing work anything something everything nothing anyone someone everyone anybody somebody everybody whatever whenever wherever whoever however any some all more most less other another such own too very just also only even still yet".split(" "));
 const STOP2=new Set(("a an the and or but if then than so of to in on at for from by with as is are was were be been being it its this that these those i you he she we they them his her our your their my me not no do does did done have has had will would can could should may might about into over after before also just more most other some such only very there here what which who whom when where why how all any each both few many much own same too up down out off again further once").split(" "));
 const MIN_SCORE=1.0,MAXLEARN=150;
 
@@ -196,7 +196,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;scheduleNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v12 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v13 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],res=[];
@@ -461,6 +461,7 @@ function intent(v){
   const t=v.toLowerCase().trim();
   if(/^(hi+|hello+|hey+|yo|sup|hola|good (morning|afternoon|evening))\b[\s!.,a-z]{0,12}$/.test(t))return"Hi! Ask me a question, or try /help. I answer from the text I have read, and if I don't know something I look it up on Wikipedia.";
   if(/^(thanks|thank you|thx|ty)\b/.test(t))return"You're welcome!";
+  if(/^help\b/.test(t))return HELP_C;
   if(/\b(who|what) are you\b|what can you do|what do you do/.test(t))return"I'm a small AI that runs from your GitHub folder. I answer from text I have read (brain folder, Wikipedia, things you teach me). I don't save chat history (each visit starts fresh), but I keep what you teach me and what I learn from Wikipedia, and I have my own small model you can try with /gen. I'm much simpler than Claude and I can't really reason.";
   if(/^(what (did|have) (we|i) (say|said|ask|asked|talk|talked|discuss|discussed)|recap|summar)/.test(t)||/\b(recap|summary) of (this|our|the) (chat|conversation)\b/.test(t)){
     const s=summarize(cur.msgs.slice(0,-1));
@@ -501,6 +502,7 @@ $("f").addEventListener("submit",async e=>{
     else{
       const it=intent(v);
       if(it){await say(it);return;}
+      if(!tokens(v).length){await say("That has no word I can look up. Ask something like \"what is anime?\" or type /help.");return;}
       const r=answer(expand(v));
       if(r.src.length)await say(r.text,r.src);
       else await lookup(v,v.replace(/[?!.]+$/,""));
