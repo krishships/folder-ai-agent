@@ -44,6 +44,11 @@ body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit
 .src{display:block;width:fit-content;margin-top:10px;padding:4px 10px;border-radius:999px;background:#f0f1ee;color:#626560;font-size:12px;line-height:1.4}
 .m a{color:var(--green);text-decoration:underline}
 pre{margin:8px 0;padding:12px;background:var(--soft);border-radius:12px;overflow-x:auto;font-size:13px}
+.pred{display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding:0 0 10px}
+.pred[hidden]{display:none}
+.pred span{font-size:12px;color:var(--muted)}
+.pred button{padding:6px 12px;border-radius:999px;border:0;background:#ededeb;color:#4d514d;font-size:13px;transition:background .2s,color .2s}
+.pred button:hover{background:#e2e3e0;color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:9px;padding:2px 0 18px}
 .chips[hidden]{display:none}
 .chips button{height:42px;padding:0 16px;border-radius:999px;border:0;background:#ededeb;color:#4d514d;font-size:14px;transition:background .2s,color .2s,transform .2s}
@@ -106,6 +111,7 @@ form button:hover{transform:translateY(-2px);background:#343634}
 <button type="button">What is a large language model?</button>
 <button type="button">What is Godot?</button>
 </div>
+<div id="pred" class="pred" aria-label="Next word suggestions" hidden></div>
 <form id="f"><input id="q" placeholder="Ask something… or /help" autocomplete="off" aria-label="Ask a question"><button type="submit">Send</button></form>
 </section>
 <section id="termv" class="page" hidden>
@@ -132,7 +138,7 @@ function tokens(text){
   }
   return out;
 }
-function sentences(t){return t.split(/(?<=[.!?])\s+|\n+/).map(s=>s.trim()).filter(Boolean);}
+function sentences(t){return t.replace(/\b(c|ca|d|e\.g|i\.e|etc|vs|Dr|Mr|Mrs|Ms|St|No|vol|pp|fl|b|r)\.\s/g,"$1\u0000 ").split(/(?<=[.!?])\s+|\n+/).map(s=>s.replace(/\u0000/g,".").trim()).filter(Boolean);}
 
 /* ---------- search index ---------- */
 let chunks=[],df={},avg=1,base=[];
@@ -140,15 +146,55 @@ function build(raw){
   const ord={};
   chunks=raw.map(c=>{const tk=tokens(c.t),tf={};tk.forEach(t=>tf[t]=(tf[t]||0)+1);
     ord[c.s]=(ord[c.s]||0)+1;
-    return{s:c.s,t:c.t,tf,o:ord[c.s],st:new Set(tokens(String(c.s||"").replace(/[._\-]+/g," "))),len:tk.length};}).filter(c=>c.len);
+    const title=String(c.s||"").split("/").pop().replace(/\.\w+$/,"").replace(/-[0-9a-f]{6,}$/,"").replace(/[._\-]+/g," ");
+    const st=new Set(tokens(title));
+    return{s:c.s,t:c.t,tf,o:ord[c.s],st,tt:Math.max(1,st.size),len:tk.length};}).filter(c=>c.len);
   df={};chunks.forEach(c=>Object.keys(c.tf).forEach(t=>df[t]=(df[t]||0)+1));
   avg=chunks.reduce((a,c)=>a+c.len,0)/(chunks.length||1);
+}
+/* ---------- next-word predictor (bigram/trigram counts over the text I know) ---------- */
+let bi=new Map(),tri=new Map(),wf=new Map();
+function buildNext(){
+  bi=new Map();tri=new Map();wf=new Map();
+  const inc=(m,k,c)=>{let x=m.get(k);if(!x){x=new Map();m.set(k,x);}x.set(c,(x.get(c)||0)+1);};
+  for(const c of chunks){
+    const w=(c.t.match(/[A-Za-z][A-Za-z'\-]*/g)||[]).map(x=>x.toLowerCase());
+    for(const x of w)wf.set(x,(wf.get(x)||0)+1);
+    for(let i=0;i+1<w.length;i++){inc(bi,w[i],w[i+1]);if(i+2<w.length)inc(tri,w[i]+" "+w[i+1],w[i+2]);}
+  }
+}
+function predict(text){
+  const w=(text.match(/[A-Za-z][A-Za-z'\-]*/g)||[]);
+  if(!w.length)return[];
+  const last=w[w.length-1].toLowerCase();
+  if(!/\s$/.test(text)){          // still typing a word: finish it
+    if(last.length<2)return[];
+    return [...wf.keys()].filter(x=>x.startsWith(last)&&x!==last).sort((a,b)=>wf.get(b)-wf.get(a)).slice(0,3);
+  }
+  const prev=w.length>1?w[w.length-2].toLowerCase():"";   // after a space: predict the next word
+  let m=prev?tri.get(prev+" "+last):null;
+  if(!m||!m.size)m=bi.get(last);
+  if(!m)return[];
+  return [...m.entries()].sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>x[0]);
+}
+function showPred(){
+  const el=$("pred"),q=$("q").value,p=el&&q.trim()?predict(q):[];
+  if(!el)return;
+  el.textContent="";
+  if(!p.length){el.hidden=true;return;}
+  const l=document.createElement("span");l.textContent="next:";el.append(l);
+  p.forEach(w=>{const b=document.createElement("button");b.type="button";b.textContent=w;b.onclick=()=>acceptPred(w);el.append(b);});
+  el.hidden=false;
+}
+function acceptPred(w){
+  const q=$("q");q.value=q.value.replace(/\s+$/,"")+" "+w+" ";q.focus();showPred();
 }
 function ls(key){try{return JSON.parse(localStorage.getItem(key)||"[]");}catch(e){return[];}}
 function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return true;}catch(e){return false;}}
 function reload(){
-  build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls("learned").flatMap(x=>x.chunks)));
-  $("stat").textContent=chunks.length+" chunks loaded · v5 (2026-12-26)";
+  build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
+  buildNext();showPred();
+  $("stat").textContent=chunks.length+" chunks loaded · v8 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],n=chunks.length,res=[];
@@ -162,6 +208,7 @@ function search(q,k=5){
       score+=idf*f*2.5/(f+1.5*(0.25+0.75*c.len/avg));
       if(c.st.has(t))score+=idf*2.5;          // the page is about this word
     }
+    if(qt.every(t=>c.st.has(t)))score*=1+qt.length/c.tt;                 // the page is named after the question
     if(score>0)res.push([score*(c.o===1?1.25:1),c,matched/qt.length]);   // the first paragraph of a page is its definition
   }
   return res.sort((a,b)=>b[0]-a[0]).slice(0,k);
@@ -173,7 +220,7 @@ function answer(q,loose){
   if(!loose&&hits[0][2]<0.6)return{text:UNKNOWN,src:[]};   // the question's words must really be in the text
   const seen=new Set(),picked=[],used=[];
   for(const [,c] of hits){
-    const ss=sentences(c.t).filter(s=>!/^Topics of /.test(s)&&!/Source: https?:/.test(s)&&s.split(/\s+/).length>=4);
+    const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,"")).filter(s=>!/^Topics of /.test(s)&&s.split(/\s+/).length>=4);
     const scored=ss.map((s,i)=>{const tk=[...new Set(tokens(s))],ov=tk.filter(t=>qs.has(t)).length;
       return{i,s,ov,rel:ov/(1+Math.log(1+tk.length))};}).filter(x=>x.ov>0);
     if(!scored.length)continue;
@@ -192,7 +239,7 @@ function answer(q,loose){
 /* ---------- learning from Wikipedia (in the browser) ---------- */
 function condense(blocks){
   const seen=new Set(),sents=[];
-  for(const b of blocks)for(let s of b.split(/(?<=[.!?])\s+/)){
+  for(const b of blocks)for(let s of sentences(b)){
     s=s.trim();const n=s.split(/\s+/).length;
     if(n>=6&&n<=60&&!seen.has(s.toLowerCase())){seen.add(s.toLowerCase());sents.push(s);}
   }
@@ -203,7 +250,7 @@ function condense(blocks){
   sents.forEach((s,i)=>{
     const ws=wordsOf(s);if(!ws.length)return;
     let sc=[...new Set(ws)].reduce((a,w)=>a+freq[w],0)/(Math.sqrt(ws.length)+1);
-    if(i<3)sc*=1.2;
+    if(i===0)sc*=6;else if(i<3)sc*=1.2;   // the opening sentence is the definition: always keep it
     scored.push([sc,i,s]);
   });
   scored.sort((a,b)=>b[0]-a[0]);
@@ -221,7 +268,7 @@ async function wikiLearn(topic){
   const j=async p=>(await fetch(api+"?"+new URLSearchParams(Object.assign({format:"json",origin:"*"},p)))).json();
   const words=(topic.toLowerCase().match(/[a-z0-9]+/g)||[]).filter(w=>!STOP.has(w));
   const res=await j({action:"query",list:"search",srsearch:words.join(" ")||topic,srlimit:"3"});
-  const store=ls("learned");let added=0;
+  const store=ls(LEARN_KEY);let added=0;
   for(const h of res.query.search){
     const t=h.title,url="https://en.wikipedia.org/wiki/"+encodeURIComponent(t.replace(/ /g,"_"));
     if(store.some(x=>x.url===url))continue;
@@ -236,13 +283,14 @@ async function wikiLearn(topic){
     if(++added>=2)break;
   }
   while(store.length>MAXLEARN)store.shift();
-  lsSet("learned",store);
+  lsSet(LEARN_KEY,store);
   return added;
 }
 
 /* ---------- state: one chat per visit, nothing is saved ---------- */
 function jget(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v;}catch(e){return d;}}
-try{localStorage.removeItem("chats_v1");}catch(e){}   // drop chats saved by older versions
+try{localStorage.removeItem("chats_v1");localStorage.removeItem("learned");}catch(e){}   // drop chats and pages saved by older versions
+const LEARN_KEY="learned_v2";
 let cur=null;
 function newChat(){cur={id:Date.now(),title:"New chat",msgs:[]};renderLog();}
 function push(r,t,src){cur.msgs.push({r,t,src:src||[]});if(r==="me"&&cur.title==="New chat"){cur.title=t.slice(0,40);$("title").textContent=cur.title;}}
@@ -396,10 +444,10 @@ async function slash(v){
     case"/new":newChat();showTab("chat");return;
     case"/chats":return say("Chat history is off. Nothing is saved: each visit starts a new chat.");
     case"/terminal":return showTab("term");
-    case"/summary":{const s=summarize(cur.msgs);return say(s?"Summary of this chat:\n"+s:"Nothing to summarize yet.");}
+    case"/summary":{const s=summarize(cur.msgs);if(!s){setAct("Nothing to summarize yet.");setTimeout(()=>setAct(""),2500);return;}return say("Summary of this chat:\n"+s);}
     case"/remember":{if(!arg)return say("Use: /remember something");const m=ls("memory");m.push(arg);lsSet("memory",m);reload();return say("Remembered: "+arg);}
     case"/memory":{const m=ls("memory");return say(m.length?"I remember:\n"+m.map((x,i)=>(i+1)+". "+x).join("\n"):"Nothing remembered yet. Use /remember.");}
-    case"/forget":lsSet("taught",[]);lsSet("learned",[]);lsSet("memory",[]);reload();return say("Cleared memory, taught answers and learned pages on this device.");
+    case"/forget":lsSet("taught",[]);lsSet(LEARN_KEY,[]);lsSet("memory",[]);reload();return say("Cleared memory, taught answers and learned pages on this device.");
     case"/teach":{const i=arg.indexOf("=");if(i<0)return say("Use: /teach question = answer");
       const t=ls("taught");t.push({s:"taught (this device)",t:arg.slice(0,i).trim()+"\n"+arg.slice(i+1).trim()});lsSet("taught",t);reload();return say("Got it. Saved in this browser only.");}
     case"/learn":return lookup(arg,arg);
@@ -459,7 +507,7 @@ let busy=false;
 $("f").addEventListener("submit",async e=>{
   e.preventDefault();if(busy)return;
   const v=$("q").value.trim();if(!v)return;
-  $("q").value="";$("chips").hidden=true;push("me",v);bubble("me",v);busy=true;
+  $("q").value="";$("chips").hidden=true;$("pred").hidden=true;push("me",v);bubble("me",v);busy=true;
   if(!v.startsWith("/"))sendChat(v);else if(/^\/(teach|remember)\s/.test(v))sendChat(v.replace(/^\/\w+\s+/,""));
   setAct("Searching what I know…");
   try{
@@ -474,6 +522,10 @@ $("f").addEventListener("submit",async e=>{
   }finally{busy=false;setAct("");}
 });
 document.querySelectorAll("#chips button").forEach(b=>b.onclick=()=>{ $("q").value=b.textContent; if($("f").requestSubmit)$("f").requestSubmit(); else $("f").dispatchEvent(new Event("submit",{cancelable:true})); });
+$("q").addEventListener("input",showPred);
+$("q").addEventListener("keydown",e=>{
+  if(e.key==="Tab"&&!$("pred").hidden){const b=$("pred").querySelector("button");if(b){e.preventDefault();acceptPred(b.textContent);}}
+});
 $("tf").addEventListener("submit",async e=>{
   e.preventDefault();const v=$("tq").value;$("tq").value="";
   const out=$("tout"),print=s=>{out.textContent+=s+"\n";out.scrollTop=1e9;};

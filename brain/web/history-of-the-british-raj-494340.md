@@ -1,0 +1,12 @@
+History of the British Raj. Source: https://en.wikipedia.org/wiki/History_of_the_British_Raj
+After the Indian Rebellion of 1857, the British Government took over the administration from Company rule in India to establish the British Raj there. (1990), Indian Society and the Making of the British Empire (The New Cambridge History of India), Cambridge University Press. (2001b), "India in the 1940s", in Winks, Robin (ed.), Oxford History of the British Empire: Historiography, Oxford University Press, pp. 231–242, ISBN 0-19-924680-7
+
+Topics of History of the British Raj: india, british, indian, press, university, history, government, oxford.
+
+After the Indian Rebellion of 1857, the British Government took over the administration from Company rule in India to establish the British Raj there. Wolpert, Stanley (2003), A New History of India, Oxford University Press. (1990), Indian Society and the Making of the British Empire (The New Cambridge History of India), Cambridge University Press.
+
+(2000), Empire and Information: Intelligence Gathering and Social Communication in India, 1780–1870 (Cambridge Studies in Indian History and Society), Cambridge University Press. Ramusack, Barbara (2004), The Indian Princes and their States (The New Cambridge History of India), Cambridge University Press. Wolpert, Stanley (2006), Shameful Flight: The Last Years of the British Empire in India, Oxford University Press, ISBN 978-0-19-515198-5.
+
+Klein, Ira (July 2000), "Materialism, Mutiny and Modernization in British India", Modern Asian Studies, 34 (3), Cambridge University Press: 545–580, doi:10.1017/S0026749X00003656, JSTOR 313141, S2CID 143348610 (2001a), "Imperial India, 1858–1914", in Porter, Andrew (ed.), Oxford History of the British Empire: The Nineteenth Century, Oxford University Press, pp. 422–446, ISBN 0-19-924678-5 (2001b), "India in the 1940s", in Winks, Robin (ed.), Oxford History of the British Empire: Historiography, Oxford University Press, pp. 231–242, ISBN 0-19-924680-7
+
+Raychaudhuri, Tapan (2001), "India, 1858 to the 1930s", in Winks, Robin (ed.), Oxford History of the British Empire: Historiography, Oxford University Press, pp. 214–230, ISBN 0-19-924680-7 (2001), "India, 1818–1860: The Two Faces of Colonialism", in Porter, Andrew (ed.), Oxford History of the British Empire: The Nineteenth Century, Oxford University Press, pp. 395–421, ISBN 0-19-924678-5 (1921), India in the British Period: Being Part III of the Oxford History of India, Clarendon Press.
