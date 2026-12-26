@@ -142,7 +142,17 @@ function tokens(text){
   }
   return out;
 }
-function sentences(t){return t.replace(/\b(c|ca|d|e\.g|i\.e|etc|vs|Dr|Mr|Mrs|Ms|St|No|vol|pp|fl|b|r)\.\s/g,"$1\u0000 ").split(/(?<=[.!?])\s+|\n+/).map(s=>s.replace(/\u0000/g,".").trim()).filter(Boolean);}
+function sentences(t){
+  const parts=t.replace(/\b(c|ca|d|e\.g|i\.e|etc|vs|Dr|Mr|Mrs|Ms|St|No|vol|pp|fl|b|r)\.\s/g,"$1\u0000 ").split(/(?<=[.!?])\s+|\n+/);
+  const out=[];
+  for(const part of parts){
+    const s=part.replace(/\u0000/g,".").trim();
+    if(!s)continue;
+    if(out.length&&/[!?]$/.test(out[out.length-1])&&/^[a-z]/.test(s))out[out.length-1]+=" "+s;   // "Title!" + "is a ..."
+    else out.push(s);
+  }
+  return out;
+}
 
 /* ---------- search index ---------- */
 let chunks=[],df={},idf={},avg=1,base=[];
@@ -232,7 +242,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;if(qlistDirty){qlistDirty=false;buildQuestions();}scheduleNext();showPred();
-  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v22 (2026-12-26)";
+  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v23 (2026-12-26)";
 }
 
 /* ---------- pages are fetched only when a question needs them ---------- */
@@ -315,35 +325,36 @@ function isDefinition(s,qs,c){
   return /\s(is|are|was|were|refers to|means|describes|consists of)\s/.test(w);
 }
 function answer(q,loose){
-  const qs=new Set(tokens(q)),hits=search(q);
+  const qs=new Set(tokens(q)),hits=search(q,8);
   if(!hits.length||hits[0][0]<MIN_SCORE)return{text:UNKNOWN,src:[]};
   if(!loose&&hits[0][2]<0.6)return{text:UNKNOWN,src:[]};   // the question's words must really be in the text
   const top=hits[0][1];
   const named=[...qs].some(t=>top.st.has(t))||(top.o===1&&[...qs].some(t=>tokens(top.t.slice(0,260)).includes(t)));
   if(!named)return{text:UNKNOWN,src:[]};   // no page is about this word: look it up instead of quoting a mention
-  const seen=new Set(),picked=[],used=[];
-  for(const [,c] of hits){
+  const page=chunks.filter(c=>c.s===top.s).sort((a,b)=>a.o-b.o);   // the whole page, in reading order
+  const cand=[];let n=0;
+  for(const c of page){
     const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,""))
       .map(s=>/^[a-z]/.test(s)&&c.title?c.title+" "+s:s)
-      .filter(s=>!/^Topics of /.test(s)&&s.split(/\s+/).length>=4);
-    if(!ss.length)continue;
-    const defIdx=ss.findIndex(s=>isDefinition(s,qs,c));
-    const scored=ss.map((s,i)=>{const tk=[...new Set(tokens(s))],ov=tk.filter(t=>qs.has(t)).length;
-      return{i,s,ov,rel:ov/(1+Math.log(1+tk.length))};}).filter(x=>x.ov>0);
-    if(!scored.length&&defIdx<0)continue;
-    let idx=scored.sort((a,b)=>b.rel-a.rel||a.i-b.i).slice(0,3).map(x=>x.i);
-    if(defIdx>=0)idx=[defIdx].concat(idx.filter(i=>i!==defIdx));          // the definition sentence leads
-    else{const firstReal=ss.findIndex(s=>!/^Source: https?:/.test(s)&&tokens(s).length>=4);
-      if(firstReal>=0&&!idx.includes(firstReal))idx.push(firstReal);}   // otherwise the page's opening line
-    idx=idx.slice(0,2);
-    let took=0;
-    for(const i of idx){const s=cleanSentence(ss[i]),key=s.toLowerCase();if(!s||seen.has(key))continue;seen.add(key);picked.push(s);took=1;if(picked.length>=2)break;}
-    if(took){used.push(c.s);break;}   // one page per answer: never mix sentences from different pages
+      .filter(s=>!/^Topics of /.test(s)&&s.split(/\s+/).length>=4&&!/:\s*([a-z][a-z'-]+,\s*){2,}/i.test(s));
+    for(const s of ss){
+      const tk=[...new Set(tokens(s))],ov=tk.filter(t=>qs.has(t)).length;
+      cand.push({i:n++,s,ov,rel:ov/(1+Math.log(1+tk.length)),def:isDefinition(s,qs,c)});
+    }
+  }
+  if(!cand.length)return{text:UNKNOWN,src:[]};
+  const def=cand.find(x=>x.def)||cand.find(x=>x.ov>0);            // the definition leads
+  const rest=cand.filter(x=>x!==def&&x.ov>0).sort((a,b)=>b.rel-a.rel||a.i-b.i).slice(0,4).sort((a,b)=>a.i-b.i);
+  const seen=new Set(),picked=[];
+  for(const x of (def?[def,...rest]:rest)){
+    const t=tidyText([x.s],top),k=t.toLowerCase();
+    if(!t||seen.has(k))continue;
+    seen.add(k);picked.push(t);
+    if(picked.length>=5)break;
   }
   if(!picked.length)return{text:UNKNOWN,src:[]};
-  const clean=tidyText(picked,hits[0][1]);
-  if(!clean)return{text:UNKNOWN,src:[]};
-  const res={text:clean,src:[...new Set(used)]};
+  const text=picked.length>1?picked[0]+"\n\n"+picked.slice(1).map(x=>"• "+x).join("\n"):picked[0];
+  const res={text,src:[top.s]};
   if(badAnswer(q,res))return{text:UNKNOWN,src:[]};   // self-check: junk goes back to the lookup path
   return res;
 }
