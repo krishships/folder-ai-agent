@@ -34,9 +34,8 @@ body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit
 .page-lead{font-size:14px;color:var(--muted);margin:12px 0 0}
 #act,#srv{font-size:13px;color:var(--muted);margin:6px 0 0}
 #act:empty,#srv:empty,.page-lead:empty{display:none}
-#log,#tout{flex:1;overflow-y:auto;padding:4px 0 18px;min-height:0}
+#log{flex:1;overflow-y:auto;padding:4px 0 18px;min-height:0}
 #log{display:flex;flex-direction:column;gap:12px}
-#tout{font:13px/1.5 ui-monospace,monospace;white-space:pre-wrap;word-break:break-word;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:18px}
 .m{max-width:min(88%,760px);padding:14px 17px;border-radius:18px;white-space:pre-wrap;word-wrap:break-word;font-size:15.5px;line-height:1.6;animation:msgIn .28s cubic-bezier(.2,.75,.3,1) both}
 @keyframes msgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .ai{background:var(--white);border:1px solid rgba(20,22,20,.06);box-shadow:0 1px 2px rgba(16,18,16,.04),0 20px 44px -30px rgba(16,18,16,.35);align-self:flex-start}
@@ -89,7 +88,6 @@ form button:hover{transform:translateY(-2px);background:#343634}
 <div class="nav-label">Ask</div>
 <nav class="nav" aria-label="Main navigation">
 <button data-t="chat" class="on" type="button">Chat</button>
-<button data-t="term" type="button">Terminal</button>
 <div class="sep" aria-hidden="true"></div>
 <button data-a="new" type="button">+ New chat</button>
 <button data-a="sum" type="button">Summary</button>
@@ -114,12 +112,6 @@ form button:hover{transform:translateY(-2px);background:#343634}
 </div>
 <div id="pred" class="pred" aria-label="Next word suggestions" hidden></div>
 <form id="f"><input id="q" placeholder="Ask something… or /help" autocomplete="off" aria-label="Ask a question"><button type="submit">Send</button></form>
-</section>
-<section id="termv" class="page" hidden>
-<div class="page-top"><span class="crumb">Live tool · open source</span></div>
-<header class="page-head"><h1>Terminal</h1><p class="page-lead">Type help to see what the terminal can do.</p></header>
-<pre id="tout"></pre>
-<form id="tf"><input id="tq" placeholder="$ help" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"><button type="submit">Run</button></form>
 </section>
 </main>
 <script>
@@ -204,7 +196,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;scheduleNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v11 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v12 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],res=[];
@@ -390,7 +382,7 @@ async function say(text,src){ // typewriter effect, then save
   });
 }
 function showTab(n){
-  $("chatv").hidden=n!=="chat";$("termv").hidden=n!=="term";
+  $("chatv").hidden=false;
   document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===n));
 }
 
@@ -430,58 +422,14 @@ function generate(M,prompt,n=300,temp=0.8){
   return out;
 }
 
-/* ---------- terminal (runs in your browser, read-only on the brain) ---------- */
-function files(){const m={};chunks.forEach(c=>(m[c.s]=m[c.s]||[]).push(c.t));return m;}
-function calc(e){
-  if(!/^[\d+\-*/().%\s^]+$/.test(e))throw new Error("only numbers and + - * / ( ) % ^");
-  return String(Function('"use strict";return ('+e.replace(/\^/g,"**")+')')());
-}
-let PY;
-async function loadPy(print){
-  if(PY)return PY;
-  print("loading Python (about 10 MB, first time only)…");
-  await new Promise((ok,bad)=>{const s=document.createElement("script");
-    s.src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js";s.onload=ok;s.onerror=()=>bad(new Error("could not load Pyodide"));document.head.appendChild(s);});
-  PY=await loadPyodide();return PY;
-}
-const HELP_T="ls [filter]   list files in the brain\ncat FILE      show a file\nhead FILE [n] first n lines\ngrep WORD     search all files\nwc FILE       count lines/words\nask QUESTION  ask the AI\ngen TEXT      generate text with the from-scratch model\ncalc 2+2*3    calculator\npy CODE       run Python (real Python in your browser)\ndate  echo  history  clear";
-async function runCmd(line,print){
-  const [cmd,...rest]=line.trim().split(/\s+/),arg=rest.join(" "),F=files();
-  switch(cmd){
-    case"":return;
-    case"help":return print(HELP_T);
-    case"clear":$("tout").textContent="";return;
-    case"date":return print(new Date().toString());
-    case"echo":return print(arg);
-    case"ls":{const k=Object.keys(F).filter(n=>n.includes(arg)).sort();return print(k.length?k.join("\n"):"(no files)");}
-    case"cat":{const k=Object.keys(F).find(n=>n===arg)||Object.keys(F).find(n=>n.includes(arg));return print(k&&arg?F[k].join("\n\n"):"cat: no such file");}
-    case"head":{const n=+rest[rest.length-1]||10,name=isNaN(+rest[rest.length-1])?arg:rest.slice(0,-1).join(" ");
-      const k=Object.keys(F).find(x=>x.includes(name));return print(k?F[k].join("\n").split("\n").slice(0,n).join("\n"):"head: no such file");}
-    case"wc":{const k=Object.keys(F).find(x=>x.includes(arg));if(!k||!arg)return print("wc: no such file");
-      const t=F[k].join("\n");return print(t.split("\n").length+" lines "+t.split(/\s+/).length+" words "+t.length+" chars  "+k);}
-    case"grep":{if(!arg)return print("usage: grep WORD");const out=[];
-      for(const [n,a] of Object.entries(F))for(const t of a)for(const l of t.split("\n"))if(l.toLowerCase().includes(arg.toLowerCase()))out.push(n+": "+l.slice(0,160));
-      return print(out.slice(0,40).join("\n")||"(no matches)");}
-    case"history":return print(cur.msgs.filter(m=>m.r==="me").map((m,i)=>(i+1)+"  "+m.t).join("\n")||"(empty)");
-    case"calc":try{return print(calc(arg));}catch(e){return print("calc: "+e.message);}
-    case"ask":{const r=answer(arg);return print(r.text+(r.src.length?"\n[from: "+r.src.join(", ")+"]":""));}
-    case"gen":{const M=await loadModel();return print(M?generate(M,arg||"\n",300):"No model yet. Run the workflow after the brain has 3000+ characters.");}
-    case"py":{try{const py=await loadPy(print);
-      py.setStdout({batched:s=>print(s)});py.setStderr({batched:s=>print(s)});
-      const r=await py.runPythonAsync(arg);if(r!==undefined)print(String(r));}catch(e){print(String(e.message||e).split("\n").slice(-3).join("\n"));}return;}
-    default:print(cmd+": command not found (type help)");
-  }
-}
-
 /* ---------- slash commands ---------- */
-const HELP_C="/new  new chat\n/summary  summary of this chat\n/remember FACT  I keep it forever on this device\n/memory  show what I remember\n/forget  clear memory + learned pages\n/teach question = answer\n/learn TOPIC  read Wikipedia now\n/gen TEXT  generate text with my own trained model\n/connect URL TOKEN  link your private training server\n/server  server status\n/disconnect  unlink the server\n/terminal  open the terminal\n/export  download this chat\n/clear  start a new chat\n\nChats are not saved: each visit starts a new chat.";
+const HELP_C="/new  new chat\n/summary  summary of this chat\n/remember FACT  I keep it forever on this device\n/memory  show what I remember\n/forget  clear memory + learned pages\n/teach question = answer\n/learn TOPIC  read Wikipedia now\n/gen TEXT  generate text with my own trained model\n/connect URL TOKEN  link your private training server\n/server  server status\n/disconnect  unlink the server\n/export  download this chat\n/clear  start a new chat\n\nChats are not saved: each visit starts a new chat.";
 async function slash(v){
   const [c,...r]=v.split(/\s+/),arg=r.join(" ");
   switch(c){
     case"/help":return say(HELP_C);
     case"/new":newChat();showTab("chat");return;
     case"/chats":return say("Chat history is off. Nothing is saved: each visit starts a new chat.");
-    case"/terminal":return showTab("term");
     case"/summary":{const s=summarize(cur.msgs);if(!s){setAct("Nothing to summarize yet.");setTimeout(()=>setAct(""),2500);return;}return say("Summary of this chat:\n"+s);}
     case"/remember":{if(!arg)return say("Use: /remember something");const m=ls("memory");m.push(arg);lsSet("memory",m);reload();return say("Remembered: "+arg);}
     case"/memory":{const m=ls("memory");return say(m.length?"I remember:\n"+m.map((x,i)=>(i+1)+". "+x).join("\n"):"Nothing remembered yet. Use /remember.");}
@@ -565,12 +513,6 @@ $("q").addEventListener("input",()=>{if(predRaf)return;predRaf=requestAnimationF
 $("q").addEventListener("keydown",e=>{
   if(e.key==="Tab"&&!$("pred").hidden){const b=$("pred").querySelector("button");if(b){e.preventDefault();acceptPred(b.textContent);}}
 });
-$("tf").addEventListener("submit",async e=>{
-  e.preventDefault();const v=$("tq").value;$("tq").value="";
-  const out=$("tout"),print=s=>{out.textContent+=s+"\n";out.scrollTop=1e9;};
-  print("$ "+v);
-  try{await runCmd(v,print);}catch(err){print("error: "+err.message);}
-});
 document.querySelectorAll("nav button[data-t]").forEach(b=>b.onclick=()=>showTab(b.dataset.t));
 document.querySelectorAll("nav button[data-a]").forEach(b=>b.onclick=async()=>{
   if(busy)return;showTab("chat");
@@ -581,7 +523,7 @@ setInterval(pollSrv,30000);
 
 fetch("index.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
   base=(d.chunks||[]).map(c=>Array.isArray(c)?{s:c[0],t:c[1]}:c);reload();newChat();
-  $("tout").textContent="Terminal. Type help.\n";pollSrv();
+  pollSrv();
 }).catch(()=>{$("stat").textContent="could not load index.json";if(!cur)newChat();});
 
 </script>
