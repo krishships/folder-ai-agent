@@ -31,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: ${{ vars.PRIVATE_REPO }}   # e.g. YOURNAME/my-ai-private
+          repository: ${{ format('{0}/folder-ai-source', github.repository_owner) }}   # the private source repo (it was renamed from malwarenever-gif/Private_files)
           token: ${{ secrets.PRIVATE_TOKEN }}
           ref: main
           path: private
