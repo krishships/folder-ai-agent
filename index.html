@@ -44,11 +44,12 @@ body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit
 .src{display:block;width:fit-content;margin-top:10px;padding:4px 10px;border-radius:999px;background:#f0f1ee;color:#626560;font-size:12px;line-height:1.4}
 .m a{color:var(--green);text-decoration:underline}
 pre{margin:8px 0;padding:12px;background:var(--soft);border-radius:12px;overflow-x:auto;font-size:13px}
-.pred{display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding:0 0 10px}
+.pred{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:0 0 11px}
 .pred[hidden]{display:none}
-.pred span{font-size:12px;color:var(--muted)}
-.pred button{padding:6px 12px;border-radius:999px;border:0;background:#ededeb;color:#4d514d;font-size:13px;transition:background .2s,color .2s}
-.pred button:hover{background:#e2e3e0;color:var(--ink)}
+.pred span{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#8a8c88;margin-right:2px}
+.pred button{padding:5px 11px;border-radius:999px;border:0;background:#f0f1ee;color:#4d514d;font-size:12.5px;transition:background .2s,color .2s,transform .2s}
+.pred button:hover{background:#e2e3e0;color:var(--ink);transform:translateY(-1px)}
+.pred button:active{transform:none}
 .chips{display:flex;flex-wrap:wrap;gap:9px;padding:2px 0 18px}
 .chips[hidden]{display:none}
 .chips button{height:42px;padding:0 16px;border-radius:999px;border:0;background:#ededeb;color:#4d514d;font-size:14px;transition:background .2s,color .2s,transform .2s}
@@ -187,6 +188,7 @@ function predict(text){
 function showPred(){
   if(nextDirty&&$("q").value.trim()){nextDirty=false;buildNext();}
   const el=$("pred"),q=$("q").value,p=el&&q.trim()?predict(q):[];
+  if($("chips"))$("chips").hidden=!!q.trim()||!!(cur&&cur.msgs.some(m=>m.r==="me"));
   if(!el)return;
   el.textContent="";
   if(!p.length){el.hidden=true;return;}
@@ -202,7 +204,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;scheduleNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v9 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v10 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],res=[];
@@ -300,7 +302,7 @@ try{localStorage.removeItem("chats_v1");localStorage.removeItem("learned");}catc
 const LEARN_KEY="learned_v2";
 let cur=null;
 function newChat(){cur={id:Date.now(),title:"New chat",msgs:[]};renderLog();}
-function push(r,t,src){cur.msgs.push({r,t,src:src||[]});if(r==="me"&&cur.title==="New chat"){cur.title=t.slice(0,40);$("title").textContent=cur.title;}}
+function push(r,t,src){cur.msgs.push({r,t,src:src||[]});if(r==="me"&&cur.title==="New chat"){cur.title=t.charAt(0).toUpperCase()+t.slice(1,40);$("title").textContent=cur.title;}}
 
 /* ---------- history summary (extractive, no model needed) ---------- */
 function pairs(msgs){
@@ -335,9 +337,17 @@ function renderText(el,text){
     else if(part)el.appendChild(document.createTextNode(part));
   });
 }
+function srcLabel(x){
+  if(/^wikipedia:\s*/i.test(x))return "Wikipedia · "+x.replace(/^wikipedia:\s*/i,"");
+  if(/^web\//.test(x))return x.replace(/^web\//,"").replace(/\.\w+$/,"").replace(/-[0-9a-f]{6,}$/,"").replace(/[-_]+/g," ").replace(/^./,c=>c.toUpperCase());
+  if(x==="memory")return "your notes";
+  if(/^taught/i.test(x))return "you taught me";
+  return x;
+}
+function srcSpan(src){const s=document.createElement("span");s.className="src";s.textContent="from: "+src.map(srcLabel).join(" · ");return s;}
 function bubble(r,text,src){
   const d=document.createElement("div");d.className="m "+r;renderText(d,text);
-  if(src&&src.length){const s=document.createElement("span");s.className="src";s.textContent="from: "+src.join(", ");d.appendChild(s);}
+  if(src&&src.length)d.appendChild(srcSpan(src));
   $("log").appendChild(d);$("log").scrollTop=1e9;return d;
 }
 function renderLog(){
@@ -354,7 +364,7 @@ async function say(text,src){ // typewriter effect, then save
   await new Promise(res=>{
     let i=0;
     const done=()=>{ if(plain)d.textContent=text;else renderText(d,text);
-      if(src&&src.length){const s=document.createElement("span");s.className="src";s.textContent="from: "+src.join(", ");d.appendChild(s);} res(); };
+      if(src&&src.length)d.appendChild(srcSpan(src)); res(); };
     if(!plain){ // code blocks: keep the existing renderer
       const t=setInterval(()=>{i+=step;renderText(d,text.slice(0,i));$("log").scrollTop=1e9;if(i>=text.length){clearInterval(t);done();}},16);
       return;
