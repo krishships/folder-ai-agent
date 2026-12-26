@@ -10,7 +10,7 @@
 :root{--paper:#f7f7f5;--white:#fff;--ink:#171817;--muted:#747773;--line:#e7e8e5;--soft:#eeeeeb;--green:#39b56b;--rail:278px;--display:'Space Grotesk',system-ui,sans-serif;--body:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
-body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased;display:flex}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased;display:flex;height:100dvh;overflow:hidden}
 .side{position:fixed;inset:0 auto 0 0;width:var(--rail);padding:30px 23px 22px;background:#fbfbfa;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}
 .brand-mark{width:54px;height:54px;margin:0 4px 22px;border-radius:16px;background:var(--ink);color:#fff;display:grid;place-items:center;font:700 23px/1 var(--display);letter-spacing:-.06em;text-decoration:none}
 .identity{padding:0 4px 30px}
@@ -24,7 +24,7 @@ body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit
 .nav .sep{height:1px;background:var(--line);margin:9px 4px}
 .side-bottom{margin-top:auto;color:#92948f;font-size:13px;padding:20px 5px 0}
 .side-bottom a{color:var(--ink);border-bottom:1px solid #c9cac6;text-decoration:none}
-.content{margin-left:var(--rail);flex:1;min-width:0;display:flex;flex-direction:column;min-height:100vh}
+.content{margin-left:var(--rail);flex:1;min-width:0;display:flex;flex-direction:column;min-height:0;height:100dvh;overflow:hidden}
 .page{flex:1;min-height:0;display:flex;flex-direction:column;padding:42px clamp(20px,5vw,64px) 22px;max-width:1100px;width:100%;margin:0 auto}
 .page[hidden]{display:none}
 .page-top{display:flex;justify-content:flex-end;margin-bottom:34px}
@@ -34,8 +34,8 @@ body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);-webkit
 .page-lead{font-size:14px;color:var(--muted);margin:12px 0 0}
 #act,#srv{font-size:13px;color:var(--muted);margin:6px 0 0}
 #act:empty,#srv:empty,.page-lead:empty{display:none}
-#log{flex:1;overflow-y:auto;padding:4px 0 18px;min-height:0}
-#log{display:flex;flex-direction:column;gap:12px}
+#scroll{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;padding:4px 0 0}
+#log{display:flex;flex-direction:column;gap:12px;padding:0 0 4px}
 .m{max-width:min(88%,760px);padding:14px 17px;border-radius:18px;white-space:pre-wrap;word-wrap:break-word;font-size:15.5px;line-height:1.6;animation:msgIn .28s cubic-bezier(.2,.75,.3,1) both}
 @keyframes msgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .ai{background:var(--white);border:1px solid rgba(20,22,20,.06);box-shadow:0 1px 2px rgba(16,18,16,.04),0 20px 44px -30px rgba(16,18,16,.35);align-self:flex-start}
@@ -54,8 +54,8 @@ pre{margin:8px 0;padding:12px;background:var(--soft);border-radius:12px;overflow
 .chips button{height:42px;padding:0 16px;border-radius:999px;border:0;background:#ededeb;color:#4d514d;font-size:14px;transition:background .2s,color .2s,transform .2s}
 .chips button:hover{background:#e2e3e0;color:var(--ink);transform:translateY(-2px)}
 :focus-visible{outline:2px solid #171817;outline-offset:2px;border-radius:8px}
-#log{scrollbar-width:thin;overscroll-behavior:contain}
-form{display:flex;gap:10px;padding:12px 0 0;border-top:1px solid var(--line);position:sticky;bottom:0;background:var(--paper)}
+#scroll{scrollbar-width:thin;overscroll-behavior:contain}
+form{display:flex;gap:10px;padding:12px 0 0;border-top:1px solid var(--line);background:var(--paper);flex:0 0 auto}
 input{flex:1;min-width:0;font:inherit;padding:13px 16px;border-radius:12px;border:1px solid var(--line);background:var(--white);color:var(--ink)}
 input:focus{outline:2px solid #17181733;outline-offset:1px}
 button{font:inherit;cursor:pointer}
@@ -63,8 +63,8 @@ form button{min-height:48px;padding:11px 20px;border-radius:12px;border:0;backgr
 form button:hover{transform:translateY(-2px);background:#343634}
 @media(max-width:900px){:root{--rail:230px}}
 @media(max-width:680px){
- body{display:block}
- .side{position:sticky;top:0;width:100%;height:auto;padding:11px 14px;border-right:0;border-bottom:1px solid var(--line);background:#fbfbf9f2;backdrop-filter:blur(14px);flex-direction:row;align-items:center;gap:12px;flex-wrap:wrap}
+ body{display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+ .side{position:static;flex:0 0 auto;width:100%;height:auto;padding:11px 14px;border-right:0;border-bottom:1px solid var(--line);background:#fbfbf9f2;backdrop-filter:blur(14px);flex-direction:row;align-items:center;gap:12px;flex-wrap:wrap}
  .brand-mark{width:42px;height:42px;margin:0;border-radius:13px;font-size:19px}
  .identity{padding:0;flex:1}
  .identity-name{font-size:15px}.identity-role{font-size:12px;margin-top:2px}
@@ -73,9 +73,12 @@ form button:hover{transform:translateY(-2px);background:#343634}
  .nav::-webkit-scrollbar{display:none}
  .nav button{flex:0 0 auto;font-size:14px;padding:9px 13px;border-radius:11px}
  .nav .sep{display:none}
- .content{margin:0;min-height:0}
- .page{padding:22px 16px 12px}
- .page-head h1{font-size:clamp(32px,10vw,42px)}
+ .content{margin:0;min-height:0;height:auto;flex:1;overflow:hidden}
+ .page{padding:10px 16px 10px;overflow:hidden}
+ .page-top{display:none}
+ .page-head{margin-bottom:12px}
+ .page-head h1{font-size:clamp(26px,8vw,34px)}
+ .page-lead{margin-top:6px;font-size:13px}
  .m{max-width:92%;padding:12px 14px;font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -103,12 +106,14 @@ form button:hover{transform:translateY(-2px);background:#343634}
 <p id="act"></p>
 <p id="srv"></p>
 </header>
+<div id="scroll">
 <div id="log"></div>
 <div id="chips" class="chips" aria-label="Suggested questions">
 <button type="button">What is machine learning?</button>
 <button type="button">What is a neural network?</button>
 <button type="button">What is a large language model?</button>
 <button type="button">What is Godot?</button>
+</div>
 </div>
 <div id="pred" class="pred" aria-label="Next word suggestions" hidden></div>
 <form id="f"><input id="q" placeholder="Ask something… or /help" autocomplete="off" aria-label="Ask a question"><button type="submit">Send</button></form>
@@ -196,7 +201,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;scheduleNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v14 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v15 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],res=[];
@@ -231,6 +236,7 @@ function answer(q,loose){
   const qs=new Set(tokens(q)),hits=search(q);
   if(!hits.length||hits[0][0]<MIN_SCORE)return{text:UNKNOWN,src:[]};
   if(!loose&&hits[0][2]<0.6)return{text:UNKNOWN,src:[]};   // the question's words must really be in the text
+  if(![...qs].some(t=>hits[0][1].st.has(t)))return{text:UNKNOWN,src:[]};   // no page is about this word: look it up instead of quoting a mention
   const seen=new Set(),picked=[],used=[];
   for(const [,c] of hits){
     const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,"")).filter(s=>!/^Topics of /.test(s)&&s.split(/\s+/).length>=4);
@@ -363,10 +369,11 @@ function srcLabel(x){
   return x;
 }
 function srcSpan(src){const s=document.createElement("span");s.className="src";s.textContent="from: "+src.map(srcLabel).join(" · ");return s;}
+function stickBottom(){const L=$("scroll");if(L.scrollHeight-L.scrollTop-L.clientHeight<140)L.scrollTop=L.scrollHeight;}
 function bubble(r,text,src){
   const d=document.createElement("div");d.className="m "+r;renderText(d,text);
   if(src&&src.length)d.appendChild(srcSpan(src));
-  $("log").appendChild(d);$("log").scrollTop=1e9;return d;
+  $("log").appendChild(d);stickBottom();return d;
 }
 function renderLog(){
   $("log").textContent="";
@@ -384,10 +391,10 @@ async function say(text,src){ // typewriter effect, then save
     const done=()=>{ if(plain)d.textContent=text;else renderText(d,text);
       if(src&&src.length)d.appendChild(srcSpan(src)); res(); };
     if(!plain){ // code blocks: keep the existing renderer
-      const t=setInterval(()=>{i+=step;renderText(d,text.slice(0,i));$("log").scrollTop=1e9;if(i>=text.length){clearInterval(t);done();}},16);
+      const t=setInterval(()=>{i+=step;renderText(d,text.slice(0,i));stickBottom();if(i>=text.length){clearInterval(t);done();}},16);
       return;
     }
-    const tick=()=>{ i+=step; d.textContent=text.slice(0,i); $("log").scrollTop=1e9;
+    const tick=()=>{ i+=step; d.textContent=text.slice(0,i); stickBottom();
       if(i<text.length)requestAnimationFrame(tick); else done(); };
     requestAnimationFrame(tick);
   });
