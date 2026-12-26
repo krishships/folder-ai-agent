@@ -707,6 +707,10 @@ $("f").addEventListener("submit",async e=>{
       const it=intent(v);
       if(it){await say(it);return;}
       if(!tokens(v).length){await say("That has no word I can look up. Ask something like \"what is anime?\" or type /help.");return;}
+      if(v.length>200||(/^(build|create|make|write|fix|add|implement|debug|generate|refactor|set ?up|install)\b/i.test(v.trim())&&!/\?$/.test(v.trim()))){
+        await say("That sounds like a job for the coding agent, senpai — I only answer questions from the pages I've read. Try the agent at krishships.github.io/folder-ai-agent/agent, or ask me something like \"what is Godot?\" or \"what is a platformer?\"");
+        return;
+      }
       setAct("Finding the page…");
       await ensurePages(expand(v));
       setAct("");
