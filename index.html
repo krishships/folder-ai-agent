@@ -126,7 +126,7 @@ form button:hover{transform:translateY(-2px);background:#343634}
 </section>
 </main>
 <script>
-const STOP=new Set("a an the is are was were be to of in on at for and or it this that what why how who when where do does did i you me my can with as by from tell about explain define describe meaning mean please could would should know want need give list show say ask make use example thing work anything something everything nothing anyone someone everyone anybody somebody everybody whatever whenever wherever whoever however any some all more most less other another such own too very just also only even still yet".split(" "));
+const STOP=new Set("a an the is are was were be to of in on at for and or it this that what why how who when where do does did i you me my can with as by from tell about explain define describe meaning mean please could would should know want need give list show say ask make use example thing work anything something everything nothing anyone someone everyone anybody somebody everybody whatever whenever wherever whoever however any some all more most less other another such own too very just also only even still yet senpai chan kun sama onegai arigato".split(" "));
 const STOP2=new Set(("a an the and or but if then than so of to in on at for from by with as is are was were be been being it its this that these those i you he she we they them his her our your their my me not no do does did done have has had will would can could should may might about into over after before also just more most other some such only very there here what which who whom when where why how all any each both few many much own same too up down out off again further once").split(" "));
 const MIN_SCORE=1.0,MAXLEARN=150;
 
@@ -242,7 +242,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;if(qlistDirty){qlistDirty=false;buildQuestions();}scheduleNext();showPred();
-  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v27 (2026-12-26)";
+  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v28 (2026-12-26)";
 }
 
 /* ---------- pages are fetched only when a question needs them ---------- */
@@ -347,7 +347,7 @@ function answer(q,loose){
   for(const c of page){
     const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,""))
       .map(s=>/^[a-z]/.test(s)&&c.title?c.title+" "+s:s)
-      .filter(s=>!/^Topics of /.test(s)&&s.split(/\s+/).length>=4&&!/:\s*([a-z][a-z'-]+,\s*){2,}/i.test(s));
+      .filter(s=>!/^Topics of /.test(s)&&!/^List of /i.test(s)&&s.split(/\s+/).length>=4&&!/:\s*([a-z][a-z'-]+,\s*){2,}/i.test(s));
     for(const s of ss){
       const tk=[...new Set(tokens(s))],ov=tk.filter(t=>qs.has(t)).length;
       cand.push({i:n++,s,ov,rel:ov/(1+Math.log(1+tk.length)),def:isDefinition(s,qs,c)});
@@ -367,6 +367,7 @@ function answer(q,loose){
   const text=picked.length>1?picked[0]+"\n\n"+picked.slice(1).map(x=>"• "+x).join("\n"):picked[0];
   const res={text,src:[top.s]};
   if(badAnswer(q,res))return{text:UNKNOWN,src:[]};   // self-check: junk goes back to the lookup path
+  res.text=animeVoice(q,text);                        // say it like an anime fan would
   return res;
 }
 function tidyText(sents,c){   // rewrite the picked sentences into clean prose
@@ -387,6 +388,15 @@ function tidyText(sents,c){   // rewrite the picked sentences into clean prose
   }
   return out.join(" ").replace(/\s+/g," ").replace(/\s+([,.;:!?])/g,"$1")
     .replace(/^./,c=>c.toUpperCase()).trim();
+}
+const VOICE_OPEN=["Ooh, {t}! ","Hai hai, senpai! ","Naruhodo, {t}! ","Oh! {t}, right? ","Sugoi, senpai! "];
+const VOICE_END=[" — that's the gist, senpai! (≧▽≦)"," — hope that helps, senpai! (｡•̀ᴗ-)✧"," — that's what I know, senpai! (≧▽≦)"," — got it, senpai? ✨"];
+function animeVoice(q,text){
+  const w=(String(q).match(/[A-Za-z][A-Za-z0-9'-]+/g)||[]).filter(x=>!STOP.has(x.toLowerCase())&&x.length>2);
+  let t=(w.slice(0,3).join(" ")||"that").replace(/[^A-Za-z0-9 ]/g,"").trim();
+  t=t.charAt(0).toUpperCase()+t.slice(1);
+  let h=0;for(const ch of String(q))h=(h*31+ch.charCodeAt(0))>>>0;
+  return VOICE_OPEN[h%VOICE_OPEN.length].replace("{t}",t)+text+VOICE_END[(h>>>3)%VOICE_END.length];
 }
 function badAnswer(q,res){   // most sentences must actually mention something the question asked about
   const qs=[...new Set(tokens(q))];
