@@ -1,0 +1,2 @@
+OpenStock. Source: https://github.com/Open-Dev-Society/OpenStock
+OpenStock is OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights built openly, for everyone, forever free. On GitHub it has 22,684 stars, is mainly written in TypeScript, and is licensed under GNU Affero General Public License v3.0.

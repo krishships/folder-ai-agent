@@ -1,0 +1,2 @@
+AI ML Roadmap from scratch. Source: https://github.com/aadi1011/AI-ML-Roadmap-from-scratch
+AI ML Roadmap from scratch is Become skilled in Artificial Intelligence, Machine Learning, Generative AI, Deep Learning, Data Science, Natural Language Processing, Reinforcement Learning and more with this complete 0 to 100 repository. On GitHub it has 4,368 stars, is mainly written in several languages, and is licensed under MIT License.

@@ -1,0 +1,2 @@
+Azure search openai demo. Source: https://github.com/Azure-Samples/azure-search-openai-demo
+Azure search openai demo is A sample app for the Retrieval-Augmented Generation pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and Q&A experiences. On GitHub it has 7,815 stars, is mainly written in Python, and is licensed under MIT License.

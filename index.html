@@ -219,7 +219,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;buildQuestions();scheduleNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v17 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v18 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],res=[];
@@ -273,8 +273,7 @@ function answer(q,loose){
     idx=idx.slice(0,2);
     let took=0;
     for(const i of idx){const s=cleanSentence(ss[i]),key=s.toLowerCase();if(!s||seen.has(key))continue;seen.add(key);picked.push(s);took=1;if(picked.length>=2)break;}
-    if(took)used.push(c.s);
-    if(picked.length>=2)break;
+    if(took){used.push(c.s);break;}   // one page per answer: never mix sentences from different pages
   }
   if(!picked.length)return{text:UNKNOWN,src:[]};
   const res={text:tidyText(picked,hits[0][1])||picked.join(" "),src:[...new Set(used)]};
@@ -345,6 +344,8 @@ async function wikiLearn(topic){
     if(text.length<200||/(may|can) (also )?refer to/i.test(text.slice(0,300)))continue; // skip disambiguation pages
     const c=condense(text.split("\n").map(x=>x.trim()).filter(x=>x.length>=40));
     if(!c)continue;
+    c.summary=c.summary.map(cleanSentence).filter(Boolean);        // same rewrite as the answers: no brackets, tidy spacing
+    c.points=c.points.map(cleanSentence).filter(Boolean);
     const groups=[];for(let i=0;i<c.points.length;i+=3)groups.push(c.points.slice(i,i+3).join(" "));
     const paras=[t+". Source: "+url+"\n"+c.summary.join(" "),"Topics of "+t+": "+c.kw.join(", ")+"."].concat(groups);
     store.push({url,title:t,chunks:paras.map(p=>({s:"wikipedia: "+t,t:p}))});

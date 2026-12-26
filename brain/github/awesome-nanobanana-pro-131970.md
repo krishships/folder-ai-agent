@@ -1,0 +1,2 @@
+Awesome nanobanana pro. Source: https://github.com/ZeroLu/awesome-nanobanana-pro
+Awesome nanobanana pro is An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model. On GitHub it has 10,508 stars, is mainly written in several languages, and is licensed under MIT License.
