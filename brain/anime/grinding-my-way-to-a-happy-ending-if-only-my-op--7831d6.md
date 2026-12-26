@@ -3,6 +3,6 @@ Grinding My Way to a Happy Ending: If Only My OP Big Bro Didn't Make Things So C
 
 Topics of Grinding My Way to a Happy Ending: If Only My OP Big Bro Didn't Make Things So (Sister) Complex!: began, novel, serialization, 2022, volumes, march, 2026, adaptation.
 
-Grinding My Way to a Happy Ending: If Only My OP Big Bro Didn't Make Things So Complex!, also known as Cheat Ani for short, is a Japanese web novel series written by Kotoko. It originally began serialization on the online publication platform Shōsetsuka ni Narō in April 2021. TO Books later began publishing it as a light novel in January 2022, with ten volumes and a side story volume released as of March 2026.
+It originally began serialization on the online publication platform Shōsetsuka ni Narō in April 2021.
 
-A manga adaptation illustrated by Ikuto Nanase began serialization on TO Books's Corona EX website in June 2022, and has been compiled into eight volumes as of March 2026. An anime adaptation has been announced.
+An anime adaptation has been announced.

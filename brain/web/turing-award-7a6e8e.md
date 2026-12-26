@@ -1,12 +1,12 @@
 Turing Award. Source: https://en.wikipedia.org/wiki/Turing_Award
-Turing Award is an annual prize given by the Association for Computing Machinery (ACM) for contributions of lasting and major technical importance to computer science. It is generally recognized as the highest distinction in the field of computer science and is often referred to as the "Nobel Prize in Computing". "Social conditions of outstanding contributions to computer science : a prosopography of Turing Award laureates (1966-2016)".
+Turing Award is an annual prize given by the Association for Computing Machinery for contributions of lasting and major technical importance to computer science. It is generally recognized as the highest distinction in the field of computer science and is often referred to as the "Nobel Prize in Computing". "Social conditions of outstanding contributions to computer science: a prosopography of Turing Award laureates ".
 
 Topics of Turing Award: prize, turing, award, computer, science, acm, won, recipient.
 
-Turing Award is an annual prize given by the Association for Computing Machinery (ACM) for contributions of lasting and major technical importance to computer science. It is generally recognized as the highest distinction in the field of computer science and is often referred to as the "Nobel Prize in Computing". As of 2026, 81 people have been awarded the prize, with the most recent recipients being Charles H.
+As of 2026, 81 people have been awarded the prize, with the most recent recipients being Charles H.
 
 The award is named after Alan Turing, also referred as "Father of Computer Science", who was a British mathematician and reader in mathematics at the University of Manchester. Turing is often credited as being the founder of theoretical computer science and artificial intelligence, and a key contributor to the Allied cryptanalysis of the Enigma cipher during World War II. From 2007 to 2013, the award was accompanied by a prize of US$250,000, with financial support provided by Intel and Google.
 
 Since 2014, the award has been accompanied by a prize of US$1 million, with financial support provided by Google. The first recipient, in 1966, was Alan Perlis. The youngest recipient was Donald Knuth, who won in 1974 at the age of 36, while the oldest recipient was Alfred Aho, who won in 2020 at the age of 79.
 
-Three women have been awarded the prize: Frances Allen (in 2006), Barbara Liskov (in 2008), and Shafi Goldwasser (in 2012). "Social conditions of outstanding contributions to computer science : a prosopography of Turing Award laureates (1966-2016)". ACM Chronological listing of Turing Laureates
+Three women have been awarded the prize: Frances Allen, Barbara Liskov, and Shafi Goldwasser. ACM Chronological listing of Turing Laureates

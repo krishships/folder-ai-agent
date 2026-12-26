@@ -5,7 +5,7 @@ Topics of The Transformers (TV series): series, transformers, animation, first, 
 
 The Transformers is an animated children's science fiction action-adventure television series that originally aired from September 17, 1984, to November 11, 1987, in syndication based upon Hasbro and Takara's Transformers toy line. The first television series in the Transformers franchise, it depicts a war among giant robots that can transform into vehicles and other objects.
 
-The series was produced by Marvel Productions and Sunbow Productions in association with Japanese studio Toei Animation for first-run syndication. Toei co-produced the show as the main animation studio for its first two seasons, having been tasked with creating and finalizing animation models, designing transformation schemes, storyboarding some episodes, and general direction. In the third season, Toei's involvement with the production team was reduced and the animation services were shared with the South Korean studio AKOM.
+Toei co-produced the show as the main animation studio for its first two seasons, having been tasked with creating and finalizing animation models, designing transformation schemes, storyboarding some episodes, and general direction. In the third season, Toei's involvement with the production team was reduced and the animation services were shared with the South Korean studio AKOM.
 
 The show's supervising producer was also AKOM's founder. The fourth season was entirely animated by AKOM. The series was supplemented by a feature film, The Transformers: The Movie, taking place between the second and third seasons.
 

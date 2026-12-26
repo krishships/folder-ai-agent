@@ -3,8 +3,6 @@ The One I Love is a romantic, slice-of-life shōjo manga by Clamp, an all-female
 
 Topics of The One I Love (manga): manga, love, one, stories, while, life, clamp, nekoi.
 
-The One I Love is a romantic, slice-of-life shōjo manga by Clamp, an all-female, manga artist team consisting of Satsuki Igarashi, Mokona, Tsubaki Nekoi, and Nanase Ohkawa. Appearing as a monthly serial in the Japanese manga magazine Monthly Young Rose from December 1993 to June 1995, the twelve stories were collected into a bound volume by Kadokawa Shoten and published in July 1995. The One I Love contains twelve independent manga stories, each focusing on an aspect of love and accompanied by an essay.
-
 Ohkawa wrote the essays while Nekoi illustrated the manga; it was the first time she primarily illustrated a manga by Clamp. Some of the stories draw on the life experiences of the women while others take inspiration from conversations they had with friends. In 2003, Tokyopop licensed The One I Love for an English-language translation in North America, and published it in October 2004.
 
 Viz Media republished the manga in February 2015. The manga has also been translated into other languages. Reviewers have identified a few themes in the collection.

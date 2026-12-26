@@ -3,7 +3,7 @@ When We're in Love is a Japanese manga series written and illustrated by Fuyu Ku
 
 Topics of When We're in Love: hana, nanase, kun, love, manga, friend, box, person.
 
-When We're in Love is a Japanese manga series written and illustrated by Fuyu Kumaoka. It began serialization on Kodansha's shōjo manga magazine Bessatsu Friend in April 2011. Nanase Sakashita is good at playing the role of Model Student but that doesnt stop her from taking an interest in Hana-kun, the schools delinquent.
+It began serialization on Kodansha's shōjo manga magazine Bessatsu Friend in April 2011.
 
 Hana-kun accidentally drops a small box while sneaking around on the school grounds. When Nanase tries to return the box, Hana-kun tells her to keep it for its already too late to give it to the person he likes, who is this person??
 

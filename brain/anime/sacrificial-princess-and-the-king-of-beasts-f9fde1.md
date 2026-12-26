@@ -3,6 +3,4 @@ Sacrificial Princess and the King of Beasts is a Japanese manga series written a
 
 Topics of Sacrificial Princess and the King of Beasts: manga, series, sacrificial, princess, king, beasts, japanese, written.
 
-Sacrificial Princess and the King of Beasts is a Japanese manga series written and illustrated by Yū Tomofuji. It was serialized in Hakusensha's shōjo manga magazine Hana to Yume from November 2015 to October 2020. It is licensed in North America by Yen Press.
-
-An anime television series adaptation produced by J.C.Staff aired from April to September 2023.
+It is licensed in North America by Yen Press.

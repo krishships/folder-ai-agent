@@ -2,5 +2,3 @@ The Tomorrow I Want to See with Kako. Source: https://en.wikipedia.org/wiki/The_
 The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy is a Japanese manga series written and illustrated by Knots. It was serialized on Akita Shoten's Champion Cross website from May 2024 to June 2026, and its chapters were collected in four tankōbon volumes.
 
 Topics of The Tomorrow I Want to See with Kako: tomorrow, want, see, kako, time, loop, romantic, comedy.
-
-The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy is a Japanese manga series written and illustrated by Knots. It was serialized on Akita Shoten's Champion Cross website from May 2024 to June 2026, and its chapters were collected in four tankōbon volumes.

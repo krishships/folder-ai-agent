@@ -3,8 +3,8 @@ Serial Experiments Lain is a Japanese anime television series created and co-pro
 
 Topics of Serial Experiments Lain: lain, series, 1998, japan, serial, experiments, japanese, anime.
 
-Serial Experiments Lain is a Japanese anime television series created and co-produced by Yasuyuki Ueda, written by Chiaki J. Konaka and directed by Ryūtarō Nakamura. Animated by Triangle Staff and featuring original character designs by Yoshitoshi Abe, the series was broadcast for 13 episodes on TV Tokyo and its affiliates from July to September 1998.
+Konaka and directed by Ryūtarō Nakamura.
 
 It follows Lain Iwakura, an adolescent girl in suburban Japan, and her relation to the Wired, a global communications network similar to the internet. Lain features surreal and avant-garde imagery and explores philosophical topics such as reality, identity, and communication. The series incorporates creative influences from computer history, cyberpunk, and conspiracy theories.
 
-Critics and fans have praised Lain for its originality, visuals, atmosphere, themes, and its dark depiction of a world fraught with paranoia, social alienation, and reliance on technology considered insightful of 21st century life. It received the Excellence Prize at the Japan Media Arts Festival in 1998.
+It received the Excellence Prize at the Japan Media Arts Festival in 1998.

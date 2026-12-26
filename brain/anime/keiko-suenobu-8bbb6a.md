@@ -3,6 +3,6 @@ Keiko Suenobu is a female Japanese shōjo manga artist from Kitakyūshū, Fukuok
 
 Topics of Keiko Suenobu: manga, series, life, keiko, suenobu, female, japanese, artist.
 
-Keiko Suenobu is a female Japanese shōjo manga artist from Kitakyūshū, Fukuoka. She graduated from the School of Art and Design at the University of Tsukuba with a major in sculpture. In 2006, Suenobu's manga series, Life won the Kodansha Manga Award for best shōjo manga.
+She graduated from the School of Art and Design at the University of Tsukuba with a major in sculpture.
 
-Life and her manga series Limit were adapted for broadcast as live-action television drama series. Bullying is a recurring theme in her stories.
+Bullying is a recurring theme in her stories.

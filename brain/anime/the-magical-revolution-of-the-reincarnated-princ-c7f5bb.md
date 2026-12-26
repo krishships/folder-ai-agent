@@ -3,8 +3,6 @@ The Magical Revolution of the Reincarnated Princess and the Genius Young Lady is
 
 Topics of The Magical Revolution of the Reincarnated Princess and the Genius Young Lady: series, adaptation, light, karasu, between, anime, novels, princess.
 
-The Magical Revolution of the Reincarnated Princess and the Genius Young Lady is a Japanese light novel series written by Piero Karasu and illustrated by Yuri Kisaragi. The series follows Anisphia, a princess who uses her memories of a past life to pursue her theory of "magicology", and Euphyllia, a talented magic user left disgraced after the kingdom's prince breaks off their engagement. The series was first serialized on the user-generated novel publishing website Shōsetsuka ni Narō between February 2019 and August 2021.
-
 It was later acquired by Fujimi Shobo, which published the series in print between January 2020 and February 2026 under its Fujimi Fantasia Bunko imprint. From July 2020 to March 2026, a manga adaptation with art by Harutsugu Nadaka was serialized in ASCII Media Works' Dengeki Maoh. An anime television series adaptation produced by Diomedéa aired from January to March 2023.
 
 Karasu wrote the original story with the intent to break from conventions found in isekai, a genre of fiction involving travel or reincarnation into different worlds. Accordingly, he wrote Anisphia to only recall a few memories after her reincarnation rather than her full past life and personality. Furthermore, although Karasu did not originally intend to write about yuri, a genre featuring intimate relationships between female characters, he decided to focus more on the main characters' romantic relationship as serialization progressed.

@@ -3,6 +3,4 @@ The Transfer Destination Was a World with few Pharmacists is a Japanese light no
 
 Topics of The Transfer Destination Was a World with few Pharmacists: began, alphapolis', novel, illustrated, serialization, website, regina, manga.
 
-The Transfer Destination Was a World with few Pharmacists is a Japanese light novel series written by Toutetsu and illustrated by Mo. It began serialization as a web novel published on AlphaPolis' website in August 2018. It later began publication under AlphaPolis' Regina Books imprint in May 2019.
-
-A manga adaptation illustrated by Haruo Natsuno began serialization AlphaPolis' Regina manga website in December 2020.
+It later began publication under AlphaPolis' Regina Books imprint in May 2019.

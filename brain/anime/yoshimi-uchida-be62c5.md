@@ -3,6 +3,6 @@ Yoshimi Uchida is a Japanese manga artist. Her career ended in 1986 after publis
 
 Topics of Yoshimi Uchida: liddell, star, clock, works, yoshimi, uchida, japanese, manga.
 
-Yoshimi Uchida is a Japanese manga artist. She is well-known for her detailed and emotional art style. Her career ended in 1986 after publishing her last long work, Liddell of Star Clock.
+She is well-known for her detailed and emotional art style.
 
-None of her works have been republished in accordance with her wishes. Representative works of hers include Liddell of Star Clock and Sō Labyrinth, Sō Space.
+None of her works have been republished in accordance with her wishes.

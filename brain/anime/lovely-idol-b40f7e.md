@@ -1,8 +1,6 @@
 Lovely Idol. Source: https://en.wikipedia.org/wiki/Lovely_Idol
-Lovedol ~Lovely Idol~ (らぶドル, Rabudoru; lit. a Japanese portmanteau of Lovely Idol) is the title of a Japanese series which focuses on a group of young girls who are striving to become famous Japanese idols. The franchise grew to include radio shows, drama CDs, a Japanese bishōjo game by PrincessSoft, and an anime television series which aired between October and December 2006.
+Lovedol ~Lovely Idol~ らぶドル, Rabudoru; lit. Lovely Idol a Japanese portmanteau of Lovely Idol is the title of a Japanese series which focuses on a group of young girls who are striving to become famous Japanese idols. The franchise grew to include radio shows, drama CDs, a Japanese bishōjo game by PrincessSoft, and an anime television series which aired between October and December 2006.
 
 Topics of Lovely Idol: japanese, series, lovely, idol, lovedol, rabudoru, lit, portmanteau.
 
-Lovedol ~Lovely Idol~ (らぶドル, Rabudoru; lit. a Japanese portmanteau of Lovely Idol) is the title of a Japanese series which focuses on a group of young girls who are striving to become famous Japanese idols. The series first began as a set of light novels serialized in Enterbrain's Magi-Cu magazine.
-
-The franchise grew to include radio shows, drama CDs, a Japanese bishōjo game by PrincessSoft, and an anime television series which aired between October and December 2006.
+The series first began as a set of light novels serialized in Enterbrain's Magi-Cu magazine.

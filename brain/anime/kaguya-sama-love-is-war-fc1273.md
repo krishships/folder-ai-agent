@@ -1,9 +1,7 @@
 Kaguya-sama: Love Is War. Source: https://en.wikipedia.org/wiki/Kaguya-sama%3A_Love_Is_War
-Kaguya-sama: Love Is War (Japanese: かぐや様は告らせたい ～天才たちの恋愛頭脳戦～, Hepburn: Kaguya-sama wa Kokurasetai: Tensai-tachi no Ren'ai Zunōsen; lit. 'Lady Kaguya Wants to Make Him Confess: The Geniuses' War of Hearts and Minds') is a Japanese manga series written and illustrated by Aka Akasaka. It was first serialized in Shueisha's seinen manga magazine Miracle Jump from May 2015 to January 2016, and later transferred to Weekly Young Jump, where it ran from March 2016 to November 2022.
+Kaguya-sama: Love Is War Japanese: かぐや様は告らせたい ～天才たちの恋愛頭脳戦～, Hepburn: Kaguya-sama wa Kokurasetai: Tensai-tachi no Ren'ai Zunōsen; lit. 'Lady Kaguya Wants to Make Him Confess: The Geniuses' War of Hearts and Minds' is a Japanese manga series written and illustrated by Aka Akasaka. It was first serialized in Shueisha's seinen manga magazine Miracle Jump from May 2015 to January 2016, and later transferred to Weekly Young Jump, where it ran from March 2016 to November 2022.
 
 Topics of Kaguya-sama: Love Is War: manga, kaguya, 2022, anime, aired, sama, war, series.
-
-Kaguya-sama: Love Is War (Japanese: かぐや様は告らせたい ～天才たちの恋愛頭脳戦～, Hepburn: Kaguya-sama wa Kokurasetai: Tensai-tachi no Ren'ai Zunōsen; lit. 'Lady Kaguya Wants to Make Him Confess: The Geniuses' War of Hearts and Minds') is a Japanese manga series written and illustrated by Aka Akasaka. It was first serialized in Shueisha's seinen manga magazine Miracle Jump from May 2015 to January 2016, and later transferred to Weekly Young Jump, where it ran from March 2016 to November 2022.
 
 In North America, the manga is licensed in English by Viz Media. An anime television series adaptation, produced by A-1 Pictures, aired in 2019. It was followed by a second season aired in 2020, an original video animation episode released in 2021, and a third season aired in 2022.
 

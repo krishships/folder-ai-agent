@@ -1,9 +1,7 @@
 Weed (manga). Source: https://en.wikipedia.org/wiki/Weed_%28manga%29
-Weed, known in Japan as Ginga Densetsu Weed (Japanese: 銀牙伝説WEED（ウィード）, Hepburn: Ginga Densetsu Wīdo; lit. Silver Fang Legend Weed) is a Japanese manga series written and illustrated by Yoshihiro Takahashi. It is a sequel to Takahashi's 1980s manga Silver Fang, and focuses on Weed, a dog, the son of Gin, the original series' protagonist.
+Weed, known in Japan as Ginga Densetsu Weed Japanese: 銀牙伝説WEED（ウィード）, Hepburn: Ginga Densetsu Wīdo; lit. Silver Fang Legend Weed is a Japanese manga series written and illustrated by Yoshihiro Takahashi. It is a sequel to Takahashi's 1980s manga Silver Fang, and focuses on Weed, a dog, the son of Gin, the original series' protagonist.
 
 Topics of Weed (manga): weed, series, manga, japan, volumes, several, ginga, densetsu.
-
-Weed, known in Japan as Ginga Densetsu Weed (Japanese: 銀牙伝説WEED（ウィード）, Hepburn: Ginga Densetsu Wīdo; lit. Silver Fang Legend Weed) is a Japanese manga series written and illustrated by Yoshihiro Takahashi. It is a sequel to Takahashi's 1980s manga Silver Fang, and focuses on Weed, a dog, the son of Gin, the original series' protagonist.
 
 Weed, named after the English word for wild plant, leaves his birthplace to search for his father in the Ōu Mountains. Upon arriving, Weed immediately begins protecting Ōu and its soldiers from dangerous threats. As the series progresses, Weed and his allies journey throughout Japan, aiding those in need and preventing takeovers.
 

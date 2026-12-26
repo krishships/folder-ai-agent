@@ -3,6 +3,4 @@ The Magical Girl and the Evil Lieutenant Used to Be Archenemies is a Japanese fo
 
 Topics of The Magical Girl and the Evil Lieutenant Used to Be Archenemies: magical, girl, evil, lieutenant, manga, series, september, used.
 
-The Magical Girl and the Evil Lieutenant Used to Be Archenemies is a Japanese four-panel manga series written and illustrated by Cocoa Fujiwara. It follows the lieutenant of an evil organization who falls in love with the magical girl sent to defeat it. The manga was serialized in Square Enix's Monthly Gangan Joker magazine from September 2013 to March 2015, with its chapters collected into three tankōbon volumes.
-
 An anime television series adaptation produced by Bones aired from July to September 2024.

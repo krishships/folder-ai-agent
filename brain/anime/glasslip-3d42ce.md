@@ -3,6 +3,6 @@ Glasslip is a 13-episode Japanese anime television series produced by P.A. The s
 
 Topics of Glasslip: anime, series, junji, nishimura, glasslip, episode, japanese, television.
 
-Glasslip is a 13-episode Japanese anime television series produced by P.A. Works and directed by Junji Nishimura. The screenplay is written by Rika Satō and Junji Nishimura with character designs by Miki Takeshita.
+Works and directed by Junji Nishimura.
 
-The anime aired in Japan between July and September 2014. A manga adaptation was serialized in Pony Canyon's Ponimaga online magazine, and a light novel series has also been published.
+The anime aired in Japan between July and September 2014.

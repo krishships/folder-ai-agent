@@ -1,9 +1,7 @@
 Shin Honkaku Mahō Shōjo Risuka. Source: https://en.wikipedia.org/wiki/Shin_Honkaku_Mah%C5%8D_Sh%C5%8Djo_Risuka
-Shin Honkaku Mahō Shōjo Risuka (Japanese: 新本格魔法少女りすか; lit. "New Authentic Magical Girl Risuka"), also known as Magical Girl Risuka, is a Japanese light novel series written by Japanese novelist Nisio Isin, and illustrated by Kinu Nishimura. It was published in Faust magazine, running from October 2003 to August 2008, and was serialized into three light novel volumes published by Kodansha from 2004 to 2007, with one chapter unreleased.
+Shin Honkaku Mahō Shōjo Risuka Japanese: 新本格魔法少女りすか; lit. "New Authentic Magical Girl Risuka", also known as Magical Girl Risuka, is a Japanese light novel series written by Japanese novelist Nisio Isin, and illustrated by Kinu Nishimura. It was published in Faust magazine, running from October 2003 to August 2008, and was serialized into three light novel volumes published by Kodansha from 2004 to 2007, with one chapter unreleased.
 
 Topics of Shin Honkaku Mahō Shōjo Risuka: risuka, japanese, light, published, magazine, vol, new, magical.
-
-Shin Honkaku Mahō Shōjo Risuka (Japanese: 新本格魔法少女りすか; lit. "New Authentic Magical Girl Risuka"), also known as Magical Girl Risuka, is a Japanese light novel series written by Japanese novelist Nisio Isin, and illustrated by Kinu Nishimura. It was published in Faust magazine, running from October 2003 to August 2008, and was serialized into three light novel volumes published by Kodansha from 2004 to 2007, with one chapter unreleased.
 
 A short story version was also featured in the English anthology of Faust magazine. A new serialization started in 2019, in Mephisto vol. 3, republishing chapters 1 and 10. In 2020, in Mephisto vol. 1 and vol. 2, chapters 11 and 12 were published, respectively.
 

@@ -3,10 +3,10 @@ Kill la Kill is a Japanese anime television series created and produced by Trigg
 
 Topics of Kill la Kill: kill, anime, series, 2014, video, television, ryuko, satsuki.
 
-Kill la Kill is a Japanese anime television series created and produced by Trigger. The series follows vagrant schoolgirl Ryuko Matoi on her search for her father's killer, which brings her into violent conflict with Satsuki Kiryuin, the iron-willed student council president of Honnouji Academy, and her mother Ragyo Kiryuin's fashion empire. Ryuko, Satsuki, and others obtain martial arts superpowers from their clothes, which appear to have a will of their own.
+Ryuko, Satsuki, and others obtain martial arts superpowers from their clothes, which appear to have a will of their own.
 
 The series is Trigger's first original anime television project, directed by Hiroyuki Imaishi and written by Kazuki Nakashima, both of whom had previously worked together on Gurren Lagann in 2007. Kill la Kill was broadcast in Japan on MBS' Animeism programming block between October 2013 and March 2014. An original video animation was released as a 25th episode in September 2014.
 
-A manga adaptation by Ryō Akizuki began serialization in Kadokawa Shoten's Young Ace magazine from October 2013 to March 2015. A video game adaptation, titled Kill la Kill the Game: IF, was released in July 2019, with slight deviations to the main storyline of the anime. In North America, Aniplex of America licensed the anime for a simulcast with a home video release starting in July 2014.
+A manga adaptation by Ryō Akizuki began serialization in Kadokawa Shoten's Young Ace magazine from October 2013 to March 2015. In North America, Aniplex of America licensed the anime for a simulcast with a home video release starting in July 2014.
 
 The series premiered in the United States on Adult Swim's Toonami block in February 2015.

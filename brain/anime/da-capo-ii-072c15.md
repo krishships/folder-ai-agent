@@ -1,11 +1,11 @@
 Da Capo II. Source: https://en.wikipedia.org/wiki/Da_Capo_II
-Da Capo II (〜ダ・カーポII〜, Da Kāpo II; commonly abbreviated as D.C. It is a part of the ongoing Da Capo series of games by Circus, and is the direct sequel to Circus' previous title Da Capo released in 2002. An all-ages consumer port titled Da Capo II: Plus Situation containing additional scenarios was released for the PlayStation 2 in May 2008.
+Da Capo II 〜ダ・カーポII〜, Da Kāpo II; commonly abbreviated as D.C. It is a part of the ongoing Da Capo series of games by Circus, and is the direct sequel to Circus' previous title Da Capo released in 2002. An all-ages consumer port titled Da Capo II: Plus Situation containing additional scenarios was released for the PlayStation 2 in May 2008.
 
 Topics of Da Capo II: capo, released, circus, april, 2008, anime, sequel, 2007.
 
-Da Capo II (〜ダ・カーポII〜, Da Kāpo II; commonly abbreviated as D.C. II) is a Japanese adult visual novel developed by Circus which was first released on May 26, 2006, for Windows computers. It is a part of the ongoing Da Capo series of games by Circus, and is the direct sequel to Circus' previous title Da Capo released in 2002.
+II is a Japanese adult visual novel developed by Circus which was first released on May 26, 2006, for Windows computers.
 
-Da Capo II is described by Circus as a "ticklish school romance adventure. A fan disc, Da Capo II: Spring Celebration, was released on April 27, 2007, and features springtime stories set after the endings for each of the six Da Capo II heroines. An all-ages consumer port titled Da Capo II: Plus Situation containing additional scenarios was released for the PlayStation 2 in May 2008.
+Da Capo II is described by Circus as a "ticklish school romance adventure. A fan disc, Da Capo II: Spring Celebration, was released on April 27, 2007, and features springtime stories set after the endings for each of the six Da Capo II heroines.
 
 The PlayStation 2 version was later ported to PC, titled Da Capo II: Plus Communication and containing the hentai scenes found in the original release, in December 2008. There have been many drama CDs, and two separate sets of novels and manga created based on the original game. An anime adaptation aired in Japan between October and December 2007 on TV Aichi, and was also broadcast on other networks as well.
 

@@ -3,6 +3,6 @@ Betrayed by the Hero, I Formed a MILF Party with His Mom! It began serialization
 
 Topics of Betrayed by the Hero, I Formed a MILF Party with His Mom!: began, novel, serialization, kadokawa, corporation's, website, 2022, manga.
 
-Betrayed by the Hero, I Formed a MILF Party with His Mom! is a Japanese web novel series written by Yassan Ishino. It began serialization on Kadokawa Corporation's Kakuyomu website in June 2022.
+Betrayed by the Hero, I Formed a MILF Party with His Mom! is a Japanese web novel series written by Yassan Ishino.
 
-A manga adaptation illustrated by Makoto Kuon began serialization on Kadokawa Corporation's KadoComi manga website in December 2022. A light novel adaptation began publication under Enterbrain's Famitsu Bunko imprint in April 2024.
+A light novel adaptation began publication under Enterbrain's Famitsu Bunko imprint in April 2024.

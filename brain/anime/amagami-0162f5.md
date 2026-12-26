@@ -1,8 +1,8 @@
 Amagami. Source: https://en.wikipedia.org/wiki/Amagami
-"Gentle bite"), is a Japanese dating simulation game for the PlayStation 2 and the spiritual successor to KimiKiss, both of which were developed and published by Enterbrain. As of November 2010, six manga adaptations have been produced: two serialized in Enterbrain's Famitsu Comic Clear, two in Hakusensha's Young Animal and Young Animal Island, one in ASCII Media Works' Dengeki Maoh and one in Kadokawa Shoten's Comp Ace. An anime adaptation titled Amagami SS aired in Japan from July 1, 2010, to December 23, 2010.
+"Gentle bite", is a Japanese dating simulation game for the PlayStation 2 and the spiritual successor to KimiKiss, both of which were developed and published by Enterbrain. As of November 2010, six manga adaptations have been produced: two serialized in Enterbrain's Famitsu Comic Clear, two in Hakusensha's Young Animal and Young Animal Island, one in ASCII Media Works' Dengeki Maoh and one in Kadokawa Shoten's Comp Ace. An anime adaptation titled Amagami SS aired in Japan from July 1, 2010, to December 23, 2010.
 
 Topics of Amagami: amagami, 2010, march, two, young, animal, one, anime.
 
-"Gentle bite"), is a Japanese dating simulation game for the PlayStation 2 and the spiritual successor to KimiKiss, both of which were developed and published by Enterbrain. Amagami was released on March 19, 2009. As of November 2010, six manga adaptations have been produced: two serialized in Enterbrain's Famitsu Comic Clear, two in Hakusensha's Young Animal and Young Animal Island, one in ASCII Media Works' Dengeki Maoh and one in Kadokawa Shoten's Comp Ace.
+Amagami was released on March 19, 2009.
 
-An anime adaptation titled Amagami SS aired in Japan from July 1, 2010, to December 23, 2010. An anime sequel titled Amagami SS+ plus, pronounced as "Amagami SS Plus", aired in Japan from January 6 to March 29, 2012. Seiren is a sequel to the similarly structured Amagami adaptation, set in the same high school, albeit 9 years later.
+An anime sequel titled Amagami SS+ plus, pronounced as "Amagami SS Plus", aired in Japan from January 6 to March 29, 2012. Seiren is a sequel to the similarly structured Amagami adaptation, set in the same high school, albeit 9 years later.

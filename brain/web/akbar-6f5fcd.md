@@ -1,9 +1,7 @@
 Akbar. Source: https://en.wikipedia.org/wiki/Akbar
-Jalal-ud-Din Muhammad Akbar ((1542-10-15)15 October 1542 – (1605-10-27)27 October 1605), commonly known as Akbar the Great, was the third Mughal Emperor from 1556 until his death in 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor expand and consolidate Mughal domains in the Indian subcontinent. Akbar's father Humayun had regained control of the Punjab, Delhi, and Agra with Safavid support, but Mughal rule was still precarious when Akbar took the throne.
+Jalal-ud-Din Muhammad Akbar, commonly known as Akbar the Great, was the third Mughal Emperor from 1556 until his death in 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor expand and consolidate Mughal domains in the Indian subcontinent. Akbar's father Humayun had regained control of the Punjab, Delhi, and Agra with Safavid support, but Mughal rule was still precarious when Akbar took the throne.
 
 Topics of Akbar: akbar, mughal, akbar's, khan, him, mughals, court, daughter.
-
-Jalal-ud-Din Muhammad Akbar ((1542-10-15)15 October 1542 – (1605-10-27)27 October 1605), commonly known as Akbar the Great, was the third Mughal Emperor from 1556 until his death in 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor expand and consolidate Mughal domains in the Indian subcontinent. Akbar's father Humayun had regained control of the Punjab, Delhi, and Agra with Safavid support, but Mughal rule was still precarious when Akbar took the throne.
 
 Urged by Bairam Khan, who re-marshalled the Mughal army before Hemu could consolidate his position, Akbar marched on Delhi to reclaim it. Akbar first moved against Gujarat, which lay in the crook of the Mughal provinces of Rajputana and Malwa. In 1558, while Akbar was consolidating his rule over northern India, Safavid Shah Tahmasp I seized Kandahar and expelled its Mughal governor.
 

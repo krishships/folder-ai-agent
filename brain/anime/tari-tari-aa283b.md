@@ -3,6 +3,6 @@ Tari Tari is a 2012 Japanese anime television series produced by P.A. It aired i
 
 Topics of Tari Tari: 2012, tari, anime, japanese, television, series, produced, works.
 
-Tari Tari is a 2012 Japanese anime television series produced by P.A. Works, written and directed by Masakazu Hashimoto. It aired in Japan between July 1 and September 23, 2012, on TV Kanagawa, and was also simulcast by Crunchyroll.
+Works, written and directed by Masakazu Hashimoto.
 
-The anime is licensed in North America by Sentai Filmworks. A manga adaptation illustrated by Tomiyaki Kagisora was serialized in Square Enix' Gangan Joker in 2012.
+The anime is licensed in North America by Sentai Filmworks.

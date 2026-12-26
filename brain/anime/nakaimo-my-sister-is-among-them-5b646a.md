@@ -3,6 +3,6 @@ Nakaimo - My Sister Is Among Them! It was adapted into an anime television serie
 
 Topics of Nakaimo – My Sister Is Among Them!: anime, series, nakaimo, sister, among, japanese, light, novel.
 
-Nakaimo - My Sister Is Among Them! is a Japanese light novel series by Hajime Taguchi. It was adapted into an anime television series by Studio Gokumi.
+Nakaimo – My Sister Is Among Them! Nakaimo – My Sister Is Among Them! is a Japanese light novel series by Hajime Taguchi.
 
-The anime was aired between July 6 and September 28, 2012. The anime series is licensed by Sentai Filmworks and streamed on Crunchyroll and Anime Network.
+The anime was aired between July 6 and September 28, 2012.

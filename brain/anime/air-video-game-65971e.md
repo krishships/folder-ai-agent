@@ -3,9 +3,9 @@ Air is a Japanese visual novel developed by Key, a brand of Visual Arts. Key lat
 
 Topics of Air (video game): air, game, several, anime, key, released, playstation, three.
 
-Air is a Japanese visual novel developed by Key, a brand of Visual Arts. It was released on September 8, 2000, for Windows as an adult game. Key later released versions of Air without the erotic content, and the game was ported to the Dreamcast, PlayStation 2, PlayStation Portable, PlayStation Vita and Nintendo Switch.
+It was released on September 8, 2000, for Windows as an adult game.
 
-He arrives in a quiet, seaside town where he meets three girls, one of whom is the key to the end of his journey. The gameplay in Air follows a branching plot line which offers pre-determined scenarios with courses of interaction, and focuses on the appeal of the three female main characters by the player character. The game is divided into three segments—Dream, Summer, and Air—which serve as different phases in the overall story.
+He arrives in a quiet, seaside town where he meets three girls, one of whom is the key to the end of his journey. The gameplay in Air follows a branching plot line which offers pre-determined scenarios with courses of interaction, and focuses on the appeal of the three female main characters by the player character.
 
 The title of the game reflects the prominent themes of the air, skies, and use of wings throughout gameplay. The game ranked as the best-selling PC game sold in Japan for the time of its release, and charted in the national top 50 several more times afterwards. Air has sold over 300,000 units across several platforms.
 

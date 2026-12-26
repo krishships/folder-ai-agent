@@ -3,6 +3,4 @@ I May Be a Guild Receptionist, But I'll Solo Any Boss to Clock Out on Time, also
 
 Topics of I May Be a Guild Receptionist, But I'll Solo Any Boss to Clock Out on Time: series, illustrated, began, dengeki, march, 2021, adaptation, guild.
 
-I May Be a Guild Receptionist, But I'll Solo Any Boss to Clock Out on Time, also known as Girumasu for short, is a Japanese light novel series written by Mato Kousaka and illustrated by Gaou and Icomochi. ASCII Media Works began publishing the series under their Dengeki Bunko imprint in March 2021. A manga adaptation illustrated by Suzu Yūki began serialization in Dengeki Daioh magazine in June 2021.
-
 An anime television series adaptation produced by CloverWorks aired from January to March 2025.

@@ -3,6 +3,4 @@ The Dungeon of Black Company is a Japanese web manga series by Yōhei Yasumura. 
 
 Topics of The Dungeon of Black Company: series, mag, dungeon, black, company, japanese, web, manga.
 
-The Dungeon of Black Company is a Japanese web manga series by Yōhei Yasumura. It has been serialized on Mag Garden's Mag Comi website since December 2016. The series is licensed in North America by Seven Seas Entertainment.
-
-An anime television series adaptation produced by Silver Link aired from July to September 2021.
+It has been serialized on Mag Garden's Mag Comi website since December 2016.

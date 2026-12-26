@@ -1,11 +1,11 @@
 Computer vision syndrome. Source: https://en.wikipedia.org/wiki/Computer_vision_syndrome
-Computer vision syndrome (CVS) is a condition resulting from focusing the eyes on a computer, smartphone or other display device for protracted, uninterrupted periods of time and the eye's muscles being unable to recover from the constant tension required to maintain focus on a close object. Some symptoms of CVS include headaches, blurred vision, neck pain, fatigue, eye strain, dry eyes, irritated eyes, double vision, vertigo/dizziness, polyopia, and difficulty refocusing the eyes. Asthenopic (eye strain) symptoms in the eye are responsible for much of the severity in CVS.
+Computer vision syndrome is a condition resulting from focusing the eyes on a computer, smartphone or other display device for protracted, uninterrupted periods of time and the eye's muscles being unable to recover from the constant tension required to maintain focus on a close object. Some symptoms of CVS include headaches, blurred vision, neck pain, fatigue, eye strain, dry eyes, irritated eyes, double vision, vertigo/dizziness, polyopia, and difficulty refocusing the eyes. Asthenopic symptoms in the eye are responsible for much of the severity in CVS.
 
 Topics of Computer vision syndrome: eye, cvs, eyes, strain, computer, dry, symptoms, blue.
 
-Computer vision syndrome (CVS) is a condition resulting from focusing the eyes on a computer, smartphone or other display device for protracted, uninterrupted periods of time and the eye's muscles being unable to recover from the constant tension required to maintain focus on a close object. Some symptoms of CVS include headaches, blurred vision, neck pain, fatigue, eye strain, dry eyes, irritated eyes, double vision, vertigo/dizziness, polyopia, and difficulty refocusing the eyes. Diagnosing CVS can be done through a comprehensive eye examination.
+Diagnosing CVS can be done through a comprehensive eye examination.
 
-Procedure eye exams such as visual acuity measurements, refraction examination, and testing how the eyes focus are all steps leading towards a CVS diagnosis. CVS can be diagnosed with a standard eye appointment and examination by your optometrist. Asthenopic (eye strain) symptoms in the eye are responsible for much of the severity in CVS.
+Procedure eye exams such as visual acuity measurements, refraction examination, and testing how the eyes focus are all steps leading towards a CVS diagnosis. CVS can be diagnosed with a standard eye appointment and examination by your optometrist.
 
 Observations from persons experiencing chronic eye strain have shown that most people who claim to be getting enough sleep are actually not. Dry eye is a symptom that is targeted in the therapy of CVS. The use of over-the-counter artificial-tear solutions can reduce the effects of dry eye in CVS.
 

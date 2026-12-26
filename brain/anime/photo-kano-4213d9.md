@@ -1,8 +1,8 @@
 Photo Kano. Source: https://en.wikipedia.org/wiki/Photo_Kano
-Photo Kano (フォトカノ, Foto Kano; lit. Due to Enterbrain's involvement, Photo Kano is considered the spiritual successor to KimiKiss and Amagami despite having no recurring staff except for Ichirō Sugiyama who was the producer for KimiKiss. An enhanced version titled Photo Kano Kiss was released on April 25, 2013, for the PlayStation Vita.
+Photo Kano フォトカノ, Foto Kano; lit. Due to Enterbrain's involvement, Photo Kano is considered the spiritual successor to KimiKiss and Amagami despite having no recurring staff except for Ichirō Sugiyama who was the producer for KimiKiss. An enhanced version titled Photo Kano Kiss was released on April 25, 2013, for the PlayStation Vita.
 
 Topics of Photo Kano: photo, kano, released, playstation, kimikiss, april, 2013, foto.
 
-Photo Kano (フォトカノ, Foto Kano; lit. Photo Girlfriend) is a Japanese dating sim game developed by Dingo Inc. and Enterbrain, and was released for the PlayStation Portable on February 2, 2012.
+Photo Girlfriend is a Japanese dating sim game developed by Dingo Inc. Photo Kano and Enterbrain, and was released for the PlayStation Portable on February 2, 2012.
 
-Due to Enterbrain's involvement, Photo Kano is considered the spiritual successor to KimiKiss and Amagami despite having no recurring staff except for Ichirō Sugiyama who was the producer for KimiKiss. An enhanced version titled Photo Kano Kiss was released on April 25, 2013, for the PlayStation Vita. There have been five manga adaptations, and an anime television series produced by Madhouse began airing on April 5, 2013, on TBS.
+There have been five manga adaptations, and an anime television series produced by Madhouse began airing on April 5, 2013, on TBS.

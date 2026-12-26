@@ -3,6 +3,6 @@ The Black Museum is a Japanese manga series written and illustrated by Kazuhiro 
 
 Topics of The Black Museum (manga): published, collected, black, museum, manga, stories, two, springald.
 
-The Black Museum is a Japanese manga series written and illustrated by Kazuhiro Fujita. It is an anthology of dark fantasy stories in a British setting, serialized in Kodansha's seinen manga magazine Morning. Two stories, Springald and Springald Ibun: Mother Goose, were published from May to August 2007, and collected in a single tankōbon volume.
+It is an anthology of dark fantasy stories in a British setting, serialized in Kodansha's seinen manga magazine Morning.
 
-Another story, The Ghost and the Lady, was published from November 2014 to June 2015, and collected in two volumes. A third story, Mikazuki Yo, Kaibutsu to Odore, was published from March 2022 to September 2023, and collected in six volumes. In North America, Kodansha USA licensed The Black Museum: The Ghost and the Lady for English language release.
+A third story, Mikazuki Yo, Kaibutsu to Odore, was published from March 2022 to September 2023, and collected in six volumes. In North America, Kodansha USA licensed The Black Museum: The Ghost and the Lady for English language release.

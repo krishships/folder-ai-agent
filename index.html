@@ -152,14 +152,16 @@ function build(raw){
     const src=String(Array.isArray(c)?c[0]:c.s||""),txt=Array.isArray(c)?c[1]:c.t;
     let m=meta.get(src);
     if(!m){                                  // title tokens and source url are per page, not per chunk
-      const title=src.split("/").pop().replace(/\.\w+$/,"").replace(/-[0-9a-f]{6,}$/,"").replace(/[._\-]+/g," ");
+      const slug=src.split("/").pop().replace(/\.\w+$/,"").replace(/-[0-9a-f]{6,}$/,"").replace(/[._\-]+/g," ");
+      const first=String(txt).match(/^(.{2,120}?)\.?\s*Source: https?:\/\//);
+      const title=first?first[1].trim():slug;
       const st=new Set(tokens(title));
-      m={n:0,st,tt:Math.max(1,st.size),first:[...st][0]||"",url:(String(txt).match(/Source: (https?:\/\/\S+)/)||[])[1]||""};
+      m={n:0,title,st,tt:Math.max(1,st.size),first:[...st][0]||"",url:(String(txt).match(/Source: (https?:\/\/\S+)/)||[])[1]||""};
       meta.set(src,m);
     }
     m.n++;
     const tk=tokens(txt),tf={};tk.forEach(t=>tf[t]=(tf[t]||0)+1);
-    return{s:src,t:txt,tf,o:m.n,st:m.st,tt:m.tt,first:m.first,url:m.url,len:tk.length};
+    return{s:src,t:txt,tf,o:m.n,title:m.title,st:m.st,tt:m.tt,first:m.first,url:m.url,len:tk.length};
   }).filter(c=>c.len);
   df={};chunks.forEach(c=>Object.keys(c.tf).forEach(t=>df[t]=(df[t]||0)+1));
   avg=chunks.reduce((a,c)=>a+c.len,0)/(chunks.length||1);
@@ -230,7 +232,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;if(qlistDirty){qlistDirty=false;buildQuestions();}scheduleNext();showPred();
-  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v21 (2026-12-26)";
+  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v22 (2026-12-26)";
 }
 
 /* ---------- pages are fetched only when a question needs them ---------- */
@@ -301,12 +303,14 @@ function cleanSentence(s){
   return s.replace(/\([^()]*\)/g," ").replace(/\[[^\]]*\]/g," ")
     .replace(/\s+/g," ").replace(/\s+([,.;:])/g,"$1").replace(/^[\s,;:\u2014\u2013-]+/,"").trim();
 }
-function isDefinition(s,qs){
+function isDefinition(s,qs,c){
   const tw=tokens(s);
-  if(tw.length<5)return false;
+  if(tw.length<3)return false;
   const head=s.slice(0,90).toLowerCase();
   const alias=[...qs].some(t=>head.includes("("+t+")"));                // "Goods and Services Tax (GST) is ..."
-  if(!(qs.has(tw[0])||(tw.length>1&&qs.has(tw[1]))||alias))return false;   // the sentence starts with the thing asked about
+  const starts=qs.has(tw[0])||(tw.length>1&&qs.has(tw[1]))||alias;
+  const frag=/^(is|are|was|were)\b/i.test(s.trim())&&c&&[...qs].some(t=>c.st.has(t));   // "is a manga series ..."
+  if(!(starts||frag))return false;
   const w=s.toLowerCase().split(/\s+/).slice(0,50).join(" ");
   return /\s(is|are|was|were|refers to|means|describes|consists of)\s/.test(w);
 }
@@ -319,37 +323,48 @@ function answer(q,loose){
   if(!named)return{text:UNKNOWN,src:[]};   // no page is about this word: look it up instead of quoting a mention
   const seen=new Set(),picked=[],used=[];
   for(const [,c] of hits){
-    const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,"")).filter(s=>!/^Topics of /.test(s)&&s.split(/\s+/).length>=4);
+    const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,""))
+      .map(s=>/^[a-z]/.test(s)&&c.title?c.title+" "+s:s)
+      .filter(s=>!/^Topics of /.test(s)&&s.split(/\s+/).length>=4);
     if(!ss.length)continue;
-    const defIdx=ss.findIndex(s=>isDefinition(s,qs));
+    const defIdx=ss.findIndex(s=>isDefinition(s,qs,c));
     const scored=ss.map((s,i)=>{const tk=[...new Set(tokens(s))],ov=tk.filter(t=>qs.has(t)).length;
       return{i,s,ov,rel:ov/(1+Math.log(1+tk.length))};}).filter(x=>x.ov>0);
     if(!scored.length&&defIdx<0)continue;
     let idx=scored.sort((a,b)=>b.rel-a.rel||a.i-b.i).slice(0,3).map(x=>x.i);
     if(defIdx>=0)idx=[defIdx].concat(idx.filter(i=>i!==defIdx));          // the definition sentence leads
-    else if(scored.some(x=>x.i===0)&&!idx.includes(0))idx.push(0);        // otherwise the page's opening line
+    else{const firstReal=ss.findIndex(s=>!/^Source: https?:/.test(s)&&tokens(s).length>=4);
+      if(firstReal>=0&&!idx.includes(firstReal))idx.push(firstReal);}   // otherwise the page's opening line
     idx=idx.slice(0,2);
     let took=0;
     for(const i of idx){const s=cleanSentence(ss[i]),key=s.toLowerCase();if(!s||seen.has(key))continue;seen.add(key);picked.push(s);took=1;if(picked.length>=2)break;}
     if(took){used.push(c.s);break;}   // one page per answer: never mix sentences from different pages
   }
   if(!picked.length)return{text:UNKNOWN,src:[]};
-  const res={text:tidyText(picked,hits[0][1])||picked.join(" "),src:[...new Set(used)]};
+  const clean=tidyText(picked,hits[0][1]);
+  if(!clean)return{text:UNKNOWN,src:[]};
+  const res={text:clean,src:[...new Set(used)]};
   if(badAnswer(q,res))return{text:UNKNOWN,src:[]};   // self-check: junk goes back to the lookup path
   return res;
 }
 function tidyText(sents,c){   // rewrite the picked sentences into clean prose
-  const out=[],tt=c&&c.st;
-  for(let s of sents){
-    s=String(s).trim();if(!s)continue;
+  const tt=c&&c.st,title=(c&&c.title)||"";
+  const norm=s=>s.toLowerCase().replace(/[^a-z0-9 ]/g,"").replace(/\s+/g," ").trim();
+  const prep=sents.map(x=>{let s=String(x).trim();if(/^[a-z]/.test(s)&&title)s=title+" "+s;return s;});  // give a subject to "is a ..."
+  const out=[];
+  for(let i=0;i<prep.length;i++){
+    const s=prep[i];if(!s)continue;
     const tk=tokens(s),wc=s.split(/\s+/).length;
     const verb=/\b(is|are|was|were|be|been|has|have|had|refers?|means?|includes?|describes?|consists?|can|may|will|provides?|uses?|contains?|became|become)\b/i.test(s);
     if(wc<4||(wc<7&&!verb))continue;               // fragments like "Goods and Services Tax."
     if(tt&&tk.every(t=>tt.has(t)))continue;        // the page title repeated on its own
+    const n=norm(s),nx=prep[i+1]?norm(prep[i+1]):"";
+    if(nx&&nx.startsWith(n))continue;              // the next sentence says the same thing again
+    if(out.length&&norm(out[out.length-1])===n)continue;
     out.push(s);
   }
   return out.join(" ").replace(/\s+/g," ").replace(/\s+([,.;:!?])/g,"$1")
-    .replace(/(^|[.!?]\s+)([a-z])/g,(m,a,b)=>a+b.toUpperCase()).trim();
+    .replace(/^./,c=>c.toUpperCase()).trim();
 }
 function badAnswer(q,res){   // most sentences must actually mention something the question asked about
   const qs=[...new Set(tokens(q))];

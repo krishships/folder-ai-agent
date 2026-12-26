@@ -3,8 +3,6 @@ Mobile Fighter G Gundam, also known in Japan as Mobile Fighting Legend G Gundam,
 
 Topics of Mobile Fighter G Gundam: gundam, series, franchise, set, produced, long, running, tournament.
 
-Mobile Fighter G Gundam, also known in Japan as Mobile Fighting Legend G Gundam, is a 1994 Japanese animated television series produced by Sunrise and the fifth installment in the long-running Gundam franchise. The series is set in the "Future Century", where space colonies representing countries have agreed to hold an organized fighting tournament known as the "Gundam Fight" every four years to settle their political differences in place of war. Each colony sends a representative fighter piloting a giant, humanoid mecha called a Gundam to battle on Earth until only one is left, and the winning nation earns the right to govern over all the colonies until the next tournament.
-
 The events of G Gundam follow Domon Kasshu, the pilot of Neo Japan's Shining Gundam during the 13th Gundam Fight. Domon's mission is to both win the tournament and to track down his older brother, who is believed to have stolen the mysterious Devil Gundam from the Neo Japan government. Commemorating the 15th anniversary of the Gundam brand, G Gundam was produced to reboot the waning popularity of the long-running franchise.
 
 It is the first Gundam series with a self-contained plot set in an alternate calendar era from the original "Universal Century" timeline. G Gundam was directed by Yasuhiro Imagawa, with its settings and characters significantly influenced by the director's interest in world cinema. G Gundam ran for 49 episodes on Japan's TV Asahi from April 22, 1994, to March 31, 1995.

@@ -3,6 +3,4 @@ Kyūkyoku Chōjin R is a Japanese manga series written and illustrated by Masami
 
 Topics of Kyūkyoku Chōjin R: series, kyoku, jin, japanese, manga, written, illustrated, masami.
 
-Kyūkyoku Chōjin R is a Japanese manga series written and illustrated by Masami Yuki. It was serialized in Shogakukan's Weekly Shōnen Sunday from 1985 to 1987. The series revolved around a teenage robot named R.
-
-Later, it was revealed that R's creator Dr. Narihara only built R for a failed attempt to take over the world.
+It was serialized in Shogakukan's Weekly Shōnen Sunday from 1985 to 1987.

@@ -3,6 +3,4 @@ Neighborhood Craftsmen: Stories from Kanda's Gokura-chou is a Japanese historica
 
 Topics of Neighborhood Craftsmen: Stories from Kanda's Gokura-chou: manga, craftsmen, stories, gokura, series, traditional, including, makers.
 
-Neighborhood Craftsmen: Stories from Kanda's Gokura-chou is a Japanese historical manga series written and illustrated by Akihito Sakaue. Set in the fictional Kanda Gokura-chō during the Edo period, the series portrays the lives and crafts of traditional artisans, including wooden tub makers, swordsmiths, dyers, tatami makers and plasterers. The stories combine depictions of craft techniques with the personal circumstances of the craftsmen, often presenting each chapter as a self-contained vignette focused on a single trade.
-
 It was irregularly serialized in Leed Publishing's Comic Ran magazine from October 2020 to February 2022, before beginning a weekly serialization on the website Torch Web in October 2022. .The first tankōbon volume was published on August 31, 2023, and collects episodic chapters each centered on a different traditional occupation – for example, 「桶職人」, 「刀鍛冶」, 「紺屋」, 「畳刺し」 and 「左官」. The manga has received multiple awards and recognitions, including the 28th Tezuka Osamu Cultural Prizeand placement in Takara jimasha's annual "Kono Manga ga Sugoi!

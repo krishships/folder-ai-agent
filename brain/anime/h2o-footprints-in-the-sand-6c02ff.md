@@ -3,8 +3,6 @@ H2O: Footprints in the Sand is a Japanese adult visual novel by Makura that was 
 
 Topics of H2O: Footprints in the Sand: h2o, 2008, first, gameplay, three, effect, episode, footprints.
 
-H2O: Footprints in the Sand is a Japanese adult visual novel by Makura that was released on June 23, 2006, for Windows as a DVD; a version playable on the PlayStation 2 under the title H2O + followed on April 24, 2008, with adult content removed and added scenarios and graphics not seen in the original release. H2O is Makura's first game; a sequel named Root After and Another was later produced in October 2007. The gameplay in H2O follows a plot line that offers predetermined scenarios with courses of interaction, and focuses on the appeal of the three female main characters.
-
 There are two modes of gameplay, the Blindness Effect and Normal Effect, where the former plays on the fact that the protagonist is blind, and the latter mode removes the added element of gameplay the Blindness Effect has. The story is broken into three parts: the original introduction and meeting, following by a separation and reunion, and finally ending with the protagonist choosing one of the girls and spending the rest of the game with her. A manga adaptation, drawn by Kira Inugami, was serialized in Kadokawa Shoten's Comp Ace between 2007 and 2008.
 
 A 12-episode anime by the animation studio Zexcs aired in Japan between January and March 2008 on the Fukui TV television network. Several music albums have also been released. The name H2O comes from the first letter of the three main heroines: Hayami, Hinata, and Otoha.

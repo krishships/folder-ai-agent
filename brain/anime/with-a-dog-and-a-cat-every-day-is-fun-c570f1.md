@@ -3,6 +3,4 @@ With a Dog AND a Cat, Every Day is Fun is a Japanese manga series by Hidekichi M
 
 Topics of With a Dog AND a Cat, Every Day is Fun: manga, series, dog, cat, every, day, fun, japanese.
 
-With a Dog AND a Cat, Every Day is Fun is a Japanese manga series by Hidekichi Matsumoto. It has been serialized online via Matsumoto's Twitter account, as well as pixiv Comic website, since 2017 and has been collected in six tankōbon volumes by Kodansha. The manga is licensed in North America by Vertical.
-
-An anime television series adaptation by Team Till Dawn aired from October 2, 2020, to March 27, 2021, on the Super Animeism block.
+The manga is licensed in North America by Vertical.

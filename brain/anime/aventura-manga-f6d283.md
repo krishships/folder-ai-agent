@@ -3,6 +3,6 @@ Aventura is a Japanese manga series written and illustrated by Shin Midorikawa. 
 
 Topics of Aventura (manga): manga, 2009, published, bound, volumes, del, rey, aventura.
 
-Aventura is a Japanese manga series written and illustrated by Shin Midorikawa. It has been serialized in Monthly Shōnen Sirius. As of February 2009, Kodansha has published 3 bound volumes of the manga.
+It has been serialized in Monthly Shōnen Sirius.
 
-The manga is licensed for an English released by Del Rey Manga. As of March 2009, Del Rey Manga has published 3 bound volumes of the manga.
+The manga is licensed for an English released by Del Rey Manga.

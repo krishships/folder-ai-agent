@@ -3,6 +3,6 @@ Saikyō Saiaku no Assassin is a Japanese web novel series written by Masai. It w
 
 Topics of Ochikobore Eji Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Assassin: online, publication, platform, 2023, adaptation, saiky, saiaku, assassin.
 
-Saikyō Saiaku no Assassin is a Japanese web novel series written by Masai. It was originally serialized on Kadokawa's online publication platform Kakuyomu from June to October 2019. It was later also posted on the Nocturne Novels section of the online publication platform Shōsetsuka ni Narō from January to March 2023.
+It was originally serialized on Kadokawa's online publication platform Kakuyomu from June to October 2019.
 
-A manga adaptation illustrated by Yuu Mitsukoe began serialization in Ichijinsha's Monthly Comic Rex magazine in August 2023, and has been compiled into six tankōbon volumes as of December 2026. An anime adaptation has been announced.
+An anime adaptation has been announced.

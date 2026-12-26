@@ -1,9 +1,7 @@
 Tenchi Muyo!. Source: https://en.wikipedia.org/wiki/Tenchi_Muyo%21
-'Do Not Turn Over" or "No Need for Tenchi') is a Japanese anime, light novel and manga franchise. The original series began with a six-episode OVA called Tenchi Muyo! This original series was created by Masaki Kajishima and directed by Hiroki Hayashi, and it was released in Japan on September 25, 1992.
+'Do Not Turn Over" or "No Need for Tenchi' is a Japanese anime, light novel and manga franchise. The original series began with a six-episode OVA called Tenchi Muyo! This original series was created by Masaki Kajishima and directed by Hiroki Hayashi, and it was released in Japan on September 25, 1992.
 
 Topics of Tenchi Muyo!: series, released, tenchi, ova, original, episode, muyo, six.
-
-'Do Not Turn Over" or "No Need for Tenchi') is a Japanese anime, light novel and manga franchise. The original series began with a six-episode OVA called Tenchi Muyo! This original series was created by Masaki Kajishima and directed by Hiroki Hayashi, and it was released in Japan on September 25, 1992.
 
 The series was released by Pioneer LDC in the United Kingdom in 1994. A second OVA series was directed by Kenichi Yatagai and was released in 1994. A third OVA series, which was also directed by Yatagai, was released in 2003.
 

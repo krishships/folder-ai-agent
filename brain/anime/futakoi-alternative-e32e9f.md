@@ -3,6 +3,6 @@ Futakoi Alternative is a Japanese anime television series created by character d
 
 Topics of Futakoi Alternative: futakoi, series, 2005, show, alternative, japanese, anime, television.
 
-Futakoi Alternative is a Japanese anime television series created by character designer Mutsumi Sasaki and planner & scenario writer Hina Futaba. The series was produced by MediaWorks, King Records, Lantis and Yomiko Advertising and animated by Feel, Studio Flag and Ufotable. It ran for 13 episodes from 7 April 2005 to 30 June 2005.
+It ran for 13 episodes from 7 April 2005 to 30 June 2005.
 
-The show features many of the characters from the original Futakoi, though the story and settings are completely different. A manga adaptation of the show is illustrated by Kanao Araki.
+A manga adaptation of the show is illustrated by Kanao Araki.

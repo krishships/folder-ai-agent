@@ -1,9 +1,7 @@
 Shakugan no Shana. Source: https://en.wikipedia.org/wiki/Shakugan_no_Shana
-Shakugan no Shana (Japanese: 灼眼のシャナ; lit. "Burning-Eyed Shana"), also known simply as Shana, is a Japanese light novel series written by Yashichiro Takahashi with illustrations by Noizi Ito. ASCII Media Works published 27 novels from November 2002 to November 2023 under their Dengeki Bunko imprint.
+Shakugan no Shana Japanese: 灼眼のシャナ; lit. "Burning-Eyed Shana", also known simply as Shana, is a Japanese light novel series written by Yashichiro Takahashi with illustrations by Noizi Ito. ASCII Media Works published 27 novels from November 2002 to November 2023 under their Dengeki Bunko imprint.
 
 Topics of Shakugan no Shana: series, shana, media, dengeki, episode, japanese, ascii, works.
-
-Shakugan no Shana (Japanese: 灼眼のシャナ; lit. "Burning-Eyed Shana"), also known simply as Shana, is a Japanese light novel series written by Yashichiro Takahashi with illustrations by Noizi Ito. ASCII Media Works published 27 novels from November 2002 to November 2023 under their Dengeki Bunko imprint.
 
 The story focuses on Yuji Sakai, a high school boy who becomes involved in an age-old conflict between forces of balance and imbalance in existence. In the process, he befriends a fighter for the balancing force and names her "Shana". The series also incorporates fantasy and slice of life elements.
 

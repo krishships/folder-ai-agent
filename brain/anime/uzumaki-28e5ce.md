@@ -1,11 +1,11 @@
 Uzumaki. Source: https://en.wikipedia.org/wiki/Uzumaki
-'Spiral') is a Japanese manga series written and illustrated by Junji Ito. Debuting as a serial in Shogakukan's weekly seinen manga magazine Big Comic Spirits from 1998 to 1999, the chapters were compiled into three bound volumes published from August 1998 to September 1999. In North America, Viz Media serialized an English-language translation of the series in its monthly magazine Pulp from February 2001 to August 2002.
+'Spiral' is a Japanese manga series written and illustrated by Junji Ito. Debuting as a serial in Shogakukan's weekly seinen manga magazine Big Comic Spirits from 1998 to 1999, the chapters were compiled into three bound volumes published from August 1998 to September 1999. In North America, Viz Media serialized an English-language translation of the series in its monthly magazine Pulp from February 2001 to August 2002.
 
 Topics of Uzumaki: october, manga, japanese, series, ito, published, august, omnibus.
 
-'Spiral') is a Japanese manga series written and illustrated by Junji Ito. Debuting as a serial in Shogakukan's weekly seinen manga magazine Big Comic Spirits from 1998 to 1999, the chapters were compiled into three bound volumes published from August 1998 to September 1999. In March 2000, Shogakukan released an omnibus edition, followed by a second omnibus version in August 2010.
+In March 2000, Shogakukan released an omnibus edition, followed by a second omnibus version in August 2010.
 
-In North America, Viz Media serialized an English-language translation of the series in its monthly magazine Pulp from February 2001 to August 2002. Viz Media then published the volumes from October 2001 to October 2002, with a re-release from October 2007 to February 2008, and published a hardcover omnibus edition in October 2013. The series tells the story of the denizens of Kurouzu-chō, a fictional town plagued by a supernatural curse involving spirals.
+Viz Media then published the volumes from October 2001 to October 2002, with a re-release from October 2007 to February 2008, and published a hardcover omnibus edition in October 2013. The series tells the story of the denizens of Kurouzu-chō, a fictional town plagued by a supernatural curse involving spirals.
 
 The story for Uzumaki originated when Ito attempted to write a story about people living in a very long terraced house, and he was inspired to use a spiral shape to achieve the desired length. Ito believes the horror of Uzumaki is effective due to its subversion of symbols that are typically portrayed positively in Japanese media, and its theme of protagonists struggling against a mysterious force stronger than themselves. The manga has received generally positive reviews from English-language critics.
 

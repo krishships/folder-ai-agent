@@ -3,10 +3,10 @@ Chibi Vampire, originally released in Japan as Karin, is a Japanese manga series
 
 Topics of Chibi Vampire: series, chibi, vampire, manga, japan, karin, anime, 2005.
 
-Chibi Vampire, originally released in Japan as Karin, is a Japanese manga series written and illustrated by Yuna Kagesaki. Chibi Vampire first premiered in the shōnen magazine Monthly Dragon Age in the October 2003 issue, and ran until February 2008. Later an anime series for "Chibi Vampire" was also produced in 2005.
+Chibi Vampire first premiered in the shōnen magazine Monthly Dragon Age in the October 2003 issue, and ran until February 2008.
 
 This anime series has a somewhat similar but different story and ending. In 2003, Tohru Kai began writing a series of light novels based on the manga, with Kagesaki providing the illustrations. The nine-volume series was published in Japan by Fujimi Shobo.
 
-Both the manga and light novel series were licensed for English language release by Tokyopop. Tokyopop renamed the manga series to Chibi Vampire and the novel series to Chibi Vampire: The Novel. In 2005, an anime television series adaptation was animated by J.C.Staff and directed by Shinichiro Kimura.
+Tokyopop renamed the manga series to Chibi Vampire and the novel series to Chibi Vampire: The Novel. In 2005, an anime television series adaptation was animated by J.C.Staff and directed by Shinichiro Kimura.
 
 Spanning twenty-four episodes, the series aired in Japan on WOWOW from November 4, 2005, through May 12, 2006. It was licensed for an English release to Region 1 DVD, under the original name Karin, by Geneon USA. On July 3, 2008, Geneon Entertainment and Funimation Entertainment announced that Funimation had agreed to be the exclusive North American distributor of Geneon titles, including Karin.

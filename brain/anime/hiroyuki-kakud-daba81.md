@@ -3,6 +3,6 @@ Hiroyuki Kakudō is a Japanese anime director from Kitakyūshū, Fukuoka Prefect
 
 Topics of Hiroyuki Kakudō: group, animation, hiroyuki, kakud, japanese, anime, director, kitaky.
 
-Hiroyuki Kakudō is a Japanese anime director from Kitakyūshū, Fukuoka Prefecture. He graduated from Toyo University's Faculty of Letters. In 1978, while in college, he was a founding member of Group Ebisen, an independent animation production and screening group.
+He graduated from Toyo University's Faculty of Letters.
 
-He began working for Toei Animation in 1983, where he trained under Yugo Serikawa. He is best known for directing the first two Digimon series.
+He is best known for directing the first two Digimon series.

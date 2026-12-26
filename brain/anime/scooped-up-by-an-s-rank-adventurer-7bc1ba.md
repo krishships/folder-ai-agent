@@ -3,6 +3,6 @@ Scooped Up by an S-Rank Adventurer! It began serialization online in March 2020 
 
 Topics of Scooped Up by an S-Rank Adventurer!: novel, series, online, 2020, website, volumes, since, adaptation.
 
-Scooped Up by an S-Rank Adventurer! is a Japanese light novel series written by Sora Suigetsu and illustrated by DeeCHA. It began serialization online in March 2020 on the user-generated novel publishing website Shōsetsuka ni Narō.
+Scooped Up by an S-Rank Adventurer! is a Japanese light novel series written by Sora Suigetsu and illustrated by DeeCHA.
 
-It was later acquired by Futabasha, who have published nine volumes since November 2020 under their M Novels imprint. A manga adaptation with art by Wasabi Mukuno has been serialized online via Futabasha's Gaugau Monster website since January 2021 and has been collected in twelve tankōbon volumes. An anime television series adaptation produced by Felix Film aired from July to September 2025.
+It was later acquired by Futabasha, who have published nine volumes since November 2020 under their M Novels imprint. An anime television series adaptation produced by Felix Film aired from July to September 2025.

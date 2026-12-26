@@ -3,6 +3,6 @@ Circuit no Ōkami is a Japanese manga series written and illustrated by Satoshi 
 
 Topics of Circuit no Ōkami: circuit, kami, released, japanese, manga, series, written, illustrated.
 
-Circuit no Ōkami is a Japanese manga series written and illustrated by Satoshi Ikezawa. It was serialized in Weekly Shōnen Jump from the January 1975 to June 1979 issues. The live action film of Circuit no Ōkami, directed by Kazuhiko Yamaguchi, was released in Japan on August 6, 1977.
+It was serialized in Weekly Shōnen Jump from the January 1975 to June 1979 issues.
 
-The sequel to Circuit no Ōkami, Circuit no Ōkami II: Modena no Tsurugi, was also published by Shueisha. Circuit no Ōkami II was adapted into an OVA, released December 21, 1990.
+The sequel to Circuit no Ōkami, Circuit no Ōkami II: Modena no Tsurugi, was also published by Shueisha.

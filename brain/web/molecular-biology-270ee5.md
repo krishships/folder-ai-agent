@@ -3,9 +3,9 @@ Molecular biology is a branch of biology that seeks to understand the molecular 
 
 Topics of Molecular biology: dna, molecular, biology, protein, used, gene, technique, cells.
 
-Molecular biology is a branch of biology that seeks to understand the molecular structures and molecular mechanisms that are the basis of biological activity within and between cells. It is centered largely, but not exclusively, on the study of nucleic acids (such as DNA and RNA) and proteins. A major milestone in molecular biology was the discovery of the structure of DNA.
+It is centered largely, but not exclusively, on the study of nucleic acids and proteins.
 
-The E.coli cells showed radioactive phosphorus, which indicated that the injected material was DNA not the protein coat. Molecular cloning is used to isolate and then transfer a DNA sequence of interest into a plasmid vector. In this technique, a DNA sequence coding for a protein of interest is cloned using polymerase chain reaction (PCR), and/or restriction enzymes, into a plasmid (expression vector).
+The E.coli cells showed radioactive phosphorus, which indicated that the injected material was DNA not the protein coat. In this technique, a DNA sequence coding for a protein of interest is cloned using polymerase chain reaction, and/or restriction enzymes, into a plasmid.
 
 DNA coding for a protein of interest is now inside a cell, and the protein can now be expressed. PCR has many applications, including the study of gene expression, the detection of pathogenic microorganisms, the detection of genetic mutations, and the introduction of mutations to DNA. The Bradford assay is a molecular biology technique which enables the fast, accurate quantitation of protein molecules utilizing the unique properties of a dye called Coomassie Brilliant Blue G-250.
 

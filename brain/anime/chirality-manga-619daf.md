@@ -3,6 +3,6 @@ Chirality is a four-volume yuri manga series written and illustrated by author S
 
 Topics of Chirality (manga): released, manga, bound, volumes, 1997, chirality, four, originally.
 
-Chirality is a four-volume yuri manga series written and illustrated by author Satoshi Urushihara. The manga was originally serialized in Comic NORA in 1995, and later published in three bound volumes, which was re-released into two bound volumes in 2003. In 1997 Chirality was licensed for released in North America by Central Park Media.
+In 1997 Chirality was licensed for released in North America by Central Park Media.
 
-It was originally published as 18 issues between March 1997 and August 1998, as well as being released into four bound volumes from 1997 to 2000. The art was also flipped so that it would read left to right, which was not an uncommon practice for manga released in the Western Hemisphere at the time.
+The art was also flipped so that it would read left to right, which was not an uncommon practice for manga released in the Western Hemisphere at the time.

@@ -3,9 +3,9 @@ Giant Robo the Animation: The Day the Earth Stood Still is a 1992–1998 OVA ser
 
 Topics of Giant Robo: The Day the Earth Stood Still: series, robo, yokoyama's, giant, ova, released, 1992, 1998.
 
-Giant Robo the Animation: The Day the Earth Stood Still is a 1992–1998 OVA series based on Mitsuteru Yokoyama's manga series Giant Robo. It was written and directed by Yasuhiro Imagawa. Giant Robo is a homage to Yokoyama's career.
+It was written and directed by Yasuhiro Imagawa.
 
-The series features characters and plotlines from Yokoyama's entire canon of work, effectively creating an all-new story. The events take place in the near future, ten years after the advent of the Shizuma Drive triggers the third energy revolution. The series follows the master of the titular Robo, Daisaku Kusama, and the Experts of Justice, an international police organization locked in battle with the BF Group, a secret society hell-bent on world domination.
+The series features characters and plotlines from Yokoyama's entire canon of work, effectively creating an all-new story. The events take place in the near future, ten years after the advent of the Shizuma Drive triggers the third energy revolution.
 
 The OVA is recognized for its "retro" style and operatic score. The character designs emulate Yokoyama's drawing style and the action setpieces are influenced by Hong Kong action cinema. The first installment of the series, "The Black Attaché Case", was released on July 22, 1992.
 

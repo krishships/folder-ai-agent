@@ -3,9 +3,9 @@ Danganronpa 2: Goodbye Despair is a 2012 visual novel developed by Spike Chunsof
 
 Topics of Danganronpa 2: Goodbye Despair: danganronpa, released, game, playstation, september, despair, novel, first.
 
-Danganronpa 2: Goodbye Despair is a 2012 visual novel developed by Spike Chunsoft. It is the second game in the Danganronpa franchise following Danganronpa: Trigger Happy Havoc. It was first released in Japan for PlayStation Portable in July 2012, and a port for PlayStation Vita was released in Japan in October 2013.
+It was first released in Japan for PlayStation Portable in July 2012, and a port for PlayStation Vita was released in Japan in October 2013.
 
-NIS America released the game worldwide in September 2014; a port for PC was released in April 2016 and a bundle for PlayStation 4 and PlayStation Vita called Danganronpa 1-2 Reload, also containing the first Danganronpa game, was released in March 2017. An enhanced version with the subtitle Anniversary Edition was released for Android and iOS in August 2020, for Nintendo Switch in November 2021, and for Microsoft Windows and Xbox One May 2022. Development of the game started as Kazutaka Kodaka was writing the tie-in prequel light novel to Trigger Happy Havoc, Danganronpa Zero, and added hints about a sequel to the novel following their approval, revolving around the mysterious Izuru Kamukura.
+An enhanced version with the subtitle Anniversary Edition was released for Android and iOS in August 2020, for Nintendo Switch in November 2021, and for Microsoft Windows and Xbox One May 2022. Development of the game started as Kazutaka Kodaka was writing the tie-in prequel light novel to Trigger Happy Havoc, Danganronpa Zero, and added hints about a sequel to the novel following their approval, revolving around the mysterious Izuru Kamukura.
 
 The protagonist Hajime Hinata is part of a group of high-school students who are trapped on a tropical island by their high school's headmaster Monokuma, a sentient stuffed bear, along with Monomi, a sentient stuffed rabbit. Similar to the first game, to leave the island, students must kill one of their peers and not be caught in the subsequent investigation and trial. However, the gameplay elements involving class trials earned mixed responses; some writers found some parts of the game uninteresting, while early ones proved unchallenging.
 

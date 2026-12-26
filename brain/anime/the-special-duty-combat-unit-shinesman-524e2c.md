@@ -3,6 +3,6 @@ The Special Duty Combat Unit Shinesman is a Japanese anime OVA of two episodes. 
 
 Topics of The Special Duty Combat Unit Shinesman: released, special, duty, combat, unit, shinesman, japanese, anime.
 
-The Special Duty Combat Unit Shinesman is a Japanese anime OVA of two episodes. It was released in Japan on February 21, 1996. It is based on the Manga comic art of Kaimu Tachibana and Hideki Sonoda, and directed by Shinya Sadamitsu.
+It was released in Japan on February 21, 1996.
 
-The character designer was Akiharu Ishii. The video was produced by Gakken, Aniplex, and Movic. The film has been dubbed into English by Media Blasters, and released on DVD in North America.
+The character designer was Akiharu Ishii. The video was produced by Gakken, Aniplex, and Movic.

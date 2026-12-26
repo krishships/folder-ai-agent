@@ -3,9 +3,9 @@ Whisper Me a Love Song is a Japanese manga series written and illustrated by Eku
 
 Topics of Whisper Me a Love Song: series, manga, takeshima, first, yuri, love, japanese, april.
 
-Whisper Me a Love Song is a Japanese manga series written and illustrated by Eku Takeshima. It was first serialized in Ichijinsha's Comic Yuri Hime April 2019 issue and is licensed in English by Kodansha Comics. The series follows Himari Kino, a first-year high school girl, and Yori Asanagi, a third-year high school girl in a band, after Himari's confession of admiration for Yori's singing leads to a romantic misunderstanding.
+It was first serialized in Ichijinsha's Comic Yuri Hime April 2019 issue and is licensed in English by Kodansha Comics.
 
-Takeshima created the story based on the idea of a senpai-kōhai dynamic, a type of social relationship commonplace in Japanese culture. Afterwards, she worked in an element of miscommunication stemming from love at first sight, as well as a balanced relationship between the two leads as they evoked emotional reactions from each other. An anime television series adaptation produced by Cloud Hearts and Yokohama Animation Laboratory aired from April to December 2024 after numerous production delays.
+Takeshima created the story based on the idea of a senpai-kōhai dynamic, a type of social relationship commonplace in Japanese culture. Afterwards, she worked in an element of miscommunication stemming from love at first sight, as well as a balanced relationship between the two leads as they evoked emotional reactions from each other.
 
 Several insert songs and two ending themes were created for the series. Takeshima helped supervise the audition process, and throughout recording, the voice actors aimed to portray their characters' personalities through their expression. In 2020, the manga series was nominated for Niconico and Da Vinci's Next Manga Awards and selected as the winner of Yuri Navi's Yuri Manga Awards.
 

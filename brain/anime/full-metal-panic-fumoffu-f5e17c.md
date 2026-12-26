@@ -1,11 +1,11 @@
 Full Metal Panic? Fumoffu. Source: https://en.wikipedia.org/wiki/Full_Metal_Panic%3F_Fumoffu
-Fumoffu) is a spin-off season of Full Metal Panic! Markedly different in tone to the first series, Fumoffu emphasizes the high school romantic comedy aspects of Full Metal Panic! Fumoffu was directed by Yasuhiro Takemoto and produced by Kyoto Animation, which replaced Gonzo as the series producer and became the first anime television show from this studio.
+Fumoffu is a spin-off season of Full Metal Panic! Markedly different in tone to the first series, Fumoffu emphasizes the high school romantic comedy aspects of Full Metal Panic! Fumoffu was directed by Yasuhiro Takemoto and produced by Kyoto Animation, which replaced Gonzo as the series producer and became the first anime television show from this studio.
 
 Topics of Full Metal Panic? Fumoffu: series, full, metal, panic, first, anime, broadcast, fumoffu.
 
-Fumoffu) is a spin-off season of Full Metal Panic! The series takes place between the first and the second season. Markedly different in tone to the first series, Fumoffu emphasizes the high school romantic comedy aspects of Full Metal Panic!
+The series takes place between the first and the second season.
 
-None of the mecha combat or political intrigue, which characterized much of the original Full Metal Panic!, can be seen in the series. The only reference to the mecha aspect of Full Metal Panic! Fumoffu was directed by Yasuhiro Takemoto and produced by Kyoto Animation, which replaced Gonzo as the series producer and became the first anime television show from this studio.
+None of the mecha combat or political intrigue, which characterized much of the original Full Metal Panic!, can be seen in the series. The only reference to the mecha aspect of Full Metal Panic!
 
 The original broadcast in Japan aired from August 25 to November 18, 2003. The missing episode was not broadcast because its plot dealt with kidnapping and was similar to a series of kidnappings that happened in real-life Japan shortly before the planned broadcast. To coincide with seasonal change, the last three episodes feature character animations in an autumn setting, as opposed to a summer setting in the rest of the series.
 

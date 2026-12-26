@@ -3,6 +3,4 @@ Virgin Knight: I Became the Frontier Lord in a World Ruled by Women is a Japanes
 
 Topics of Virgin Knight: I Became the Frontier Lord in a World Ruled by Women: began, illustrated, serialization, website, overlap, virgin, knight, became.
 
-Virgin Knight: I Became the Frontier Lord in a World Ruled by Women is a Japanese light novel series written by Michizo and illustrated by Melon22. It began serialization on Kadokawa Corporation's Kakuyomu website in February 2021. It was later acquired by Overlap who began publishing it under their Overlap Bunko imprint in August 2022.
-
-A manga adaptation illustrated by Kotatsu Yanase began serialization on Overlap's Comic Gardo website in May 2023.
+It was later acquired by Overlap who began publishing it under their Overlap Bunko imprint in August 2022.

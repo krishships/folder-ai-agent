@@ -3,7 +3,7 @@ Tatsuyuki Nagai is a Japanese director and anime storyboard artist. Nagai receiv
 
 Topics of Tatsuyuki Nagai: anime, series, directed, year, nagai, japanese, adaptation, received.
 
-Tatsuyuki Nagai is a Japanese director and anime storyboard artist. He is known for being one third of the creative team Super Peace Busters. He made his directorial debut for the second season of Honey and Clover.
+He is known for being one third of the creative team Super Peace Busters. He made his directorial debut for the second season of Honey and Clover.
 
 He then worked on the anime series, Idolmaster: Xenoglossia. He directed Toradora!, an adaptation of the light novel series of the same name. He has also directed all three seasons of the anime adaptation of the manga series A Certain Scientific Railgun.
 

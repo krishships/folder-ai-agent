@@ -1,11 +1,11 @@
 Manga Bible (series). Source: https://en.wikipedia.org/wiki/Manga_Bible_%28series%29
-Manga Bible (Japanese: みんなの聖書 マンガシリーズ, Hepburn: Minna no Seisho Manga Shirīzu; lit. Though first published in English, the books are originally written in Japanese and each volume is illustrated by a Japanese manga artist. The first book in the series, Manga Messiah was published in 2006 and covered the four gospels of the Bible: Matthew, Mark, Luke, and John.
+Manga Bible Japanese: みんなの聖書 マンガシリーズ, Hepburn: Minna no Seisho Manga Shirīzu; lit. Though first published in English, the books are originally written in Japanese and each volume is illustrated by a Japanese manga artist. The first book in the series, Manga Messiah was published in 2006 and covered the four gospels of the Bible: Matthew, Mark, Luke, and John.
 
 Topics of Manga Bible (series): manga, bible, book, japanese, series, first, volume, published.
 
-Manga Bible (Japanese: みんなの聖書 マンガシリーズ, Hepburn: Minna no Seisho Manga Shirīzu; lit. 'Everybody's Bible: Manga Series') is a six-volume manga series based on the Christian Bible created under the direction of the non-profit organization Next, a group formed by people from the manga industry. Though first published in English, the books are originally written in Japanese and each volume is illustrated by a Japanese manga artist.
+'Everybody's Bible: Manga Series' is a six-volume manga series based on the Christian Bible created under the direction of the non-profit organization Next, a group formed by people from the manga industry.
 
-Each book is adapted from the Bible by Hidenori Kumai. The first two books were illustrated by manga artist Kozumi Shinozawa, while the remaining four were by Ryō Azumi. The first book in the series, Manga Messiah was published in 2006 and covered the four gospels of the Bible: Matthew, Mark, Luke, and John.
+Each book is adapted from the Bible by Hidenori Kumai. The first two books were illustrated by manga artist Kozumi Shinozawa, while the remaining four were by Ryō Azumi.
 
 Manga Metamorphosis covers the events in Acts and several of Paul's letters. Manga Mutiny begins in Genesis and ends in Exodus. Manga Melech picks up where Manga Mutiny left off and continues into the reign of David.
 

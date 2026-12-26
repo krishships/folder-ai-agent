@@ -3,6 +3,6 @@ Your Own Quiz is a Japanese mystery novel written by Satoshi Ogawa. The novel wo
 
 Topics of Your Own Quiz: novel, mystery, adaptation, quiz, japanese, written, satoshi, ogawa.
 
-Your Own Quiz is a Japanese mystery novel written by Satoshi Ogawa. It was published by Asahi Shimbun Publication in October 2022. The novel won the 76th Mystery Writers of Japan Award for Best Novel and Short Story.
+It was published by Asahi Shimbun Publication in October 2022.
 
-The novel received a manga and stage play adaptation in April 2025. A live-action film adaptation premiered in May 2026.
+A live-action film adaptation premiered in May 2026.

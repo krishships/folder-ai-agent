@@ -1,9 +1,7 @@
 The Asterisk War. Source: https://en.wikipedia.org/wiki/The_Asterisk_War
-The Asterisk War: The Academy City on the Water (Japanese: 学戦都市アスタリスク, Hepburn: Gakusen Toshi Asutarisuku; lit. "Academy Battle City Asterisk") is a Japanese light novel series written by Yū Miyazaki, and illustrated by Okiura. Media Factory has published the series in seventeen volumes from September 25, 2012, to June 24, 2022, under their MF Bunko J imprint.
+The Asterisk War: The Academy City on the Water Japanese: 学戦都市アスタリスク, Hepburn: Gakusen Toshi Asutarisuku; lit. "Academy Battle City Asterisk" is a Japanese light novel series written by Yū Miyazaki, and illustrated by Okiura. Media Factory has published the series in seventeen volumes from September 25, 2012, to June 24, 2022, under their MF Bunko J imprint.
 
 Topics of The Asterisk War: series, manga, asterisk, media, volumes, anime, 2016, war.
-
-The Asterisk War: The Academy City on the Water (Japanese: 学戦都市アスタリスク, Hepburn: Gakusen Toshi Asutarisuku; lit. "Academy Battle City Asterisk") is a Japanese light novel series written by Yū Miyazaki, and illustrated by Okiura. Media Factory has published the series in seventeen volumes from September 25, 2012, to June 24, 2022, under their MF Bunko J imprint.
 
 Three spin-off volumes, Wings of Queenvale, were also released. The series was later serialized from January 2013 in Media Factory's seinen manga magazine Monthly Comic Alive where it was adapted into a manga. The artwork for the manga was done by Ningen, and three volumes have been collected into tankōbon.
 

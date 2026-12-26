@@ -3,6 +3,4 @@ Kiyotaka Suzuki is a Japanese anime director. He starting working in 2008 and di
 
 Topics of Kiyotaka Suzuki: anime, directed, kiyotaka, suzuki, japanese, director, starting, working.
 
-Kiyotaka Suzuki is a Japanese anime director. He starting working in 2008 and directed his first series in 2014 with Psycho-Pass 2. He later directed Infini-T Force and Babylon.
-
-He also is currently a board member at anime studios Revoroot and Crew-Cell.
+He later directed Infini-T Force and Babylon.

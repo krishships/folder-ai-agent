@@ -2,5 +2,3 @@ Blue Archive: The Grand Adventure of the Game Development Department. Source: ht
 Blue Archive: The Grand Adventure of the Game Development Department is a Japanese manga series written and illustrated by Asato Mizu. It began serialization on Square Enix's Gangan Online manga website in December 2023. It is a spin-off manga of Nexon Games and Yostar's real time strategy role-playing game Blue Archive.
 
 Topics of Blue Archive: The Grand Adventure of the Game Development Department: manga, blue, archive, game, grand, adventure, development, department.
-
-Blue Archive: The Grand Adventure of the Game Development Department is a Japanese manga series written and illustrated by Asato Mizu. It began serialization on Square Enix's Gangan Online manga website in December 2023. It is a spin-off manga of Nexon Games and Yostar's real time strategy role-playing game Blue Archive.

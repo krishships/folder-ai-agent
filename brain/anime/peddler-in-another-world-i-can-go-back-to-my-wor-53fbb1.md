@@ -3,6 +3,6 @@ Peddler in Another World: I Can Go Back to My World Whenever I Want! It began se
 
 Topics of Peddler in Another World: I Can Go Back to My World Whenever I Want!: began, world, novel, illustrated, serialization, publishing, website, hobby.
 
-Peddler in Another World: I Can Go Back to My World Whenever I Want! is a Japanese light novel series written by Hiiro Shimotsuki and illustrated by Takashi Iwasaki. It began serialization on the user-generated novel publishing website Shōsetsuka ni Narō in June 2019.
+Peddler in Another World: I Can Go Back to My World Whenever I Want! is a Japanese light novel series written by Hiiro Shimotsuki and illustrated by Takashi Iwasaki.
 
-It was later acquired by Hobby Japan who began publishing it under their HJ Novels imprint in April 2020. A manga adaptation illustrated by Shizuku Akechi began serialization on Hobby Japan's Comic Fire manga website in July 2020.
+It was later acquired by Hobby Japan who began publishing it under their HJ Novels imprint in April 2020.

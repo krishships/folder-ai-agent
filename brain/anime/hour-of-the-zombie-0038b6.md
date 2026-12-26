@@ -3,6 +3,6 @@ Hour of the Zombie is a manga series written and illustrated by Tsukasa Saimura.
 
 Topics of Hour of the Zombie: manga, series, comic, hour, zombie, written, illustrated, tsukasa.
 
-Hour of the Zombie is a manga series written and illustrated by Tsukasa Saimura. It is set at a high school where students suddenly become zombies. The manga was serialized in Tokuma Shoten's Monthly Comic Ryū manga magazine beginning in January 2014.
+It is set at a high school where students suddenly become zombies.
 
-The series ended in the final print issue of Comic Ryū in May 2018. The manga is licensed in the United States by Seven Seas Entertainment.
+The series ended in the final print issue of Comic Ryū in May 2018.

@@ -3,6 +3,4 @@ The Master of Ragnarok & Blesser of Einherjar is a Japanese light novel series w
 
 Topics of The Master of Ragnarok & Blesser of Einherjar: series, novel, adaptation, master, ragnarok, blesser, einherjar, japanese.
 
-The Master of Ragnarok & Blesser of Einherjar is a Japanese light novel series written by Seiichi Takayama and illustrated by Yukisan. The series is published in English by J-Novel Club. Chany is serializing a manga adaptation on Hobby Japan's website.
-
-An anime television series adaptation by EMT Squared aired from July to September 2018.
+Chany is serializing a manga adaptation on Hobby Japan's website.

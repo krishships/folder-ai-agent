@@ -3,6 +3,6 @@ Farewell, My Dear Cramer is a Japanese manga series by Naoshi Arakawa about wome
 
 Topics of Farewell, My Dear Cramer: series, manga, football, farewell, dear, cramer, japanese, naoshi.
 
-Farewell, My Dear Cramer is a Japanese manga series by Naoshi Arakawa about women's association football. The manga serves as a sequel to Arakawa's 2009 work, Sayonara, Football. The series was serialized in Kodansha's Monthly Shōnen Magazine from May 2016 to December 2020, with the individual chapters were collected in fourteen tankōbon volumes.
+The manga serves as a sequel to Arakawa's 2009 work, Sayonara, Football.
 
-The series is published in print and in digital in North America by Kodansha Comics. An anime television series adaptation of the series by Liden Films aired from April to June 2021.
+The series is published in print and in digital in North America by Kodansha Comics.

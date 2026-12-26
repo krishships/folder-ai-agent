@@ -3,6 +3,6 @@ Monster Girl Doctor, also known as Doctor for Monster Girls, is a Japanese light
 
 Topics of Monster Girl Doctor: series, monster, doctor, adaptation, girl, light, novel, dash.
 
-Monster Girl Doctor, also known as Doctor for Monster Girls, is a Japanese light novel series written by Yoshino Origuchi and illustrated by Z-Ton. Shueisha published ten volumes of the series under their Dash X Bunko imprint. Seven Seas Entertainment has licensed the light novel series in English for North America.
+Shueisha published ten volumes of the series under their Dash X Bunko imprint.
 
-A manga adaptation by Tetsumaki Tomasu was serialized online in Tokuma Shoten's Comic Ryū Web magazine from February 2018 to December 2019. A second manga adaptation titled Monster Girl Doctor 0 was serialized in Shueisha's Dash X Comic from July 2020 to April 2021. An anime television series adaptation by Arvo Animation aired from July to September 2020.
+A manga adaptation by Tetsumaki Tomasu was serialized online in Tokuma Shoten's Comic Ryū Web magazine from February 2018 to December 2019. An anime television series adaptation by Arvo Animation aired from July to September 2020.

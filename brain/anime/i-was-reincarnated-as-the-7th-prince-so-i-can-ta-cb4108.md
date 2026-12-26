@@ -3,6 +3,6 @@ I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical
 
 Topics of I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability: since, novel, series, illustrated, website, kodansha, volumes, july.
 
-I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability is a Japanese light novel series written by Kenkyo na Circle and illustrated by Meru. It has been published online via the user-generated novel publishing website Shōsetsuka ni Narō since October 2019. It was later acquired by Kodansha, who has eleven volumes since July 2020 under their Kodansha Ranobe Bunko imprint.
+It has been published online via the user-generated novel publishing website Shōsetsuka ni Narō since October 2019.
 
-A manga adaptation illustrated by Yōsuke Kokuzawa has been serialized in Kodansha's Magazine Pocket website and app since June 2020, with its chapters collected into twenty-five tankōbon volumes as of November 2026. An anime television series adaptation produced by Tsumugi Akita Animation Lab aired from April to June 2024. A second season aired from July to September 2025.
+An anime television series adaptation produced by Tsumugi Akita Animation Lab aired from April to June 2024. A second season aired from July to September 2025.

@@ -3,6 +3,4 @@ I Offer My Manliness to You is a Japanese manga series written and illustrated b
 
 Topics of I Offer My Manliness to You: aired, episodes, offer, manliness, japanese, manga, series, written.
 
-I Offer My Manliness to You is a Japanese manga series written and illustrated by Fuminosuke. It began serialization on Comic Smart's Ganma! A live-action short drama adaptation aired 23 episodes in May 2024.
-
-A second season aired 28 episodes in February 2025.
+It began serialization on Comic Smart's Ganma!
