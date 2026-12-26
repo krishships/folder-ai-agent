@@ -219,7 +219,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;buildQuestions();scheduleNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v16 (2026-12-26)";
+  $("stat").textContent=chunks.length+" chunks loaded · v17 (2026-12-26)";
 }
 function search(q,k=5){
   const qt=[...new Set(tokens(q))],res=[];
@@ -246,7 +246,9 @@ function cleanSentence(s){
 function isDefinition(s,qs){
   const tw=tokens(s);
   if(tw.length<5)return false;
-  if(!(qs.has(tw[0])||(tw.length>1&&qs.has(tw[1]))))return false;      // the sentence starts with the thing asked about
+  const head=s.slice(0,90).toLowerCase();
+  const alias=[...qs].some(t=>head.includes("("+t+")"));                // "Goods and Services Tax (GST) is ..."
+  if(!(qs.has(tw[0])||(tw.length>1&&qs.has(tw[1]))||alias))return false;   // the sentence starts with the thing asked about
   const w=s.toLowerCase().split(/\s+/).slice(0,50).join(" ");
   return /\s(is|are|was|were|refers to|means|describes|consists of)\s/.test(w);
 }
@@ -254,7 +256,9 @@ function answer(q,loose){
   const qs=new Set(tokens(q)),hits=search(q);
   if(!hits.length||hits[0][0]<MIN_SCORE)return{text:UNKNOWN,src:[]};
   if(!loose&&hits[0][2]<0.6)return{text:UNKNOWN,src:[]};   // the question's words must really be in the text
-  if(![...qs].some(t=>hits[0][1].st.has(t)))return{text:UNKNOWN,src:[]};   // no page is about this word: look it up instead of quoting a mention
+  const top=hits[0][1];
+  const named=[...qs].some(t=>top.st.has(t))||(top.o===1&&[...qs].some(t=>tokens(top.t.slice(0,260)).includes(t)));
+  if(!named)return{text:UNKNOWN,src:[]};   // no page is about this word: look it up instead of quoting a mention
   const seen=new Set(),picked=[],used=[];
   for(const [,c] of hits){
     const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,"")).filter(s=>!/^Topics of /.test(s)&&s.split(/\s+/).length>=4);
@@ -273,9 +277,22 @@ function answer(q,loose){
     if(picked.length>=2)break;
   }
   if(!picked.length)return{text:UNKNOWN,src:[]};
-  const res={text:picked.join(" "),src:[...new Set(used)]};
+  const res={text:tidyText(picked,hits[0][1])||picked.join(" "),src:[...new Set(used)]};
   if(badAnswer(q,res))return{text:UNKNOWN,src:[]};   // self-check: junk goes back to the lookup path
   return res;
+}
+function tidyText(sents,c){   // rewrite the picked sentences into clean prose
+  const out=[],tt=c&&c.st;
+  for(let s of sents){
+    s=String(s).trim();if(!s)continue;
+    const tk=tokens(s),wc=s.split(/\s+/).length;
+    const verb=/\b(is|are|was|were|be|been|has|have|had|refers?|means?|includes?|describes?|consists?|can|may|will|provides?|uses?|contains?|became|become)\b/i.test(s);
+    if(wc<4||(wc<7&&!verb))continue;               // fragments like "Goods and Services Tax."
+    if(tt&&tk.every(t=>tt.has(t)))continue;        // the page title repeated on its own
+    out.push(s);
+  }
+  return out.join(" ").replace(/\s+/g," ").replace(/\s+([,.;:!?])/g,"$1")
+    .replace(/(^|[.!?]\s+)([a-z])/g,(m,a,b)=>a+b.toUpperCase()).trim();
 }
 function badAnswer(q,res){   // most sentences must actually mention something the question asked about
   const qs=[...new Set(tokens(q))];
