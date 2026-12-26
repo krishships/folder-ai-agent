@@ -141,7 +141,7 @@ function tokens(text){
 function sentences(t){return t.replace(/\b(c|ca|d|e\.g|i\.e|etc|vs|Dr|Mr|Mrs|Ms|St|No|vol|pp|fl|b|r)\.\s/g,"$1\u0000 ").split(/(?<=[.!?])\s+|\n+/).map(s=>s.replace(/\u0000/g,".").trim()).filter(Boolean);}
 
 /* ---------- search index ---------- */
-let chunks=[],df={},avg=1,base=[];
+let chunks=[],df={},idf={},avg=1,base=[];
 function build(raw){
   const ord={};
   chunks=raw.map(c=>{const tk=tokens(c.t),tf={};tk.forEach(t=>tf[t]=(tf[t]||0)+1);
@@ -151,9 +151,16 @@ function build(raw){
     return{s:c.s,t:c.t,tf,o:ord[c.s],st,tt:Math.max(1,st.size),len:tk.length};}).filter(c=>c.len);
   df={};chunks.forEach(c=>Object.keys(c.tf).forEach(t=>df[t]=(df[t]||0)+1));
   avg=chunks.reduce((a,c)=>a+c.len,0)/(chunks.length||1);
+  const n=chunks.length;
+  idf={};for(const t in df)idf[t]=Math.log(1+(n-df[t]+0.5)/(df[t]+0.5));
+  for(const c of chunks)c.k=1.5*(0.25+0.75*c.len/avg);   // computed once, not per search
 }
 /* ---------- next-word predictor (bigram/trigram counts over the text I know) ---------- */
-let bi=new Map(),tri=new Map(),wf=new Map();
+let bi=new Map(),tri=new Map(),wf=new Map(),nextDirty=true;
+function scheduleNext(){   // build the predictor when the browser is idle, so the page paints first
+  const run=()=>{if(!nextDirty)return;nextDirty=false;buildNext();};
+  if(window.requestIdleCallback)requestIdleCallback(run,{timeout:1200});else setTimeout(run,120);
+}
 function buildNext(){
   bi=new Map();tri=new Map();wf=new Map();
   const inc=(m,k,c)=>{let x=m.get(k);if(!x){x=new Map();m.set(k,x);}x.set(c,(x.get(c)||0)+1);};
@@ -178,6 +185,7 @@ function predict(text){
   return [...m.entries()].sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>x[0]);
 }
 function showPred(){
+  if(nextDirty&&$("q").value.trim()){nextDirty=false;buildNext();}
   const el=$("pred"),q=$("q").value,p=el&&q.trim()?predict(q):[];
   if(!el)return;
   el.textContent="";
@@ -193,20 +201,19 @@ function ls(key){try{return JSON.parse(localStorage.getItem(key)||"[]");}catch(e
 function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return true;}catch(e){return false;}}
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
-  buildNext();showPred();
-  $("stat").textContent=chunks.length+" chunks loaded · v8 (2026-12-26)";
+  nextDirty=true;scheduleNext();showPred();
+  $("stat").textContent=chunks.length+" chunks loaded · v9 (2026-12-26)";
 }
 function search(q,k=5){
-  const qt=[...new Set(tokens(q))],n=chunks.length,res=[];
+  const qt=[...new Set(tokens(q))],res=[];
   if(!qt.length)return res;
   for(const c of chunks){
     if(/^Topics of /.test(c.t))continue;          // keyword lists are never an answer
     let score=0,matched=0;
     for(const t of qt){
       const f=c.tf[t];if(!f)continue;matched++;
-      const idf=Math.log(1+(n-df[t]+0.5)/(df[t]+0.5));
-      score+=idf*f*2.5/(f+1.5*(0.25+0.75*c.len/avg));
-      if(c.st.has(t))score+=idf*2.5;          // the page is about this word
+      score+=idf[t]*f*2.5/(f+c.k);
+      if(c.st.has(t))score+=idf[t]*2.5;       // the page is about this word
     }
     if(qt.every(t=>c.st.has(t)))score*=1+qt.length/c.tt;                 // the page is named after the question
     if(score>0)res.push([score*(c.o===1?1.25:1),c,matched/qt.length]);   // the first paragraph of a page is its definition
@@ -342,13 +349,19 @@ function renderLog(){
 }
 async function say(text,src){ // typewriter effect, then save
   push("ai",text,src);
-  const d=bubble("ai","");let i=0;
+  const d=bubble("ai","");
+  const plain=text.indexOf("```")<0, step=Math.max(6,Math.ceil(text.length/60));
   await new Promise(res=>{
-    const t=setInterval(()=>{
-      i+=Math.max(2,Math.ceil(text.length/120));
-      renderText(d,text.slice(0,i));$("log").scrollTop=1e9;
-      if(i>=text.length){clearInterval(t);renderText(d,text);if(src&&src.length){const s=document.createElement("span");s.className="src";s.textContent="from: "+src.join(", ");d.appendChild(s);}res();}
-    },16);
+    let i=0;
+    const done=()=>{ if(plain)d.textContent=text;else renderText(d,text);
+      if(src&&src.length){const s=document.createElement("span");s.className="src";s.textContent="from: "+src.join(", ");d.appendChild(s);} res(); };
+    if(!plain){ // code blocks: keep the existing renderer
+      const t=setInterval(()=>{i+=step;renderText(d,text.slice(0,i));$("log").scrollTop=1e9;if(i>=text.length){clearInterval(t);done();}},16);
+      return;
+    }
+    const tick=()=>{ i+=step; d.textContent=text.slice(0,i); $("log").scrollTop=1e9;
+      if(i<text.length)requestAnimationFrame(tick); else done(); };
+    requestAnimationFrame(tick);
   });
 }
 function showTab(n){
@@ -522,7 +535,8 @@ $("f").addEventListener("submit",async e=>{
   }finally{busy=false;setAct("");}
 });
 document.querySelectorAll("#chips button").forEach(b=>b.onclick=()=>{ $("q").value=b.textContent; if($("f").requestSubmit)$("f").requestSubmit(); else $("f").dispatchEvent(new Event("submit",{cancelable:true})); });
-$("q").addEventListener("input",showPred);
+let predRaf=0;
+$("q").addEventListener("input",()=>{if(predRaf)return;predRaf=requestAnimationFrame(()=>{predRaf=0;showPred();});});
 $("q").addEventListener("keydown",e=>{
   if(e.key==="Tab"&&!$("pred").hidden){const b=$("pred").querySelector("button");if(b){e.preventDefault();acceptPred(b.textContent);}}
 });
@@ -541,7 +555,7 @@ document.querySelectorAll("nav button[data-a]").forEach(b=>b.onclick=async()=>{
 setInterval(pollSrv,30000);
 
 fetch("index.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  base=d.chunks;reload();newChat();
+  base=(d.chunks||[]).map(c=>Array.isArray(c)?{s:c[0],t:c[1]}:c);reload();newChat();
   $("tout").textContent="Terminal. Type help.\n";pollSrv();
 }).catch(()=>{$("stat").textContent="could not load index.json";if(!cur)newChat();});
 

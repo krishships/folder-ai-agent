@@ -30,13 +30,24 @@ for root, _, names in os.walk(brain):
             continue
         files += 1
         raw = open(path, encoding="utf-8", errors="ignore").read()
+        rel = os.path.relpath(path, brain)
+        seen = set()                       # a sentence repeated in the same page is kept once
         for para in re.split(r"\n\s*\n", raw):
             para = para.strip()
+            if not para or para.startswith("Topics of "):   # keyword lists are never an answer
+                continue
+            keep = []
+            for sent in sentences(para):
+                key = sent.lower()
+                if key in seen:
+                    continue
+                seen.add(key); keep.append(sent)
+            para = " ".join(keep)
             for piece in (windows(para) if para else []):
-                chunks.append({"s": os.path.relpath(path, brain), "t": piece})
+                chunks.append([rel, piece])               # [source, text] keeps the file small
 
 os.makedirs(site, exist_ok=True)
 with open(os.path.join(site, "index.json"), "w", encoding="utf-8") as f:
-    json.dump({"chunks": chunks}, f, ensure_ascii=False)
+    json.dump({"chunks": chunks}, f, ensure_ascii=False, separators=(",", ":"))
 shutil.copy(page, os.path.join(site, "index.html"))
 print(f"Indexed {files} files, {len(chunks)} chunks -> {site}/")
