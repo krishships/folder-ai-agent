@@ -242,7 +242,7 @@ function lsSet(key,v){try{localStorage.setItem(key,JSON.stringify(v));return tru
 function reload(){
   build(base.concat(ls("taught"),ls("memory").map(m=>({s:"memory",t:m})),ls(LEARN_KEY).flatMap(x=>x.chunks)));
   nextDirty=true;if(qlistDirty){qlistDirty=false;buildQuestions();}scheduleNext();showPred();
-  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v28 (2026-12-26)";
+  $("stat").textContent=pages.length.toLocaleString()+" pages · "+loadedPages.size+" loaded · v29 (2027-01-01)";
 }
 
 /* ---------- pages are fetched only when a question needs them ---------- */
@@ -348,7 +348,7 @@ function answer(q,loose,more){
   for(const c of page){
     const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,""))
       .map(s=>/^[a-z]/.test(s)&&c.title?c.title+" "+s:s)
-      .filter(s=>!/^Topics of /.test(s)&&!/^List of /i.test(s)&&s.split(/\s+/).length>=4&&!/:\s*([a-z][a-z'-]+,\s*){2,}/i.test(s));
+      .filter(s=>!/^Topics of /.test(s)&&!/^List of /i.test(s)&&!/[:;,]$/.test(s)&&s.split(/\s+/).length>=4&&!/:\s*([a-z][a-z'-]+,\s*){2,}/i.test(s));
     for(const s of ss){
       if(more&&shown.has(s))continue;   // "tell me more": skip what this chat already showed
       const tk=[...new Set(tokens(s))],ov=tk.filter(t=>qs.has(t)).length;
