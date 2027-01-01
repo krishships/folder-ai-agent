@@ -329,7 +329,7 @@ function isDefinition(s,qs,c){
   const w=s.toLowerCase().split(/\s+/).slice(0,50).join(" ");
   return /\s(is|are|was|were|refers to|means|describes|consists of)\s/.test(w);
 }
-function answer(q,loose){
+function answer(q,loose,more){
   const qs=new Set(tokens(q));
   let hits=search(q,8);
   if(!hits.length)return{text:UNKNOWN,src:[]};
@@ -343,12 +343,14 @@ function answer(q,loose){
   const named=[...qs].some(t=>top.st.has(t))||(top.o===1&&[...qs].some(t=>tokens(top.t.slice(0,260)).includes(t)));
   if(!named)return{text:UNKNOWN,src:[]};   // no page is about this word: look it up instead of quoting a mention
   const page=chunks.filter(c=>c.s===top.s).sort((a,b)=>a.o-b.o);   // the whole page, in reading order
+  const shown=shownSents.get(top.s)||new Set();   // sentences this chat already gave from this page
   const cand=[];let n=0;
   for(const c of page){
     const ss=sentences(c.t).map(s=>s.replace(/^.*?Source: https?:\/\/\S+\s*/,""))
       .map(s=>/^[a-z]/.test(s)&&c.title?c.title+" "+s:s)
       .filter(s=>!/^Topics of /.test(s)&&!/^List of /i.test(s)&&s.split(/\s+/).length>=4&&!/:\s*([a-z][a-z'-]+,\s*){2,}/i.test(s));
     for(const s of ss){
+      if(more&&shown.has(s))continue;   // "tell me more": skip what this chat already showed
       const tk=[...new Set(tokens(s))],ov=tk.filter(t=>qs.has(t)).length;
       cand.push({i:n++,s,ov,rel:ov/(1+Math.log(1+tk.length)),def:isDefinition(s,qs,c)});
     }
@@ -356,14 +358,15 @@ function answer(q,loose){
   if(!cand.length)return{text:UNKNOWN,src:[]};
   const def=cand.find(x=>x.def)||cand.find(x=>x.ov>0);            // the definition leads
   const rest=cand.filter(x=>x!==def&&x.ov>0).sort((a,b)=>b.rel-a.rel||a.i-b.i).slice(0,4).sort((a,b)=>a.i-b.i);
-  const seen=new Set(),picked=[];
+  const seen=new Set(),picked=[],pickedRaw=[];
   for(const x of (def?[def,...rest]:rest)){
     const t=tidyText([x.s],top),k=t.toLowerCase();
     if(!t||seen.has(k))continue;
-    seen.add(k);picked.push(t);
+    seen.add(k);picked.push(t);pickedRaw.push(x.s);
     if(picked.length>=5)break;
   }
   if(!picked.length)return{text:UNKNOWN,src:[]};
+  pickedRaw.forEach(s=>shown.add(s));shownSents.set(top.s,shown);
   const text=picked.length>1?picked[0]+"\n\n"+picked.slice(1).map(x=>"• "+x).join("\n"):picked[0];
   const res={text,src:[top.s]};
   if(badAnswer(q,res))return{text:UNKNOWN,src:[]};   // self-check: junk goes back to the lookup path
@@ -467,7 +470,8 @@ function jget(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==nul
 try{localStorage.removeItem("chats_v1");localStorage.removeItem("learned");}catch(e){}   // drop chats and pages saved by older versions
 const LEARN_KEY="learned_v2";
 let cur=null;
-function newChat(){cur={id:Date.now(),title:"New chat",msgs:[]};renderLog();}
+const shownSents=new Map();   // page -> sentences this chat already gave (so "tell me more" moves on to new ones)
+function newChat(){cur={id:Date.now(),title:"New chat",msgs:[]};shownSents.clear();renderLog();}
 function push(r,t,src){cur.msgs.push({r,t,src:src||[]});if(r==="me"&&cur.title==="New chat"){cur.title=t.charAt(0).toUpperCase()+t.slice(1,40);$("title").textContent=cur.title;}}
 
 /* ---------- history summary (extractive, no model needed) ---------- */
@@ -482,6 +486,7 @@ function summarize(msgs){
 }
 function lastUser(){const m=cur.msgs.filter(x=>x.r==="me"&&!x.t.startsWith("/")&&!intent(x.t));return m.length>1?m[m.length-2].t:"";} // the question before this one (skips /commands and chat-meta questions)
 const FOLLOW=new Set(["more","again","else","detail","details","continue","next","same","why","how"]);
+const MORE_RE=/^(tell me more|more|more please|more info|more details?|details|continue|go on|keep going|next|what else|elaborate|and then|go deeper|explain more)\s*[?!.]*$/i;
 function expand(q){ // only a bare follow-up ("tell me more", "why?") borrows the question before it
   const prev=lastUser();if(!prev)return q;
   return tokens(q).filter(t=>!FOLLOW.has(t)).length?q:q+" "+prev;
@@ -753,6 +758,18 @@ $("f").addEventListener("submit",async e=>{
   try{
     if(v.startsWith("/"))await slash(v);
     else{
+      if(MORE_RE.test(v.trim())){
+        const prev=lastUser();
+        if(prev){
+          setAct("Finding more…");
+          await ensurePages(prev);
+          const r=answer(prev,true,true);
+          setAct("");
+          if(r.src.length){await say(r.text,r.src);return;}
+          await say("That's all I've got on that one, senpai! Ask me about something else.");
+          return;
+        }
+      }
       const pa=persona(v);
       if(pa){await say(pa);return;}
       const it=intent(v);
